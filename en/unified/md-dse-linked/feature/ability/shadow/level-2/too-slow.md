@@ -14,7 +14,6 @@ file_dpath: feature/ability/shadow/level-2
 flavor: Your foe made a big mistake.
 item_id: too-slow
 item_name: Too Slow
-keywords: []
 level: "2"
 name: Too Slow
 scc: mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow
@@ -34,7 +33,6 @@ effects:
       name: Effect
 feature_type: ability
 flavor: Your foe made a big mistake.
-keywords: []
 metadata:
     action_type: Free [triggered](../../../../rule/combat/triggered-action.md)
     class: shadow
@@ -44,7 +42,6 @@ metadata:
         - effect: You ignore any effects associated with the damage that triggered your [In All This Confusion](../level-1/in-all-this-confusion.md) ability. Before you [teleport](../../../../movement/teleport.md), you can make a [free strike](../../../common/main-actions/free-strike.md) against a creature who damaged you to trigger [In All This Confusion](../level-1/in-all-this-confusion.md). After you [teleport](../../../../movement/teleport.md), you can spend a [Recovery](../../../../rule/health/recoveries.md).
           name: Effect
     flavor: Your foe made a big mistake.
-    keywords: []
     level: "2"
     name: Too Slow
     scc: mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow

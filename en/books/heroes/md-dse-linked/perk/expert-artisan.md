@@ -5,6 +5,7 @@ flavor: Whenever you make a test as part of a crafting or research project that 
 item_id: expert-artisan
 item_name: Expert Artisan
 name: Expert Artisan
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/expert-artisan
 source: mcdm.heroes.v1
 type: perk

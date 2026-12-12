@@ -1,6 +1,6 @@
 # Trait Index
 
-Total: 95
+Total: 96
 
 - [All Is a Feather](../feature/trait/hakaan/all-is-a-feather.md)
 - [Barbed Tail](../feature/trait/devil/barbed-tail.md)
@@ -92,8 +92,9 @@ Total: 95
 - [Undead Influence](../feature/trait/revenant/undead-influence.md)
 - [Unphased](../feature/trait/memonek/unphased.md)
 - [Unstoppable Mind](../feature/trait/high-elf/unstoppable-mind.md)
+- [Unstoppable Mind](../feature/trait/time-raider/unstoppable-mind.md)
 - [Useful Emotion](../feature/trait/memonek/useful-emotion.md)
 - [Vengeance Mark](../feature/trait/revenant/vengeance-mark.md)
-- [Wings](../feature/trait/devil/wings.md)
 - [Wings](../feature/trait/dragon-knight/wings.md)
+- [Wings](../feature/trait/devil/wings.md)
 - [Wode Elf Traits](../feature/trait/wode-elf/wode-elf-traits.md)

@@ -14,7 +14,6 @@ file_dpath: feature/ability/summoner/level-1
 flavor: You call upon a minion to use their body to dampen the blow.
 item_id: shield
 item_name: Shield!
-keywords: []
 level: "1"
 name: Shield!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/shield
@@ -33,7 +32,6 @@ effects:
       effect: Instead of commanding an existing minion, you summon a signature minion into an unoccupied space [adjacent](../../../../rule/combat/adjacent.md) to the target to take the strike.
 feature_type: ability
 flavor: You call upon a minion to use their body to dampen the blow.
-keywords: []
 metadata:
     action_type: Triggered
     class: summoner
@@ -45,7 +43,6 @@ metadata:
           effect: Instead of commanding an existing minion, you summon a signature minion into an unoccupied space [adjacent](../../../../rule/combat/adjacent.md) to the target to take the strike.
     feature_source: summoner
     flavor: You call upon a minion to use their body to dampen the blow.
-    keywords: []
     level: "1"
     name: Shield!
     scc: mcdm.summoner.v1/feature.ability.summoner.level-1/shield

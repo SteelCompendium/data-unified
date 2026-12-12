@@ -128,7 +128,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Lead From the Front
       target: Self
       type: feature

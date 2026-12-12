@@ -7,7 +7,6 @@ file_basename: pixie-rosenthall
 file_dpath: monster/minion/summoner/fey/statblock
 flavor: The collective of blood-eyed pixie warriors that make up a rosenthall are also known as rosies. It's said that some rosenthall armies contain thousands of pixies and can span half the length of a wode.
 free_strike: 3
-immunities: []
 intuition: 0
 item_id: pixie-rosenthall
 item_name: Pixie Rosenthall
@@ -28,7 +27,6 @@ speed: 6
 stability: 1
 stamina: 5 | 5 | 5
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -63,7 +61,6 @@ features:
       type: feature
 flavor: The collective of blood-eyed pixie warriors that make up a rosenthall are also known as rosies. It's said that some rosenthall armies contain thousands of pixies and can span half the length of a wode.
 free_strike: 3
-immunities: []
 intuition: 0
 keywords:
     - Fey
@@ -84,5 +81,4 @@ speed: 6
 stability: 1
 stamina: 5 | 5 | 5
 type: statblock
-weaknesses: []
 ```

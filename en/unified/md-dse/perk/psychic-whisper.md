@@ -5,6 +5,7 @@ flavor: You have the following ability.
 item_id: psychic-whisper
 item_name: Psychic Whisper
 name: Psychic Whisper
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/psychic-whisper
 source: mcdm.heroes.v1
 type: perk

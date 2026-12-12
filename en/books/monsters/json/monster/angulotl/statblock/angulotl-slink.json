@@ -40,7 +40,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Hop To It",
       "target": "Self",
       "type": "feature",

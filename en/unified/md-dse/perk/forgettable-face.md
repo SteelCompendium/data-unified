@@ -5,6 +5,7 @@ flavor: If you spend 10 minutes or less interacting with a creature who hasn't m
 item_id: forgettable-face
 item_name: Forgettable Face
 name: Forgettable Face
+perk_group: Intrigue
 scc: mcdm.heroes.v1/perk/forgettable-face
 source: mcdm.heroes.v1
 type: perk

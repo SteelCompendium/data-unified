@@ -40,7 +40,7 @@ features:
           tier1: 13 damage; M < 2 [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends) and [prone](scc.v1:mcdm.heroes.v1/condition/prone)
           tier2: 18 damage; M < 3 [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends) and [prone](scc.v1:mcdm.heroes.v1/condition/prone)
           tier3: 22 damage; [prone](scc.v1:mcdm.heroes.v1/condition/prone); M < 4 [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-        - effect: In suitably soft ground, a target [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) this way is etrenched in a 1-square-deep hole.
+        - effect: In suitably soft ground, a target [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) this way is entrenched in a 1-square-deep hole.
           name: Effect
       feature_type: ability
       icon: "\U0001F5E1"

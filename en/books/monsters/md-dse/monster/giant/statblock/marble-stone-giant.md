@@ -87,7 +87,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Break Armor
       target: Self
       trigger: The marble stone giant takes damage.

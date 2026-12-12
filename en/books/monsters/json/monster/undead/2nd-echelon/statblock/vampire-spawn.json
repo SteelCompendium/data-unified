@@ -43,7 +43,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Vampiric Celerity",
       "target": "Self",
       "type": "feature",

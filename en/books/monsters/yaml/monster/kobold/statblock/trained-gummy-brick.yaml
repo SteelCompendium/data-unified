@@ -28,7 +28,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: You Didn't Pay Attention!
       target: One creature or object
       trigger: A creature moves or is [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the brick.

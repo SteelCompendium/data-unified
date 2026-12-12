@@ -134,7 +134,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Cornered Predator
       target: Self
       type: feature
@@ -146,7 +145,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Debilitating Poison
       target: Self
       type: feature

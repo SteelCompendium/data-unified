@@ -2,7 +2,7 @@
 flavor: Career? Who needs a career when you're born into money! Or marry into it! Or con your way into it! Whatever the case, you didn't need to work thanks to (someone's) generational wealth.
 language: One language
 name: Aristocrat
-perk: One lore perk (*Quick Build:* I've Read About This Place.)
+perk: One lore perk (*Quick Build:* [I've Read About This Place](../perk/ive-read-about-this-place.md).)
 renown: "+1"
 scc: mcdm.heroes.v1/career/aristocrat
 skills:
@@ -28,7 +28,7 @@ You gain the following career benefits:
 
 **[Wealth](../rule/resource/wealth.md):** +1
 
-**Perk:** One lore perk (*Quick Build:* I've Read About This Place.)
+**Perk:** One lore perk (*Quick Build:* [I've Read About This Place](../perk/ive-read-about-this-place.md).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

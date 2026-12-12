@@ -13,7 +13,6 @@
   ],
   "feature_type": "ability",
   "flavor": "In your anger, you revert to a more bestial form.",
-  "keywords": null,
   "metadata": {
     "ability_type": "Triggered",
     "action_type": "[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)",
@@ -24,7 +23,6 @@
     "flavor": "In your anger, you revert to a more bestial form.",
     "item_id": "furious-change",
     "item_name": "Furious Change",
-    "keywords": null,
     "level": 1,
     "scc": [
       "mcdm.heroes.v1/feature.ability.fury.level-1/furious-change"

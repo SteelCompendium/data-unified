@@ -59,7 +59,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Hop To It
       target: Self
       type: feature

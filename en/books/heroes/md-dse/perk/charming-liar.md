@@ -5,6 +5,7 @@ flavor: If you fail a test using the Lie skill, you don't suffer any consequence
 item_id: charming-liar
 item_name: Charming Liar
 name: Charming Liar
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/charming-liar
 source: mcdm.heroes.v1
 type: perk

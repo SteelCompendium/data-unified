@@ -21,7 +21,6 @@ speed: 5
 stability: 4
 stamina: 14 | 14
 type: statblock
-weaknesses: []
 ---
 
 | Undead | - | - | Minion Defender | 2 Malice for two minions |

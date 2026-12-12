@@ -5,6 +5,7 @@ flavor: Whenever a creature watches you sing, dance, or perform a role (as an ac
 item_id: dazzler
 item_name: Dazzler
 name: Dazzler
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/dazzler
 source: mcdm.heroes.v1
 type: perk

@@ -28,7 +28,6 @@ speed: 7
 stability: 0
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -73,7 +72,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Celestial Bell
       target: Self
       trigger: The Attendant takes [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) from an enemy.
@@ -108,5 +106,4 @@ speed: 7
 stability: 0
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ```

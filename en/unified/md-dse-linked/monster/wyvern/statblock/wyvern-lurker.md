@@ -77,7 +77,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Swooping Torment
       target: Self
       type: feature

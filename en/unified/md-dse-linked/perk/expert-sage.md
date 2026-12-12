@@ -5,6 +5,7 @@ flavor: Whenever you make a test as part of a crafting or research project using
 item_id: expert-sage
 item_name: Expert Sage
 name: Expert Sage
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/expert-sage
 source: mcdm.heroes.v1
 type: perk

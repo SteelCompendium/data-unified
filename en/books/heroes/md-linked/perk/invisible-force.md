@@ -1,6 +1,7 @@
 ---
 flavor: You have the following ability.
 name: Invisible Force
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/invisible-force
 type: perk
 ---

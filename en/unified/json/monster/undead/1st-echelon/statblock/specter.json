@@ -39,7 +39,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Hidden Movement",
       "target": "Self",
       "type": "feature",

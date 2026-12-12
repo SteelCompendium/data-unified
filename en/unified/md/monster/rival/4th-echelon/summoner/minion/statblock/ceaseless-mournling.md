@@ -22,7 +22,6 @@ speed: 5
 stability: 5
 stamina: 10 | 10 | 10
 type: statblock
-weaknesses: []
 ---
 
 | Undead | - | - | Minion Controller | 4 Malice for three minions |

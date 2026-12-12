@@ -5,6 +5,7 @@ flavor: When an ally within 5 squares fails a Presence test, you can step in and
 item_id: pardon-my-friend
 item_name: Pardon My Friend
 name: Pardon My Friend
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/pardon-my-friend
 source: mcdm.heroes.v1
 type: perk

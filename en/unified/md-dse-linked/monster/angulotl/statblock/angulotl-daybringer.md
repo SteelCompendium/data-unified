@@ -59,7 +59,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Sun Lamp
       target: Self
       type: feature
@@ -118,7 +117,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: It Is Day
       target: Special
       type: feature

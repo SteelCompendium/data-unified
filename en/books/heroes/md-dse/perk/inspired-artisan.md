@@ -5,6 +5,7 @@ flavor: When you make a project roll using a skill from the crafting skill group
 item_id: inspired-artisan
 item_name: Inspired Artisan
 name: Inspired Artisan
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/inspired-artisan
 source: mcdm.heroes.v1
 type: perk

@@ -5,6 +5,7 @@ flavor: You and your companion gain an edge on tests made to track creatures, fi
 item_id: born-tracker
 item_name: Born Tracker
 name: Born Tracker
+perk_group: Exploration
 scc: mcdm.beastheart.v1/perk/born-tracker
 source: mcdm.beastheart.v1
 type: perk

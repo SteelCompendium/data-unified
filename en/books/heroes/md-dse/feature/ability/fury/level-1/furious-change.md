@@ -13,7 +13,6 @@ file_dpath: feature/ability/fury/level-1
 flavor: In your anger, you revert to a more bestial form.
 item_id: furious-change
 item_name: Furious Change
-keywords: []
 level: "1"
 name: Furious Change
 scc: mcdm.heroes.v1/feature.ability.fury.level-1/furious-change
@@ -34,7 +33,6 @@ effects:
       effect: If you are not [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), you can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
 feature_type: ability
 flavor: In your anger, you revert to a more bestial form.
-keywords: []
 metadata:
     action_type: '[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)'
     class: fury
@@ -45,7 +43,6 @@ metadata:
         - cost: Spend 1 Ferocity
           effect: If you are not [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), you can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
     flavor: In your anger, you revert to a more bestial form.
-    keywords: []
     level: "1"
     name: Furious Change
     scc: mcdm.heroes.v1/feature.ability.fury.level-1/furious-change

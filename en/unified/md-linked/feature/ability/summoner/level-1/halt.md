@@ -9,7 +9,6 @@ effects:
       name: Special
 feature_source: summoner
 flavor: You order a minion to get in the way.
-keywords: []
 level: "1"
 name: Halt!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/halt

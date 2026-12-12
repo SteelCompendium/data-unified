@@ -70,11 +70,10 @@ features:
       usage: Main action
     - distance: Self
       effects:
-        - effect: The hulking brain [shifts](../../../movement/shifting.md) up to 4 squares, ignoring difficu terrain.
+        - effect: The hulking brain [shifts](../../../movement/shifting.md) up to 4 squares, ignoring [difficult terrain](../../../movement/difficult-terrain.md).
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Lumber
       target: Self
       type: feature
@@ -88,7 +87,6 @@ features:
           effect: The enemy is knocked [prone](../../../condition/prone.md).
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Brawny Buffe
       target: Self
       trigger: An ally voiceless talker within 5 squares takes damage from an enemy ability.

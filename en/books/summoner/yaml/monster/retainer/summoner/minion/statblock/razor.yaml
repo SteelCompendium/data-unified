@@ -14,7 +14,6 @@ features:
       name: Soulsight
       type: feature
 free_strike: 1
-immunities: []
 intuition: -1
 keywords:
     - Abyssal

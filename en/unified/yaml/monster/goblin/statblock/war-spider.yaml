@@ -43,7 +43,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Trample
       target: Self
       type: feature
@@ -71,7 +70,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Skitter
       target: Self
       trigger: The spider or any ally riding the spider takes damage.

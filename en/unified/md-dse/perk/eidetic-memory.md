@@ -5,6 +5,7 @@ flavor: Your mind is an encyclopedia, though not always an easy one to organize.
 item_id: eidetic-memory
 item_name: Eidetic Memory
 name: Eidetic Memory
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/eidetic-memory
 source: mcdm.heroes.v1
 type: perk

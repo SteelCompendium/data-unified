@@ -5,6 +5,7 @@ flavor: When you make a test using a skill from the exploration skill group and 
 item_id: wood-wise
 item_name: Wood Wise
 name: Wood Wise
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/wood-wise
 source: mcdm.heroes.v1
 type: perk

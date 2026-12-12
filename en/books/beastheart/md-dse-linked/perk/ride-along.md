@@ -5,6 +5,7 @@ flavor: Your bond with your companion has permeated your very soul; you are just
 item_id: ride-along
 item_name: Ride Along
 name: Ride Along
+perk_group: Exploration
 scc: mcdm.beastheart.v1/perk/ride-along
 source: mcdm.beastheart.v1
 type: perk

@@ -29,7 +29,6 @@ source: mcdm.summoner.v1
 speed: 4
 stamina: 4 | 4 | 4
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -79,5 +78,4 @@ speed: 4
 stability: 0
 stamina: 4 | 4 | 4
 type: statblock
-weaknesses: []
 ```

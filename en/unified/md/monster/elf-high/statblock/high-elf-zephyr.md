@@ -48,7 +48,7 @@ type: statblock
 > |-------------|-------------:|
 > | **📏 Self** |  **🎯 Self** |
 >
-> **Effect:** The zephyr [flies](scc.v1:mcdm.heroes.v1/movement/fly) up to their speed. If they don't end this movment on solid ground, they are [prone](scc.v1:mcdm.heroes.v1/condition/prone).
+> **Effect:** The zephyr [flies](scc.v1:mcdm.heroes.v1/movement/fly) up to their speed. If they don't end this movement on solid ground, they are [prone](scc.v1:mcdm.heroes.v1/condition/prone).
 
 > ⭐️ **Like the Wind**
 >

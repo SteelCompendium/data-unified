@@ -7,7 +7,6 @@ file_basename: sprite-orchiguard
 file_dpath: monster/minion/summoner/fey/statblock
 flavor: The orchiguard is a sprite surrounded by a wheel of shields. They are usually crushed by the pressures of their own impenetrable defenses before ever being felled by enemy hands.
 free_strike: 4
-immunities: []
 intuition: -1
 item_id: sprite-orchiguard
 item_name: Sprite Orchiguard
@@ -27,7 +26,6 @@ speed: 6
 stability: 2
 stamina: 8 | 8
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -49,7 +47,6 @@ features:
       type: feature
 flavor: The orchiguard is a sprite surrounded by a wheel of shields. They are usually crushed by the pressures of their own impenetrable defenses before ever being felled by enemy hands.
 free_strike: 4
-immunities: []
 intuition: -1
 keywords:
     - Fey
@@ -69,5 +66,4 @@ speed: 6
 stability: 2
 stamina: 8 | 8
 type: statblock
-weaknesses: []
 ```

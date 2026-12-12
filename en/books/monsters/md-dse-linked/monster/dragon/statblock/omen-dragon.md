@@ -117,7 +117,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Don't Turn Away
       target: Self
       trigger: A creature leaves the area of the dragon's Stagnant Wyrmscale Aura [trait](../../../rule/monster/monster-trait.md).

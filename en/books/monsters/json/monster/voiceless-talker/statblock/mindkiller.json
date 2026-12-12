@@ -93,7 +93,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Meat Shield",
       "target": "Self",
       "trigger": "The mindkiller takes damage.",

@@ -58,7 +58,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Primal Bay
       target: Self
       type: feature

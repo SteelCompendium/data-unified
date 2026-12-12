@@ -84,7 +84,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Tactical Reposition",
       "target": "Self",
       "trigger": "The artillerist takes damage.",

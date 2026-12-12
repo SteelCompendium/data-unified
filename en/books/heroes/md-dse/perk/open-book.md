@@ -5,6 +5,7 @@ flavor: Whenever you speak one-on-one with a creature, you can ask them one ques
 item_id: open-book
 item_name: Open Book
 name: Open Book
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/open-book
 source: mcdm.heroes.v1
 type: perk

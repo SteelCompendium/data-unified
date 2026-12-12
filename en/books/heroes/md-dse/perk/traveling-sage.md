@@ -5,6 +5,7 @@ flavor: On any day when you don't take a respite, you can spend 1 uninterrupted 
 item_id: traveling-sage
 item_name: Traveling Sage
 name: Traveling Sage
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/traveling-sage
 source: mcdm.heroes.v1
 type: perk

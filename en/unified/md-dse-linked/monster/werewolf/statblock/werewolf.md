@@ -65,7 +65,7 @@ features:
           tier2: 13 damage; the target gains 4 rage
           tier3: 16 damage; the target gains 5 rage
         - cost: 2 Malice
-          effect: 'If the target has P < 0, they are afflicted with lycanthpy. Each time the target is unaffected by the [potency](../../../rule/character/potency.md) effect, the [potency](../../../rule/character/potency.md) increases by 1 the next time the werewolf uses the ability against the same target. A creature afflicted with lycanthropy gains 2 rage at the end of each of their turns whenever they''re in combat. Their rage doesn''t disappear after finishing a respite and they must complete the Find a Cure downtime project in "Draw Steel: Heroes" to end this effect.'
+          effect: 'If the target has P < 0, they are afflicted with lycanthropy. Each time the target is unaffected by the [potency](../../../rule/character/potency.md) effect, the [potency](../../../rule/character/potency.md) increases by 1 the next time the werewolf uses the ability against the same target. A creature afflicted with lycanthropy gains 2 rage at the end of each of their turns whenever they''re in combat. Their rage doesn''t disappear after finishing a respite and they must complete the Find a Cure downtime project in "Draw Steel: Heroes" to end this effect.'
       feature_type: ability
       icon: "\U0001F5E1"
       keywords:
@@ -117,7 +117,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Wall Leap
       target: Self
       type: feature
@@ -161,7 +160,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Full Wolf
       target: Self
       type: feature

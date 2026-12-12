@@ -87,7 +87,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Laugh It Off",
       "target": "Self",
       "trigger": "An enemy makes a strike against Doru.",

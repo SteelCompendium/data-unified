@@ -9,7 +9,6 @@
   ],
   "feature_type": "ability",
   "flavor": "Your allies see the advantages in attacking the targets you select.",
-  "keywords": null,
   "metadata": {
     "action_type": "[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "tactician",
@@ -19,7 +18,6 @@
     "flavor": "Your allies see the advantages in attacking the targets you select.",
     "item_id": "hit-em-hard",
     "item_name": "Hit 'Em Hard!",
-    "keywords": null,
     "level": 3,
     "scc": [
       "mcdm.heroes.v1/feature.ability.tactician.level-3/hit-em-hard"

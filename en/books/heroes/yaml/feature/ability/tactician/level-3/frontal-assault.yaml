@@ -5,7 +5,6 @@ effects:
       name: Effect
 feature_type: ability
 flavor: The purpose of a charge is to break their morale and force a retreat.
-keywords: []
 metadata:
     action_type: '[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: tactician
@@ -15,7 +14,6 @@ metadata:
     flavor: The purpose of a charge is to break their morale and force a retreat.
     item_id: frontal-assault
     item_name: Frontal Assault
-    keywords: []
     level: 3
     scc:
         - mcdm.heroes.v1/feature.ability.tactician.level-3/frontal-assault

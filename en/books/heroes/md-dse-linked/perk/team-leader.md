@@ -5,6 +5,7 @@ flavor: At the start of a group test or montage test, you can spend a hero token
 item_id: team-leader
 item_name: Team Leader
 name: Team Leader
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/team-leader
 source: mcdm.heroes.v1
 type: perk

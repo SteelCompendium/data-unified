@@ -61,7 +61,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Shadow Jump",
       "target": "Self",
       "type": "feature",

@@ -5,6 +5,7 @@ flavor: You can don or remove a disguise as part of any test you make using the 
 item_id: master-of-disguise
 item_name: Master of Disguise
 name: Master of Disguise
+perk_group: Intrigue
 scc: mcdm.heroes.v1/perk/master-of-disguise
 source: mcdm.heroes.v1
 type: perk

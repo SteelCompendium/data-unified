@@ -52,7 +52,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Ready to Strike
       target: Self
       type: feature

@@ -24,7 +24,7 @@
 - [Skill-group](skill-group.md) (5 items)
 - [Statblock](statblock.md) (527 items)
 - [Title](title.md) (66 items)
-- [Trait](trait.md) (95 items)
+- [Trait](trait.md) (96 items)
 - [Treasure](treasure.md) (127 items)
 
-Total items: 3096
+Total items: 3097

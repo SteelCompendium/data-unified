@@ -4,7 +4,6 @@ ev: "28"
 file_basename: rival-summoner
 file_dpath: monster/rival/2nd-echelon/statblock
 free_strike: 6
-immunities: []
 intuition: 2
 item_id: rival-summoner
 item_name: Rival Summoner
@@ -26,7 +25,6 @@ speed: 5
 stability: 0
 stamina: "120"
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -81,7 +79,6 @@ features:
           effect: Instead of commanding an existing minion, the summoner summons a **skeleton** into an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the target to take the strike.
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Corpse Carry
       target: Self or one ally
       trigger: The target is targeted by a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)
@@ -95,7 +92,6 @@ features:
       name: Rivalry
       type: feature
 free_strike: 6
-immunities: []
 intuition: 2
 keywords:
     - Humanoid
@@ -116,5 +112,4 @@ speed: 5
 stability: 0
 stamina: "120"
 type: statblock
-weaknesses: []
 ```

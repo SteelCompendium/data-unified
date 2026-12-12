@@ -5,6 +5,7 @@ flavor: Whenever you fail a test to recall lore using a skill from the lore skil
 item_id: but-i-know-who-does
 item_name: But I Know Who Does
 name: But I Know Who Does
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/but-i-know-who-does
 source: mcdm.heroes.v1
 type: perk

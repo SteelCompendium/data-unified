@@ -58,7 +58,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Intercepting Shield
       target: Self
       trigger: A creature makes a strike against an ally [adjacent](../../../rule/combat/adjacent.md) to the shieldwall.

@@ -5,6 +5,7 @@ flavor: As a maneuver, you grab a willing adjacent ally or object of your size o
 item_id: friend-catapult
 item_name: Friend Catapult
 name: Friend Catapult
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/friend-catapult
 source: mcdm.heroes.v1
 type: perk

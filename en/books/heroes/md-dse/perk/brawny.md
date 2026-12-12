@@ -5,6 +5,7 @@ flavor: Whenever you fail a Might test, you can lose Stamina equal to 1d6 + your
 item_id: brawny
 item_name: Brawny
 name: Brawny
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/brawny
 source: mcdm.heroes.v1
 type: perk

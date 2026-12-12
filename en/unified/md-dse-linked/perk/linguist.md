@@ -5,6 +5,7 @@ flavor: 'You automatically learn two new languages, as long as you have regularl
 item_id: linguist
 item_name: Linguist
 name: Linguist
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/linguist
 source: mcdm.heroes.v1
 type: perk

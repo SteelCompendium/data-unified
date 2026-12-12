@@ -42,7 +42,7 @@ type: statblock
 > - **12-16:** 18 damage; M < 3 [restrained](../../../condition/restrained.md) (save ends) and [prone](../../../condition/prone.md)
 > - **17+:** 22 damage; [prone](../../../condition/prone.md); M < 4 [restrained](../../../condition/restrained.md) (save ends)
 >
-> **Effect:** In suitably soft ground, a target [restrained](../../../condition/restrained.md) this way is etrenched in a 1-square-deep hole.
+> **Effect:** In suitably soft ground, a target [restrained](../../../condition/restrained.md) this way is entrenched in a 1-square-deep hole.
 
 > 🔳 **Unload Rocks (3 Malice)**
 >

@@ -5,6 +5,7 @@ flavor: Whenever you make a Presence test to interact with a creature while you 
 item_id: you-can-pet-them-theyre-friendly
 item_name: You Can Pet Them, They're Friendly
 name: You Can Pet Them, They're Friendly
+perk_group: Interpersonal
 scc: mcdm.beastheart.v1/perk/you-can-pet-them-theyre-friendly
 source: mcdm.beastheart.v1
 type: perk

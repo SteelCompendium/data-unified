@@ -5,6 +5,7 @@ flavor: On any day when you don't take a respite, you can spend 1 uninterrupted 
 item_id: traveling-artisan
 item_name: Traveling Artisan
 name: Traveling Artisan
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/traveling-artisan
 source: mcdm.heroes.v1
 type: perk

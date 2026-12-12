@@ -22,7 +22,6 @@ speed: 5
 stability: 2
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ---
 
 | Abyssal, Demon | - | - | Champion | 9 essence for one champion |

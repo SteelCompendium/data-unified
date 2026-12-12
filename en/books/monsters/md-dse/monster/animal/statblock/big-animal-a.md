@@ -66,7 +66,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Juke
       target: Self
       trigger: The animal is targeted by an area ability.

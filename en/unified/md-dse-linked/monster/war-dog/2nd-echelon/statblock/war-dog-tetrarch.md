@@ -128,7 +128,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: You Would Dare?!
       target: Self
       type: feature

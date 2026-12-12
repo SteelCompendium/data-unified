@@ -5,6 +5,7 @@ flavor: You and your companion gain an edge on tests made to overcome environmen
 item_id: wilds-explorer
 item_name: Wilds Explorer
 name: Wilds Explorer
+perk_group: Exploration
 scc: mcdm.beastheart.v1/perk/wilds-explorer
 source: mcdm.beastheart.v1
 type: perk

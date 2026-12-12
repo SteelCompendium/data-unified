@@ -89,7 +89,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Firetail Pilum
       target: Special
       type: feature

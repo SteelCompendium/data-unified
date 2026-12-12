@@ -58,7 +58,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Pain Absorption
       target: Self
       trigger: The chimeron is targeted by a damage-dealing strike.

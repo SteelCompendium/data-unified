@@ -106,7 +106,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Brace and Break
       target: Self
       trigger: The scyza or an ally riding the scyza is targeted by an ability.

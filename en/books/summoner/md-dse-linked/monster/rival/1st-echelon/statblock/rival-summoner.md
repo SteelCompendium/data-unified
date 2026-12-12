@@ -4,7 +4,6 @@ ev: "16"
 file_basename: rival-summoner
 file_dpath: monster/rival/1st-echelon/statblock
 free_strike: 5
-immunities: []
 intuition: 1
 item_id: rival-summoner
 item_name: Rival Summoner
@@ -26,7 +25,6 @@ speed: 5
 stability: 0
 stamina: "60"
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -79,7 +77,6 @@ features:
           effect: Instead of commanding an existing minion, the summoner summons a **skeleton** into an unoccupied space [adjacent](../../../../rule/combat/adjacent.md) to the target to take the strike.
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Corpse Shield
       target: Self or one ally
       trigger: The target is targeted by a [strike](../../../../rule/combat/strike.md).
@@ -93,7 +90,6 @@ features:
       name: Rivalry
       type: feature
 free_strike: 5
-immunities: []
 intuition: 1
 keywords:
     - Humanoid
@@ -114,5 +110,4 @@ speed: 5
 stability: 0
 stamina: "60"
 type: statblock
-weaknesses: []
 ```

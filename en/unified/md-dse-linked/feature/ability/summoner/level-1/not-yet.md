@@ -14,7 +14,6 @@ file_dpath: feature/ability/summoner/level-1
 flavor: I command you to not die.
 item_id: not-yet
 item_name: Not Yet!
-keywords: []
 level: "1"
 name: Not Yet!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/not-yet
@@ -33,7 +32,6 @@ effects:
       name: Effect
 feature_type: ability
 flavor: I command you to not die.
-keywords: []
 metadata:
     action_type: Triggered
     class: summoner
@@ -45,7 +43,6 @@ metadata:
           name: Effect
     feature_source: summoner
     flavor: I command you to not die.
-    keywords: []
     level: "1"
     name: Not Yet!
     scc: mcdm.summoner.v1/feature.ability.summoner.level-1/not-yet

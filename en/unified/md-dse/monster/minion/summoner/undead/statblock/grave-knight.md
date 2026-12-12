@@ -29,7 +29,6 @@ speed: 6
 stability: 1
 stamina: 6 | 6
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -84,5 +83,4 @@ speed: 6
 stability: 1
 stamina: 6 | 6
 type: statblock
-weaknesses: []
 ```

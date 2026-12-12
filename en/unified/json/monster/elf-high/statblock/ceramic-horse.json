@@ -62,7 +62,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Buck",
       "target": "The horse's rider",
       "type": "feature",

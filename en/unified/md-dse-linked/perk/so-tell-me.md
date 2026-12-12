@@ -5,6 +5,7 @@ flavor: Whenever you succeed on a Presence test to influence one or more creatur
 item_id: so-tell-me
 item_name: So Tell Me...
 name: So Tell Me...
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/so-tell-me
 source: mcdm.heroes.v1
 type: perk

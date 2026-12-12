@@ -55,7 +55,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Envenomed Steel
       target: Self
       type: feature

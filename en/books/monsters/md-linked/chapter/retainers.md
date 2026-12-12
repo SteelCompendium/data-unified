@@ -1910,7 +1910,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 > |---------------------------|--------------------:|
 > | **📏 Ranged 5**           | **🎯 One creature** |
 >
-> **Effect:** If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../movement/fly.md). They are visible but can't affect or be affed by other creatures or objects. A willing creature not subject to the ability's [potency](../rule/character/potency.md) can choose to automatically be affected.
+> **Effect:** If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../movement/fly.md). They are visible but can't affect or be affected by other creatures or objects. A willing creature not subject to the ability's [potency](../rule/character/potency.md) can choose to automatically be affected.
 
 ###### Vampire Rebel {data-scc="mcdm.monsters.v1/monster.retainer.statblock/vampire-rebel"}
 

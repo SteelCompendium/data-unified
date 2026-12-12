@@ -124,7 +124,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: I'll Do This Myself
       target: Self
       type: feature

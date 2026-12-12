@@ -7,7 +7,6 @@ ability:
           name: Effect
     feature_type: ability
     flavor: Keep up the attack. Never give them a moment's grace.
-    keywords: []
     metadata:
         ability_type: Triggered
         action_type: Free [triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)
@@ -17,7 +16,6 @@ ability:
         flavor: Keep up the attack. Never give them a moment's grace.
         item_id: hesitation-is-weakness
         item_name: Hesitation Is Weakness
-        keywords: []
         target: Self
         type: feature/ability/common
     name: Hesitation Is Weakness

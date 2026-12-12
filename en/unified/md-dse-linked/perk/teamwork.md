@@ -5,6 +5,7 @@ flavor: When you take your first turn during any montage test, you can both make
 item_id: teamwork
 item_name: Teamwork
 name: Teamwork
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/teamwork
 source: mcdm.heroes.v1
 type: perk

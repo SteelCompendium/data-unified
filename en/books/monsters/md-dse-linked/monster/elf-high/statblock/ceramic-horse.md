@@ -72,7 +72,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Buck
       target: The horse's rider
       type: feature

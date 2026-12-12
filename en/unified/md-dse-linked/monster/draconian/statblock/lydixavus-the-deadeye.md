@@ -73,7 +73,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Parting Gift
       target: Self
       type: feature
@@ -84,7 +83,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Wasn't Aiming For You
       target: Self
       trigger: Lydixavus obtains a tier 1 outcome on their [signature ability](../../../rule/combat/signature-ability.md).

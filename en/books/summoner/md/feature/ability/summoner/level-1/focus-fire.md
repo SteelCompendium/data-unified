@@ -9,7 +9,6 @@ effects:
       effect: If the triggering damage is from an ability that uses a [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), the [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) gains an [edge](scc.v1:mcdm.heroes.v1/rule.dice/edge).
 feature_source: summoner
 flavor: You ensure the enemy can't escape the incoming attack.
-keywords: []
 level: "1"
 name: Focus Fire!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/focus-fire

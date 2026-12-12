@@ -112,7 +112,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Encroaching Darkness
       target: Self
       trigger: A creature within 10 squares moves.
@@ -159,7 +158,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Absence of All Light
       target: Special
       type: feature

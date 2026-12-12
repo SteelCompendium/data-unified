@@ -5,6 +5,7 @@ flavor: Whenever you make a test to craft something and don't have a skill that 
 item_id: handy
 item_name: Handy
 name: Handy
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/handy
 source: mcdm.heroes.v1
 type: perk

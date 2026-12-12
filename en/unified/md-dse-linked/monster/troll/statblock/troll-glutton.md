@@ -59,7 +59,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Crash Through
       target: Self
       type: feature
@@ -70,7 +69,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Food Frenzy
       target: Self
       type: feature

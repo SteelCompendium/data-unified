@@ -1,7 +1,6 @@
 ---
 agility: 3
 free_strike: 8
-immunities: []
 intuition: -1
 keywords:
     - Abyssal

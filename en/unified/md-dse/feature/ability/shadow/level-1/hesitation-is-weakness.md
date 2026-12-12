@@ -14,7 +14,6 @@ file_dpath: feature/ability/shadow/level-1
 flavor: Keep up the attack. Never give them a moment's grace.
 item_id: hesitation-is-weakness
 item_name: Hesitation Is Weakness
-keywords: []
 level: "1"
 name: Hesitation Is Weakness
 scc: mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness
@@ -33,7 +32,6 @@ effects:
       name: Effect
 feature_type: ability
 flavor: Keep up the attack. Never give them a moment's grace.
-keywords: []
 metadata:
     action_type: Free [triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)
     class: shadow
@@ -43,7 +41,6 @@ metadata:
         - effect: You take your [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) after the triggering hero.
           name: Effect
     flavor: Keep up the attack. Never give them a moment's grace.
-    keywords: []
     level: "1"
     name: Hesitation Is Weakness
     scc: mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness

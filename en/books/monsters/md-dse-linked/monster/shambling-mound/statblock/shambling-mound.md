@@ -101,7 +101,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Leech
       target: Self
       type: feature

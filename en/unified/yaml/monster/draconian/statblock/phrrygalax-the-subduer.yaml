@@ -53,7 +53,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Armor of the Ancients
       target: Self
       trigger: Phrrygalax takes acid, cold, corruption, fire, lightning, or poison damage.
@@ -65,7 +64,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Still Your Tongue!
       target: Self
       trigger: Phrrygalax hears a creature within 5 squares reciting the oath of Good King Omund's Dragon Phalanx.

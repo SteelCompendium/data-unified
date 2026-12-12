@@ -87,7 +87,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Anyone Can Do That
       target: Self
       trigger: An [adjacent](../../../rule/combat/adjacent.md) creature damages Myxovidan with a melee ability.

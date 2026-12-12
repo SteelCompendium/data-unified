@@ -27,7 +27,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Hrraaaaaagh!
       target: Self
       trigger: The juggernaut takes damage.

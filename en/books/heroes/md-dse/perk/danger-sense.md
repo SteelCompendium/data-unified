@@ -5,6 +5,7 @@ flavor: Whenever you are in a natural environment (but not in a settlement in th
 item_id: danger-sense
 item_name: Danger Sense
 name: Danger Sense
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/danger-sense
 source: mcdm.heroes.v1
 type: perk

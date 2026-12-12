@@ -5,6 +5,7 @@ flavor: You can spend 1 uninterrupted minute to perform a magic ritual of blessi
 item_id: ritualist
 item_name: Ritualist
 name: Ritualist
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/ritualist
 source: mcdm.heroes.v1
 type: perk

@@ -48,7 +48,6 @@ features:
           effect: Instead, the summoner summons a **zombie lumberer** into an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the target to take the strike.
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Death Ward
       target: Self or one ally
       trigger: The target is targeted by a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike).
@@ -62,7 +61,6 @@ features:
       name: Rivalry
       type: feature
 free_strike: 8
-immunities: []
 intuition: 3
 keywords:
     - Humanoid
@@ -83,4 +81,3 @@ speed: 5
 stability: 0
 stamina: "180"
 type: statblock
-weaknesses: []

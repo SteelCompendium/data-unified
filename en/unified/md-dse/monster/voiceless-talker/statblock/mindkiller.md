@@ -95,7 +95,6 @@ features:
           effect: A [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) creature takes the damage instead of the mindkiller.
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Meat Shield
       target: Self
       trigger: The mindkiller takes damage.

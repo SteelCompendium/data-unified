@@ -88,7 +88,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Laugh It Off
       target: Self
       trigger: An enemy makes a strike against Doru.

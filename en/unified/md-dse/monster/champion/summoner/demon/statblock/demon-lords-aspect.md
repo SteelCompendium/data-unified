@@ -29,7 +29,6 @@ speed: 5
 stability: 2
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -74,7 +73,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: I Like Your Taste
       target: Self
       trigger: The Aspect takes [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) from an enemy.
@@ -110,5 +108,4 @@ speed: 5
 stability: 2
 stamina: SPECIAL
 type: statblock
-weaknesses: []
 ```

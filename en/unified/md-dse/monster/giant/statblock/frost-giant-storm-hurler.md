@@ -86,7 +86,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Frozen Retribution
       target: Self
       trigger: The storm hurler is targeted by a ranged strike.

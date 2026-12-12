@@ -85,7 +85,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Optical Collusion
       target: Self
       type: feature
@@ -153,7 +152,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: All Eyes, All Rise
       target: Self
       type: feature

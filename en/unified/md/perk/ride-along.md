@@ -1,6 +1,7 @@
 ---
 flavor: Your bond with your companion has permeated your very soul; you are just as much beast as you are beastheart. You can leave behind your mortal body and join your consciousness to that of your companion. You have the following ability.
 name: Ride Along
+perk_group: Exploration
 scc: mcdm.beastheart.v1/perk/ride-along
 type: perk
 ---

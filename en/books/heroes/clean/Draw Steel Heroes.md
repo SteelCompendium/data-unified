@@ -3545,7 +3545,7 @@ You gain the following career benefits:
 
 **[Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth):** +1
 
-**Perk:** One lore perk (*Quick Build:* I've Read About This Place.)
+**Perk:** One lore perk (*Quick Build:* [I've Read About This Place](scc.v1:mcdm.heroes.v1/perk/ive-read-about-this-place).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -3764,7 +3764,7 @@ You gain the following career benefits:
 
 **[Project Points](scc.v1:mcdm.heroes.v1/rule.downtime/project-points):** 120
 
-**Perk:** One exploration perk (*Quick Build:* Brawny.)
+**Perk:** One exploration perk (*Quick Build:* [Brawny](scc.v1:mcdm.heroes.v1/perk/brawny).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -3902,7 +3902,7 @@ You gain the following career benefits:
 
 **Languages:** Two languages
 
-**Perk:** One exploration perk (*Quick Build:* Put Your Back Into It!)
+**Perk:** One exploration perk (*Quick Build:* [Put Your Back Into It!](scc.v1:mcdm.heroes.v1/perk/put-your-back-into-it))
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -3930,7 +3930,7 @@ You gain the following career benefits:
 
 **[Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown):** +1
 
-**Perk:** One exploration perk (*Quick Build:* Teamwork.)
+**Perk:** One exploration perk (*Quick Build:* [Teamwork](scc.v1:mcdm.heroes.v1/perk/teamwork).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -17652,22 +17652,22 @@ Complications are presented in alphabetical order.
 | 18   | [Curse of Poverty](scc.v1:mcdm.heroes.v1/complication/curse-of-poverty)                   | 68   | [Raised by Beasts](scc.v1:mcdm.heroes.v1/complication/raised-by-beasts)           |
 | 19   | [Curse of Punishment](scc.v1:mcdm.heroes.v1/complication/curse-of-punishment)                | 69   | [Refugee](scc.v1:mcdm.heroes.v1/complication/refugee)                    |
 | 20   | [Curse of Stone](scc.v1:mcdm.heroes.v1/complication/curse-of-stone)                     | 70   | [Rival](scc.v1:mcdm.heroes.v1/complication/rival)                      |
-| 21   | [Cursed Weapon](scc.v1:mcdm.heroes.v1/complication/cursed-weapon)                      | 71   | Rogue [Talent](scc.v1:mcdm.heroes.v1/class/talent)               |
+| 21   | [Cursed Weapon](scc.v1:mcdm.heroes.v1/complication/cursed-weapon)                      | 71   | [Rogue Talent](scc.v1:mcdm.heroes.v1/complication/rogue-talent)               |
 | 22   | [Disgraced](scc.v1:mcdm.heroes.v1/complication/disgraced)                          | 72   | [Runaway](scc.v1:mcdm.heroes.v1/complication/runaway)                    |
 | 23   | [Dragon Dreams](scc.v1:mcdm.heroes.v1/complication/dragon-dreams)                      | 73   | [Searching for a Cure](scc.v1:mcdm.heroes.v1/complication/searching-for-a-cure)       |
 | 24   | [Elemental Inside](scc.v1:mcdm.heroes.v1/complication/elemental-inside)                   | 74   | [Secret Identity](scc.v1:mcdm.heroes.v1/complication/secret-identity)            |
 | 25   | [Evanesceria](scc.v1:mcdm.heroes.v1/complication/evanesceria)                        | 75   | [Secret Twin](scc.v1:mcdm.heroes.v1/complication/secret-twin)                |
-| 26   | [Exile](scc.v1:mcdm.heroes.v1/complication/exile)                              | 76   | Self-Taught                |
+| 26   | [Exile](scc.v1:mcdm.heroes.v1/complication/exile)                              | 76   | [Self-Taught](scc.v1:mcdm.heroes.v1/complication/self-taught) |
 | 27   | [Fallen Immortal](scc.v1:mcdm.heroes.v1/complication/fallen-immortal)                    | 77   | [Sewer Folk](scc.v1:mcdm.heroes.v1/complication/sewer-folk)                 |
 | 28   | [Famous Relative](scc.v1:mcdm.heroes.v1/complication/famous-relative)                    | 78   | [Shadow Born](scc.v1:mcdm.heroes.v1/complication/shadow-born)                |
 | 29   | [Feytouched](scc.v1:mcdm.heroes.v1/complication/feytouched)                         | 79   | [Shared Spirit](scc.v1:mcdm.heroes.v1/complication/shared-spirit)              |
 | 30   | [Fiery Ideal](scc.v1:mcdm.heroes.v1/complication/fiery-ideal)                        | 80   | [Shattered Legacy](scc.v1:mcdm.heroes.v1/complication/shattered-legacy)           |
 | 31   | [Fire and Chaos](scc.v1:mcdm.heroes.v1/complication/fire-and-chaos)                     | 81   | [Shipwrecked](scc.v1:mcdm.heroes.v1/complication/shipwrecked)                |
-| 32   | [Following in the Footsteps](scc.v1:mcdm.heroes.v1/complication/following-in-the-footsteps)         | 82   | Sibling's Shield           |
+| 32   | [Following in the Footsteps](scc.v1:mcdm.heroes.v1/complication/following-in-the-footsteps)         | 82   | [Sibling's Shield](scc.v1:mcdm.heroes.v1/complication/siblings-shield) |
 | 33   | [Forbidden Romance](scc.v1:mcdm.heroes.v1/complication/forbidden-romance)                  | 83   | [Silent Sentinel](scc.v1:mcdm.heroes.v1/complication/silent-sentinel)            |
 | 34   | [Frostheart](scc.v1:mcdm.heroes.v1/complication/frostheart)                         | 84   | [Slight Case of Lycanthropy](scc.v1:mcdm.heroes.v1/complication/slight-case-of-lycanthropy) |
 | 35   | [Getting Too Old for This](scc.v1:mcdm.heroes.v1/complication/getting-too-old-for-this)           | 85   | [Stolen Face](scc.v1:mcdm.heroes.v1/complication/stolen-face)                |
-| 36   | Gnoll-Mauled                       | 86   | [Strange Inheritance](scc.v1:mcdm.heroes.v1/complication/strange-inheritance)        |
+| 36   | [Gnoll-Mauled](scc.v1:mcdm.heroes.v1/complication/gnoll-mauled) | 86   | [Strange Inheritance](scc.v1:mcdm.heroes.v1/complication/strange-inheritance)        |
 | 37   | [Greening](scc.v1:mcdm.heroes.v1/complication/greening)                           | 87   | [Stripped of Rank](scc.v1:mcdm.heroes.v1/complication/stripped-of-rank)           |
 | 38   | [Grifter](scc.v1:mcdm.heroes.v1/complication/grifter)                            | 88   | [Thrill Seeker](scc.v1:mcdm.heroes.v1/complication/thrill-seeker)              |
 | 39   | [Grounded](scc.v1:mcdm.heroes.v1/complication/grounded)                           | 89   | [Vampire Scion](scc.v1:mcdm.heroes.v1/complication/vampire-scion)              |
@@ -17678,7 +17678,7 @@ Complications are presented in alphabetical order.
 | 44   | [Hunter](scc.v1:mcdm.heroes.v1/complication/hunter)                             | 94   | [War Dog Collar](scc.v1:mcdm.heroes.v1/complication/war-dog-collar)             |
 | 45   | [Indebted](scc.v1:mcdm.heroes.v1/complication/indebted)                           | 95   | [War of Assassins](scc.v1:mcdm.heroes.v1/complication/war-of-assassins)           |
 | 46   | [Infernal Contract](scc.v1:mcdm.heroes.v1/complication/infernal-contract)                  | 96   | [Ward](scc.v1:mcdm.heroes.v1/complication/ward)                       |
-| 47   | [Infernal Contract](scc.v1:mcdm.heroes.v1/complication/infernal-contract)... But, Like, Bad | 97   | [Waterborn](scc.v1:mcdm.heroes.v1/complication/waterborn)                  |
+| 47   | [Infernal Contract... But, Like, Bad](scc.v1:mcdm.heroes.v1/complication/infernal-contract-but-like-bad) | 97   | [Waterborn](scc.v1:mcdm.heroes.v1/complication/waterborn)                  |
 | 48   | [Ivory Tower](scc.v1:mcdm.heroes.v1/complication/ivory-tower)                        | 98   | [Wodewalker](scc.v1:mcdm.heroes.v1/complication/wodewalker)                 |
 | 49   | [Lifebonded](scc.v1:mcdm.heroes.v1/complication/lifebonded)                         | 99   | [Wrathful Spirit](scc.v1:mcdm.heroes.v1/complication/wrathful-spirit)            |
 | 50   | [Lightning Soul](scc.v1:mcdm.heroes.v1/complication/lightning-soul)                     | 100  | [Wrongly Imprisoned](scc.v1:mcdm.heroes.v1/complication/wrongly-imprisoned)         |
@@ -17722,7 +17722,7 @@ Complications are presented in alphabetical order.
 | 33   | [Forbidden Romance](scc.v1:mcdm.heroes.v1/complication/forbidden-romance)                  |
 | 34   | [Frostheart](scc.v1:mcdm.heroes.v1/complication/frostheart)                         |
 | 35   | [Getting Too Old for This](scc.v1:mcdm.heroes.v1/complication/getting-too-old-for-this)           |
-| 36   | Gnoll-Mauled                       |
+| 36   | [Gnoll-Mauled](scc.v1:mcdm.heroes.v1/complication/gnoll-mauled) |
 | 37   | [Greening](scc.v1:mcdm.heroes.v1/complication/greening)                           |
 | 38   | [Grifter](scc.v1:mcdm.heroes.v1/complication/grifter)                            |
 | 39   | [Grounded](scc.v1:mcdm.heroes.v1/complication/grounded)                           |
@@ -17733,7 +17733,7 @@ Complications are presented in alphabetical order.
 | 44   | [Hunter](scc.v1:mcdm.heroes.v1/complication/hunter)                             |
 | 45   | [Indebted](scc.v1:mcdm.heroes.v1/complication/indebted)                           |
 | 46   | [Infernal Contract](scc.v1:mcdm.heroes.v1/complication/infernal-contract)                  |
-| 47   | [Infernal Contract](scc.v1:mcdm.heroes.v1/complication/infernal-contract)... But, Like, Bad |
+| 47   | [Infernal Contract... But, Like, Bad](scc.v1:mcdm.heroes.v1/complication/infernal-contract-but-like-bad) |
 | 48   | [Ivory Tower](scc.v1:mcdm.heroes.v1/complication/ivory-tower)                        |
 | 49   | [Lifebonded](scc.v1:mcdm.heroes.v1/complication/lifebonded)                         |
 | 50   | [Lightning Soul](scc.v1:mcdm.heroes.v1/complication/lightning-soul)                     |
@@ -17757,18 +17757,18 @@ Complications are presented in alphabetical order.
 | 68   | [Raised by Beasts](scc.v1:mcdm.heroes.v1/complication/raised-by-beasts)                   |
 | 69   | [Refugee](scc.v1:mcdm.heroes.v1/complication/refugee)                            |
 | 70   | [Rival](scc.v1:mcdm.heroes.v1/complication/rival)                              |
-| 71   | Rogue [Talent](scc.v1:mcdm.heroes.v1/class/talent)                       |
+| 71   | [Rogue Talent](scc.v1:mcdm.heroes.v1/complication/rogue-talent)                       |
 | 72   | [Runaway](scc.v1:mcdm.heroes.v1/complication/runaway)                            |
 | 73   | [Searching for a Cure](scc.v1:mcdm.heroes.v1/complication/searching-for-a-cure)               |
 | 74   | [Secret Identity](scc.v1:mcdm.heroes.v1/complication/secret-identity)                    |
 | 75   | [Secret Twin](scc.v1:mcdm.heroes.v1/complication/secret-twin)                        |
-| 76   | Self-Taught                        |
+| 76   | [Self-Taught](scc.v1:mcdm.heroes.v1/complication/self-taught) |
 | 77   | [Sewer Folk](scc.v1:mcdm.heroes.v1/complication/sewer-folk)                         |
 | 78   | [Shadow Born](scc.v1:mcdm.heroes.v1/complication/shadow-born)                        |
 | 79   | [Shared Spirit](scc.v1:mcdm.heroes.v1/complication/shared-spirit)                      |
 | 80   | [Shattered Legacy](scc.v1:mcdm.heroes.v1/complication/shattered-legacy)                   |
 | 81   | [Shipwrecked](scc.v1:mcdm.heroes.v1/complication/shipwrecked)                        |
-| 82   | Sibling's Shield                   |
+| 82   | [Sibling's Shield](scc.v1:mcdm.heroes.v1/complication/siblings-shield) |
 | 83   | [Silent Sentinel](scc.v1:mcdm.heroes.v1/complication/silent-sentinel)                    |
 | 84   | [Slight Case of Lycanthropy](scc.v1:mcdm.heroes.v1/complication/slight-case-of-lycanthropy)         |
 | 85   | [Stolen Face](scc.v1:mcdm.heroes.v1/complication/stolen-face)                        |
@@ -27002,7 +27002,7 @@ Fire blazes in several buildings whose occupants need to be rescued. Elsewhere, 
 
 The following challenges can be part of the [montage test](scc.v1:mcdm.heroes.v1/rule.test/montage-test):
 
-- **Bucket Brigades:** Characters can organize the would-be firefighters into disciplined bucket brigades, or can fight the fire directly in some other way. *Suggested* C*haracteristics:* [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason). *Suggested Skills:* Architecture, Intimidate, Lead.
+- **Bucket Brigades:** Characters can organize the would-be firefighters into disciplined bucket brigades, or can fight the fire directly in some other way. *Suggested [Characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason). *Suggested Skills:* Architecture, Intimidate, Lead.
 - **Clearing a Firebreak:** Preventing the fire from spreading might involve clearing the ground of flammable materials, either by moving it or burning it away under controlled [conditions](scc.v1:mcdm.heroes.v1/rule.combat/condition). *Suggested [Characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Might](scc.v1:mcdm.heroes.v1/rule.character/might), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason). *Suggested Skills and Abilities:* Endurance, Lift; abilities that deal fire damage. *Special:* A creature loses a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries) if they incur a consequence on the [test](scc.v1:mcdm.heroes.v1/rule.test/test) for this challenge.
 - **Evacuating Buildings:** Characters must save people trapped in burning buildings. *Suggested [Characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Might](scc.v1:mcdm.heroes.v1/rule.character/might), [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence). *Suggested Skills:* Climb, Endurance, Persuade. *Special:* A creature who doesn't have fire immunity loses a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries) if they incur a consequence on the [test](scc.v1:mcdm.heroes.v1/rule.test/test) for this challenge. The heroes can attempt this challenge twice during the [montage test](scc.v1:mcdm.heroes.v1/rule.test/montage-test).
 - **Find More Firefighters:** By finding groups that aren't fighting the fire, such as fleeing civilians, characters can convince them to help. *Suggested [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence). *Suggested Skills:* Intimidate, Lead, Persuade.
@@ -27120,7 +27120,7 @@ The following challenges can be part of the [montage test](scc.v1:mcdm.heroes.v1
 - **Follow the Trail:** Looking for tracks or other signs of the fugitive's passage can lead the characters on. *Suggested [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition). *Suggested Skills:* Alertness, Search, Track. *Special:* The heroes can attempt this challenge twice during the [montage test](scc.v1:mcdm.heroes.v1/rule.test/montage-test).
 - **Obtain a Good View:** Characters can climb up high to get the big picture of where the fugitive might have gone. *Suggested [Characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility), [Might](scc.v1:mcdm.heroes.v1/rule.character/might). *Suggested Skills:* Climb, Gymnastics, Jump.
 - **Predict the Next Move:** The heroes might have an idea where the quarry is headed. A character gains an [edge](scc.v1:mcdm.heroes.v1/rule.dice/edge) on the [test](scc.v1:mcdm.heroes.v1/rule.test/test) for this challenge if they know the quarry well. *Suggested [Characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason). *Suggested Skills:* Navigate, Read Person, an appropriate skill from the [lore skill group](scc.v1:mcdm.heroes.v1/skill.group/lore) (Nature to follow an animal, Criminal Underworld to follow a criminal, and so forth).
-- **Push Ahead:** While the quarry is resting, the heroes have a chance to close in. Suggested [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic): [Might](scc.v1:mcdm.heroes.v1/rule.character/might). Suggested Skills: Drive, Endurance, Navigate, Ride. Special: The hero making the [test](scc.v1:mcdm.heroes.v1/rule.test/test) for this challenge loses a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
+- **Push Ahead:** While the quarry is resting, the heroes have a chance to close in. *Suggested [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):* [Might](scc.v1:mcdm.heroes.v1/rule.character/might). *Suggested Skills:* Drive, Endurance, Navigate, Ride. *Special:* The hero making the [test](scc.v1:mcdm.heroes.v1/rule.test/test) for this challenge loses a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
 
 ###### Optional Twist
 

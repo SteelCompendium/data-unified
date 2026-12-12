@@ -51,7 +51,7 @@ features:
       type: feature
       usage: Main action
     - effects:
-        - effect: The wodenelg ignores [difficult terrain](../../../movement/difficult-terrain.md) and doesn't provoke oppotunity attacks by moving.
+        - effect: The wodenelg ignores [difficult terrain](../../../movement/difficult-terrain.md) and doesn't provoke opportunity attacks by moving.
       feature_type: trait
       icon: ⭐️
       name: Sure-Footed
@@ -63,7 +63,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Where I End the Woods Begin
       target: Self
       type: feature

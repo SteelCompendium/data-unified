@@ -8,7 +8,6 @@ file_dpath: monster/minion/summoner/demon/statblock
 flavor: A spewler's mouth makes up most of its size. They unleash torrents of acid and bile from their pitless stomachs before consuming their prey with bag-like maws.
 free_strike: 3
 free_strike_damage_type: Acid
-immunities: []
 intuition: 3
 item_id: gushing-spewler
 item_name: Gushing Spewler
@@ -58,7 +57,6 @@ features:
       type: feature
 flavor: A spewler's mouth makes up most of its size. They unleash torrents of acid and bile from their pitless stomachs before consuming their prey with bag-like maws.
 free_strike: 3
-immunities: []
 intuition: 3
 keywords:
     - Abyssal

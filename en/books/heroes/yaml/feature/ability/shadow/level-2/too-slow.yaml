@@ -6,7 +6,6 @@ effects:
       name: Effect
 feature_type: ability
 flavor: Your foe made a big mistake.
-keywords: []
 metadata:
     ability_type: Triggered
     action_type: Free [triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)
@@ -17,7 +16,6 @@ metadata:
     flavor: Your foe made a big mistake.
     item_id: too-slow
     item_name: Too Slow
-    keywords: []
     level: 2
     scc:
         - mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow

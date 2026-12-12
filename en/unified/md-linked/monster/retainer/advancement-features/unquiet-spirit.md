@@ -51,7 +51,7 @@ features:
     - cost: Encounter
       distance: Ranged 5
       effects:
-        - effect: If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../../../movement/fly.md). They are visible but can't affect or be affed by other creatures or objects. A willing creature not subject to the ability's [potency](../../../rule/character/potency.md) can choose to automatically be affected.
+        - effect: If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../../../movement/fly.md). They are visible but can't affect or be affected by other creatures or objects. A willing creature not subject to the ability's [potency](../../../rule/character/potency.md) can choose to automatically be affected.
           name: Effect
       icon: "\U0001F3F9"
       keywords:
@@ -62,7 +62,7 @@ features:
       name: Death Phase
       sections:
         - label: Effect
-          text: If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../../../movement/fly.md). They are visible but can't affect or be affed by other creatures or objects. A willing creature not subject to the ability's [potency](../../../rule/character/potency.md) can choose to automatically be affected.
+          text: If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../../../movement/fly.md). They are visible but can't affect or be affected by other creatures or objects. A willing creature not subject to the ability's [potency](../../../rule/character/potency.md) can choose to automatically be affected.
       target: One creature
       usage: Main action
 name: Unquiet Spirit Advancement Features
@@ -108,4 +108,4 @@ type: featureblock
 > |---------------------------|--------------------:|
 > | **📏 Ranged 5**           | **🎯 One creature** |
 >
-> **Effect:** If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../../../movement/fly.md). They are visible but can't affect or be affed by other creatures or objects. A willing creature not subject to the ability's [potency](../../../rule/character/potency.md) can choose to automatically be affected.
+> **Effect:** If the target has P < STRONG, they are phased until the end of their next turn. A phased target gains the unquiet spirit's Corruptive Phasing trait and can [fly](../../../movement/fly.md). They are visible but can't affect or be affected by other creatures or objects. A willing creature not subject to the ability's [potency](../../../rule/character/potency.md) can choose to automatically be affected.

@@ -63,7 +63,7 @@ type: statblock
 > |-------------|-------------:|
 > | **📏 Self** |  **🎯 Self** |
 >
-> **Effect:** The hulking brain [shifts](../../../movement/shifting.md) up to 4 squares, ignoring difficu terrain.
+> **Effect:** The hulking brain [shifts](../../../movement/shifting.md) up to 4 squares, ignoring [difficult terrain](../../../movement/difficult-terrain.md).
 
 > ❗️ **Brawny Buffe (1 Malice)**
 >

@@ -5,6 +5,7 @@ flavor: You have access to a network of criminal contacts. As a respite activity
 item_id: criminal-contacts
 item_name: Criminal Contacts
 name: Criminal Contacts
+perk_group: Intrigue
 scc: mcdm.heroes.v1/perk/criminal-contacts
 source: mcdm.heroes.v1
 type: perk

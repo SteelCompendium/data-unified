@@ -40,6 +40,5 @@
   "speed": 6,
   "stability": 0,
   "stamina": "4",
-  "type": "statblock",
-  "weaknesses": null
+  "type": "statblock"
 }

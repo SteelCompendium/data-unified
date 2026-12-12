@@ -96,7 +96,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Advance!
       target: Self
       type: feature

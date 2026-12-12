@@ -59,7 +59,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Stinging Departure
       target: The triggering creature
       trigger: A creature ends the praetorian's [grab](scc.v1:mcdm.heroes.v1/condition/grabbed).

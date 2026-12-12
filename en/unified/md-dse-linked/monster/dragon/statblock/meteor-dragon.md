@@ -109,7 +109,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Field Collapse
       target: Self
       trigger: The dragon takes damage from an ability while the area of their Voidshroud Wyrmscale Aura is 2 or more.
@@ -157,7 +156,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Burning Aurora
       target: Self
       type: feature

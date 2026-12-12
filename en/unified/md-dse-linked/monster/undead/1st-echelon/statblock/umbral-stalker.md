@@ -74,7 +74,6 @@ features:
         - effect: The umbral stalker [teleports](../../../../movement/teleport.md) to an unoccupied space in an area of concealment within 10 squares.
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Shadow Jump
       target: Self
       type: feature

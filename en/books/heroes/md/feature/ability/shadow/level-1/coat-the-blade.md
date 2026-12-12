@@ -8,7 +8,6 @@ effects:
     - cost: Spend 1+ Insight
       effect: For each insight you spend, you gain 1 additional [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
 flavor: A little poison goes a long way.
-keywords: []
 level: "1"
 name: Coat the Blade
 scc: mcdm.heroes.v1/feature.ability.shadow.level-1/coat-the-blade

@@ -57,7 +57,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Knocking Heads
       target: Self; see below
       trigger: The giant zombie [grabs](../../../../condition/grabbed.md) two creatures or objects, or starts their turn with two creatures or objects [grabbed](../../../../condition/grabbed.md).

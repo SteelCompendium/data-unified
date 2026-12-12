@@ -5,6 +5,7 @@ flavor: You have the following ability.
 item_id: invisible-force
 item_name: Invisible Force
 name: Invisible Force
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/invisible-force
 source: mcdm.heroes.v1
 type: perk

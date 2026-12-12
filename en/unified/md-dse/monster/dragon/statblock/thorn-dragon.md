@@ -154,7 +154,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Thorned Armor
       target: Self
       type: feature
@@ -168,7 +167,6 @@ features:
           name: Special
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Malign Thicket
       target: Special
       type: feature

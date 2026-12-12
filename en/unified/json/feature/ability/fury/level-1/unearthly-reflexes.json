@@ -13,7 +13,6 @@
   ],
   "feature_type": "ability",
   "flavor": "You are as elusive as a hummingbird.",
-  "keywords": null,
   "metadata": {
     "ability_type": "Triggered",
     "action_type": "[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)",
@@ -24,7 +23,6 @@
     "flavor": "You are as elusive as a hummingbird.",
     "item_id": "unearthly-reflexes",
     "item_name": "Unearthly Reflexes",
-    "keywords": null,
     "level": 1,
     "scc": [
       "mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes"

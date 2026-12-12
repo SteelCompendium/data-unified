@@ -2,7 +2,7 @@
 flavor: In your formative years, you fought tirelessly in skirmishes and campaigns against enemy forces.
 language: Two languages
 name: Soldier
-perk: One exploration perk (*Quick Build:* Teamwork.)
+perk: One exploration perk (*Quick Build:* [Teamwork](../perk/teamwork.md).)
 renown: "+1"
 scc: mcdm.heroes.v1/career/soldier
 skills:
@@ -25,7 +25,7 @@ You gain the following career benefits:
 
 **[Renown](../rule/resource/renown.md):** +1
 
-**Perk:** One exploration perk (*Quick Build:* Teamwork.)
+**Perk:** One exploration perk (*Quick Build:* [Teamwork](../perk/teamwork.md).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

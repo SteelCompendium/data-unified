@@ -5,6 +5,7 @@ flavor: Whenever you are in wilderness, once you are hidden from a creature, you
 item_id: camouflage-hunter
 item_name: Camouflage Hunter
 name: Camouflage Hunter
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/camouflage-hunter
 source: mcdm.heroes.v1
 type: perk

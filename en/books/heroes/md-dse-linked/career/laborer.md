@@ -6,7 +6,7 @@ item_id: laborer
 item_name: Laborer
 language: One language
 name: Laborer
-perk: One exploration perk (*Quick Build:* Brawny.)
+perk: One exploration perk (*Quick Build:* [Brawny](../perk/brawny.md).)
 project_points: "120"
 scc: mcdm.heroes.v1/career/laborer
 skills:
@@ -30,7 +30,7 @@ You gain the following career benefits:
 
 **[Project Points](../rule/downtime/project-points.md):** 120
 
-**Perk:** One exploration perk (*Quick Build:* Brawny.)
+**Perk:** One exploration perk (*Quick Build:* [Brawny](../perk/brawny.md).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

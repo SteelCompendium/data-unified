@@ -61,7 +61,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Vampiric Celerity
       target: Self
       type: feature

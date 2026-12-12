@@ -9,7 +9,6 @@ effects:
       effect: Instead of commanding an existing minion, you summon a signature minion into an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the target to take the strike.
 feature_source: summoner
 flavor: You call upon a minion to use their body to dampen the blow.
-keywords: []
 level: "1"
 name: Shield!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/shield

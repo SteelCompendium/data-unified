@@ -81,7 +81,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Emergency Beacon",
       "target": "Self",
       "trigger": "The lightbearer takes damage.",

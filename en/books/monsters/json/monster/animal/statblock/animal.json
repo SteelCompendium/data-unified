@@ -39,7 +39,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Rush",
       "target": "Self",
       "type": "feature",

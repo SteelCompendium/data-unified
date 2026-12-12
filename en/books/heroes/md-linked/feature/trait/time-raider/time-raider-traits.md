@@ -73,6 +73,6 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Effect:** The target gains a [bonus](../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../rule/character/speed.md) equal to your [Reason](../../../rule/character/reason.md), [Intuition](../../../rule/character/intuition.md), or [Presence](../../../rule/character/presence.md) score (your choice) until the start of your next [turn](../../../rule/combat/turn.md).
 
-### Unstoppable Mind {data-cost="2 Points"}
+### Unstoppable Mind {data-scc="mcdm.heroes.v1/feature.trait.time-raider/unstoppable-mind" data-cost="2 Points"}
 
 Your mind allows you to maintain your focus in any situation. You can't be made [dazed](../../../condition/dazed.md).

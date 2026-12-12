@@ -90,7 +90,6 @@ features:
           tier3: No effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Land's Guardian
       target: Self
       type: feature

@@ -104,7 +104,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Bone Dozer
       target: Self
       type: feature
@@ -116,7 +115,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Armor of Corpses
       target: Self
       trigger: The ashen hoarder takes damage.

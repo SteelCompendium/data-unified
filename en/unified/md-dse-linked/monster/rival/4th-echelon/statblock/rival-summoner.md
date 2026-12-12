@@ -27,7 +27,6 @@ speed: 5
 stability: 0
 stamina: "220"
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -77,7 +76,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Death Strikes Back
       target: Self or one ally
       trigger: The target is targeted by a [strike](../../../../rule/combat/strike.md).
@@ -113,5 +111,4 @@ speed: 5
 stability: 0
 stamina: "220"
 type: statblock
-weaknesses: []
 ```

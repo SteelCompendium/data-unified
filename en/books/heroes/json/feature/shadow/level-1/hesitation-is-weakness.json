@@ -11,7 +11,6 @@
     ],
     "feature_type": "ability",
     "flavor": "Keep up the attack. Never give them a moment's grace.",
-    "keywords": null,
     "metadata": {
       "ability_type": "Triggered",
       "action_type": "Free [triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)",
@@ -21,7 +20,6 @@
       "flavor": "Keep up the attack. Never give them a moment's grace.",
       "item_id": "hesitation-is-weakness",
       "item_name": "Hesitation Is Weakness",
-      "keywords": null,
       "target": "Self",
       "type": "feature/ability/common"
     },

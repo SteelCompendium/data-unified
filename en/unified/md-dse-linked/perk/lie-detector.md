@@ -5,6 +5,7 @@ flavor: In response to another creature communicating information to you, you ca
 item_id: lie-detector
 item_name: Lie Detector
 name: Lie Detector
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/lie-detector
 source: mcdm.heroes.v1
 type: perk

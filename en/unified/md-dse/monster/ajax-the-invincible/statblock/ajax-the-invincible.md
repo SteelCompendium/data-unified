@@ -156,7 +156,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Who's Hesitating?
       target: Self
       trigger: A creature uses the Hesitation is Weakness ability.

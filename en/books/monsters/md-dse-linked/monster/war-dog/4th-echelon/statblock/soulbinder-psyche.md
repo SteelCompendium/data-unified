@@ -91,7 +91,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Spirit Form
       target: Self
       trigger: An enemy moves within 2 squares of Psyche.

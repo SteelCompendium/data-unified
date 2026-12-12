@@ -5,6 +5,7 @@ flavor: Whenever you or your companion makes a test to determine a creature's mo
 item_id: people-sense
 item_name: People Sense
 name: People Sense
+perk_group: Interpersonal
 scc: mcdm.beastheart.v1/perk/people-sense
 source: mcdm.beastheart.v1
 type: perk

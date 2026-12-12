@@ -9,7 +9,6 @@
   ],
   "feature_type": "ability",
   "flavor": "You enter a flow state that makes you nearly impossible to pin down.",
-  "keywords": null,
   "metadata": {
     "action_type": "[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "shadow",
@@ -19,7 +18,6 @@
     "flavor": "You enter a flow state that makes you nearly impossible to pin down.",
     "item_id": "dancer",
     "item_name": "Dancer",
-    "keywords": null,
     "level": 3,
     "scc": [
       "mcdm.heroes.v1/feature.ability.shadow.level-3/dancer"

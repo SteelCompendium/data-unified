@@ -110,7 +110,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Hammer and Anvil
       target: Self
       trigger: While [flying](scc.v1:mcdm.heroes.v1/movement/fly), the dragon starts their turn or moves.
@@ -158,7 +157,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Subdermal Shielding
       target: Self
       type: feature
@@ -173,7 +171,6 @@ features:
           tier3: 7 damage; pull 5 or push 5.
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Polarity Chaos
       target: Each creature and object in the area
       type: feature

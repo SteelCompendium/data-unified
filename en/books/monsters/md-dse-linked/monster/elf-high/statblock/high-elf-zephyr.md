@@ -52,11 +52,10 @@ features:
       usage: Main action
     - distance: Self
       effects:
-        - effect: The zephyr [flies](../../../movement/fly.md) up to their speed. If they don't end this movment on solid ground, they are [prone](../../../condition/prone.md).
+        - effect: The zephyr [flies](../../../movement/fly.md) up to their speed. If they don't end this movement on solid ground, they are [prone](../../../condition/prone.md).
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Windwalk
       target: Self
       type: feature

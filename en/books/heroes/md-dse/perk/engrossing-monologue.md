@@ -5,6 +5,7 @@ flavor: Whenever you are not in combat, you can shout to get the attention of he
 item_id: engrossing-monologue
 item_name: Engrossing Monologue
 name: Engrossing Monologue
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/engrossing-monologue
 source: mcdm.heroes.v1
 type: perk

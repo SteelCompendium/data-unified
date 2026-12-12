@@ -14,7 +14,6 @@ file_basename: escape-grab
 file_dpath: feature/ability/common
 item_id: escape-grab
 item_name: Escape Grab
-keywords: []
 name: Escape Grab
 power_roll_characteristic: '[Might](../../../rule/character/might.md) or [Agility](../../../rule/character/agility.md)'
 scc: mcdm.heroes.v1/feature.ability.common/escape-grab
@@ -37,7 +36,6 @@ effects:
       name: Effect
     - effect: 'See [Conditions](../../../rule/combat/condition.md) in Chapter 5: [Classes](../../../chapter/classes.md) for information on the [grabbed](../../../condition/grabbed.md) [condition](../../../rule/combat/condition.md).'
 feature_type: ability
-keywords: []
 metadata:
     action_type: '[Maneuver](../../../rule/combat/turn.md)'
     distance: Self
@@ -49,7 +47,6 @@ metadata:
         - effect: You take a [bane](../../../rule/dice/bane.md) on this maneuver if your [size](../../../rule/character/size.md) is smaller than the size of the creature, object, or effect that has you [grabbed](../../../condition/grabbed.md).
           name: Effect
         - effect: 'See [Conditions](../../../rule/combat/condition.md) in Chapter 5: [Classes](../../../chapter/classes.md) for information on the [grabbed](../../../condition/grabbed.md) [condition](../../../rule/combat/condition.md).'
-    keywords: []
     name: Escape Grab
     power_roll_characteristic: '[Might](../../../rule/character/might.md) or [Agility](../../../rule/character/agility.md)'
     scc: mcdm.heroes.v1/feature.ability.common/escape-grab

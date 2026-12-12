@@ -52,7 +52,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Trundle
       target: Self
       type: feature
@@ -63,7 +62,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Animal Rally
       target: One ally
       trigger: The target is knocked prone.

@@ -5,6 +5,7 @@ flavor: You gain an edge on tests made to escape bonds. Given 1 uninterrupted mi
 item_id: slipped-lead
 item_name: Slipped Lead
 name: Slipped Lead
+perk_group: Intrigue
 scc: mcdm.heroes.v1/perk/slipped-lead
 source: mcdm.heroes.v1
 type: perk

@@ -5,6 +5,7 @@ flavor: You have the following ability.
 item_id: wild-rumpus
 item_name: Wild Rumpus
 name: Wild Rumpus
+perk_group: Exploration
 scc: mcdm.beastheart.v1/perk/wild-rumpus
 source: mcdm.beastheart.v1
 type: perk

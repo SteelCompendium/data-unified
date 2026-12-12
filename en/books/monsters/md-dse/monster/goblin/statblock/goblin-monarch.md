@@ -121,7 +121,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Kill!
       target: Special
       type: feature

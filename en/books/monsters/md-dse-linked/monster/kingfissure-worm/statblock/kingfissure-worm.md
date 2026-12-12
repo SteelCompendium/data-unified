@@ -117,7 +117,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Tearing Recoil
       target: Special
       trigger: A tongue takes damage that doesn't reduce it to 0 [Stamina](../../../rule/health/stamina.md).

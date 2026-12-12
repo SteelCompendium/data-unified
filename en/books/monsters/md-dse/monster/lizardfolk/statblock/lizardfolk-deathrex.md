@@ -74,7 +74,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Trundle
       target: Self
       type: feature
@@ -118,7 +117,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Shed Some Skin
       target: Self
       type: feature

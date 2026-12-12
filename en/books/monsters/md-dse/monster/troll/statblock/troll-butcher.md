@@ -76,7 +76,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Gourmet Flesh
       target: Self
       type: feature

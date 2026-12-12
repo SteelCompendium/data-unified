@@ -2,7 +2,7 @@
 flavor: You worked as a farmer, builder, clothes washer, forester, miner, or some other profession engaged in hard manual labor.
 language: One language
 name: Laborer
-perk: One exploration perk (*Quick Build:* Brawny.)
+perk: One exploration perk (*Quick Build:* [Brawny](scc.v1:mcdm.heroes.v1/perk/brawny).)
 project_points: "120"
 scc: mcdm.heroes.v1/career/laborer
 skills:
@@ -25,7 +25,7 @@ You gain the following career benefits:
 
 **[Project Points](scc.v1:mcdm.heroes.v1/rule.downtime/project-points):** 120
 
-**Perk:** One exploration perk (*Quick Build:* Brawny.)
+**Perk:** One exploration perk (*Quick Build:* [Brawny](scc.v1:mcdm.heroes.v1/perk/brawny).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

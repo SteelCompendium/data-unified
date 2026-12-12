@@ -5,6 +5,7 @@ flavor: Whenever you make a test to recall lore and don't have a skill that appl
 item_id: polymath
 item_name: Polymath
 name: Polymath
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/polymath
 source: mcdm.heroes.v1
 type: perk

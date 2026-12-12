@@ -48,7 +48,7 @@ type: statblock
 > |-------------|-------------:|
 > | **📏 Self** |  **🎯 Self** |
 >
-> **Effect:** The zephyr [flies](../../../movement/fly.md) up to their speed. If they don't end this movment on solid ground, they are [prone](../../../condition/prone.md).
+> **Effect:** The zephyr [flies](../../../movement/fly.md) up to their speed. If they don't end this movement on solid ground, they are [prone](../../../condition/prone.md).
 
 > ⭐️ **Like the Wind**
 >

@@ -75,7 +75,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Justice Turns Its Gaze
       target: Self
       type: feature

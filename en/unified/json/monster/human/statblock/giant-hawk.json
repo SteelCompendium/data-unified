@@ -40,7 +40,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Dive",
       "target": "Self",
       "type": "feature",

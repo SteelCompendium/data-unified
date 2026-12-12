@@ -7,7 +7,6 @@ file_basename: pixie-bellringer
 file_dpath: monster/minion/summoner/fey/statblock
 flavor: The bellringers are glowing pixies that jingle as they fly. Historically, these pixies worked alongside bowman to ensure their arrows struck true.
 free_strike: 1
-immunities: []
 intuition: 0
 item_id: pixie-bellringer
 item_name: Pixie Bellringer
@@ -27,7 +26,6 @@ speed: 5
 stability: 0
 stamina: "2"
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -55,7 +53,6 @@ features:
       type: feature
 flavor: The bellringers are glowing pixies that jingle as they fly. Historically, these pixies worked alongside bowman to ensure their arrows struck true.
 free_strike: 1
-immunities: []
 intuition: 0
 keywords:
     - Fey
@@ -75,5 +72,4 @@ speed: 5
 stability: 0
 stamina: "2"
 type: statblock
-weaknesses: []
 ```

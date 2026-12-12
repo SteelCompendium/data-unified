@@ -80,7 +80,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Frozen Retribution",
       "target": "Self",
       "trigger": "The storm hurler is targeted by a ranged strike.",

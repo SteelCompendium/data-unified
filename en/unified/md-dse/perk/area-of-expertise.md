@@ -5,6 +5,7 @@ flavor: Choose one skill you already have from the crafting skill group. Wheneve
 item_id: area-of-expertise
 item_name: Area of Expertise
 name: Area of Expertise
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/area-of-expertise
 source: mcdm.heroes.v1
 type: perk

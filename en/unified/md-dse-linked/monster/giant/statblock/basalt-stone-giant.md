@@ -77,7 +77,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Cobblestone Shape
       target: Self
       type: feature

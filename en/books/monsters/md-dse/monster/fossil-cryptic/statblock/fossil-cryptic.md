@@ -106,7 +106,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Dissipate
       target: Self
       trigger: The cryptic takes damage.

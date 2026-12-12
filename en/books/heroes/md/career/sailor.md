@@ -2,7 +2,7 @@
 flavor: You worked on a ship, whether a merchant cog, a mercenary or military craft, or a pirate vessel. You might have been a deckhand, a mate, or even the captain.
 language: Two languages
 name: Sailor
-perk: One exploration perk (*Quick Build:* Put Your Back Into It!)
+perk: One exploration perk (*Quick Build:* [Put Your Back Into It!](scc.v1:mcdm.heroes.v1/perk/put-your-back-into-it))
 scc: mcdm.heroes.v1/career/sailor
 skills:
     - Swim (from the [exploration skill group](scc.v1:mcdm.heroes.v1/skill.group/exploration)), plus two more skills from the [exploration group](scc.v1:mcdm.heroes.v1/skill.group/exploration) (*Quick Build:* [Climb](scc.v1:mcdm.heroes.v1/skill.exploration/climb), [Gymnastics](scc.v1:mcdm.heroes.v1/skill.exploration/gymnastics), [Swim](scc.v1:mcdm.heroes.v1/skill.exploration/swim).)
@@ -22,7 +22,7 @@ You gain the following career benefits:
 
 **Languages:** Two languages
 
-**Perk:** One exploration perk (*Quick Build:* Put Your Back Into It!)
+**Perk:** One exploration perk (*Quick Build:* [Put Your Back Into It!](scc.v1:mcdm.heroes.v1/perk/put-your-back-into-it))
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

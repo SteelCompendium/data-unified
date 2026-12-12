@@ -5,6 +5,7 @@ flavor: As a maneuver, choose a creature within 10 squares. If that creature is 
 item_id: creature-sense
 item_name: Creature Sense
 name: Creature Sense
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/creature-sense
 source: mcdm.heroes.v1
 type: perk

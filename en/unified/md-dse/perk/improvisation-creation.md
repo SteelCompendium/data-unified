@@ -5,6 +5,7 @@ flavor: Without needing to make a test—and even without tools—you can quickl
 item_id: improvisation-creation
 item_name: Improvisation Creation
 name: Improvisation Creation
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/improvisation-creation
 source: mcdm.heroes.v1
 type: perk

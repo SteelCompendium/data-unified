@@ -6,7 +6,7 @@ item_id: soldier
 item_name: Soldier
 language: Two languages
 name: Soldier
-perk: One exploration perk (*Quick Build:* Teamwork.)
+perk: One exploration perk (*Quick Build:* [Teamwork](scc.v1:mcdm.heroes.v1/perk/teamwork).)
 renown: "+1"
 scc: mcdm.heroes.v1/career/soldier
 skills:
@@ -30,7 +30,7 @@ You gain the following career benefits:
 
 **[Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown):** +1
 
-**Perk:** One exploration perk (*Quick Build:* Teamwork.)
+**Perk:** One exploration perk (*Quick Build:* [Teamwork](scc.v1:mcdm.heroes.v1/perk/teamwork).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

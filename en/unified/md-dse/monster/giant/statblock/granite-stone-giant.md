@@ -73,7 +73,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Castle Stone Shape
       target: Self
       type: feature

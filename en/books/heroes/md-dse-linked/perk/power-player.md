@@ -5,6 +5,7 @@ flavor: Whenever you make a test that uses the Brag, Flirt, or Intimidate skills
 item_id: power-player
 item_name: Power Player
 name: Power Player
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/power-player
 source: mcdm.heroes.v1
 type: perk

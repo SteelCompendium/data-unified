@@ -94,7 +94,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Zephyr Feint
       target: Self
       trigger: The griffon takes damage.

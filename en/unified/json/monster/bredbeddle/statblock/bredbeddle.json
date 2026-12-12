@@ -107,7 +107,6 @@
       ],
       "feature_type": "ability",
       "icon": "👤",
-      "keywords": null,
       "name": "Scramble",
       "target": "Self",
       "type": "feature",

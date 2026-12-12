@@ -4,7 +4,6 @@ ev: "40"
 file_basename: rival-summoner
 file_dpath: monster/rival/3rd-echelon/statblock
 free_strike: 8
-immunities: []
 intuition: 3
 item_id: rival-summoner
 item_name: Rival Summoner
@@ -26,7 +25,6 @@ speed: 5
 stability: 0
 stamina: "180"
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -80,7 +78,6 @@ features:
           effect: Instead, the summoner summons a **zombie lumberer** into an unoccupied space [adjacent](../../../../rule/combat/adjacent.md) to the target to take the strike.
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Death Ward
       target: Self or one ally
       trigger: The target is targeted by a [strike](../../../../rule/combat/strike.md).
@@ -94,7 +91,6 @@ features:
       name: Rivalry
       type: feature
 free_strike: 8
-immunities: []
 intuition: 3
 keywords:
     - Humanoid
@@ -115,5 +111,4 @@ speed: 5
 stability: 0
 stamina: "180"
 type: statblock
-weaknesses: []
 ```

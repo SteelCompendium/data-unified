@@ -71,7 +71,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Break Armor
       target: Self
       trigger: The force takes damage.

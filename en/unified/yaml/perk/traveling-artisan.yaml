@@ -8,5 +8,6 @@ content: |-
     > For example, can a hero catch a falling ally if they don't have the I've Got You perk? A Director can absolutely allow it, but might decide that the hero needs to succeed on a [Might](scc.v1:mcdm.heroes.v1/rule.character/might) [test](scc.v1:mcdm.heroes.v1/rule.test/test) to accomplish the task, using a main action or maneuver to prepare for it. Being able to catch an ally automatically as a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) is what the perk gets you!
 flavor: On any day when you don't take a respite, you can spend 1 uninterrupted hour working on a crafting project using a skill you have from the crafting skill group. If you do so, you gain 1d10 project points toward that project.
 name: Traveling Artisan
+perk_group: Crafting
 scc: mcdm.heroes.v1/perk/traveling-artisan
 type: perk

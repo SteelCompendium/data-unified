@@ -153,7 +153,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Fire Solo
       target: Self
       type: feature
@@ -165,7 +164,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Chorus of Destruction
       target: Self
       type: feature

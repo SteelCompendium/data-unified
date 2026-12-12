@@ -43,7 +43,7 @@ type: statblock
 
 > ⭐️ **Sure-Footed**
 >
-> The wodenelg ignores [difficult terrain](../../../movement/difficult-terrain.md) and doesn't provoke oppotunity attacks by moving.
+> The wodenelg ignores [difficult terrain](../../../movement/difficult-terrain.md) and doesn't provoke opportunity attacks by moving.
 
 > 👤 **Where I End the Woods Begin (3 [Malice](../../../rule/monster/malice.md))**
 >

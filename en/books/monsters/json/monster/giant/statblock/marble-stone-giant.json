@@ -84,7 +84,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Break Armor",
       "target": "Self",
       "trigger": "The marble stone giant takes damage.",

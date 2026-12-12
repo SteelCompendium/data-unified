@@ -21,7 +21,6 @@ speed: 6
 stability: 1
 stamina: 9 | 9
 type: statblock
-weaknesses: []
 ---
 
 | Undead | - | - | Minion Brute | 2 Malice for two minions |

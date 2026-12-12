@@ -13,7 +13,6 @@ file_dpath: feature/ability/shadow/level-1
 flavor: When an enemy attacks, you roll with the impact to reduce the harm.
 item_id: defensive-roll
 item_name: Defensive Roll
-keywords: []
 level: "1"
 name: Defensive Roll
 scc: mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll
@@ -34,7 +33,6 @@ effects:
       effect: The [potency](scc.v1:mcdm.heroes.v1/rule.character/potency) of any effects associated with the damage are reduced by 1 for you.
 feature_type: ability
 flavor: When an enemy attacks, you roll with the impact to reduce the harm.
-keywords: []
 metadata:
     action_type: '[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)'
     class: shadow
@@ -45,7 +43,6 @@ metadata:
         - cost: Spend 1 Insight
           effect: The [potency](scc.v1:mcdm.heroes.v1/rule.character/potency) of any effects associated with the damage are reduced by 1 for you.
     flavor: When an enemy attacks, you roll with the impact to reduce the harm.
-    keywords: []
     level: "1"
     name: Defensive Roll
     scc: mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll

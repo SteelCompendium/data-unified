@@ -14,7 +14,6 @@ file_dpath: feature/ability/summoner/level-1
 flavor: You order a minion to get in the way.
 item_id: halt
 item_name: Halt!
-keywords: []
 level: "1"
 name: Halt!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/halt
@@ -33,7 +32,6 @@ effects:
       name: Special
 feature_type: ability
 flavor: You order a minion to get in the way.
-keywords: []
 metadata:
     action_type: Triggered
     class: summoner
@@ -45,7 +43,6 @@ metadata:
           name: Special
     feature_source: summoner
     flavor: You order a minion to get in the way.
-    keywords: []
     level: "1"
     name: Halt!
     scc: mcdm.summoner.v1/feature.ability.summoner.level-1/halt

@@ -5,6 +5,7 @@ flavor: Whenever a mundane trap activates within 3 squares, you can use a trigge
 item_id: gum-up-the-works
 item_name: Gum Up the Works
 name: Gum Up the Works
+perk_group: Intrigue
 scc: mcdm.heroes.v1/perk/gum-up-the-works
 source: mcdm.heroes.v1
 type: perk

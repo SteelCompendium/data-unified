@@ -40,7 +40,7 @@ features:
           tier1: 13 damage; M < 2 [restrained](../../../condition/restrained.md) (save ends) and [prone](../../../condition/prone.md)
           tier2: 18 damage; M < 3 [restrained](../../../condition/restrained.md) (save ends) and [prone](../../../condition/prone.md)
           tier3: 22 damage; [prone](../../../condition/prone.md); M < 4 [restrained](../../../condition/restrained.md) (save ends)
-        - effect: In suitably soft ground, a target [restrained](../../../condition/restrained.md) this way is etrenched in a 1-square-deep hole.
+        - effect: In suitably soft ground, a target [restrained](../../../condition/restrained.md) this way is entrenched in a 1-square-deep hole.
           name: Effect
       feature_type: ability
       icon: "\U0001F5E1"

@@ -5,6 +5,7 @@ flavor: You are a leading expert on a particular subject. Choose one skill you h
 item_id: specialist
 item_name: Specialist
 name: Specialist
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/specialist
 source: mcdm.heroes.v1
 type: perk

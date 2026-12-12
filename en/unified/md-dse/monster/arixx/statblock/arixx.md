@@ -141,7 +141,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Skitter
       target: Self
       trigger: The arixx takes damage.
@@ -172,7 +171,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Sinkhole
       target: Self
       type: feature

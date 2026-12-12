@@ -121,7 +121,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Clever Trick
       target: One enemy
       trigger: The sneak is targeted by a strike.

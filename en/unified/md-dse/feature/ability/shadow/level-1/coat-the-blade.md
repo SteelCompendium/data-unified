@@ -13,7 +13,6 @@ file_dpath: feature/ability/shadow/level-1
 flavor: A little poison goes a long way.
 item_id: coat-the-blade
 item_name: Coat the Blade
-keywords: []
 level: "1"
 name: Coat the Blade
 scc: mcdm.heroes.v1/feature.ability.shadow.level-1/coat-the-blade
@@ -32,7 +31,6 @@ effects:
       effect: For each insight you spend, you gain 1 additional [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
 feature_type: ability
 flavor: A little poison goes a long way.
-keywords: []
 metadata:
     action_type: '[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: shadow
@@ -43,7 +41,6 @@ metadata:
         - cost: Spend 1+ Insight
           effect: For each insight you spend, you gain 1 additional [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
     flavor: A little poison goes a long way.
-    keywords: []
     level: "1"
     name: Coat the Blade
     scc: mcdm.heroes.v1/feature.ability.shadow.level-1/coat-the-blade

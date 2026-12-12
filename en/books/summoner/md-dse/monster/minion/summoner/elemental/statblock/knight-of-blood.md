@@ -31,7 +31,6 @@ source: mcdm.summoner.v1
 speed: 6
 stamina: 16 | 16
 type: statblock
-weaknesses: []
 ---
 
 ```ds-sb
@@ -78,5 +77,4 @@ speed: 6
 stability: 0
 stamina: 16 | 16
 type: statblock
-weaknesses: []
 ```

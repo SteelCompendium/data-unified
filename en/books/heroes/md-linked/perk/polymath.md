@@ -1,6 +1,7 @@
 ---
 flavor: Whenever you make a test to recall lore and don't have a skill that applies to the test, you gain a +1 bonus to the power roll.
 name: Polymath
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/polymath
 type: perk
 ---

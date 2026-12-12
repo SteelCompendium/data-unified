@@ -57,7 +57,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Dive
       target: Self
       type: feature

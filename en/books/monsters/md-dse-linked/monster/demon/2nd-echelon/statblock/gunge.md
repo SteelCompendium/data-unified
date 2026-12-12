@@ -58,7 +58,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Spew Slide
       target: Self
       trigger: The gunge takes damage from a melee strike.

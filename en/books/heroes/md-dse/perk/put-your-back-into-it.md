@@ -5,6 +5,7 @@ flavor: During montage tests, whenever you make a test to assist a test and obta
 item_id: put-your-back-into-it
 item_name: Put Your Back Into It!
 name: Put Your Back Into It!
+perk_group: Exploration
 scc: mcdm.heroes.v1/perk/put-your-back-into-it
 source: mcdm.heroes.v1
 type: perk

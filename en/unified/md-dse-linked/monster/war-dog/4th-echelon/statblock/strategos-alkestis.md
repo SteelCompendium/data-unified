@@ -103,7 +103,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Fog of War
       target: Each ally in the encounter
       type: feature

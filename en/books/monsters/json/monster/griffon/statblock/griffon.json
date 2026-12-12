@@ -91,7 +91,6 @@
       ],
       "feature_type": "ability",
       "icon": "❗️",
-      "keywords": null,
       "name": "Zephyr Feint",
       "target": "Self",
       "trigger": "The griffon takes damage.",

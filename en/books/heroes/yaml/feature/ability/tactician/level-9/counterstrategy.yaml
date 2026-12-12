@@ -5,7 +5,6 @@ effects:
       name: Effect
 feature_type: ability
 flavor: I've identified a way to negate their strengths.
-keywords: []
 metadata:
     action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: tactician
@@ -15,7 +14,6 @@ metadata:
     flavor: I've identified a way to negate their strengths.
     item_id: counterstrategy
     item_name: Counterstrategy
-    keywords: []
     level: 9
     scc:
         - mcdm.heroes.v1/feature.ability.tactician.level-9/counterstrategy

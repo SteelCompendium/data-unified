@@ -5,6 +5,7 @@ flavor: A supernatural spirit who has taken the form of a specific small animal 
 item_id: familiar
 item_name: Familiar
 name: Familiar
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/familiar
 source: mcdm.heroes.v1
 type: perk

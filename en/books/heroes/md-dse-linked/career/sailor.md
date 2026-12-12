@@ -6,7 +6,7 @@ item_id: sailor
 item_name: Sailor
 language: Two languages
 name: Sailor
-perk: One exploration perk (*Quick Build:* Put Your Back Into It!)
+perk: One exploration perk (*Quick Build:* [Put Your Back Into It!](../perk/put-your-back-into-it.md))
 scc: mcdm.heroes.v1/career/sailor
 skills:
     - Swim (from the [exploration skill group](../skill/group/exploration.md)), plus two more skills from the [exploration group](../skill/group/exploration.md) (*Quick Build:* [Climb](../skill/exploration/climb.md), [Gymnastics](../skill/exploration/gymnastics.md), [Swim](../skill/exploration/swim.md).)
@@ -27,7 +27,7 @@ You gain the following career benefits:
 
 **Languages:** Two languages
 
-**Perk:** One exploration perk (*Quick Build:* Put Your Back Into It!)
+**Perk:** One exploration perk (*Quick Build:* [Put Your Back Into It!](../perk/put-your-back-into-it.md))
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

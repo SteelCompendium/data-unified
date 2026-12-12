@@ -5,6 +5,7 @@ flavor: 'When you hold an object in your hand for 1 uninterrupted minute, you ca
 item_id: thingspeaker
 item_name: Thingspeaker
 name: Thingspeaker
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/thingspeaker
 source: mcdm.heroes.v1
 type: perk

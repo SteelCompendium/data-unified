@@ -1,6 +1,7 @@
 ---
 flavor: You have the following ability.
 name: Wild Rumpus
+perk_group: Exploration
 scc: mcdm.beastheart.v1/perk/wild-rumpus
 type: perk
 ---

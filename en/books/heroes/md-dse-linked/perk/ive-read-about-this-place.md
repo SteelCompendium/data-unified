@@ -5,6 +5,7 @@ flavor: 'Each time you enter a settlement you''ve never been to before, you can 
 item_id: ive-read-about-this-place
 item_name: I've Read About This Place
 name: I've Read About This Place
+perk_group: Lore
 scc: mcdm.heroes.v1/perk/ive-read-about-this-place
 source: mcdm.heroes.v1
 type: perk

@@ -87,7 +87,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Emergency Beacon
       target: Self
       trigger: The lightbearer takes damage.

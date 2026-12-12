@@ -5,6 +5,7 @@ flavor: Whenever you fail a test using any skill from the intrigue skill group, 
 item_id: lucky-dog
 item_name: Lucky Dog
 name: Lucky Dog
+perk_group: Intrigue
 scc: mcdm.heroes.v1/perk/lucky-dog
 source: mcdm.heroes.v1
 type: perk

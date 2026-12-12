@@ -13,7 +13,6 @@ file_dpath: feature/ability/fury/level-1
 flavor: You are as elusive as a hummingbird.
 item_id: unearthly-reflexes
 item_name: Unearthly Reflexes
-keywords: []
 level: "1"
 name: Unearthly Reflexes
 scc: mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes
@@ -34,7 +33,6 @@ effects:
       effect: If the damage has any [potency](../../../../rule/character/potency.md) effects associated with it, the [potency](../../../../rule/character/potency.md) is reduced by 1 for you.
 feature_type: ability
 flavor: You are as elusive as a hummingbird.
-keywords: []
 metadata:
     action_type: '[Triggered](../../../../rule/combat/triggered-action.md)'
     class: fury
@@ -45,7 +43,6 @@ metadata:
         - cost: Spend 1 Ferocity
           effect: If the damage has any [potency](../../../../rule/character/potency.md) effects associated with it, the [potency](../../../../rule/character/potency.md) is reduced by 1 for you.
     flavor: You are as elusive as a hummingbird.
-    keywords: []
     level: "1"
     name: Unearthly Reflexes
     scc: mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes

@@ -14,7 +14,6 @@ file_dpath: feature/ability/summoner/level-1
 flavor: You ensure the enemy can't escape the incoming attack.
 item_id: focus-fire
 item_name: Focus Fire!
-keywords: []
 level: "1"
 name: Focus Fire!
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/focus-fire
@@ -33,7 +32,6 @@ effects:
       effect: If the triggering damage is from an ability that uses a [power roll](../../../../rule/dice/power-roll.md), the [power roll](../../../../rule/dice/power-roll.md) gains an [edge](../../../../rule/dice/edge.md).
 feature_type: ability
 flavor: You ensure the enemy can't escape the incoming attack.
-keywords: []
 metadata:
     action_type: Triggered
     class: summoner
@@ -45,7 +43,6 @@ metadata:
           effect: If the triggering damage is from an ability that uses a [power roll](../../../../rule/dice/power-roll.md), the [power roll](../../../../rule/dice/power-roll.md) gains an [edge](../../../../rule/dice/edge.md).
     feature_source: summoner
     flavor: You ensure the enemy can't escape the incoming attack.
-    keywords: []
     level: "1"
     name: Focus Fire!
     scc: mcdm.summoner.v1/feature.ability.summoner.level-1/focus-fire

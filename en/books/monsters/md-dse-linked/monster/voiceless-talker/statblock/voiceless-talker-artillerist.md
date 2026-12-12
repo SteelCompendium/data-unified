@@ -89,7 +89,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ❗️
-      keywords: []
       name: Tactical Reposition
       target: Self
       trigger: The artillerist takes damage.

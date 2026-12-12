@@ -6,7 +6,7 @@ item_id: aristocrat
 item_name: Aristocrat
 language: One language
 name: Aristocrat
-perk: One lore perk (*Quick Build:* I've Read About This Place.)
+perk: One lore perk (*Quick Build:* [I've Read About This Place](scc.v1:mcdm.heroes.v1/perk/ive-read-about-this-place).)
 renown: "+1"
 scc: mcdm.heroes.v1/career/aristocrat
 skills:
@@ -33,7 +33,7 @@ You gain the following career benefits:
 
 **[Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth):** +1
 
-**Perk:** One lore perk (*Quick Build:* I've Read About This Place.)
+**Perk:** One lore perk (*Quick Build:* [I've Read About This Place](scc.v1:mcdm.heroes.v1/perk/ive-read-about-this-place).)
 
 | d6 | Inciting Incident                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

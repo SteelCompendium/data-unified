@@ -98,7 +98,6 @@ features:
           name: Effect
       feature_type: ability
       icon: "\U0001F464"
-      keywords: []
       name: Nimble Escape
       target: Self
       type: feature
@@ -152,7 +151,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords: []
       name: Serpent Wings
       target: Self
       type: feature

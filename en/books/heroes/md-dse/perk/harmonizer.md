@@ -5,6 +5,7 @@ flavor: You can make a Presence test using the Music skill to influence creature
 item_id: harmonizer
 item_name: Harmonizer
 name: Harmonizer
+perk_group: Interpersonal
 scc: mcdm.heroes.v1/perk/harmonizer
 source: mcdm.heroes.v1
 type: perk

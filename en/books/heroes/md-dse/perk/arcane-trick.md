@@ -5,6 +5,7 @@ flavor: You have the following ability.
 item_id: arcane-trick
 item_name: Arcane Trick
 name: Arcane Trick
+perk_group: Supernatural
 scc: mcdm.heroes.v1/perk/arcane-trick
 source: mcdm.heroes.v1
 type: perk
