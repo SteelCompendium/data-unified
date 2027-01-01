@@ -40,7 +40,7 @@
           "tier3": "14 damage; vertical [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4"
         },
         {
-          "effect": "The area is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain). Whenever a creature enters square in the area, they take 3 damage.",
+          "effect": "The area is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain). Whenever a creature enters a square in the area, they take 3 damage.",
           "name": "Effect"
         }
       ],

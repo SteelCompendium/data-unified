@@ -73,7 +73,7 @@
     "Dwarf",
     "Humanoid"
   ],
-  "level": 1,
+  "level": 2,
   "metadata": {
     "scc": "mcdm.monsters.v1/monster.dwarf.statblock/dwarf-launcher",
     "source": "mcdm.monsters.v1"

@@ -162,4 +162,4 @@ type: statblock
 > - **12-16:** 16 fire damage; R < 5 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
 > - **17+:** 20 fire damage; R < 6 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
 >
-> **Effect:** Rhodar [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to one target after the ability resolve.
+> **Effect:** Rhodar [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to one target after the ability resolves.

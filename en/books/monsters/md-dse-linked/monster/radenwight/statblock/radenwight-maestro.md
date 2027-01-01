@@ -62,7 +62,7 @@ features:
         - Magic
         - Ranged
         - Strike
-      name: Tempo Changer
+      name: Tempo Change
       target: Two enemies
       type: feature
       usage: Maneuver

@@ -103,7 +103,7 @@ Choose one of the following abilities.
 
 | **Area, Magic, [Ranged](../../../rule/combat/ranged.md)** |                     **[Maneuver](../../../rule/combat/turn.md)** |
 |-------------------------|---------------------------------:|
-| **📏 3 [cube](../../../rule/combat/cube.md) within 10** | **🎯 Each creature in the area** |
+| **📏 3 [cube](../../../rule/combat/cube.md) within 10** | **🎯 Each enemy in the area** |
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Agility](../../../rule/character/agility.md):**
 

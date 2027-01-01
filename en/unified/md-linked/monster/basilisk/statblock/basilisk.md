@@ -63,7 +63,7 @@ type: statblock
 >
 > | **Area, Magic**        |               **[Main action](../../../rule/combat/turn.md)** |
 > |------------------------|------------------------------:|
-> | **📏 3 cube within 1** | **🎯 Each enemy in the area** |
+> | **📏 3 cube within 1** | **🎯 Each creature in the area** |
 >
 > **Power Roll + 2:**
 >

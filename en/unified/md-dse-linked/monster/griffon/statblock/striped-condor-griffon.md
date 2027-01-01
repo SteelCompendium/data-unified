@@ -51,7 +51,7 @@ features:
     - cost: 5 Malice
       distance: Self
       effects:
-        - effect: The griffon [shifts](../../../movement/shifting.md) up to their speed along the ground in straight line. Each enemy who comes [adjacent](../../../rule/combat/adjacent.md) to the griffon during this shift can choose to either take 5 damage or be knocked [prone](../../../condition/prone.md).
+        - effect: The griffon [shifts](../../../movement/shifting.md) up to their speed along the ground in a straight line. Each enemy who comes [adjacent](../../../rule/combat/adjacent.md) to the griffon during this shift can choose to either take 5 damage or be knocked [prone](../../../condition/prone.md).
           name: Effect
       feature_type: ability
       icon: "\U0001F464"

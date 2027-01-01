@@ -6,7 +6,7 @@ intuition: 2
 keywords:
     - Dwarf
     - Humanoid
-level: 1
+level: 2
 might: 1
 name: Dwarf Launcher
 organization: Platoon
@@ -21,7 +21,7 @@ stamina: "39"
 type: statblock
 ---
 
-|  Dwarf, Humanoid  |         -         |      Level 1      |     Platoon Hexer     |         EV 8         | 
+|  Dwarf, Humanoid  |         -         |      Level 2      |     Platoon Hexer     |         EV 8         | 
 |:-----------------:|:-----------------:|:-----------------:|:---------------------:|:--------------------:| 
 |  **1M**<br>Size   |  **5**<br>Speed   | **39**<br>Stamina |  **3**<br>Stability   | **4**<br>Free Strike | 
 | **-**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   | 

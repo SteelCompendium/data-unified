@@ -1,6 +1,6 @@
 ---
 agility: 0
-ev: "9"
+ev: "11"
 free_strike: 5
 intuition: 1
 keywords:
@@ -23,7 +23,7 @@ weaknesses:
     - Holy 5
 ---
 
-|  Abyssal, Demon   |         -         |      Level 9      |     Horde Brute      |           EV 9           |
+|  Abyssal, Demon   |         -         |      Level 9      |     Horde Brute      |           EV 11          |
 |:-----------------:|:-----------------:|:-----------------:|:---------------------:|:------------------------:|
 |   **3**<br>Size   |  **6**<br>Speed   | **90**<br>Stamina |  **2**<br>Stability   |   **5**<br>Free Strike   |
 | **-**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **Holy 5**<br>Weakness  |

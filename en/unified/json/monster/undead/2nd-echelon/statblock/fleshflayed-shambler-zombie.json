@@ -32,7 +32,7 @@
     {
       "effects": [
         {
-          "effect": "Any [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) enemy who [grabs](scc.v1:mcdm.heroes.v1/condition/grabbed) the fleshflayed shambler or uses melee ability against them takes 2 damage."
+          "effect": "Any [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) enemy who [grabs](scc.v1:mcdm.heroes.v1/condition/grabbed) the fleshflayed shambler or uses a melee ability against them takes 2 damage."
         }
       ],
       "feature_type": "trait",

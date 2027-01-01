@@ -34,7 +34,7 @@
       "name": "Shield Wall"
     }
   ],
-  "flavor": "At the start of any kobolds's turn, you can spend Malice to activate one of the following features.",
+  "flavor": "At the start of any kobold's turn, you can spend Malice to activate one of the following features.",
   "kind": "malice",
   "metadata": {
     "scc": "mcdm.monsters.v1/monster.kobold/kobold-malice",

@@ -30,7 +30,7 @@
       "effects": [
         {
           "roll": "Power Roll + 3",
-          "tier1": "The targets regains 10 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).",
+          "tier1": "The target regains 10 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).",
           "tier2": "12 corruption damage; A \u003c 2 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)",
           "tier3": "12 lightning damage; A \u003c 2 [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)"
         },

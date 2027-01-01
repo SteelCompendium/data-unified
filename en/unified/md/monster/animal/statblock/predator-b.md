@@ -5,7 +5,7 @@ free_strike: 5
 intuition: 1
 keywords:
     - Animal
-level: 3
+level: 2
 might: 2
 name: Predator B
 organization: Elite
@@ -20,7 +20,7 @@ stamina: "100"
 type: statblock
 ---
 
-|      Animal       |         -         |      Level 3       |      Elite Brute      |        EV 16         |
+|      Animal       |         -         |      Level 2       |      Elite Brute      |        EV 16         |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:--------------------:|
 |   **3**<br>Size   |  **5**<br>Speed   | **100**<br>Stamina |  **2**<br>Stability   | **5**<br>Free Strike |
 | **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |

@@ -63,7 +63,7 @@ type: statblock
 >
 > | **Area, Magic**        |               **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 > |------------------------|------------------------------:|
-> | **📏 3 cube within 1** | **🎯 Each enemy in the area** |
+> | **📏 3 cube within 1** | **🎯 Each creature in the area** |
 >
 > **Power Roll + 2:**
 >

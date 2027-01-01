@@ -46,7 +46,7 @@ type: statblock
 > |-------------|----------------:|
 > | **📏 Self** |     **🎯 Self** |
 >
-> **Effect:** The griffon [shifts](../../../movement/shifting.md) up to their speed along the ground in straight line. Each enemy who comes [adjacent](../../../rule/combat/adjacent.md) to the griffon during this shift can choose to either take 5 damage or be knocked [prone](../../../condition/prone.md).
+> **Effect:** The griffon [shifts](../../../movement/shifting.md) up to their speed along the ground in a straight line. Each enemy who comes [adjacent](../../../rule/combat/adjacent.md) to the griffon during this shift can choose to either take 5 damage or be knocked [prone](../../../condition/prone.md).
 
 > 🔳 **Power Wing Buffet (3 [Malice](../../../rule/monster/malice.md))**
 >

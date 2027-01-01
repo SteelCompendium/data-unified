@@ -76,7 +76,7 @@ features:
         - Ranged
       name: Final Orders
       target: One ally
-      trigger: The target takes damage, is [forced moved](../../../../movement/forced-movement.md), or is reduced to 0 [Stamina](../../../../rule/health/stamina.md).
+      trigger: The target takes damage, is [force moved](../../../../movement/forced-movement.md), or is reduced to 0 [Stamina](../../../../rule/health/stamina.md).
       type: feature
       usage: Triggered action
     - effects:

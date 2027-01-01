@@ -48,6 +48,8 @@ features:
           tier1: 11 damage; A < 2 [grabbed](../../../condition/grabbed.md)
           tier2: 17 damage; A < 3 [grabbed](../../../condition/grabbed.md)
           tier3: 20 damage; A < 4 [grabbed](../../../condition/grabbed.md)
+        - effect: Lord Syuul can have up to four targets [grabbed](../../../condition/grabbed.md) at once.
+          name: Effect
         - cost: 2 Malice
           effect: The distance of this ability increases to melee 10. Each target [grabbed](../../../condition/grabbed.md) by Lord Syuul is [pulled](../../../movement/forced-movement.md) up to 10 squares.
       feature_type: ability

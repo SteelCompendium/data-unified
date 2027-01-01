@@ -483,13 +483,13 @@ A creature with a willing soul returns to life at the end of the [respite](../..
 
 **Project Goal:** 90
 
-**Effect:** As a maneuver, you snap this wand in half, letting you vertically [pull](../../movement/forced-movement.md) one object or creature of [size](../../rule/character/size.md) 3 or less a number of squares based on that target's [size](../../rule/character/size.md):
+**Effect:** As a maneuver, you snap this wand in half, letting you vertically [pull](../../movement/forced-movement.md) one object or creature of [size](../../rule/character/size.md) 3 or less within your [line of effect](../../rule/combat/line-of-effect.md) a number of squares based on that target's [size](../../rule/character/size.md):
 
 - **[Size](../../rule/character/size.md) 1L or smaller:** vertical [pull](../../movement/forced-movement.md) 6
 - **[Size](../../rule/character/size.md) 2:** vertical [pull](../../movement/forced-movement.md) 3
 - **[Size](../../rule/character/size.md) 3:** vertical [pull](../../movement/forced-movement.md) 1
 
-If you [pull](../../movement/forced-movement.md) a [size](../../rule/character/size.md) 1T object [adjacent](../../rule/combat/adjacent.md) to you, you can catch it. This treasure can affect any target within [line of effect](../../rule/combat/line-of-effect.md).
+If you [pull](../../movement/forced-movement.md) a [size](../../rule/character/size.md) 1T object [adjacent](../../rule/combat/adjacent.md) to you, you can catch it.
 
 ##### Vial of Ethereal Attack {data-scc="mcdm.heroes.v1/treasure.2nd-echelon.consumable/vial-of-ethereal-attack"}
 
@@ -591,7 +591,7 @@ At the start of each of your [turns](../../rule/combat/turn.md), each creature [
 
 **Project Goal:** 180
 
-**Effect:** When you drink this potion as a maneuver, you gain a tenacious will to cling to life for 24 hours. If you are [dying](../../rule/health/dying.md) during this time, you don't die until you reach the negative of your [Stamina](../../rule/health/stamina.md) maximum rather than your [winded](../../rule/health/winded.md) value. Additionally, while you are [dying](../../rule/health/dying.md), you gain on [edge](../../rule/dice/edge.md) on [power rolls](../../rule/dice/power-roll.md) and you take half the damage dealt by the [bleeding](../../condition/bleeding.md) [condition](../../rule/combat/condition.md). Once the potion's magic is triggered, it ends when you are no longer [dying](../../rule/health/dying.md).
+**Effect:** When you drink this potion as a maneuver, you gain a tenacious will to cling to life for 24 hours. If you are [dying](../../rule/health/dying.md) during this time, you don't die until you reach the negative of your [Stamina](../../rule/health/stamina.md) maximum rather than your [winded](../../rule/health/winded.md) value. Additionally, while you are [dying](../../rule/health/dying.md), you gain an [edge](../../rule/dice/edge.md) on [power rolls](../../rule/dice/power-roll.md) and you take half the damage dealt by the [bleeding](../../condition/bleeding.md) [condition](../../rule/combat/condition.md). Once the potion's magic is triggered, it ends when you are no longer [dying](../../rule/health/dying.md).
 
 ##### Timesplitter {data-scc="mcdm.heroes.v1/treasure.3rd-echelon.consumable/timesplitter"}
 

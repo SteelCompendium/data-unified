@@ -41,7 +41,7 @@ type: statblock
 > - **12-16:** 10 damage; vertical [slide](../../../../movement/forced-movement.md) 2
 > - **17+:** 12 damage; vertical [slide](../../../../movement/forced-movement.md) 3
 >
-> **1 [Malice](../../../../rule/monster/malice.md):** An enemy [forced moved](../../../../movement/forced-movement.md) by this ability is [grabbed](../../../../condition/grabbed.md) instead.
+> **1 [Malice](../../../../rule/monster/malice.md):** An enemy [force moved](../../../../movement/forced-movement.md) by this ability is [grabbed](../../../../condition/grabbed.md) instead.
 
 > 🔳 **Caustic Paste Bomb (2 [Malice](../../../../rule/monster/malice.md))**
 >

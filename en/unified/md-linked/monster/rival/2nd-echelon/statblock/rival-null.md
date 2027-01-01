@@ -36,7 +36,7 @@ type: statblock
 > **Power Roll + 3:**
 >
 > - **≤11:** 9 damage; the null [shifts](../../../../movement/shifting.md) up to 3 squares; A < 1 6 damage
-> - **12-16:** 14 damage; the null [shifts](../../../../movement/shifting.md) up to 4 squares; A < 2 11 damage
+> - **12-16:** 14 damage; the null [shifts](../../../../movement/shifting.md) up to 4 squares; A < 2 8 damage
 > - **17+:** 17 damage; the null [shifts](../../../../movement/shifting.md) up to 5 squares; A < 3 11 damage
 
 > 🗡 **Deaden (2 [Malice](../../../../rule/monster/malice.md))**

@@ -93,7 +93,7 @@ features:
     - cost: 1 Malice
       distance: 2 burst
       effects:
-        - effect: The dragon expels blistering steam, dealing 7 fire damage to each target in the area. The dragon then [shifts](../../../movement/shifting.md) up to their speed vertically and can [fly](../../../movement/fly.md) until the end of the round.
+        - effect: The dragon expels blistering steam, dealing 7 fire damage to each target in the area. The dragon then [shifts](../../../movement/shifting.md) up to their speed vertically and can [fly](../../../movement/fly.md) until the end of the round. The dragon loses their ability to fly until they use Thermodynamic Flight again.
           name: Effect
       feature_type: ability
       icon: ❇️

@@ -60,7 +60,7 @@ features:
           tier1: 8 fire damage
           tier2: 12 fire damage
           tier3: 15 fire damage
-        - effect: The area is [difficult terrain](../../../../movement/difficult-terrain.md). Any creature who enters the area for the first time in a round or starts their turn there takes 10 fir damage. Until the end of the encounter, the size of the area increases by 1 at the start of each round.
+        - effect: The area is [difficult terrain](../../../../movement/difficult-terrain.md). Any creature who enters the area for the first time in a round or starts their turn there takes 10 fire damage. Until the end of the encounter, the size of the area increases by 1 at the start of each round.
           name: Effect
       feature_type: ability
       icon: "\U0001F533"

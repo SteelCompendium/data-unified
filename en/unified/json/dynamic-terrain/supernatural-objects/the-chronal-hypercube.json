@@ -3,14 +3,14 @@
     {
       "effects": [
         {
-          "effect": "A creature who has the [Psionics](scc.v1:mcdm.heroes.v1/skill.lore/psionics) skill can deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.",
+          "effect": "A creature who has the [Psionics](scc.v1:mcdm.heroes.v1/skill.lore/psionics) skill can use a maneuver to attempt to deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.",
           "tier1": "The creature takes 1d6 psychic damage.",
           "tier2": "The creature fails to deactivate the hypercube.",
           "tier3": "The hypercube [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the creature at the start of the next round and becomes an ally to the creature and their allies."
         }
       ],
       "icon": "🌀",
-      "intro": "A creature who has the [Psionics](scc.v1:mcdm.heroes.v1/skill.lore/psionics) skill can deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.",
+      "intro": "A creature who has the [Psionics](scc.v1:mcdm.heroes.v1/skill.lore/psionics) skill can use a maneuver to attempt to deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.",
       "name": "Deactivate",
       "power_roll": {
         "tiers": {

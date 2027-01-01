@@ -77,7 +77,7 @@ type: statblock
 > |-----------------|------------------------------:|
 > | **📏 10 burst** | **🎯 Each enemy in the area** |
 >
-> **Effect:** Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I < 3 they immediately make a [free strike](../../../feature/common/main-actions/free-strike.md) against one ally of the dragon's choice.
+> **Effect:** Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I < 3 they immediately make a [free strike](../../../feature/common/main-actions/free-strike.md) against one creature of the dragon's choice.
 
 > ❗️ **Encroaching Darkness (1 [Malice](../../../rule/monster/malice.md))**
 >

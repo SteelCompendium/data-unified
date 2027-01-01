@@ -4,8 +4,8 @@ ev: "12"
 free_strike: 4
 intuition: 0
 keywords:
+    - Construct
     - Dwarf
-    - Humanoid
 level: 1
 might: 2
 movement: Climb
@@ -22,7 +22,7 @@ stamina: "60"
 type: statblock
 ---
 
-|  Dwarf, Humanoid  |           -           |      Level 1      |      Elite Mount      |        EV 12         | 
+|  Construct, Dwarf |           -           |      Level 1      |      Elite Mount      |        EV 12         | 
 |:-----------------:|:---------------------:|:-----------------:|:---------------------:|:--------------------:| 
 |   **3**<br>Size   |    **8**<br>Speed     | **60**<br>Stamina |  **2**<br>Stability   | **4**<br>Free Strike | 
 | **-**<br>Immunity | **Climb**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   | 

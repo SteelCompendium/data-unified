@@ -47,4 +47,4 @@ with_captain: Gain an edge on strikes
 
 > ⭐️ **Bonetrops**
 >
-> When the decrepit skeleton is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), their space is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain). The first time any enemy enters this space, the take 1 damage and the effect end.
+> When the decrepit skeleton is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), their space is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain). The first time any enemy enters this space, they take 1 damage and the effect ends.

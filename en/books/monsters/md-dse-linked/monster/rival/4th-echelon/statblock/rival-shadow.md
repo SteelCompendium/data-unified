@@ -20,7 +20,7 @@ role: Ambusher
 scc: mcdm.monsters.v1/monster.rival.4th-echelon.statblock/rival-shadow
 size: 1M
 source: mcdm.monsters.v1
-speed: 5
+speed: 7
 stability: 1
 stamina: "240"
 type: statblock
@@ -87,7 +87,7 @@ presence: 4
 reason: 3
 role: Ambusher
 size: 1M
-speed: 5
+speed: 7
 stability: 1
 stamina: "240"
 type: statblock

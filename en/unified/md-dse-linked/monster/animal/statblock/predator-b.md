@@ -9,7 +9,7 @@ item_id: predator-b
 item_name: Predator B
 keywords:
     - Animal
-level: 3
+level: 2
 might: 2
 name: Predator B
 organization: Elite
@@ -90,7 +90,7 @@ free_strike: 5
 intuition: 1
 keywords:
     - Animal
-level: 3
+level: 2
 metadata:
     scc: mcdm.monsters.v1/monster.animal.statblock/predator-b
     source: mcdm.monsters.v1

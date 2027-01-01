@@ -98,7 +98,7 @@ While you climb or ride a creature, you gain an [edge](../dice/edge.md) on [mele
 
 **[Power Roll](../dice/power-roll.md) + [Might](../character/might.md) or [Agility](../character/agility.md):**
 
-- **≤11:** You fall off the creature into an unoccupied [adjacent](adjacent.md) space of your choice, taking falling damage and landing [prone](../../condition/prone.md) as usual (see Falling below).
+- **≤11:** You fall off the creature into an unoccupied [adjacent](adjacent.md) space of your choice, taking falling damage and landing [prone](../../condition/prone.md) as usual.
 - **12-16:** You slide down the creature into an unoccupied [adjacent](adjacent.md) space of your choice and don't land [prone](../../condition/prone.md).
 - **17+:** You continue to hold on to the creature.
 
@@ -148,7 +148,7 @@ When a creature [teleports](../../movement/teleport.md), they move from one spac
 
 When a creature falls 2 or more squares and lands on the ground, they take 2 damage for each square they fall (to a maximum of 50 damage) and land [prone](../../condition/prone.md). A creature who falls can reduce the effective height of the fall by a number of squares equal to their [Agility](../character/agility.md) score (to a minimum of 0). Falling into liquid that is 1 square or more deep reduces the effective height of a fall by 4 squares (to a minimum of 0).
 
-Falling is not [forced movement](../../movement/forced-movement.md), but being force moved downward is considered falling. Movement from falling doesn't provoke [opportunity attacks](opportunity-attack.md) (see [Opportunity Attacks](opportunity-attack.md) below).
+Falling is not [forced movement](../../movement/forced-movement.md), but being force moved downward is considered falling. Movement from falling doesn't provoke [opportunity attacks](opportunity-attack.md).
 
 ### Falling Onto Another Creature
 

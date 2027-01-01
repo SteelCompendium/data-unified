@@ -57,7 +57,7 @@ type: statblock
 >
 > | **Charge, Melee, Strike, Weapon** |               **[Main action](../../../rule/combat/turn.md)** |
 > |-----------------------------------|------------------------------:|
-> | **📏 Melee 2**                    | **🎯 Two enemies or objects** |
+> | **📏 Melee 2**                    | **🎯 Two creatures or objects** |
 >
 > **Power Roll + 3:**
 >

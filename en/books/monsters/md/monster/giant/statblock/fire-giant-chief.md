@@ -88,7 +88,7 @@ type: statblock
 > |------------------|---------------:|
 > | **📏 Ranged 15** | **🎯 Special** |
 >
-> **Effect:** The chief [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 10 squares. Five fire giant fireballer then arrive in unoccupied spaces within distance.
+> **Effect:** The chief [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 10 squares. Five fire giant fireballers then arrive in unoccupied spaces within distance.
 
 > ☠️ **All to Cinders ([Villain Action](scc.v1:mcdm.monsters.v1/rule.monster/villain-action) 3)**
 >

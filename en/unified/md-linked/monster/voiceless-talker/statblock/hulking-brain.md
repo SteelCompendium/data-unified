@@ -65,7 +65,7 @@ type: statblock
 >
 > **Effect:** The hulking brain [shifts](../../../movement/shifting.md) up to 4 squares, ignoring [difficult terrain](../../../movement/difficult-terrain.md).
 
-> ❗️ **Brawny Buffe (1 Malice)**
+> ❗️ **Brawny Buffer (1 Malice)**
 >
 > | **-**       | **Free [triggered action](../../../rule/combat/triggered-action.md)** |
 > |-------------|--------------------------:|

@@ -81,7 +81,7 @@ features:
         - Strike
         - Weapon
       name: Spinous Tail Swing
-      target: Two enemies or objects
+      target: Two creatures or objects
       type: feature
       usage: Main action
     - effects:

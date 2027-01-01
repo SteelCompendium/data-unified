@@ -1059,6 +1059,8 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** 10 + R corruption damage; the target has [line of effect](../rule/combat/line-of-effect.md) only to creatures and objects within 4 squares of them until the start of your next [turn](../rule/combat/turn.md)
 - **17+:** 15 + R corruption damage; the target has [line of effect](../rule/combat/line-of-effect.md) only to [adjacent](../rule/combat/adjacent.md) creatures and objects until the start of your next [turn](../rule/combat/turn.md)
 
+**Persistent 1:** The target's limited [line of effect](../rule/combat/line-of-effect.md) lasts until the start of your next [turn](../rule/combat/turn.md).
+
 #### Web of All That's Come Before {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-5/web-of-all-thats-come-before" data-cost="9 Essence"}
 
 
@@ -1099,7 +1101,7 @@ You can spend 10 uninterrupted minutes to create a freeform magic spell for a va
 
 ### New 9-Essence Ability {data-scc="mcdm.heroes.v1/feature.elementalist.level-6/new-9-essence-ability"}
 
-Choose one [heroic ability](../rule/general/heroic-ability.md) from the following options, each of which costs 9 essence to use. Alternatively, you can choose one of the 9-assence abilities you didn't select at 5th level (see 5th-Level Features).
+Choose one [heroic ability](../rule/general/heroic-ability.md) from the following options, each of which costs 9 essence to use. Alternatively, you can choose one of the 9-essence abilities you didn't select at 5th level (see 5th-Level Features).
 
 #### Luminous Champion Aloft {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-6/luminous-champion-aloft" data-cost="9 Essence"}
 

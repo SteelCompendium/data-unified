@@ -21,14 +21,14 @@ stamina: "10"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 with_captain: +2 damage bonus to strikes
 ---
 
 |   Giant, Troll    |         -         |      Level 5      |                  Minion Brute                  |      EV 7 for four minions      |
 |:-----------------:|:-----------------:|:-----------------:|:----------------------------------------------:|:-------------------------------:|
 |  **1L**<br>Size   |  **6**<br>Speed   | **10**<br>Stamina |               **3**<br>Stability               |      **3**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -         | **+2 damage bonus to strikes**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -         | **+2 damage bonus to strikes**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility | **-1**<br>Reason  |               **0**<br>Intuition               |        **0**<br>Presence        |
 
 > 🗡 **Jaws and Claws ([Signature Ability](../../../rule/combat/signature-ability.md))**

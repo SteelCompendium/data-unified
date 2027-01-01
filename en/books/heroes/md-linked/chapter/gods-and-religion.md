@@ -265,7 +265,7 @@ Valak-koth teaches bravery in the face of the unknown, the virtue of curiosity, 
 
 Stakros the Engineer, the Machine Mind, the Operator, founder of the Order of Fabrication.
 
-Stakros it was—*not* a steel [dwarf](../ancestry/dwarf.md)—who forged the first strife-engine, a great war-walker manned by thirty [dwarves](../ancestry/dwarf.md). At the battle of Kalas Mithral, the war-walker grappled with the legion of yllindyr the star elves summoned to defeat the walls of the steel [dwarf](../ancestry/dwarf.md) capital.
+Stakros it was—*not* a steel [dwarf](../ancestry/dwarf.md)—who forged the first strife-engine, a great war-walker manned by thirty [dwarves](../ancestry/dwarf.md). At the battle of Kalas Valiar, the war-walker grappled with the legion of yllindyr the star elves summoned to defeat the walls of the steel [dwarf](../ancestry/dwarf.md) capital.
 
 After the war, Stakros turned his talents to peaceful pursuits. He forged the first magma diver, designed to withstand enormous temperatures and pressures, all the while protecting the operator within. Inside his marvel Stakros personally dove into the great volcano Oxor-myr, returning with marvelous ores never before seen in [Orden](../rule/world/orden.md). His design soon evolved into a variety of armored frames to suit a variety of purposes.
 
@@ -359,7 +359,7 @@ At the moment of his death, when the god-caller rang the bell of souls officiall
 
 She snatched her tribe's oriflamme from her father's dead hands... and ran. For many leagues she ran and the tales of the creatures—manticores, griffins, chimeras—who barred her passage passed into legend. [Orc](../ancestry/orc.md) children still delight at the tricks and wordplay Khravila employed to thwart the beasts, avoid fighting, and continue her epic run.
 
-Less than five hours after her father died, Khravila arrived at the Astragalus Court, forty leagues from home and while many elements of her legend are certainly mythical, the time and distance are well attested. Khravila held forth the oriflamme and announced that, should the elves continue their assault on the [humans](../ancestry/human.md), there would be war between them and her tribe. "Chose quickly," she said. "My people are right behind me, and eager for battle." They could not have known she was bluffing.
+Less than five hours after her father died, Khravila arrived at the Astragalus Court, forty leagues from home and while many elements of her legend are certainly mythical, the time and distance are well attested. Khravila held forth the oriflamme and announced that, should the elves continue their assault on the [humans](../ancestry/human.md), there would be war between them and her tribe. "Choose quickly," she said. "My people are right behind me, and eager for battle." They could not have known she was bluffing.
 
 The elves called off their attacks and Khravila brokered peace between them and the [humans](../ancestry/human.md). When her brother arrived with their kin folk some hours later—itself an impressive feat—Khravila handed him the oriflamme, and collapsed, dead. It was Khravila the chieftain who ran. It was Khravila the Unstoppable who died, a legendary [orc](../ancestry/orc.md) hero.
 
@@ -819,7 +819,7 @@ With a flash of certain insight, Eseld understood the riddle. She took a dagger 
 
 In that moment was Eseld made a [saint](../rule/world/saint.md) of Cyrvis.
 
-Filled with sorcerous power, Eseld no long sought mastery of the Tower of Enchantment, returning instead to the hidden Tower of Blood, restoring it to its former glory—there to start her own cult. Eventually Eseld was overthrown by the Darkling Shades, her own cadre of elite sorceresses who pass on her lore to this day.
+Filled with sorcerous power, Eseld no longer sought mastery of the Tower of Enchantment, returning instead to the hidden Tower of Blood, restoring it to its former glory—there to start her own cult. Eventually Eseld was overthrown by the Darkling Shades, her own cadre of elite sorceresses who pass on her lore to this day.
 
 Eseld teaches that spite is a virtue. Only fools follow rules, and sorcery is a route to ultimate power.
 

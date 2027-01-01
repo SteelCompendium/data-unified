@@ -39,6 +39,8 @@ type: statblock
 > - **≤11:** 3 psychic damage
 > - **12-16:** 6 psychic damage; R < 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), [pull](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2
 > - **17+:** 8 psychic damage; R < 4 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and the target takes a bane on the Escape Grab maneuver, [pull](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2
+>
+> **Effect:** The prismite can have an unlimited number of creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed).
 
 > 🔳 **Hard Light Field**
 >

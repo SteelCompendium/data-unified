@@ -17,7 +17,7 @@ features:
         - Ranged
         - Strike
         - Weapon
-      name: Pilium
+      name: Pilum
       target: One creature or object per minion
       type: feature
       usage: Main action

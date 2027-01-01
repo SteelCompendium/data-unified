@@ -57,7 +57,7 @@ type: statblock
 > |-------------------|---------------------:|
 > | **📏 Ranged 10**  |      **🎯 One ally** |
 >
-> **Trigger:** The target takes damage, is [forced moved](../../../../movement/forced-movement.md), or is reduced to 0 [Stamina](../../../../rule/health/stamina.md).
+> **Trigger:** The target takes damage, is [force moved](../../../../movement/forced-movement.md), or is reduced to 0 [Stamina](../../../../rule/health/stamina.md).
 >
 > **Effect:** Even if reduced to 0 [Stamina](../../../../rule/health/stamina.md), the target moves up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) after the triggering effect is resolved. The target then immediately dies.
 

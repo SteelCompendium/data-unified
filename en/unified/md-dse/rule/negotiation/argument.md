@@ -73,7 +73,7 @@ The higher an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc)'s Impression score, 
 
 If a hero has enough [Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown) for their score to influence an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) during negotiation, the Director decides if the hero is famous or infamous to the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc). If the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) appreciates a character's deeds and views them as a hero who makes the world a better place, that hero is famous to them. If the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) believes the hero's accomplishments make the world worse and views them as an enemy, the hero is infamous to the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc).
 
-###### NPCs and Impresion Table
+###### NPCs and Impression Table
 
 | Impression | Example [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc)                                                 |
 |------------|-------------------------------------------------------------|

@@ -47,6 +47,8 @@ type: statblock
 > - **12-16:** 17 damage; A < 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
 > - **17+:** 20 damage; A < 4 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
 >
+> **Effect:** Lord Syuul can have up to four targets [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at once.
+>
 > **2 Malice:** The distance of this ability increases to melee 10. Each target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by Lord Syuul is [pulled](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to 10 squares.
 
 > 🔳 **Dampening Grenade**

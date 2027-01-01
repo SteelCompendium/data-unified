@@ -7,7 +7,7 @@ free_strike: 4
 immunities:
     - Cold
     - fire
-    - or lightning
+    - or lightning 5
 intuition: 0
 item_id: orc-eye-of-grole
 item_name: Orc Eye of Grole
@@ -87,7 +87,7 @@ free_strike: 4
 immunities:
     - Cold
     - fire
-    - or lightning
+    - or lightning 5
 intuition: 0
 keywords:
     - Humanoid

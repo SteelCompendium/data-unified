@@ -94,7 +94,7 @@ features:
     - cost: 5 Malice
       distance: 10 burst
       effects:
-        - effect: Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I < 3 they immediately make a [free strike](../../../feature/common/main-actions/free-strike.md) against one ally of the dragon's choice.
+        - effect: Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I < 3 they immediately make a [free strike](../../../feature/common/main-actions/free-strike.md) against one creature of the dragon's choice.
           name: Effect
       feature_type: ability
       icon: ❇️

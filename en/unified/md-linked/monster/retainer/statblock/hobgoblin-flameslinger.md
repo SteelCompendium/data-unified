@@ -55,4 +55,4 @@ type: statblock
 
 > ⭐️ **Infernal Ichor**
 >
-> When the flameslinger is reduced to 0 [Stamina](../../../rule/health/stamina.md), they spray buring blood. Each creature [adjacent](../../../rule/combat/adjacent.md) to the flameslinger takes 3 fire damage.
+> When the flameslinger is reduced to 0 [Stamina](../../../rule/health/stamina.md), they spray burning blood. Each creature [adjacent](../../../rule/combat/adjacent.md) to the flameslinger takes 3 fire damage.

@@ -7,7 +7,6 @@ effects:
       name: Effect
 flavor: You project an illusory [aura](../../../../rule/combat/aura.md) that makes you and allies harder to notice.
 keywords:
-    - Area
     - Magic
 level: "4"
 name: Blessing of Secrets
@@ -20,7 +19,7 @@ type: ability
 
 *You project an illusory [aura](../../../../rule/combat/aura.md) that makes you and allies harder to notice.*
 
-| **Area, Magic** |                          **[Maneuver](../../../../rule/combat/turn.md)** |
+| **Magic**       |                          **[Maneuver](../../../../rule/combat/turn.md)** |
 |-----------------|--------------------------------------:|
 | **📏 3 [aura](../../../../rule/combat/aura.md)**   | **🎯 Self and each ally in the area** |
 

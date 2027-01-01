@@ -28,7 +28,7 @@ features:
         - effect: A creature or object of the appropriate size enters the trap's space.
           name: Trigger
           roll: Power Roll + 2
-          tier1: 1 The target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square away from the trap.
+          tier1: The target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square away from the trap.
           tier2: 3 damage; A < 1 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) ([save](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) ends)
           tier3: 5 damage; A < 2 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) ([save](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) ends)
         - effect: The bear trap must be manually reset.
@@ -43,7 +43,7 @@ features:
         formula: + 2
         tiers:
             high: 5 damage; A < 2 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) ([save](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) ends)
-            low: 1 The target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square away from the trap.
+            low: The target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square away from the trap.
             mid: 3 damage; A < 1 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) ([save](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) ends)
       sections:
         - label: Trigger
@@ -108,7 +108,7 @@ A set of spring-loaded steel jaws stands ready to snap shut when stepped on.
 >
 > **Power Roll + 2:**
 >
-> - **≤11:** 1 The target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square away from the trap.
+> - **≤11:** The target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square away from the trap.
 > - **12-16:** 3 damage; A < 1 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) ([save](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) ends)
 > - **17+:** 5 damage; A < 2 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) ([save](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) ends)
 >

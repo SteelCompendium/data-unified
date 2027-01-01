@@ -1,5 +1,5 @@
 agility: 0
-ev: "9"
+ev: "11"
 features:
     - ability_type: Signature Ability
       distance: Melee 2

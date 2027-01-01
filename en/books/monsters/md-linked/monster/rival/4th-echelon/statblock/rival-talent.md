@@ -39,7 +39,7 @@ type: statblock
 > - **12-16:** 20 psychic damage
 > - **17+:** 24 psychic damage
 >
-> **4 [Malice](../../../../rule/monster/malice.md):** Each target moves up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) against one enemy of the talent's choice. The target's movement can provoke opportunity attacks, but they can't otherwise be moved in a way that would harm them.
+> **4 [Malice](../../../../rule/monster/malice.md):** Each target moves up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) against one creature of the talent's choice. The target's movement can provoke opportunity attacks, but they can't otherwise be moved in a way that would harm them.
 
 > 🏹 **Steal Time (3 [Malice](../../../../rule/monster/malice.md))**
 >

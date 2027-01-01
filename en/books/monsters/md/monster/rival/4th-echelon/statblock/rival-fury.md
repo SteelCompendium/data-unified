@@ -49,9 +49,9 @@ type: statblock
 >
 > **Power Roll + 5:**
 >
-> - **≤11:** 15 damage; M < 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
-> - **12-16:** 21 damage; M < 4 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
-> - **17+:** 25 damage; M < 5 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
+> - **≤11:** 17 damage; M < 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
+> - **12-16:** 24 damage; M < 4 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
+> - **17+:** 30 damage; M < 5 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
 >
 > **Effect:** The target must be the fury's size or smaller. While the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way, the fury and their allies have a double edge on [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) against them.
 

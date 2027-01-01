@@ -5,7 +5,7 @@ free_strike: 4
 immunities:
     - Cold
     - fire
-    - or lightning
+    - or lightning 5
 intuition: 0
 keywords:
     - Humanoid
@@ -28,7 +28,7 @@ type: statblock
 |               Humanoid, Orc               |         -         |      Level 1      |   Platoon Artillery   |         EV 6         |
 |:-----------------------------------------:|:-----------------:|:-----------------:|:---------------------:|:--------------------:|
 |              **1M**<br>Size               |  **6**<br>Speed   | **20**<br>Stamina |  **0**<br>Stability   | **4**<br>Free Strike |
-| **Cold, fire, or lightning**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   |
+| **Cold, fire, or lightning 5**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   |
 |              **+1**<br>Might              | **+1**<br>Agility | **+0**<br>Reason  |  **+0**<br>Intuition  |  **+2**<br>Presence  |
 
 > ⭐️ **Elemental Affinity**

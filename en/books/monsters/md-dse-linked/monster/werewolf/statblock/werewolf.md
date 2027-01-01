@@ -124,7 +124,7 @@ features:
     - cost: 2 Malice
       distance: Melee 1
       effects:
-        - effect: The target is knocked [prone](../../../condition/prone.md) and takes 5 damage before the [triggered action](../../../rule/combat/triggered-action.md) is resolved.
+        - effect: The target is knocked [prone](../../../condition/prone.md) and takes 5 damage before the triggering ability is resolved.
           name: Effect
       feature_type: ability
       icon: ❗️

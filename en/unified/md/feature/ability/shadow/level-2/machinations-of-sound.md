@@ -20,7 +20,7 @@ name: Machinations of Sound
 power_roll_characteristic: '[Agility](scc.v1:mcdm.heroes.v1/rule.character/agility)'
 scc: mcdm.heroes.v1/feature.ability.shadow.level-2/machinations-of-sound
 subclass: harlequin-mask
-target: Each creature in the area
+target: Each enemy in the area
 tier1: '[Slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4'
 tier2: '[Slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 5'
 tier3: '[Slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 7'
@@ -32,7 +32,7 @@ type: ability
 
 | **Area, Magic, [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)** |                     **[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |-------------------------|---------------------------------:|
-| **📏 3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 10** | **🎯 Each creature in the area** |
+| **📏 3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 10** | **🎯 Each enemy in the area** |
 
 **[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility):**
 

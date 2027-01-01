@@ -67,7 +67,7 @@ type: statblock
 > - **12-16:** 8 damage; A < 2 [grabbed](../../../condition/grabbed.md)
 > - **17+:** 11 damage; A < 3 [grabbed](../../../condition/grabbed.md)
 >
-> **Effect:** The arixx can vertically [slide](../../../movement/forced-movement.md) each [grabbed](../../../condition/grabbed.md) target up to 3 squares.
+> **Effect:** The arixx can have up to two targets [grabbed](../../../condition/grabbed.md) at once this way. The arixx can vertically [slide](../../../movement/forced-movement.md) each [grabbed](../../../condition/grabbed.md) target up to 3 squares.
 
 > 🏹 **Spitfire**
 >

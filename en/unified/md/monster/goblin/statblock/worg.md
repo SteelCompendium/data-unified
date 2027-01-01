@@ -51,6 +51,6 @@ type: statblock
 >
 > If a worg used as a mount charges, their rider gains an edge on melee strikes until the end of the rider's turn.
 
-> ⭐️ **Shared Craft**
+> ⭐️ **Shared Crafty**
 >
 > If the worg's rider has the Crafty trait, the worg also has that trait.

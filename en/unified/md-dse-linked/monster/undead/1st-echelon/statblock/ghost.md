@@ -107,7 +107,7 @@ features:
           tier1: P < 1 the target is levitated (EoT)
           tier2: P < 2 the target is levitated (EoT)
           tier3: P < 3 the target is levitated until the end of the encounter
-        - effect: A levitated target floats 1 square off the ground when first affected, then rises 1 square at the end of each of their turns. If a levitated target can't already [fly](../../../../movement/fly.md), they can [fly](../../../../movement/fly.md) but are [slowed](../../../../condition/slowed.md) and [weakened](../../../../condition/weakened.md) while flying this way.
+        - effect: A levitated target floats 1 square off the ground when first affected, then rises 1 square at the end of each of their turns. If a levitated target can't already [fly](../../../../movement/fly.md), they can [fly](../../../../movement/fly.md) horizontally (not vertically) but are [slowed](../../../../condition/slowed.md) and [weakened](../../../../condition/weakened.md) while flying this way.
           name: Effect
       feature_type: ability
       icon: ☠️

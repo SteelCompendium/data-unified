@@ -7,7 +7,7 @@ immunities:
 intuition: 2
 keywords:
     - Elemental
-level: 3
+level: 5
 might: 2
 movement: Climb
 name: Field of Growth
@@ -23,7 +23,7 @@ stamina: "120"
 type: statblock
 ---
 
-|        Elemental         |           -           |      Level 3       |   Elite Controller    |        EV 28         |
+|        Elemental         |           -           |      Level 5       |   Elite Controller    |        EV 28         |
 |:------------------------:|:---------------------:|:------------------:|:---------------------:|:--------------------:|
 |      **3**<br>Size       |    **8**<br>Speed     | **120**<br>Stamina |  **2**<br>Stability   | **6**<br>Free Strike |
 | **Poison 5**<br>Immunity | **Climb**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |

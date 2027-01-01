@@ -41,4 +41,4 @@ type: statblock
 
 > ⭐️ **Relentless**
 >
-> If the charger is reduced to 0 [Stamina](../../../rule/health/stamina.md), they can make a [free strike](../../../feature/common/main-actions/free-strike.md) before dying. If the target of the [free strike](../../../feature/common/main-actions/free-strike.md) is reduced to 0 [Stamina](../../../rule/health/stamina.md), the charger is reduced to 1 [Stamina](../../../rule/health/stamina.md) instead.
+> If the charger is reduced to 0 [Stamina](../../../rule/health/stamina.md), they can make a [free strike](../../../feature/common/main-actions/free-strike.md). If the target of the [free strike](../../../feature/common/main-actions/free-strike.md) is reduced to 0 [Stamina](../../../rule/health/stamina.md), the charger is reduced to 1 [Stamina](../../../rule/health/stamina.md) instead.

@@ -32,7 +32,7 @@ type: statblock
 >
 > **Solo Turns:** The shambling mound can take two turns each round. They can't take turns consecutively.
 
-> ⭐️ **Engulfing Sac**
+> ⭐️ **Engulfing Sack**
 >
 > The shambling mound has a vegetative sack on their body where they carry engulfed creatures. The sack has 30 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), damage immunity 5, and fire weakness 10. Destroying the sack frees creatures trapped by the shambling mound's Engulf ability. The shambling mound regrows a destroyed sack at the start of their next turn.
 
@@ -126,7 +126,7 @@ type: statblock
 
 > ☠️ **Exposed Crux ([Villain Action](scc.v1:mcdm.monsters.v1/rule.monster/villain-action) 3)**
 >
-> | **Melee**   |       **-** |
+> | **-**       |       **-** |
 > |-------------|------------:|
 > | **📏 Self** | **🎯 Self** |
 >

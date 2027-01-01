@@ -123,7 +123,7 @@ type: chapter
 
 "Lord Alvaro, according to the broadsheets, there are many new churches in Vasloria dedicated to 'Saint' Ajax. Do you believe this is part of his grand strategy? Thank you, my lord."
 
-"That's Mortum's doing, I'm sure of it. Mortum was a great believer in the power of religion as a tool to manipulate societies. If Jack's given it any thought at all, he'd see it as a sound strategy for his plan to return as, not just the protector, but the *savior* of the land. I suspect if Mortum hadn't pushed the idea, Jack would have thought of it sooner or later. The Pharoah of Khemhara commands *enormous* power, more than any political leader in all Orden, because uniquely he is both head of state and the chief religious officer. Even the emperors of Caelila didn't think of that. Next question."
+"That's Mortum's doing, I'm sure of it. Mortum was a great believer in the power of religion as a tool to manipulate societies. If Jack's given it any thought at all, he'd see it as a sound strategy for his plan to return as, not just the protector, but the *savior* of the land. I suspect if Mortum hadn't pushed the idea, Jack would have thought of it sooner or later. The Pharaoh of Khemhara commands *enormous* power, more than any political leader in all Orden, because uniquely he is both head of state and the chief religious officer. Even the emperors of Caelila didn't think of that. Next question."
 
 "Thank you. Lord Alvaro, *if* Ajax is trying to conquer the world... do you think he will succeed?"
 
@@ -1229,7 +1229,7 @@ The Example Animals table breaks out a number of animals using this notation. Se
 
 ###### Predator B {data-scc="mcdm.monsters.v1/monster.animal.statblock/predator-b"}
 
-|      Animal       |         -         |      Level 3       |      Elite Brute      |        EV 16         |
+|      Animal       |         -         |      Level 2       |      Elite Brute      |        EV 16         |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:--------------------:|
 |   **3**<br>Size   |  **5**<br>Speed   | **100**<br>Stamina |  **2**<br>Stability   | **5**<br>Free Strike |
 | **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
@@ -1363,7 +1363,7 @@ At the start of an arixx's turn, you can spend Malice to activate one of the fol
 > - **12-16:** 8 damage; A < 2 [grabbed](../condition/grabbed.md)
 > - **17+:** 11 damage; A < 3 [grabbed](../condition/grabbed.md)
 >
-> **Effect:** The arixx can vertically [slide](../movement/forced-movement.md) each [grabbed](../condition/grabbed.md) target up to 3 squares.
+> **Effect:** The arixx can have up to two targets [grabbed](../condition/grabbed.md) at once this way. The arixx can vertically [slide](../movement/forced-movement.md) each [grabbed](../condition/grabbed.md) target up to 3 squares.
 
 > 🏹 **Spitfire**
 >
@@ -1696,7 +1696,7 @@ At the start of any basilisk's turn, you can spend Malice to activate one of the
 >
 > | **Area, Magic**        |               **[Main action](../rule/combat/turn.md)** |
 > |------------------------|------------------------------:|
-> | **📏 3 cube within 1** | **🎯 Each enemy in the area** |
+> | **📏 3 cube within 1** | **🎯 Each creature in the area** |
 >
 > **Power Roll + 2:**
 >
@@ -3528,7 +3528,7 @@ At the start of any level 7 or higher demon's turn, you can spend [Malice](../ru
 
 ###### Chimeron {data-scc="mcdm.monsters.v1/monster.demon.3rd-echelon.statblock/chimeron"}
 
-|  Abyssal, Demon   |         -         |      Level 9      |     Horde Brute      |           EV 9           |
+|  Abyssal, Demon   |         -         |      Level 9      |     Horde Brute      |           EV 11          |
 |:-----------------:|:-----------------:|:-----------------:|:---------------------:|:------------------------:|
 |   **3**<br>Size   |  **6**<br>Speed   | **90**<br>Stamina |  **2**<br>Stability   |   **5**<br>Free Strike   |
 | **-**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **Holy 5**<br>Weakness  |
@@ -4655,7 +4655,7 @@ At the start of any draconian's turn, you can spend [Malice](../rule/monster/mal
 >
 > **Power Roll + 3:**
 >
-> - **≤11:** The targets regains 10 [Stamina](../rule/health/stamina.md).
+> - **≤11:** The target regains 10 [Stamina](../rule/health/stamina.md).
 > - **12-16:** 12 corruption damage; A < 2 [weakened](../condition/weakened.md) (save ends)
 > - **17+:** 12 lightning damage; A < 2 [bleeding](../condition/bleeding.md) (save ends)
 >
@@ -5245,7 +5245,7 @@ Thorn dragons are highly territorial, and are vigilant against potential threats
 >
 > | **Charge, Melee, Strike, Weapon** |               **[Main action](../rule/combat/turn.md)** |
 > |-----------------------------------|------------------------------:|
-> | **📏 Melee 2**                    | **🎯 Two enemies or objects** |
+> | **📏 Melee 2**                    | **🎯 Two creatures or objects** |
 >
 > **Power Roll + 3:**
 >
@@ -5425,7 +5425,7 @@ Eerie myths surround the gloom dragons, for they wield languages they do not the
 > |-----------------|------------------------------:|
 > | **📏 10 burst** | **🎯 Each enemy in the area** |
 >
-> **Effect:** Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I < 3 they immediately make a [free strike](../feature/common/main-actions/free-strike.md) against one ally of the dragon's choice.
+> **Effect:** Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I < 3 they immediately make a [free strike](../feature/common/main-actions/free-strike.md) against one creature of the dragon's choice.
 
 > ❗️ **Encroaching Darkness (1 [Malice](../rule/monster/malice.md))**
 >
@@ -5581,7 +5581,7 @@ The oldest of crucible dragons are known to speak some Vastariax, though younger
 > |----------------|------------------------------:|
 > | **📏 2 burst** | **🎯 Each enemy in the area** |
 >
-> **Effect:** The dragon expels blistering steam, dealing 7 fire damage to each target in the area. The dragon then [shifts](../movement/shifting.md) up to their speed vertically and can [fly](../movement/fly.md) until the end of the round.
+> **Effect:** The dragon expels blistering steam, dealing 7 fire damage to each target in the area. The dragon then [shifts](../movement/shifting.md) up to their speed vertically and can [fly](../movement/fly.md) until the end of the round. The dragon loses their ability to fly until they use Thermodynamic Flight again.
 
 > ❗️ **Hammer and Anvil (1 [Malice](../rule/monster/malice.md))**
 >
@@ -6201,7 +6201,7 @@ At the start of any dwarf's turn, you can spend [Malice](../rule/monster/malice.
 
 ###### Dwarf Launcher {data-scc="mcdm.monsters.v1/monster.dwarf.statblock/dwarf-launcher"}
 
-|  Dwarf, Humanoid  |         -         |      Level 1      |     Platoon Hexer     |         EV 8         | 
+|  Dwarf, Humanoid  |         -         |      Level 2      |     Platoon Hexer     |         EV 8         | 
 |:-----------------:|:-----------------:|:-----------------:|:---------------------:|:--------------------:| 
 |  **1M**<br>Size   |  **5**<br>Speed   | **39**<br>Stamina |  **3**<br>Stability   | **4**<br>Free Strike | 
 | **-**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   | 
@@ -6501,7 +6501,7 @@ At the start of any dwarf's turn, you can spend [Malice](../rule/monster/malice.
 
 ###### Servitor War Walker {data-scc="mcdm.monsters.v1/monster.dwarf.statblock/servitor-war-walker"}
 
-|  Dwarf, Humanoid  |           -           |      Level 1      |      Elite Mount      |        EV 12         | 
+|  Construct, Dwarf |           -           |      Level 1      |      Elite Mount      |        EV 12         | 
 |:-----------------:|:---------------------:|:-----------------:|:---------------------:|:--------------------:| 
 |   **3**<br>Size   |    **8**<br>Speed     | **60**<br>Stamina |  **2**<br>Stability   | **4**<br>Free Strike | 
 | **-**<br>Immunity | **Climb**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   | 
@@ -6753,7 +6753,7 @@ At the start of any elemental's turn, you can spend [Malice](../rule/monster/mal
 
 ###### Field of Growth {data-scc="mcdm.monsters.v1/monster.elemental.statblock/field-of-growth"}
 
-|        Elemental         |           -           |      Level 3       |   Elite Controller    |        EV 28         |
+|        Elemental         |           -           |      Level 5       |   Elite Controller    |        EV 28         |
 |:------------------------:|:---------------------:|:------------------:|:---------------------:|:--------------------:|
 |      **3**<br>Size       |    **8**<br>Speed     | **120**<br>Stamina |  **2**<br>Stability   | **6**<br>Free Strike |
 | **Poison 5**<br>Immunity | **Climb**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
@@ -8387,7 +8387,7 @@ Wode elves are highly mobile and adept at hindering their enemies. A common tact
 >
 > | **Ranged**       | **Free [triggered action](../rule/combat/triggered-action.md)** |
 > |------------------|--------------------------:|
-> | **📏 Ranged 20** | **🎯 Self and each ally** |
+> | **📏 Ranged 20** | **🎯 Self and each minion in their squad** |
 >
 > **Special:** The guerrilla must be acting as a captain.
 >
@@ -9301,7 +9301,7 @@ At the start of any giant's turn, you can spend [Malice](../rule/monster/malice.
 > - **12-16:** 10 damage; [push](../movement/forced-movement.md) 4
 > - **17+:** 14 damage; vertical [push](../movement/forced-movement.md) 4
 >
-> **Effect:** The area is [difficult terrain](../movement/difficult-terrain.md). Whenever a creature enters square in the area, they take 3 damage.
+> **Effect:** The area is [difficult terrain](../movement/difficult-terrain.md). Whenever a creature enters a square in the area, they take 3 damage.
 
 > 👤 **Castle Stone Shape**
 >
@@ -9541,7 +9541,7 @@ At the start of any giant's turn, you can spend [Malice](../rule/monster/malice.
 > |------------------|---------------:|
 > | **📏 Ranged 15** | **🎯 Special** |
 >
-> **Effect:** The chief [shifts](../movement/shifting.md) up to 10 squares. Five fire giant fireballer then arrive in unoccupied spaces within distance.
+> **Effect:** The chief [shifts](../movement/shifting.md) up to 10 squares. Five fire giant fireballers then arrive in unoccupied spaces within distance.
 
 > ☠️ **All to Cinders ([Villain Action](../rule/monster/villain-action.md) 3)**
 >
@@ -9613,7 +9613,7 @@ At the start of any gnoll's turn, you can spend [Malice](../rule/monster/malice.
 
 > 👤 **Bloodpool (5 [Malice](../rule/monster/malice.md))**
 >
-> One gnoll [minion](../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder**, keeping their current [Stamina](../rule/health/stamina.md).
+> One gnoll [minion](../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder** with 7 [Stamina](../rule/health/stamina.md).
 
 > 🌀 **Echoes of Laughter (7 [Malice](../rule/monster/malice.md))**
 >
@@ -10489,7 +10489,7 @@ Most goblins speak Caelian and Szetch.
 
 > ⭐️ **Ride Launcher**
 >
-> Any ally who leaps off the back of the spider can jump up to 6 squares without making a test, and takes no damage if they fall during the jump. After any ally jumps, the first melee strike the make on the same turn gains an edge.
+> Any ally who leaps off the back of the spider can jump up to 6 squares without making a test, and takes no damage if they fall during the jump. After any ally jumps, the first melee strike they make on the same turn gains an edge.
 
 > ⭐️ **Wide Back**
 >
@@ -10527,7 +10527,7 @@ Most goblins speak Caelian and Szetch.
 >
 > If a worg used as a mount charges, their rider gains an edge on melee strikes until the end of the rider's turn.
 
-> ⭐️ **Shared Craft**
+> ⭐️ **Shared Crafty**
 >
 > If the worg's rider has the Crafty trait, the worg also has that trait.
 
@@ -10669,7 +10669,7 @@ At the start of any griffon's turn, you can spend [Malice](../rule/monster/malic
 > |-------------|----------------:|
 > | **📏 Self** |     **🎯 Self** |
 >
-> **Effect:** The griffon [shifts](../movement/shifting.md) up to their speed along the ground in straight line. Each enemy who comes [adjacent](../rule/combat/adjacent.md) to the griffon during this shift can choose to either take 5 damage or be knocked [prone](../condition/prone.md).
+> **Effect:** The griffon [shifts](../movement/shifting.md) up to their speed along the ground in a straight line. Each enemy who comes [adjacent](../rule/combat/adjacent.md) to the griffon during this shift can choose to either take 5 damage or be knocked [prone](../condition/prone.md).
 
 > 🔳 **Power Wing Buffet (3 [Malice](../rule/monster/malice.md))**
 >
@@ -11419,7 +11419,7 @@ At the start of any hobgoblin's turn, you can spend [Malice](../rule/monster/mal
 > |-------------------------|---------------:|
 > | **📏 5 cube within 10** | **🎯 Special** |
 >
-> **Effect:** The war mage consecrates the area and causes it to smolder until the end of the encounter. The area is [difficult terrain](../movement/difficult-terrain.md) and an enemy in the area has fire weakness 10.
+> **Effect:** The war mage consecrates the area and causes it to smolder until the end of the encounter. The area is [difficult terrain](../movement/difficult-terrain.md) and any enemy in the area has fire weakness 10.
 
 > ❗️ **Magic Siphon**
 >
@@ -12417,7 +12417,7 @@ Most kobolds speak Kethaic and can understand Caelian.
 
 ###### Kobold Malice (Malice Features) {data-scc="mcdm.monsters.v1/monster.kobold/kobold-malice"}
 
-At the start of any kobolds's turn, you can spend [Malice](../rule/monster/malice.md) to activate one of the following features.
+At the start of any kobold's turn, you can spend [Malice](../rule/monster/malice.md) to activate one of the following features.
 
 > ⭐️ **Maniple Tactics (3 [Malice](../rule/monster/malice.md))**
 >
@@ -12517,7 +12517,7 @@ At the start of any kobolds's turn, you can spend [Malice](../rule/monster/malic
 | **-**<br>Immunity | **-**<br>Movement |        -         | **+1 bonus to speed**<br>With Captain |   **-**<br>Weakness   |
 |  **0**<br>Might   | **+2**<br>Agility | **0**<br>Reason  |          **0**<br>Intuition           |   **0**<br>Presence   |
 
-> ⚔️ **Pilium (Signature Ability)**
+> ⚔️ **Pilum (Signature Ability)**
 >
 > | **Melee, Ranged, Strike, Weapon** |                          **[Main action](../rule/combat/turn.md)** |
 > |-----------------------------------|-----------------------------------------:|
@@ -14545,7 +14545,7 @@ At the start of any orc's turn, you can spend [Malice](../rule/monster/malice.md
 >
 > **Effect:** A target who starts their next turn [adjacent](../rule/combat/adjacent.md) to three or more blitzers takes 3 damage.
 
-> ⭐️ **Bloodfire Bur**
+> ⭐️ **Bloodfire Burn**
 >
 > If the blitzer is reduced to 0 [Stamina](../rule/health/stamina.md), they can make a [free strike](../feature/common/main-actions/free-strike.md) before dying.
 
@@ -14569,7 +14569,7 @@ At the start of any orc's turn, you can spend [Malice](../rule/monster/malice.md
 > - **12-16:** 4 damage; [push](../movement/forced-movement.md) 2, or the bloodspark [shifts](../movement/shifting.md) up to 2 squares away from the target
 > - **17+:** 5 damage; [push](../movement/forced-movement.md) 4, or the bloodspark [shifts](../movement/shifting.md) up to 4 squares away from the target
 
-> ⭐️ **Bloodfire Bur**
+> ⭐️ **Bloodfire Burn**
 >
 > If the bloodspark is reduced to 0 [Stamina](../rule/health/stamina.md), they can make a [free strike](../feature/common/main-actions/free-strike.md) before dying.
 
@@ -14704,7 +14704,7 @@ At the start of any orc's turn, you can spend [Malice](../rule/monster/malice.md
 |               Humanoid, Orc               |         -         |      Level 1      |   Platoon Artillery   |         EV 6         |
 |:-----------------------------------------:|:-----------------:|:-----------------:|:---------------------:|:--------------------:|
 |              **1M**<br>Size               |  **6**<br>Speed   | **20**<br>Stamina |  **0**<br>Stability   | **4**<br>Free Strike |
-| **Cold, fire, or lightning**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   |
+| **Cold, fire, or lightning 5**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   |
 |              **+1**<br>Might              | **+1**<br>Agility | **+0**<br>Reason  |  **+0**<br>Intuition  |  **+2**<br>Presence  |
 
 > ⭐️ **Elemental Affinity**
@@ -15467,7 +15467,7 @@ At the start of any radenwight's turn, you can spend [Malice](../rule/monster/ma
 >
 > **Effect:** Each ally within distance can use Ready Rodent as a free triggered action once before the end of the round.
 
-> 🏹 **Tempo Changer**
+> 🏹 **Tempo Change**
 >
 > | **Magic, Ranged, Strike** |       **[Maneuver](../rule/combat/turn.md)** |
 > |---------------------------|-------------------:|
@@ -16095,7 +16095,7 @@ The rivals have learned a few new tricks since they last encountered the heroes.
 > **Power Roll + 3:**
 >
 > - **≤11:** 9 damage; the null [shifts](../movement/shifting.md) up to 3 squares; A < 1 6 damage
-> - **12-16:** 14 damage; the null [shifts](../movement/shifting.md) up to 4 squares; A < 2 11 damage
+> - **12-16:** 14 damage; the null [shifts](../movement/shifting.md) up to 4 squares; A < 2 8 damage
 > - **17+:** 17 damage; the null [shifts](../movement/shifting.md) up to 5 squares; A < 3 11 damage
 
 > 🗡 **Deaden (2 [Malice](../rule/monster/malice.md))**
@@ -16560,7 +16560,7 @@ Rivals at the 3rd Echelon have been through quite a few adventures the heroes mi
 > - **12-16:** 17 psychic damage
 > - **17+:** 21 psychic damage
 >
-> **3 [Malice](../rule/monster/malice.md):** Each target [shifts](../movement/shifting.md) up to their speed and can make a [free strike](../feature/common/main-actions/free-strike.md) against one enemy of the talent's choice. The target can't be moved in a way that would harm them.
+> **3 [Malice](../rule/monster/malice.md):** Each target [shifts](../movement/shifting.md) up to their speed and can make a [free strike](../feature/common/main-actions/free-strike.md) against one creature of the talent's choice. The target can't be moved in a way that would harm them.
 
 > 🏹 **Disorientate (2 [Malice](../rule/monster/malice.md))**
 >
@@ -16706,9 +16706,9 @@ This is what peak performance looks like. Few bands of monsters can put up a fig
 >
 > **Power Roll + 5:**
 >
-> - **≤11:** 15 damage; M < 3 [grabbed](../condition/grabbed.md)
-> - **12-16:** 21 damage; M < 4 [grabbed](../condition/grabbed.md)
-> - **17+:** 25 damage; M < 5 [grabbed](../condition/grabbed.md)
+> - **≤11:** 17 damage; M < 3 [grabbed](../condition/grabbed.md)
+> - **12-16:** 24 damage; M < 4 [grabbed](../condition/grabbed.md)
+> - **17+:** 30 damage; M < 5 [grabbed](../condition/grabbed.md)
 >
 > **Effect:** The target must be the fury's size or smaller. While the target is [grabbed](../condition/grabbed.md) this way, the fury and their allies have a double edge on [strikes](../rule/combat/strike.md) against them.
 
@@ -16764,7 +16764,7 @@ This is what peak performance looks like. Few bands of monsters can put up a fig
 
 |  Humanoid, Rival  |         -         |      Level 10      |    Elite Ambusher     |         EV 48         |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:---------------------:|
-|  **1M**<br>Size   |  **5**<br>Speed   | **240**<br>Stamina |  **1**<br>Stability   | **10**<br>Free Strike |
+|  **1M**<br>Size   |  **7**<br>Speed   | **240**<br>Stamina |  **1**<br>Stability   | **10**<br>Free Strike |
 | **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |   **-**<br>Weakness   |
 |  **0**<br>Might   | **+5**<br>Agility |  **+3**<br>Reason  |  **+2**<br>Intuition  |  **+4**<br>Presence   |
 
@@ -16868,7 +16868,7 @@ This is what peak performance looks like. Few bands of monsters can put up a fig
 > - **12-16:** 20 psychic damage
 > - **17+:** 24 psychic damage
 >
-> **4 [Malice](../rule/monster/malice.md):** Each target moves up to their speed and can make a [free strike](../feature/common/main-actions/free-strike.md) against one enemy of the talent's choice. The target's movement can provoke opportunity attacks, but they can't otherwise be moved in a way that would harm them.
+> **4 [Malice](../rule/monster/malice.md):** Each target moves up to their speed and can make a [free strike](../feature/common/main-actions/free-strike.md) against one creature of the talent's choice. The target's movement can provoke opportunity attacks, but they can't otherwise be moved in a way that would harm them.
 
 > 🏹 **Steal Time (3 [Malice](../rule/monster/malice.md))**
 >
@@ -16975,7 +16975,7 @@ At the start of a shambling mound's turn, you can spend [Malice](../rule/monster
 >
 > **Solo Turns:** The shambling mound can take two turns each round. They can't take turns consecutively.
 
-> ⭐️ **Engulfing Sac**
+> ⭐️ **Engulfing Sack**
 >
 > The shambling mound has a vegetative sack on their body where they carry engulfed creatures. The sack has 30 [Stamina](../rule/health/stamina.md), damage immunity 5, and fire weakness 10. Destroying the sack frees creatures trapped by the shambling mound's Engulf ability. The shambling mound regrows a destroyed sack at the start of their next turn.
 
@@ -17069,7 +17069,7 @@ At the start of a shambling mound's turn, you can spend [Malice](../rule/monster
 
 > ☠️ **Exposed Crux ([Villain Action](../rule/monster/villain-action.md) 3)**
 >
-> | **Melee**   |       **-** |
+> | **-**       |       **-** |
 > |-------------|------------:|
 > | **📏 Self** | **🎯 Self** |
 >
@@ -17247,7 +17247,7 @@ At the start of any time raider's turn, you can spend [Malice](../rule/monster/m
 >
 > **Effect:** A layer of ground beneath the area that is 1 square deep is destroyed.
 
-> ❗️ **Buss Buffe (1 [Malice](../rule/monster/malice.md))**
+> ❗️ **Buss Buffer (1 [Malice](../rule/monster/malice.md))**
 >
 > | **Area, Psionic** |             **Free [triggered action](../rule/combat/triggered-action.md)** |
 > |-------------------|--------------------------------------:|
@@ -17578,7 +17578,7 @@ At the start of any troll's turn, you can spend [Malice](../rule/monster/malice.
 |       Troll       |         -         |     Level 5      |                Minion Hexer                 |      EV 7 for four minions      |
 |:-----------------:|:-----------------:|:----------------:|:-------------------------------------------:|:-------------------------------:|
 |  **1S**<br>Size   |  **5**<br>Speed   | **8**<br>Stamina |             **0**<br>Stability              |      **3**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |        -         | **Gain an edge on strikes**<br>With Captain |  **Acid 8, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |        -         | **Gain an edge on strikes**<br>With Captain |  **Acid 8, fire 8**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility | **-2**<br>Reason |             **-1**<br>Intuition             |       **-1**<br>Presence        |
 
 > 🗡 **Arm and a Leg ([Signature Ability](../rule/combat/signature-ability.md))**
@@ -17604,7 +17604,7 @@ At the start of any troll's turn, you can spend [Malice](../rule/monster/malice.
 |   Giant, Troll    |         -         |      Level 5      |                  Minion Brute                  |      EV 7 for four minions      |
 |:-----------------:|:-----------------:|:-----------------:|:----------------------------------------------:|:-------------------------------:|
 |  **1L**<br>Size   |  **6**<br>Speed   | **10**<br>Stamina |               **3**<br>Stability               |      **3**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -         | **+2 damage bonus to strikes**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -         | **+2 damage bonus to strikes**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility | **-1**<br>Reason  |               **0**<br>Intuition               |        **0**<br>Presence        |
 
 > 🗡 **Jaws and Claws ([Signature Ability](../rule/combat/signature-ability.md))**
@@ -17628,7 +17628,7 @@ At the start of any troll's turn, you can spend [Malice](../rule/monster/malice.
 |   Giant, Troll    |         -         |      Level 5       |      Elite Hexer      |              EV 28              |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:-------------------------------:|
 |   **2**<br>Size   |  **8**<br>Speed   | **120**<br>Stamina |  **2**<br>Stability   |      **6**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility |  **+1**<br>Reason  |  **0**<br>Intuition   |        **0**<br>Presence        |
 
 > 🗡 **Savoring Bite ([Signature Ability](../rule/combat/signature-ability.md))**
@@ -17690,7 +17690,7 @@ At the start of any troll's turn, you can spend [Malice](../rule/monster/malice.
 |   Giant, Troll    |         -         |      Level 5       |      Elite Brute      |              EV 28              |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:-------------------------------:|
 |   **2**<br>Size   |  **6**<br>Speed   | **160**<br>Stamina |  **4**<br>Stability   |      **7**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility |  **-1**<br>Reason  |  **0**<br>Intuition   |       **+1**<br>Presence        |
 
 > 🗡 **Voracious Mastication ([Signature Ability](../rule/combat/signature-ability.md))**
@@ -17746,7 +17746,7 @@ At the start of any troll's turn, you can spend [Malice](../rule/monster/malice.
 |   Giant, Troll    |         -         |      Level 9      |              Minion Brute               |     EV 11 for four minions      |
 |:-----------------:|:-----------------:|:-----------------:|:---------------------------------------:|:-------------------------------:|
 |   **2**<br>Size   |  **6**<br>Speed   | **15**<br>Stamina |           **4**<br>Stability            |      **5**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -         | **+3 bonus to Stamina**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -         | **+3 bonus to Stamina**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+4**<br>Might  | **+1**<br>Agility | **-1**<br>Reason  |           **0**<br>Intuition            |       **+2**<br>Presence        |
 
 > 🗡 **Charging Chomp ([Signature Ability](../rule/combat/signature-ability.md))**
@@ -17772,7 +17772,7 @@ At the start of any troll's turn, you can spend [Malice](../rule/monster/malice.
 |   Giant, Troll    |         -         |      Level 9      |            Minion Harrier             |     EV 11 for four minions      |
 |:-----------------:|:-----------------:|:-----------------:|:-------------------------------------:|:-------------------------------:|
 |   **2**<br>Size   |  **8**<br>Speed   | **15**<br>Stamina |          **2**<br>Stability           |      **4**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -         | **+2 bonus to speed**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -         | **+2 bonus to speed**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+4**<br>Might  | **+2**<br>Agility |  **0**<br>Reason  |          **+1**<br>Intuition          |       **+1**<br>Presence        |
 
 > 🗡 **Dine and Dash ([Signature Ability](../rule/combat/signature-ability.md))**
@@ -17952,7 +17952,7 @@ At the start of any undead's turn, you can spend [Malice](../rule/monster/malice
 
 > ⭐️ **Bonetrops**
 >
-> When the decrepit skeleton is reduced to 0 [Stamina](../rule/health/stamina.md), their space is [difficult terrain](../movement/difficult-terrain.md). The first time any enemy enters this space, the take 1 damage and the effect end.
+> When the decrepit skeleton is reduced to 0 [Stamina](../rule/health/stamina.md), their space is [difficult terrain](../movement/difficult-terrain.md). The first time any enemy enters this space, they take 1 damage and the effect ends.
 
 ###### Rotting Zombie {data-scc="mcdm.monsters.v1/monster.undead.1st-echelon.statblock/rotting-zombie"}
 
@@ -18298,7 +18298,7 @@ At the start of any undead's turn, you can spend [Malice](../rule/monster/malice
 > - **12-16:** P < 2 the target is levitated (EoT)
 > - **17+:** P < 3 the target is levitated until the end of the encounter
 >
-> **Effect:** A levitated target floats 1 square off the ground when first affected, then rises 1 square at the end of each of their turns. If a levitated target can't already [fly](../movement/fly.md), they can [fly](../movement/fly.md) but are [slowed](../condition/slowed.md) and [weakened](../condition/weakened.md) while flying this way.
+> **Effect:** A levitated target floats 1 square off the ground when first affected, then rises 1 square at the end of each of their turns. If a levitated target can't already [fly](../movement/fly.md), they can [fly](../movement/fly.md) horizontally (not vertically) but are [slowed](../condition/slowed.md) and [weakened](../condition/weakened.md) while flying this way.
 
 > ☠️ **Awful Wail ([Villain Action](../rule/monster/villain-action.md) 3)**
 >
@@ -18374,7 +18374,7 @@ At the start of any level 4 or higher undead's turn, you can spend [Malice](../r
 
 > ⭐️ **Fleshfused Spines**
 >
-> Any [adjacent](../rule/combat/adjacent.md) enemy who [grabs](../condition/grabbed.md) the fleshflayed shambler or uses melee ability against them takes 2 damage.
+> Any [adjacent](../rule/combat/adjacent.md) enemy who [grabs](../condition/grabbed.md) the fleshflayed shambler or uses a melee ability against them takes 2 damage.
 
 ###### Ghoul Craver {data-scc="mcdm.monsters.v1/monster.undead.2nd-echelon.statblock/ghoul-craver"}
 
@@ -19263,7 +19263,7 @@ At the start of any level 10 [undead](../rule/keyword/undead.md)'s turn, you can
 > **Power Roll + 5:**
 >
 > - **≤11:** 4 cold damage; the wraith can [shift](../movement/shifting.md) 1 square
-> - **12-16:** 7 cold damage; the wraith [shifts](../movement/shifting.md) up to 2 square
+> - **12-16:** 7 cold damage; the wraith [shifts](../movement/shifting.md) up to 2 squares
 > - **17+:** 9 cold damage; P < 5 [slowed](../condition/slowed.md) (save ends); the wraith [shifts](../movement/shifting.md) up to 3 squares
 >
 > **Effect:** The wraith turns invisible until the start of their next turn.
@@ -19548,7 +19548,7 @@ At the start of Rhodar's turn, you can spend [Malice](../rule/monster/malice.md)
 > - **12-16:** 16 fire damage; R < 5 [weakened](../condition/weakened.md) (save ends)
 > - **17+:** 20 fire damage; R < 6 [weakened](../condition/weakened.md) (save ends)
 >
-> **Effect:** Rhodar [teleports](../movement/teleport.md) to an unoccupied space [adjacent](../rule/combat/adjacent.md) to one target after the ability resolve.
+> **Effect:** Rhodar [teleports](../movement/teleport.md) to an unoccupied space [adjacent](../rule/combat/adjacent.md) to one target after the ability resolves.
 
 ## Lich {data-scc="mcdm.monsters.v1/monster.group/lich"}
 
@@ -19964,7 +19964,7 @@ Most valok communicate exclusively in Rallarian.
 > |----------------------------|----------------:|
 > | **📏 6 x 3 line within 1** |  **🎯 Special** |
 >
-> **Effect:** The area is covered in wet concrete and is [difficult terrain](../movement/difficult-terrain.md). An enemy who starts their turn in the concrete makes a **Might test**.
+> **Effect:** The area is covered in wet concrete and is [difficult terrain](../movement/difficult-terrain.md). Any enemy who starts their turn in the concrete makes a **Might test**.
 >
 > - **≤11:** [Restrained](../condition/restrained.md) (EoT)
 > - **12-16:** [Slowed](../condition/slowed.md) (EoT)
@@ -20336,7 +20336,7 @@ At the start of any voiceless talker's turn, you can spend [Malice](../rule/mons
 >
 > **Effect:** The hulking brain [shifts](../movement/shifting.md) up to 4 squares, ignoring [difficult terrain](../movement/difficult-terrain.md).
 
-> ❗️ **Brawny Buffe (1 Malice)**
+> ❗️ **Brawny Buffer (1 Malice)**
 >
 > | **-**       | **Free [triggered action](../rule/combat/triggered-action.md)** |
 > |-------------|--------------------------:|
@@ -20721,6 +20721,8 @@ At the start of Lord Syuul's turn, you can spend [Malice](../rule/monster/malice
 > - **≤11:** 11 damage; A < 2 [grabbed](../condition/grabbed.md)
 > - **12-16:** 17 damage; A < 3 [grabbed](../condition/grabbed.md)
 > - **17+:** 20 damage; A < 4 [grabbed](../condition/grabbed.md)
+>
+> **Effect:** Lord Syuul can have up to four targets [grabbed](../condition/grabbed.md) at once.
 >
 > **2 Malice:** The distance of this ability increases to melee 10. Each target [grabbed](../condition/grabbed.md) by Lord Syuul is [pulled](../movement/forced-movement.md) up to 10 squares.
 
@@ -21379,7 +21381,7 @@ At the start of any war dog's turn, you can spend [Malice](../rule/monster/malic
 > |-------------------|---------------------:|
 > | **📏 Ranged 10**  |      **🎯 One ally** |
 >
-> **Trigger:** The target takes damage, is [forced moved](../movement/forced-movement.md), or is reduced to 0 [Stamina](../rule/health/stamina.md).
+> **Trigger:** The target takes damage, is [force moved](../movement/forced-movement.md), or is reduced to 0 [Stamina](../rule/health/stamina.md).
 >
 > **Effect:** Even if reduced to 0 [Stamina](../rule/health/stamina.md), the target moves up to their speed and can make a [free strike](../feature/common/main-actions/free-strike.md) after the triggering effect is resolved. The target then immediately dies.
 
@@ -22067,7 +22069,7 @@ At the start of any level 7 or higher war dog's turn, you can spend [Malice](../
 > - **12-16:** 10 damage; vertical [slide](../movement/forced-movement.md) 2
 > - **17+:** 12 damage; vertical [slide](../movement/forced-movement.md) 3
 >
-> **1 [Malice](../rule/monster/malice.md):** An enemy [forced moved](../movement/forced-movement.md) by this ability is [grabbed](../condition/grabbed.md) instead.
+> **1 [Malice](../rule/monster/malice.md):** An enemy [force moved](../movement/forced-movement.md) by this ability is [grabbed](../condition/grabbed.md) instead.
 
 > 🔳 **Caustic Paste Bomb (2 [Malice](../rule/monster/malice.md))**
 >
@@ -22193,7 +22195,7 @@ At the start of any level 7 or higher war dog's turn, you can spend [Malice](../
 > |-------------|-------------:|
 > | **📏 Self** |  **🎯 Self** |
 >
-> **Effect:** Until the start of their next turn, the breaker has a double edge on abilities and is automatically affected by all [potency](../rule/character/potency.md) effect.
+> **Effect:** Until the start of their next turn, the breaker has a double edge on abilities and is automatically affected by all [potency](../rule/character/potency.md) effects.
 
 > ⭐️ **Breaking Point**
 >
@@ -22340,6 +22342,8 @@ At the start of any level 7 or higher war dog's turn, you can spend [Malice](../
 > - **≤11:** 3 psychic damage
 > - **12-16:** 6 psychic damage; R < 3 [grabbed](../condition/grabbed.md), [pull](../movement/forced-movement.md) 2
 > - **17+:** 8 psychic damage; R < 4 [grabbed](../condition/grabbed.md) and the target takes a bane on the Escape Grab maneuver, [pull](../movement/forced-movement.md) 2
+>
+> **Effect:** The prismite can have an unlimited number of creatures [grabbed](../condition/grabbed.md).
 
 > 🔳 **Hard Light Field**
 >
@@ -22735,7 +22739,7 @@ At the start of any level 10 or higher war dog's turn, you can spend [Malice](..
 > - **12-16:** 12 fire damage
 > - **17+:** 15 fire damage
 >
-> **Effect:** The area is [difficult terrain](../movement/difficult-terrain.md). Any creature who enters the area for the first time in a round or starts their turn there takes 10 fir damage. Until the end of the encounter, the size of the area increases by 1 at the start of each round.
+> **Effect:** The area is [difficult terrain](../movement/difficult-terrain.md). Any creature who enters the area for the first time in a round or starts their turn there takes 10 fire damage. Until the end of the encounter, the size of the area increases by 1 at the start of each round.
 
 > 🔳 **Portal to the Void**
 >
@@ -22973,7 +22977,7 @@ At the start of a werewolf's turn, you can spend [Malice](../rule/monster/malice
 
 > 🌀 **Moonfall (10 Malice)**
 >
-> Until the end of the encounter, the encounter map turns to night and the moon appears impossibly huge in the sky. The werewolf can take an additional move action or maneuver on each of their turns while they have line of effect to the moon. Any creature who ends their turn with line of effect to the moon with 1 or more rage gains 2 rag.
+> Until the end of the encounter, the encounter map turns to night and the moon appears impossibly huge in the sky. The werewolf can take an additional move action or maneuver on each of their turns while they have line of effect to the moon. Any creature who ends their turn with line of effect to the moon with 1 or more rage gains 2 rage.
 
 ###### Werewolf {data-scc="mcdm.monsters.v1/monster.werewolf.statblock/werewolf"}
 
@@ -23057,7 +23061,7 @@ At the start of a werewolf's turn, you can spend [Malice](../rule/monster/malice
 >
 > **Trigger:** A creature within distance targets the werewolf with a melee ability after charging or moving 2 or more squares in a straight line toward them.
 >
-> **Effect:** The target is knocked [prone](../condition/prone.md) and takes 5 damage before the [triggered action](../rule/combat/triggered-action.md) is resolved.
+> **Effect:** The target is knocked [prone](../condition/prone.md) and takes 5 damage before the triggering ability is resolved.
 
 > ☠️ **Howl ([Villain Action](../rule/monster/villain-action.md) 1)**
 >

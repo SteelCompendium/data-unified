@@ -69,7 +69,7 @@
       ],
       "name": "Final Orders",
       "target": "One ally",
-      "trigger": "The target takes damage, is [forced moved](scc.v1:mcdm.heroes.v1/movement/forced-movement), or is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).",
+      "trigger": "The target takes damage, is [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement), or is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).",
       "type": "feature",
       "usage": "Triggered action"
     },

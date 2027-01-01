@@ -40,7 +40,7 @@ with_captain: +3 bonus to speed
 > **Power Roll + 5:**
 >
 > - **≤11:** 4 cold damage; the wraith can [shift](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square
-> - **12-16:** 7 cold damage; the wraith [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 square
+> - **12-16:** 7 cold damage; the wraith [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares
 > - **17+:** 9 cold damage; P < 5 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) (save ends); the wraith [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 3 squares
 >
 > **Effect:** The wraith turns invisible until the start of their next turn.

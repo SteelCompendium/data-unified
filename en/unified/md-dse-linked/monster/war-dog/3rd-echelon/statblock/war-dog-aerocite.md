@@ -40,7 +40,7 @@ features:
           tier2: 10 damage; vertical [slide](../../../../movement/forced-movement.md) 2
           tier3: 12 damage; vertical [slide](../../../../movement/forced-movement.md) 3
         - cost: 1 Malice
-          effect: An enemy [forced moved](../../../../movement/forced-movement.md) by this ability is [grabbed](../../../../condition/grabbed.md) instead.
+          effect: An enemy [force moved](../../../../movement/forced-movement.md) by this ability is [grabbed](../../../../condition/grabbed.md) instead.
       feature_type: ability
       icon: "\U0001F5E1"
       keywords:

@@ -40,6 +40,6 @@ with_captain: +2 bonus to forced movement distance
 > - **12-16:** 4 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2, or the bloodspark [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares away from the target
 > - **17+:** 5 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4, or the bloodspark [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 4 squares away from the target
 
-> ⭐️ **Bloodfire Bur**
+> ⭐️ **Bloodfire Burn**
 >
 > If the bloodspark is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), they can make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) before dying.

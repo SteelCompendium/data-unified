@@ -1,6 +1,6 @@
 ---
 echelon: "2"
-effect: 'As a maneuver, you snap this wand in half, letting you vertically [pull](../../../movement/forced-movement.md) one object or creature of [size](../../../rule/character/size.md) 3 or less a number of squares based on that target''s [size](../../../rule/character/size.md):'
+effect: 'As a maneuver, you snap this wand in half, letting you vertically [pull](../../../movement/forced-movement.md) one object or creature of [size](../../../rule/character/size.md) 3 or less within your [line of effect](../../../rule/combat/line-of-effect.md) a number of squares based on that target''s [size](../../../rule/character/size.md):'
 file_basename: telemagnet
 file_dpath: treasure/2nd-echelon/consumable
 flavor: A short iron wand shaped of interlocking segments leaks greasy black oil from its joints.
@@ -31,10 +31,10 @@ type: treasure
 
 **Project Goal:** 90
 
-**Effect:** As a maneuver, you snap this wand in half, letting you vertically [pull](../../../movement/forced-movement.md) one object or creature of [size](../../../rule/character/size.md) 3 or less a number of squares based on that target's [size](../../../rule/character/size.md):
+**Effect:** As a maneuver, you snap this wand in half, letting you vertically [pull](../../../movement/forced-movement.md) one object or creature of [size](../../../rule/character/size.md) 3 or less within your [line of effect](../../../rule/combat/line-of-effect.md) a number of squares based on that target's [size](../../../rule/character/size.md):
 
 - **[Size](../../../rule/character/size.md) 1L or smaller:** vertical [pull](../../../movement/forced-movement.md) 6
 - **[Size](../../../rule/character/size.md) 2:** vertical [pull](../../../movement/forced-movement.md) 3
 - **[Size](../../../rule/character/size.md) 3:** vertical [pull](../../../movement/forced-movement.md) 1
 
-If you [pull](../../../movement/forced-movement.md) a [size](../../../rule/character/size.md) 1T object [adjacent](../../../rule/combat/adjacent.md) to you, you can catch it. This treasure can affect any target within [line of effect](../../../rule/combat/line-of-effect.md).
+If you [pull](../../../movement/forced-movement.md) a [size](../../../rule/character/size.md) 1T object [adjacent](../../../rule/combat/adjacent.md) to you, you can catch it.

@@ -101,7 +101,7 @@ type: statblock
 >
 > **Trigger:** A creature within distance targets the werewolf with a melee ability after charging or moving 2 or more squares in a straight line toward them.
 >
-> **Effect:** The target is knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone) and takes 5 damage before the [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) is resolved.
+> **Effect:** The target is knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone) and takes 5 damage before the triggering ability is resolved.
 
 > ☠️ **Howl ([Villain Action](scc.v1:mcdm.monsters.v1/rule.monster/villain-action) 1)**
 >

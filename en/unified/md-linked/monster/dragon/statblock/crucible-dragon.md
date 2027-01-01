@@ -78,7 +78,7 @@ type: statblock
 > |----------------|------------------------------:|
 > | **📏 2 burst** | **🎯 Each enemy in the area** |
 >
-> **Effect:** The dragon expels blistering steam, dealing 7 fire damage to each target in the area. The dragon then [shifts](../../../movement/shifting.md) up to their speed vertically and can [fly](../../../movement/fly.md) until the end of the round.
+> **Effect:** The dragon expels blistering steam, dealing 7 fire damage to each target in the area. The dragon then [shifts](../../../movement/shifting.md) up to their speed vertically and can [fly](../../../movement/fly.md) until the end of the round. The dragon loses their ability to fly until they use Thermodynamic Flight again.
 
 > ❗️ **Hammer and Anvil (1 [Malice](../../../rule/monster/malice.md))**
 >

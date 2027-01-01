@@ -76,7 +76,7 @@ features:
           tier1: 5 damage; A < 1 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
           tier2: 8 damage; A < 2 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
           tier3: 11 damage; A < 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
-        - effect: The arixx can vertically [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) each [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) target up to 3 squares.
+        - effect: The arixx can have up to two targets [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at once this way. The arixx can vertically [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) each [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) target up to 3 squares.
           name: Effect
       feature_type: ability
       icon: "\U0001F5E1"

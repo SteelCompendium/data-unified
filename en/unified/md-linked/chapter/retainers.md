@@ -718,7 +718,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 >
 > **Trigger:** A sapient enemy is reduced to 0 [Stamina](../rule/health/stamina.md).
 >
-> **Effect:** The defector makes an offer to keep the target alive. If the target accepts, they are reduced to 1 [Stamina](../rule/health/stamina.md) instead. On the target's next turn, the defector controls their move action and the target must use a [signature ability](../rule/combat/signature-ability.md) against a creature of the defector's choice or immediately die. To have the target turn down the offer, the Diretor must spend 3 [Malice](../rule/monster/malice.md).
+> **Effect:** The defector makes an offer to keep the target alive. If the target accepts, they are reduced to 1 [Stamina](../rule/health/stamina.md) instead. On the target's next turn, the defector controls their move action and the target must use a [signature ability](../rule/combat/signature-ability.md) against a creature of the defector's choice or immediately die. To have the target turn down the offer, the Director must spend 3 [Malice](../rule/monster/malice.md).
 
 > ⭐️ **True Name**
 >
@@ -828,7 +828,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 | **-**<br>Immunity | **-**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   |
 |  **+2**<br>Might  | **0**<br>Agility  |  **0**<br>Reason  |  **+1**<br>Intuition  |  **0**<br>Presence   |
 
-> 🏹 **Armor-Piercing Shell (Signature Ability)**
+> 🏹 **Mortar (Signature Ability)**
 >
 > | **Ranged, Strike, Weapon** |               **[Main action](../rule/combat/turn.md)** |
 > |----------------------------|------------------------------:|
@@ -1264,7 +1264,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 
 > ⭐️ **Infernal Ichor**
 >
-> When the flameslinger is reduced to 0 [Stamina](../rule/health/stamina.md), they spray buring blood. Each creature [adjacent](../rule/combat/adjacent.md) to the flameslinger takes 3 fire damage.
+> When the flameslinger is reduced to 0 [Stamina](../rule/health/stamina.md), they spray burning blood. Each creature [adjacent](../rule/combat/adjacent.md) to the flameslinger takes 3 fire damage.
 
 ###### Hobgoblin Flameslinger Advancement Features {data-scc="mcdm.monsters.v1/monster.retainer.advancement-features/hobgoblin-flameslinger"}
 
@@ -1374,7 +1374,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 
 | Humanoid, Kobold  |         -         |      Level 1       |   Defender Retainer   |         EV -         |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:--------------------:|
-|   **2**<br>Size   |  **5**<br>Speed   | **21**<br>Stamina  |  **4**<br>Stability   | **6**<br>Free Strike |
+|   **1S**<br>Size   |  **5**<br>Speed   | **21**<br>Stamina  |  **0**<br>Stability   | **2**<br>Free Strike |
 | **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
 |  **+2**<br>Might  | **+1**<br>Agility |  **0**<br>Reason   |  **0**<br>Intuition   |  **0**<br>Presence   |
 
@@ -1528,7 +1528,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 
 > ⭐️ **Relentless**
 >
-> If the charger is reduced to 0 [Stamina](../rule/health/stamina.md), they can make a [free strike](../feature/common/main-actions/free-strike.md) before dying. If the target of the [free strike](../feature/common/main-actions/free-strike.md) is reduced to 0 [Stamina](../rule/health/stamina.md), the charger is reduced to 1 [Stamina](../rule/health/stamina.md) instead.
+> If the charger is reduced to 0 [Stamina](../rule/health/stamina.md), they can make a [free strike](../feature/common/main-actions/free-strike.md). If the target of the [free strike](../feature/common/main-actions/free-strike.md) is reduced to 0 [Stamina](../rule/health/stamina.md), the charger is reduced to 1 [Stamina](../rule/health/stamina.md) instead.
 
 ###### Orc Charger Advancement Features {data-scc="mcdm.monsters.v1/monster.retainer.advancement-features/orc-charger"}
 
@@ -1566,7 +1566,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 > - **12-16:** 18 psychic damage
 > - **17+:** 24 psychic damage
 >
-> **Effect:** The charger takes psychic damage equal to the number of enemies affected. This damage can't be reducetd in any way.
+> **Effect:** The charger takes psychic damage equal to the number of enemies affected. This damage can't be reduced in any way.
 
 ###### Radenwight Sidekick {data-scc="mcdm.monsters.v1/monster.retainer.statblock/radenwight-sidekick"}
 
@@ -1707,7 +1707,7 @@ If a role advancement ability has the Magic or Psionic keyword, a retainer can s
 |   Giant, Troll    |         -          |      Level 5      |    Brute Retainer     |              EV -               |
 |:-----------------:|:------------------:|:-----------------:|:---------------------:|:-------------------------------:|
 |   **2**<br>Size   |   **6**<br>Speed   | **57**<br>Stamina |  **4**<br>Stability   |      **6**<br>Free Strike       |
-| **-**<br>Immunity | **- **<br>Movement |         -         | **-**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **- **<br>Movement |         -         | **-**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility  | **-1**<br>Reason  |  **0**<br>Intuition   |       **+1**<br>Presence        |
 
 > 🗡 **Big Bite (Signature Ability)**

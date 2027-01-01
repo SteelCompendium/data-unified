@@ -22,7 +22,7 @@ While you climb or ride a creature, you gain an [edge](../rule/dice/edge.md) on 
 
 **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md):**
 
-- **≤11:** You fall off the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice, taking falling damage and landing [prone](../condition/prone.md) as usual (see Falling below).
+- **≤11:** You fall off the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice, taking falling damage and landing [prone](../condition/prone.md) as usual.
 - **12-16:** You slide down the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice and don't land [prone](../condition/prone.md).
 - **17+:** You continue to hold on to the creature.
 

@@ -404,7 +404,7 @@ A set of spring-loaded steel jaws stands ready to snap shut when stepped on.
 >
 > **Power Roll + 2:**
 >
-> - **≤11:** 1 The target [shifts](../movement/shifting.md) 1 square away from the trap.
+> - **≤11:** The target [shifts](../movement/shifting.md) 1 square away from the trap.
 > - **12-16:** 3 damage; A < 1 [slowed](../condition/slowed.md) ([save](../rule/general/saving-throw.md) ends)
 > - **17+:** 5 damage; A < 2 [slowed](../condition/slowed.md) ([save](../rule/general/saving-throw.md) ends)
 >
@@ -1472,7 +1472,7 @@ This unnatural object twists space around it in a reflection of its own unnatura
 
 > 🌀 **Deactivate**
 >
-> A creature who has the [Psionics](../skill/lore/psionics.md) skill can deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
+> A creature who has the [Psionics](../skill/lore/psionics.md) skill can use a maneuver to attempt to deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
 >
 > - **≤11:** The creature takes 1d6 psychic damage.
 > - **12-16:** The creature fails to deactivate the hypercube.

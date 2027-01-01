@@ -73,7 +73,7 @@ The higher an [NPC](../general/npc.md)'s Impression score, the harder they are t
 
 If a hero has enough [Renown](../resource/renown.md) for their score to influence an [NPC](../general/npc.md) during negotiation, the Director decides if the hero is famous or infamous to the [NPC](../general/npc.md). If the [NPC](../general/npc.md) appreciates a character's deeds and views them as a hero who makes the world a better place, that hero is famous to them. If the [NPC](../general/npc.md) believes the hero's accomplishments make the world worse and views them as an enemy, the hero is infamous to the [NPC](../general/npc.md).
 
-###### NPCs and Impresion Table
+###### NPCs and Impression Table
 
 | Impression | Example [NPC](../general/npc.md)                                                 |
 |------------|-------------------------------------------------------------|

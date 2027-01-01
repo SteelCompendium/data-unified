@@ -54,7 +54,7 @@ features:
       type: feature
       usage: Main action
     - effects:
-        - effect: Any [adjacent](../../../../rule/combat/adjacent.md) enemy who [grabs](../../../../condition/grabbed.md) the fleshflayed shambler or uses melee ability against them takes 2 damage.
+        - effect: Any [adjacent](../../../../rule/combat/adjacent.md) enemy who [grabs](../../../../condition/grabbed.md) the fleshflayed shambler or uses a melee ability against them takes 2 damage.
       feature_type: trait
       icon: ⭐️
       name: Fleshfused Spines

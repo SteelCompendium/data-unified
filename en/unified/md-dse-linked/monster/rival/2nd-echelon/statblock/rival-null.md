@@ -35,7 +35,7 @@ features:
       effects:
         - roll: Power Roll + 3
           tier1: 9 damage; the null [shifts](../../../../movement/shifting.md) up to 3 squares; A < 1 6 damage
-          tier2: 14 damage; the null [shifts](../../../../movement/shifting.md) up to 4 squares; A < 2 11 damage
+          tier2: 14 damage; the null [shifts](../../../../movement/shifting.md) up to 4 squares; A < 2 8 damage
           tier3: 17 damage; the null [shifts](../../../../movement/shifting.md) up to 5 squares; A < 3 11 damage
       feature_type: ability
       icon: "\U0001F5E1"

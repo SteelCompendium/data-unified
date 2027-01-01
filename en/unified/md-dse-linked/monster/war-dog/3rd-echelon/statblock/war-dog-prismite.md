@@ -38,6 +38,8 @@ features:
           tier1: 3 psychic damage
           tier2: 6 psychic damage; R < 3 [grabbed](../../../../condition/grabbed.md), [pull](../../../../movement/forced-movement.md) 2
           tier3: 8 psychic damage; R < 4 [grabbed](../../../../condition/grabbed.md) and the target takes a bane on the Escape Grab maneuver, [pull](../../../../movement/forced-movement.md) 2
+        - effect: The prismite can have an unlimited number of creatures [grabbed](../../../../condition/grabbed.md).
+          name: Effect
       feature_type: ability
       icon: ❇️
       keywords:

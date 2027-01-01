@@ -10,7 +10,7 @@ item_name: Dwarf Launcher
 keywords:
     - Dwarf
     - Humanoid
-level: 1
+level: 2
 might: 1
 name: Dwarf Launcher
 organization: Platoon
@@ -78,7 +78,7 @@ intuition: 2
 keywords:
     - Dwarf
     - Humanoid
-level: 1
+level: 2
 metadata:
     scc: mcdm.monsters.v1/monster.dwarf.statblock/dwarf-launcher
     source: mcdm.monsters.v1

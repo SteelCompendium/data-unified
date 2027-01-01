@@ -52,7 +52,7 @@ features:
         - effect: If the bloodspark is reduced to 0 [Stamina](../../../rule/health/stamina.md), they can make a [free strike](../../../feature/common/main-actions/free-strike.md) before dying.
       feature_type: trait
       icon: ⭐️
-      name: Bloodfire Bur
+      name: Bloodfire Burn
       type: feature
 free_strike: 2
 intuition: 0

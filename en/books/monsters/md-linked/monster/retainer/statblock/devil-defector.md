@@ -50,7 +50,7 @@ type: statblock
 >
 > **Trigger:** A sapient enemy is reduced to 0 [Stamina](../../../rule/health/stamina.md).
 >
-> **Effect:** The defector makes an offer to keep the target alive. If the target accepts, they are reduced to 1 [Stamina](../../../rule/health/stamina.md) instead. On the target's next turn, the defector controls their move action and the target must use a [signature ability](../../../rule/combat/signature-ability.md) against a creature of the defector's choice or immediately die. To have the target turn down the offer, the Diretor must spend 3 [Malice](../../../rule/monster/malice.md).
+> **Effect:** The defector makes an offer to keep the target alive. If the target accepts, they are reduced to 1 [Stamina](../../../rule/health/stamina.md) instead. On the target's next turn, the defector controls their move action and the target must use a [signature ability](../../../rule/combat/signature-ability.md) against a creature of the defector's choice or immediately die. To have the target turn down the offer, the Director must spend 3 [Malice](../../../rule/monster/malice.md).
 
 > ⭐️ **True Name**
 >

@@ -1,12 +1,12 @@
 ---
 features:
     - effects:
-        - effect: A creature who has the [Psionics](../../skill/lore/psionics.md) skill can deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
+        - effect: A creature who has the [Psionics](../../skill/lore/psionics.md) skill can use a maneuver to attempt to deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
           tier1: The creature takes 1d6 psychic damage.
           tier2: The creature fails to deactivate the hypercube.
           tier3: The hypercube [teleports](../../movement/teleport.md) [adjacent](../../rule/combat/adjacent.md) to the creature at the start of the next round and becomes an ally to the creature and their allies.
       icon: "\U0001F300"
-      intro: A creature who has the [Psionics](../../skill/lore/psionics.md) skill can deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
+      intro: A creature who has the [Psionics](../../skill/lore/psionics.md) skill can use a maneuver to attempt to deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
       name: Deactivate
       power_roll:
         tiers:
@@ -47,7 +47,7 @@ This unnatural object twists space around it in a reflection of its own unnatura
 
 > 🌀 **Deactivate**
 >
-> A creature who has the [Psionics](../../skill/lore/psionics.md) skill can deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
+> A creature who has the [Psionics](../../skill/lore/psionics.md) skill can use a maneuver to attempt to deactivate and take control of the chronal hypercube by making a **Reason test** while within 10 squares of the hypercube.
 >
 > - **≤11:** The creature takes 1d6 psychic damage.
 > - **12-16:** The creature fails to deactivate the hypercube.

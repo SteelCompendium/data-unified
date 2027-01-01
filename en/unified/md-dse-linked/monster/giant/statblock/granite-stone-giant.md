@@ -57,7 +57,7 @@ features:
           tier1: 6 damage; [push](../../../movement/forced-movement.md) 2
           tier2: 10 damage; [push](../../../movement/forced-movement.md) 4
           tier3: 14 damage; vertical [push](../../../movement/forced-movement.md) 4
-        - effect: The area is [difficult terrain](../../../movement/difficult-terrain.md). Whenever a creature enters square in the area, they take 3 damage.
+        - effect: The area is [difficult terrain](../../../movement/difficult-terrain.md). Whenever a creature enters a square in the area, they take 3 damage.
           name: Effect
       feature_type: ability
       icon: ❇️

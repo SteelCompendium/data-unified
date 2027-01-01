@@ -1,6 +1,6 @@
 ---
 agility: 0
-ev: "9"
+ev: "11"
 file_basename: chimeron
 file_dpath: monster/demon/3rd-echelon/statblock
 free_strike: 5
@@ -30,7 +30,7 @@ weaknesses:
 
 ```ds-sb
 agility: 0
-ev: "9"
+ev: "11"
 features:
     - ability_type: Signature Ability
       distance: Melee 2

@@ -35,7 +35,7 @@ features:
           tier1: 12 psychic damage
           tier2: 18 psychic damage
           tier3: 24 psychic damage
-        - effect: The charger takes psychic damage equal to the number of enemies affected. This damage can't be reducetd in any way.
+        - effect: The charger takes psychic damage equal to the number of enemies affected. This damage can't be reduced in any way.
           name: Effect
       icon: ❇️
       keywords:
@@ -51,7 +51,7 @@ features:
             mid: 18 psychic damage
       sections:
         - label: Effect
-          text: The charger takes psychic damage equal to the number of enemies affected. This damage can't be reducetd in any way.
+          text: The charger takes psychic damage equal to the number of enemies affected. This damage can't be reduced in any way.
       target: Each enemy in the area
       usage: Main action
 name: Orc Charger Advancement Features
@@ -93,4 +93,4 @@ type: featureblock
 > - **12-16:** 18 psychic damage
 > - **17+:** 24 psychic damage
 >
-> **Effect:** The charger takes psychic damage equal to the number of enemies affected. This damage can't be reducetd in any way.
+> **Effect:** The charger takes psychic damage equal to the number of enemies affected. This damage can't be reduced in any way.

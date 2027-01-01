@@ -12,7 +12,6 @@ flavor: You project an illusory [aura](../../../../rule/combat/aura.md) that mak
 item_id: blessing-of-secrets
 item_name: Blessing of Secrets
 keywords:
-    - Area
     - Magic
 level: "4"
 name: Blessing of Secrets
@@ -31,7 +30,6 @@ effects:
 feature_type: ability
 flavor: You project an illusory [aura](../../../../rule/combat/aura.md) that makes you and allies harder to notice.
 keywords:
-    - Area
     - Magic
 metadata:
     action_type: '[Maneuver](../../../../rule/combat/turn.md)'
@@ -42,7 +40,6 @@ metadata:
           name: Effect
     flavor: You project an illusory [aura](../../../../rule/combat/aura.md) that makes you and allies harder to notice.
     keywords:
-        - Area
         - Magic
     level: "4"
     name: Blessing of Secrets

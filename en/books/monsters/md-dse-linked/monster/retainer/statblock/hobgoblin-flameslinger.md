@@ -67,7 +67,7 @@ features:
       type: feature
       usage: Main action
     - effects:
-        - effect: When the flameslinger is reduced to 0 [Stamina](../../../rule/health/stamina.md), they spray buring blood. Each creature [adjacent](../../../rule/combat/adjacent.md) to the flameslinger takes 3 fire damage.
+        - effect: When the flameslinger is reduced to 0 [Stamina](../../../rule/health/stamina.md), they spray burning blood. Each creature [adjacent](../../../rule/combat/adjacent.md) to the flameslinger takes 3 fire damage.
       feature_type: trait
       icon: ⭐️
       name: Infernal Ichor

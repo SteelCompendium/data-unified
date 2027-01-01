@@ -76,7 +76,7 @@ features:
       type: feature
       usage: Triggered action
     - effects:
-        - effect: Any ally who leaps off the back of the spider can jump up to 6 squares without making a test, and takes no damage if they fall during the jump. After any ally jumps, the first melee strike the make on the same turn gains an edge.
+        - effect: Any ally who leaps off the back of the spider can jump up to 6 squares without making a test, and takes no damage if they fall during the jump. After any ally jumps, the first melee strike they make on the same turn gains an edge.
       feature_type: trait
       icon: ⭐️
       name: Ride Launcher

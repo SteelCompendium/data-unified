@@ -11,7 +11,7 @@ item_id: field-of-growth
 item_name: Field of Growth
 keywords:
     - Elemental
-level: 3
+level: 5
 might: 2
 movement: Climb
 name: Field of Growth
@@ -99,7 +99,7 @@ immunities:
 intuition: 2
 keywords:
     - Elemental
-level: 3
+level: 5
 metadata:
     scc: mcdm.monsters.v1/monster.elemental.statblock/field-of-growth
     source: mcdm.monsters.v1

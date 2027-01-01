@@ -54,7 +54,7 @@ free_strike: 4
 immunities:
     - Cold
     - fire
-    - or lightning
+    - or lightning 5
 intuition: 0
 keywords:
     - Humanoid

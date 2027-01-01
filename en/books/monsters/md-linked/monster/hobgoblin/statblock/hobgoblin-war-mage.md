@@ -60,7 +60,7 @@ type: statblock
 > |-------------------------|---------------:|
 > | **📏 5 cube within 10** | **🎯 Special** |
 >
-> **Effect:** The war mage consecrates the area and causes it to smolder until the end of the encounter. The area is [difficult terrain](../../../movement/difficult-terrain.md) and an enemy in the area has fire weakness 10.
+> **Effect:** The war mage consecrates the area and causes it to smolder until the end of the encounter. The area is [difficult terrain](../../../movement/difficult-terrain.md) and any enemy in the area has fire weakness 10.
 
 > ❗️ **Magic Siphon**
 >

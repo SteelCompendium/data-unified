@@ -28,10 +28,10 @@ features:
           text: While an enemy is [bleeding](../../condition/bleeding.md) this way, each gnoll in the encounter gains an edge on strikes made against them.
       target: Special
       usage: Maneuver
-    - body: One gnoll [minion](../../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder**, keeping their current [Stamina](../../rule/health/stamina.md).
+    - body: One gnoll [minion](../../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder** with 7 [Stamina](../../rule/health/stamina.md).
       cost: 5 Malice
       effects:
-        - effect: One gnoll [minion](../../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder**, keeping their current [Stamina](../../rule/health/stamina.md).
+        - effect: One gnoll [minion](../../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder** with 7 [Stamina](../../rule/health/stamina.md).
       icon: "\U0001F464"
       name: Bloodpool
     - body: Until the end of the encounter, the encounter map is encased in a soundscape of laughter and howling. Each enemy takes a bane on the first power roll they make each round. Whenever a gnoll is killed, this effect is suppressed until the start of the next round.
@@ -65,7 +65,7 @@ At the start of any gnoll's turn, you can spend [Malice](../../rule/monster/mali
 
 > 👤 **Bloodpool (5 [Malice](../../rule/monster/malice.md))**
 >
-> One gnoll [minion](../../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder**, keeping their current [Stamina](../../rule/health/stamina.md).
+> One gnoll [minion](../../rule/organization/minion.md) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder** with 7 [Stamina](../../rule/health/stamina.md).
 
 > 🌀 **Echoes of Laughter (7 [Malice](../../rule/monster/malice.md))**
 >

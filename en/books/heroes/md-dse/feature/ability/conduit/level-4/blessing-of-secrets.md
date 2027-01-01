@@ -12,7 +12,6 @@ flavor: You project an illusory [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) t
 item_id: blessing-of-secrets
 item_name: Blessing of Secrets
 keywords:
-    - Area
     - Magic
 level: "4"
 name: Blessing of Secrets
@@ -31,7 +30,6 @@ effects:
 feature_type: ability
 flavor: You project an illusory [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) that makes you and allies harder to notice.
 keywords:
-    - Area
     - Magic
 metadata:
     action_type: '[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
@@ -42,7 +40,6 @@ metadata:
           name: Effect
     flavor: You project an illusory [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) that makes you and allies harder to notice.
     keywords:
-        - Area
         - Magic
     level: "4"
     name: Blessing of Secrets

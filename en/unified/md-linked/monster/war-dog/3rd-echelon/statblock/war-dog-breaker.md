@@ -46,7 +46,7 @@ type: statblock
 > |-------------|-------------:|
 > | **📏 Self** |  **🎯 Self** |
 >
-> **Effect:** Until the start of their next turn, the breaker has a double edge on abilities and is automatically affected by all [potency](../../../../rule/character/potency.md) effect.
+> **Effect:** Until the start of their next turn, the breaker has a double edge on abilities and is automatically affected by all [potency](../../../../rule/character/potency.md) effects.
 
 > ⭐️ **Breaking Point**
 >

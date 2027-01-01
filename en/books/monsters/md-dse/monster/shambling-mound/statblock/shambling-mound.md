@@ -42,7 +42,7 @@ features:
         - effect: The shambling mound has a vegetative sack on their body where they carry engulfed creatures. The sack has 30 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), damage immunity 5, and fire weakness 10. Destroying the sack frees creatures trapped by the shambling mound's Engulf ability. The shambling mound regrows a destroyed sack at the start of their next turn.
       feature_type: trait
       icon: ⭐️
-      name: Engulfing Sac
+      name: Engulfing Sack
       type: feature
     - ability_type: Signature Ability
       distance: Melee 6
@@ -168,8 +168,6 @@ features:
           name: Effect
       feature_type: ability
       icon: ☠️
-      keywords:
-        - Melee
       name: Exposed Crux
       target: Self
       type: feature

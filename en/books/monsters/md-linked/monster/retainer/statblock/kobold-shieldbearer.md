@@ -1,7 +1,7 @@
 ---
 agility: 1
 ev: '-'
-free_strike: 6
+free_strike: 2
 intuition: 0
 keywords:
     - Humanoid
@@ -14,16 +14,16 @@ presence: 0
 reason: 0
 role: Defender
 scc: mcdm.monsters.v1/monster.retainer.statblock/kobold-shieldbearer
-size: "2"
+size: 1S
 speed: 5
-stability: 4
+stability: 0
 stamina: "21"
 type: statblock
 ---
 
 | Humanoid, Kobold  |         -         |      Level 1       |   Defender Retainer   |         EV -         |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:--------------------:|
-|   **2**<br>Size   |  **5**<br>Speed   | **21**<br>Stamina  |  **4**<br>Stability   | **6**<br>Free Strike |
+|   **1S**<br>Size   |  **5**<br>Speed   | **21**<br>Stamina  |  **0**<br>Stability   | **2**<br>Free Strike |
 | **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
 |  **+2**<br>Might  | **+1**<br>Agility |  **0**<br>Reason   |  **0**<br>Intuition   |  **0**<br>Presence   |
 

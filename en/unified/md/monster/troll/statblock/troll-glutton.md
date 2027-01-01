@@ -21,13 +21,13 @@ stamina: "160"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 ---
 
 |   Giant, Troll    |         -         |      Level 5       |      Elite Brute      |              EV 28              |
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:-------------------------------:|
 |   **2**<br>Size   |  **6**<br>Speed   | **160**<br>Stamina |  **4**<br>Stability   |      **7**<br>Free Strike       |
-| **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **Acid 5, fire **<br>Weakness  |
+| **-**<br>Immunity | **-**<br>Movement |         -          | **-**<br>With Captain |  **Acid 5, fire 5**<br>Weakness  |
 |  **+3**<br>Might  | **+1**<br>Agility |  **-1**<br>Reason  |  **0**<br>Intuition   |       **+1**<br>Presence        |
 
 > 🗡 **Voracious Mastication ([Signature Ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability))**

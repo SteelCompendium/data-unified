@@ -14,7 +14,7 @@
         },
         {
           "cost": "1 Malice",
-          "effect": "An enemy [forced moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) by this ability is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) instead."
+          "effect": "An enemy [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) by this ability is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) instead."
         }
       ],
       "feature_type": "ability",

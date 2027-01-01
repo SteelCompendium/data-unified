@@ -47,4 +47,4 @@ with_captain: +2 damage bonus to strikes
 
 > ⭐️ **Fleshfused Spines**
 >
-> Any [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) enemy who [grabs](scc.v1:mcdm.heroes.v1/condition/grabbed) the fleshflayed shambler or uses melee ability against them takes 2 damage.
+> Any [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) enemy who [grabs](scc.v1:mcdm.heroes.v1/condition/grabbed) the fleshflayed shambler or uses a melee ability against them takes 2 damage.

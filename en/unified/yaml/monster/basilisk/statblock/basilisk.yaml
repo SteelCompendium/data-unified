@@ -52,7 +52,7 @@ features:
         - Area
         - Magic
       name: Poison Fumes
-      target: Each enemy in the area
+      target: Each creature in the area
       type: feature
       usage: Main action
     - distance: 1 burst

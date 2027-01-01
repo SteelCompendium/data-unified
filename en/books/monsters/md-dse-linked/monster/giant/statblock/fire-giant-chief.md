@@ -112,7 +112,7 @@ features:
     - cost: Villain Action 2
       distance: Ranged 15
       effects:
-        - effect: The chief [shifts](../../../movement/shifting.md) up to 10 squares. Five fire giant fireballer then arrive in unoccupied spaces within distance.
+        - effect: The chief [shifts](../../../movement/shifting.md) up to 10 squares. Five fire giant fireballers then arrive in unoccupied spaces within distance.
           name: Effect
       feature_type: ability
       icon: ☠️

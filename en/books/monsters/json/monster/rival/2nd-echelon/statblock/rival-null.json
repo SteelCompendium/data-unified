@@ -9,7 +9,7 @@
         {
           "roll": "Power Roll + 3",
           "tier1": "9 damage; the null [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 3 squares; A \u003c 1 6 damage",
-          "tier2": "14 damage; the null [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 4 squares; A \u003c 2 11 damage",
+          "tier2": "14 damage; the null [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 4 squares; A \u003c 2 8 damage",
           "tier3": "17 damage; the null [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 5 squares; A \u003c 3 11 damage"
         }
       ],

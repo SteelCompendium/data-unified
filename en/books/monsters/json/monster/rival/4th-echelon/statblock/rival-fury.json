@@ -35,9 +35,9 @@
       "effects": [
         {
           "roll": "Power Roll + 5",
-          "tier1": "15 damage; M \u003c 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)",
-          "tier2": "21 damage; M \u003c 4 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)",
-          "tier3": "25 damage; M \u003c 5 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)"
+          "tier1": "17 damage; M \u003c 3 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)",
+          "tier2": "24 damage; M \u003c 4 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)",
+          "tier3": "30 damage; M \u003c 5 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)"
         },
         {
           "effect": "The target must be the fury's size or smaller. While the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way, the fury and their allies have a double edge on [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) against them.",

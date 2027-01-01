@@ -42,6 +42,6 @@ with_captain: +2 bonus to speed
 >
 > **Effect:** A target who starts their next turn [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to three or more blitzers takes 3 damage.
 
-> ⭐️ **Bloodfire Bur**
+> ⭐️ **Bloodfire Burn**
 >
 > If the blitzer is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), they can make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) before dying.

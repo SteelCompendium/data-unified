@@ -69,7 +69,7 @@ features:
     - cost: 3 Malice
       distance: 6 x 3 line within 1
       effects:
-        - effect: The area is covered in wet concrete and is [difficult terrain](../../../movement/difficult-terrain.md). An enemy who starts their turn in the concrete makes a **Might test**.
+        - effect: The area is covered in wet concrete and is [difficult terrain](../../../movement/difficult-terrain.md). Any enemy who starts their turn in the concrete makes a **Might test**.
           name: Effect
           tier1: '[Restrained](../../../condition/restrained.md) (EoT)'
           tier2: '[Slowed](../../../condition/slowed.md) (EoT)'

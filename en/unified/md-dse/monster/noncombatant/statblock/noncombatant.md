@@ -8,7 +8,7 @@ intuition: 0
 item_id: noncombatant
 item_name: Noncombatant
 keywords:
-    - Human or Animal
+    - Humanoid or Animal
 might: 0
 name: Noncombatant
 presence: 0
@@ -28,7 +28,7 @@ ev: '-'
 free_strike: 1
 intuition: 0
 keywords:
-    - Human or Animal
+    - Humanoid or Animal
 level: 0
 metadata:
     scc: mcdm.monsters.v1/monster.noncombatant.statblock/noncombatant

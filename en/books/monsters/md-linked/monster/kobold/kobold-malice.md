@@ -18,14 +18,14 @@ features:
         - effect: Until the end of the round, all kobolds with Shield? Shield! impose an additional bane on incoming strikes and abilities.
       icon: ⭐️
       name: Shield Wall
-flavor: At the start of any kobolds's turn, you can spend Malice to activate one of the following features.
+flavor: At the start of any kobold's turn, you can spend Malice to activate one of the following features.
 kind: malice
 name: Kobold Malice
 scc: mcdm.monsters.v1/monster.kobold/kobold-malice
 type: featureblock
 ---
 
-At the start of any kobolds's turn, you can spend [Malice](../../rule/monster/malice.md) to activate one of the following features.
+At the start of any kobold's turn, you can spend [Malice](../../rule/monster/malice.md) to activate one of the following features.
 
 > ⭐️ **Maniple Tactics (3 [Malice](../../rule/monster/malice.md))**
 >

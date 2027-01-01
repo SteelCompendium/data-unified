@@ -37,7 +37,7 @@
       "type": "feature"
     }
   ],
-  "free_strike": 6,
+  "free_strike": 2,
   "intuition": 0,
   "keywords": [
     "Humanoid",
@@ -54,9 +54,9 @@
   "presence": 0,
   "reason": 0,
   "role": "Defender",
-  "size": "2",
+  "size": "1S",
   "speed": 5,
-  "stability": 4,
+  "stability": 0,
   "stamina": "21",
   "type": "statblock"
 }

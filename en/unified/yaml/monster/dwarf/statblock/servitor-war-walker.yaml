@@ -52,8 +52,8 @@ features:
 free_strike: 4
 intuition: 0
 keywords:
+    - Construct
     - Dwarf
-    - Humanoid
 level: 1
 metadata:
     scc: mcdm.monsters.v1/monster.dwarf.statblock/servitor-war-walker

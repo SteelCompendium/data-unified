@@ -54,7 +54,7 @@ type: statblock
 > - **12-16:** 10 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4
 > - **17+:** 14 damage; vertical [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4
 >
-> **Effect:** The area is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain). Whenever a creature enters square in the area, they take 3 damage.
+> **Effect:** The area is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain). Whenever a creature enters a square in the area, they take 3 damage.
 
 > 👤 **Castle Stone Shape**
 >

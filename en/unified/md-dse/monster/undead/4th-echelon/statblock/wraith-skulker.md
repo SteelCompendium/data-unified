@@ -39,7 +39,7 @@ features:
       effects:
         - roll: Power Roll + 5
           tier1: 4 cold damage; the wraith can [shift](scc.v1:mcdm.heroes.v1/movement/shifting) 1 square
-          tier2: 7 cold damage; the wraith [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 square
+          tier2: 7 cold damage; the wraith [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares
           tier3: 9 cold damage; P < 5 [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) (save ends); the wraith [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to 3 squares
         - effect: The wraith turns invisible until the start of their next turn.
           name: Effect

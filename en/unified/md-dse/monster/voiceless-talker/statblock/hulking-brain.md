@@ -87,7 +87,7 @@ features:
           effect: The enemy is knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone).
       feature_type: ability
       icon: ❗️
-      name: Brawny Buffe
+      name: Brawny Buffer
       target: Self
       trigger: An ally voiceless talker within 5 squares takes damage from an enemy ability.
       type: feature

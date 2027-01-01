@@ -28,7 +28,7 @@ features:
         - effect: A creature or object of the appropriate size enters the trap's space.
           name: Trigger
           roll: Power Roll + 2
-          tier1: 1 The target [shifts](../../movement/shifting.md) 1 square away from the trap.
+          tier1: The target [shifts](../../movement/shifting.md) 1 square away from the trap.
           tier2: 3 damage; A < 1 [slowed](../../condition/slowed.md) ([save](../../rule/general/saving-throw.md) ends)
           tier3: 5 damage; A < 2 [slowed](../../condition/slowed.md) ([save](../../rule/general/saving-throw.md) ends)
         - effect: The bear trap must be manually reset.
@@ -43,7 +43,7 @@ features:
         formula: + 2
         tiers:
             high: 5 damage; A < 2 [slowed](../../condition/slowed.md) ([save](../../rule/general/saving-throw.md) ends)
-            low: 1 The target [shifts](../../movement/shifting.md) 1 square away from the trap.
+            low: The target [shifts](../../movement/shifting.md) 1 square away from the trap.
             mid: 3 damage; A < 1 [slowed](../../condition/slowed.md) ([save](../../rule/general/saving-throw.md) ends)
       sections:
         - label: Trigger
@@ -108,7 +108,7 @@ A set of spring-loaded steel jaws stands ready to snap shut when stepped on.
 >
 > **Power Roll + 2:**
 >
-> - **≤11:** 1 The target [shifts](../../movement/shifting.md) 1 square away from the trap.
+> - **≤11:** The target [shifts](../../movement/shifting.md) 1 square away from the trap.
 > - **12-16:** 3 damage; A < 1 [slowed](../../condition/slowed.md) ([save](../../rule/general/saving-throw.md) ends)
 > - **17+:** 5 damage; A < 2 [slowed](../../condition/slowed.md) ([save](../../rule/general/saving-throw.md) ends)
 >

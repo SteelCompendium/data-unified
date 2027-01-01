@@ -4,7 +4,7 @@ ev: '-'
 free_strike: 1
 intuition: 0
 keywords:
-    - Human or Animal
+    - Humanoid or Animal
 might: 0
 name: Noncombatant
 presence: 0
@@ -17,7 +17,7 @@ stamina: "8"
 type: statblock
 ---
 
-|   Human or Animal   |         -         |     Level 0      |           -           |         EV -         |
+|   Humanoid or Animal |         -         |     Level 0      |           -           |         EV -         |
 |:-------------------:|:-----------------:|:----------------:|:---------------------:|:--------------------:|
 |  **1S-2**<br>Size   |  **5**<br>Speed   | **8**<br>Stamina |  **0**<br>Stability   | **1**<br>Free Strike |
 | **-**<br>Immunities | **-**<br>Movement |                  | **-**<br>With Captain |  **-**<br>Weakness   |

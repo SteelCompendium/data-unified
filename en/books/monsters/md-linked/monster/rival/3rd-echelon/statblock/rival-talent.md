@@ -39,7 +39,7 @@ type: statblock
 > - **12-16:** 17 psychic damage
 > - **17+:** 21 psychic damage
 >
-> **3 [Malice](../../../../rule/monster/malice.md):** Each target [shifts](../../../../movement/shifting.md) up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) against one enemy of the talent's choice. The target can't be moved in a way that would harm them.
+> **3 [Malice](../../../../rule/monster/malice.md):** Each target [shifts](../../../../movement/shifting.md) up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) against one creature of the talent's choice. The target can't be moved in a way that would harm them.
 
 > 🏹 **Disorientate (2 [Malice](../../../../rule/monster/malice.md))**
 >

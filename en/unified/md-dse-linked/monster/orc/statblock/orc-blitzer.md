@@ -54,7 +54,7 @@ features:
         - effect: If the blitzer is reduced to 0 [Stamina](../../../rule/health/stamina.md), they can make a [free strike](../../../feature/common/main-actions/free-strike.md) before dying.
       feature_type: trait
       icon: ⭐️
-      name: Bloodfire Bur
+      name: Bloodfire Burn
       type: feature
 free_strike: 1
 intuition: 0

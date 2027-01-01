@@ -41,7 +41,7 @@ type: statblock
 >
 > **Effect:** Each ally within distance can use Ready Rodent as a free triggered action once before the end of the round.
 
-> 🏹 **Tempo Changer**
+> 🏹 **Tempo Change**
 >
 > | **Magic, Ranged, Strike** |       **[Maneuver](../../../rule/combat/turn.md)** |
 > |---------------------------|-------------------:|

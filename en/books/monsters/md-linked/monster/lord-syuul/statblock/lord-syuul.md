@@ -47,6 +47,8 @@ type: statblock
 > - **12-16:** 17 damage; A < 3 [grabbed](../../../condition/grabbed.md)
 > - **17+:** 20 damage; A < 4 [grabbed](../../../condition/grabbed.md)
 >
+> **Effect:** Lord Syuul can have up to four targets [grabbed](../../../condition/grabbed.md) at once.
+>
 > **2 Malice:** The distance of this ability increases to melee 10. Each target [grabbed](../../../condition/grabbed.md) by Lord Syuul is [pulled](../../../movement/forced-movement.md) up to 10 squares.
 
 > 🔳 **Dampening Grenade**

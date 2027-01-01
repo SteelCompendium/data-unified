@@ -57,7 +57,7 @@ type: statblock
 >
 > | **Charge, Melee, Strike, Weapon** |               **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 > |-----------------------------------|------------------------------:|
-> | **📏 Melee 2**                    | **🎯 Two enemies or objects** |
+> | **📏 Melee 2**                    | **🎯 Two creatures or objects** |
 >
 > **Power Roll + 3:**
 >

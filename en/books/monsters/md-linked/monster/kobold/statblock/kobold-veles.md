@@ -28,7 +28,7 @@ with_captain: +1 bonus to speed
 | **-**<br>Immunity | **-**<br>Movement |        -         | **+1 bonus to speed**<br>With Captain |   **-**<br>Weakness   |
 |  **0**<br>Might   | **+2**<br>Agility | **0**<br>Reason  |          **0**<br>Intuition           |   **0**<br>Presence   |
 
-> ⚔️ **Pilium (Signature Ability)**
+> ⚔️ **Pilum (Signature Ability)**
 >
 > | **Melee, Ranged, Strike, Weapon** |                          **[Main action](../../../rule/combat/turn.md)** |
 > |-----------------------------------|-----------------------------------------:|

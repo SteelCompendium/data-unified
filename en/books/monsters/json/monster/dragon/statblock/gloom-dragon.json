@@ -99,7 +99,7 @@
       "distance": "10 burst",
       "effects": [
         {
-          "effect": "Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I \u003c 3 they immediately make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against one ally of the dragon's choice.",
+          "effect": "Each target must be dragonsealed. Each target takes 3 psychic damage, and if they have I \u003c 3 they immediately make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against one creature of the dragon's choice.",
           "name": "Effect"
         }
       ],

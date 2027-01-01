@@ -25,7 +25,7 @@ stamina: "8"
 type: statblock
 weaknesses:
     - Acid 8
-    - fire
+    - fire 8
 with_captain: Gain an edge on strikes
 ---
 
@@ -79,6 +79,6 @@ stamina: "8"
 type: statblock
 weaknesses:
     - Acid 8
-    - fire
+    - fire 8
 with_captain: Gain an edge on strikes
 ```

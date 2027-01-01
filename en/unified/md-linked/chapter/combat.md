@@ -224,7 +224,7 @@ While you climb or ride a creature, you gain an [edge](../rule/dice/edge.md) on 
 
 **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md):**
 
-- **≤11:** You fall off the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice, taking falling damage and landing [prone](../condition/prone.md) as usual (see Falling below).
+- **≤11:** You fall off the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice, taking falling damage and landing [prone](../condition/prone.md) as usual.
 - **12-16:** You slide down the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice and don't land [prone](../condition/prone.md).
 - **17+:** You continue to hold on to the creature.
 
@@ -274,7 +274,7 @@ When a creature [teleports](../movement/teleport.md), they move from one space t
 
 When a creature falls 2 or more squares and lands on the ground, they take 2 damage for each square they fall (to a maximum of 50 damage) and land [prone](../condition/prone.md). A creature who falls can reduce the effective height of the fall by a number of squares equal to their [Agility](../rule/character/agility.md) score (to a minimum of 0). Falling into liquid that is 1 square or more deep reduces the effective height of a fall by 4 squares (to a minimum of 0).
 
-Falling is not [forced movement](../movement/forced-movement.md), but being force moved downward is considered falling. Movement from falling doesn't provoke [opportunity attacks](../rule/combat/opportunity-attack.md) (see [Opportunity Attacks](../rule/combat/opportunity-attack.md) below).
+Falling is not [forced movement](../movement/forced-movement.md), but being force moved downward is considered falling. Movement from falling doesn't provoke [opportunity attacks](../rule/combat/opportunity-attack.md).
 
 ##### Falling Onto Another Creature
 
@@ -508,7 +508,7 @@ You can convert your main action into a maneuver or a move action, allowing you 
 
 #### Charge {data-scc="mcdm.heroes.v1/feature.common.main-actions/charge"}
 
-When a creature takes the [Charge](../feature/common/main-actions/charge.md) main action, they move up to their [speed](../rule/character/speed.md) in a straight line, then make a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md) (see [Free Strikes](../feature/common/main-actions/free-strike.md) below) against a target when they end their move. If the creature has an ability with the Charge keyword, they can use that ability against the target instead of a [free strike](../feature/common/main-actions/free-strike.md).
+When a creature takes the [Charge](../feature/common/main-actions/charge.md) main action, they move up to their [speed](../rule/character/speed.md) in a straight line without jumping, then make a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md) (see [Free Strikes](../feature/common/main-actions/free-strike.md) below) against a target when they end their move. If the creature has an ability with the Charge keyword, they can use that ability against the target instead of a [free strike](../feature/common/main-actions/free-strike.md).
 
 A creature can't move through [difficult terrain](../movement/difficult-terrain.md) or [shift](../movement/shifting.md) when they charge. They can [fly](../movement/fly.md) or [burrow](../movement/burrow.md) as part of the [Charge](../feature/common/main-actions/charge.md) main action if they have that movement available to them, but they can't climb or swim while charging unless they can automatically use that movement at full [speed](../rule/character/speed.md).
 

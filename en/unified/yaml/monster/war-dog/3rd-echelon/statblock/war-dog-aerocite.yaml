@@ -9,7 +9,7 @@ features:
           tier2: 10 damage; vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2
           tier3: 12 damage; vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3
         - cost: 1 Malice
-          effect: An enemy [forced moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) by this ability is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) instead.
+          effect: An enemy [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) by this ability is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) instead.
       feature_type: ability
       icon: "\U0001F5E1"
       keywords:

@@ -3,7 +3,7 @@ agility: 1
 ev: '-'
 file_basename: kobold-shieldbearer
 file_dpath: monster/retainer/statblock
-free_strike: 6
+free_strike: 2
 intuition: 0
 item_id: kobold-shieldbearer
 item_name: Kobold Shieldbearer
@@ -18,10 +18,10 @@ presence: 0
 reason: 0
 role: Defender
 scc: mcdm.monsters.v1/monster.retainer.statblock/kobold-shieldbearer
-size: "2"
+size: 1S
 source: mcdm.monsters.v1
 speed: 5
-stability: 4
+stability: 0
 stamina: "21"
 type: statblock
 ---
@@ -53,7 +53,7 @@ features:
       icon: ⭐️
       name: Shield, Boss?
       type: feature
-free_strike: 6
+free_strike: 2
 intuition: 0
 keywords:
     - Humanoid
@@ -68,9 +68,9 @@ organization: Retainer
 presence: 0
 reason: 0
 role: Defender
-size: "2"
+size: 1S
 speed: 5
-stability: 4
+stability: 0
 stamina: "21"
 type: statblock
 ```

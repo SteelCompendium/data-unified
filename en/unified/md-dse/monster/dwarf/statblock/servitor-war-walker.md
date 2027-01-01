@@ -8,8 +8,8 @@ intuition: 0
 item_id: servitor-war-walker
 item_name: Servitor War Walker
 keywords:
+    - Construct
     - Dwarf
-    - Humanoid
 level: 1
 might: 2
 movement: Climb
@@ -82,8 +82,8 @@ features:
 free_strike: 4
 intuition: 0
 keywords:
+    - Construct
     - Dwarf
-    - Humanoid
 level: 1
 metadata:
     scc: mcdm.monsters.v1/monster.dwarf.statblock/servitor-war-walker

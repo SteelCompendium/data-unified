@@ -45,7 +45,7 @@ features:
         - Ranged
         - Strike
         - Weapon
-      name: Armor-Piercing Shell
+      name: Mortar
       target: One creature or object
       type: feature
       usage: Main action

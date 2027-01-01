@@ -62,7 +62,7 @@ features:
       keywords:
         - Area
         - Psionic
-      name: Buss Buffe
+      name: Buss Buffer
       target: Self and each ally in the area
       trigger: A creature damages the cannonfall with a ranged or area ability.
       type: feature

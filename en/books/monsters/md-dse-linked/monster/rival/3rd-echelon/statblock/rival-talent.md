@@ -38,7 +38,7 @@ features:
           tier2: 17 psychic damage
           tier3: 21 psychic damage
         - cost: 3 Malice
-          effect: Each target [shifts](../../../../movement/shifting.md) up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) against one enemy of the talent's choice. The target can't be moved in a way that would harm them.
+          effect: Each target [shifts](../../../../movement/shifting.md) up to their speed and can make a [free strike](../../../../feature/common/main-actions/free-strike.md) against one creature of the talent's choice. The target can't be moved in a way that would harm them.
       feature_type: ability
       icon: "\U0001F3F9"
       keywords:

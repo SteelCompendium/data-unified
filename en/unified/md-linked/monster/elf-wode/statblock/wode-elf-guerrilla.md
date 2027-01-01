@@ -49,7 +49,7 @@ type: statblock
 >
 > | **Ranged**       | **Free [triggered action](../../../rule/combat/triggered-action.md)** |
 > |------------------|--------------------------:|
-> | **📏 Ranged 20** | **🎯 Self and each ally** |
+> | **📏 Ranged 20** | **🎯 Self and each minion in their squad** |
 >
 > **Special:** The guerrilla must be acting as a captain.
 >

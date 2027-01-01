@@ -8,6 +8,8 @@ effects:
       tier1: 9 + R corruption damage
       tier2: 10 + R corruption damage; the target has [line of effect](../../../../rule/combat/line-of-effect.md) only to creatures and objects within 4 squares of them until the start of your next [turn](../../../../rule/combat/turn.md)
       tier3: 15 + R corruption damage; the target has [line of effect](../../../../rule/combat/line-of-effect.md) only to [adjacent](../../../../rule/combat/adjacent.md) creatures and objects until the start of your next [turn](../../../../rule/combat/turn.md)
+    - effect: The target's limited [line of effect](../../../../rule/combat/line-of-effect.md) lasts until the start of your next [turn](../../../../rule/combat/turn.md).
+      name: Persistent 1
 flavor: You rip an enemy's world in twain.
 keywords:
     - Magic
@@ -37,3 +39,5 @@ type: ability
 - **≤11:** 9 + R corruption damage
 - **12-16:** 10 + R corruption damage; the target has [line of effect](../../../../rule/combat/line-of-effect.md) only to creatures and objects within 4 squares of them until the start of your next [turn](../../../../rule/combat/turn.md)
 - **17+:** 15 + R corruption damage; the target has [line of effect](../../../../rule/combat/line-of-effect.md) only to [adjacent](../../../../rule/combat/adjacent.md) creatures and objects until the start of your next [turn](../../../../rule/combat/turn.md)
+
+**Persistent 1:** The target's limited [line of effect](../../../../rule/combat/line-of-effect.md) lasts until the start of your next [turn](../../../../rule/combat/turn.md).

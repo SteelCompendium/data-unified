@@ -68,7 +68,7 @@ immunities:
 intuition: 2
 keywords:
     - Elemental
-level: 3
+level: 5
 metadata:
     scc: mcdm.monsters.v1/monster.elemental.statblock/field-of-growth
     source: mcdm.monsters.v1

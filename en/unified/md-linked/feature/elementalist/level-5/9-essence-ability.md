@@ -61,6 +61,8 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 - **12-16:** 10 + R corruption damage; the target has [line of effect](../../../rule/combat/line-of-effect.md) only to creatures and objects within 4 squares of them until the start of your next [turn](../../../rule/combat/turn.md)
 - **17+:** 15 + R corruption damage; the target has [line of effect](../../../rule/combat/line-of-effect.md) only to [adjacent](../../../rule/combat/adjacent.md) creatures and objects until the start of your next [turn](../../../rule/combat/turn.md)
 
+**Persistent 1:** The target's limited [line of effect](../../../rule/combat/line-of-effect.md) lasts until the start of your next [turn](../../../rule/combat/turn.md).
+
 ## Web of All That's Come Before {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-5/web-of-all-thats-come-before" data-cost="9 Essence"}
 
 

@@ -27,6 +27,6 @@ With a flash of certain insight, Eseld understood the riddle. She took a dagger 
 
 In that moment was Eseld made a [saint](scc.v1:mcdm.heroes.v1/rule.world/saint) of Cyrvis.
 
-Filled with sorcerous power, Eseld no long sought mastery of the Tower of Enchantment, returning instead to the hidden Tower of Blood, restoring it to its former glory—there to start her own cult. Eventually Eseld was overthrown by the Darkling Shades, her own cadre of elite sorceresses who pass on her lore to this day.
+Filled with sorcerous power, Eseld no longer sought mastery of the Tower of Enchantment, returning instead to the hidden Tower of Blood, restoring it to its former glory—there to start her own cult. Eventually Eseld was overthrown by the Darkling Shades, her own cadre of elite sorceresses who pass on her lore to this day.
 
 Eseld teaches that spite is a virtue. Only fools follow rules, and sorcery is a route to ultimate power.

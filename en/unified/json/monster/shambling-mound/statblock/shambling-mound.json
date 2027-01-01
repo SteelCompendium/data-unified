@@ -26,7 +26,7 @@
       ],
       "feature_type": "trait",
       "icon": "⭐️",
-      "name": "Engulfing Sac",
+      "name": "Engulfing Sack",
       "type": "feature"
     },
     {
@@ -214,9 +214,6 @@
       ],
       "feature_type": "ability",
       "icon": "☠️",
-      "keywords": [
-        "Melee"
-      ],
       "name": "Exposed Crux",
       "target": "Self",
       "type": "feature",

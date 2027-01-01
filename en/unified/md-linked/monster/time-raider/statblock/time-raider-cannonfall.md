@@ -43,7 +43,7 @@ type: statblock
 >
 > **Effect:** A layer of ground beneath the area that is 1 square deep is destroyed.
 
-> ❗️ **Buss Buffe (1 [Malice](../../../rule/monster/malice.md))**
+> ❗️ **Buss Buffer (1 [Malice](../../../rule/monster/malice.md))**
 >
 > | **Area, Psionic** |             **Free [triggered action](../../../rule/combat/triggered-action.md)** |
 > |-------------------|--------------------------------------:|

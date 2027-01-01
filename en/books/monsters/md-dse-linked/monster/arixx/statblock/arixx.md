@@ -76,7 +76,7 @@ features:
           tier1: 5 damage; A < 1 [grabbed](../../../condition/grabbed.md)
           tier2: 8 damage; A < 2 [grabbed](../../../condition/grabbed.md)
           tier3: 11 damage; A < 3 [grabbed](../../../condition/grabbed.md)
-        - effect: The arixx can vertically [slide](../../../movement/forced-movement.md) each [grabbed](../../../condition/grabbed.md) target up to 3 squares.
+        - effect: The arixx can have up to two targets [grabbed](../../../condition/grabbed.md) at once this way. The arixx can vertically [slide](../../../movement/forced-movement.md) each [grabbed](../../../condition/grabbed.md) target up to 3 squares.
           name: Effect
       feature_type: ability
       icon: "\U0001F5E1"

@@ -38,7 +38,7 @@ features:
           tier2: 20 psychic damage
           tier3: 24 psychic damage
         - cost: 4 Malice
-          effect: Each target moves up to their speed and can make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against one enemy of the talent's choice. The target's movement can provoke opportunity attacks, but they can't otherwise be moved in a way that would harm them.
+          effect: Each target moves up to their speed and can make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against one creature of the talent's choice. The target's movement can provoke opportunity attacks, but they can't otherwise be moved in a way that would harm them.
       feature_type: ability
       icon: "\U0001F3F9"
       keywords:

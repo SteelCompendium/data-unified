@@ -51,7 +51,7 @@ type: statblock
 >
 > **Power Roll + 3:**
 >
-> - **≤11:** The targets regains 10 [Stamina](../../../rule/health/stamina.md).
+> - **≤11:** The target regains 10 [Stamina](../../../rule/health/stamina.md).
 > - **12-16:** 12 corruption damage; A < 2 [weakened](../../../condition/weakened.md) (save ends)
 > - **17+:** 12 lightning damage; A < 2 [bleeding](../../../condition/bleeding.md) (save ends)
 >

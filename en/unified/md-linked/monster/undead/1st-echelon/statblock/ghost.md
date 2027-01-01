@@ -87,7 +87,7 @@ type: statblock
 > - **12-16:** P < 2 the target is levitated (EoT)
 > - **17+:** P < 3 the target is levitated until the end of the encounter
 >
-> **Effect:** A levitated target floats 1 square off the ground when first affected, then rises 1 square at the end of each of their turns. If a levitated target can't already [fly](../../../../movement/fly.md), they can [fly](../../../../movement/fly.md) but are [slowed](../../../../condition/slowed.md) and [weakened](../../../../condition/weakened.md) while flying this way.
+> **Effect:** A levitated target floats 1 square off the ground when first affected, then rises 1 square at the end of each of their turns. If a levitated target can't already [fly](../../../../movement/fly.md), they can [fly](../../../../movement/fly.md) horizontally (not vertically) but are [slowed](../../../../condition/slowed.md) and [weakened](../../../../condition/weakened.md) while flying this way.
 
 > ☠️ **Awful Wail ([Villain Action](../../../../rule/monster/villain-action.md) 3)**
 >

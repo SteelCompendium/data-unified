@@ -210,7 +210,7 @@ features:
           tier1: 10 fire damage; R < 4 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
           tier2: 16 fire damage; R < 5 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
           tier3: 20 fire damage; R < 6 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
-        - effect: Rhodar [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to one target after the ability resolve.
+        - effect: Rhodar [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to one target after the ability resolves.
           name: Effect
       feature_type: ability
       icon: ☠️

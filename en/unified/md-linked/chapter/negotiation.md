@@ -324,7 +324,7 @@ The higher an [NPC](../rule/general/npc.md)'s Impression score, the harder they 
 
 If a hero has enough [Renown](../rule/resource/renown.md) for their score to influence an [NPC](../rule/general/npc.md) during negotiation, the Director decides if the hero is famous or infamous to the [NPC](../rule/general/npc.md). If the [NPC](../rule/general/npc.md) appreciates a character's deeds and views them as a hero who makes the world a better place, that hero is famous to them. If the [NPC](../rule/general/npc.md) believes the hero's accomplishments make the world worse and views them as an enemy, the hero is infamous to the [NPC](../rule/general/npc.md).
 
-###### NPCs and Impresion Table
+###### NPCs and Impression Table
 
 | Impression | Example [NPC](../rule/general/npc.md)                                                 |
 |------------|-------------------------------------------------------------|
@@ -419,7 +419,7 @@ Zola is neutral toward the heroes when the negotiation begins. She knows them on
 >
 > **Protection:** The members of the Clock are the only family Zola's ever known. The guild's motto is "The Clock is always ticking," because they're always planning the next job and their ever-richer future. Zola doesn't want to be the guild's last master.
 >
-> ###### Pitfall
+> ###### Pitfalls
 >
 > **Higher Authority:** Zola has no interest in serving anyone other than herself, and she scoffs at the suggestion of taking orders.
 >

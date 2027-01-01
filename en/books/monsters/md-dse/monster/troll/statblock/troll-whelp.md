@@ -26,7 +26,7 @@ stamina: "10"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 with_captain: +2 damage bonus to strikes
 ---
 
@@ -79,6 +79,6 @@ stamina: "10"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 with_captain: +2 damage bonus to strikes
 ```

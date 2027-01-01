@@ -26,7 +26,7 @@ stamina: "15"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 with_captain: +3 bonus to Stamina
 ---
 
@@ -82,6 +82,6 @@ stamina: "15"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 with_captain: +3 bonus to Stamina
 ```

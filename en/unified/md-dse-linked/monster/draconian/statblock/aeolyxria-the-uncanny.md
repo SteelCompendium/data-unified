@@ -54,7 +54,7 @@ features:
     - distance: Ranged 10
       effects:
         - roll: Power Roll + 3
-          tier1: The targets regains 10 [Stamina](../../../rule/health/stamina.md).
+          tier1: The target regains 10 [Stamina](../../../rule/health/stamina.md).
           tier2: 12 corruption damage; A < 2 [weakened](../../../condition/weakened.md) (save ends)
           tier3: 12 lightning damage; A < 2 [bleeding](../../../condition/bleeding.md) (save ends)
         - effect: The first time in an encounter that Aeolyxria makes a power roll for this ability, she can subsequently use the outcome of that roll instead of rolling whenever she uses this ability until the end of the encounter.

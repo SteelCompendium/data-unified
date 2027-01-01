@@ -26,7 +26,7 @@ stamina: "120"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 ---
 
 ```ds-sb
@@ -127,5 +127,5 @@ stamina: "120"
 type: statblock
 weaknesses:
     - Acid 5
-    - fire
+    - fire 5
 ```

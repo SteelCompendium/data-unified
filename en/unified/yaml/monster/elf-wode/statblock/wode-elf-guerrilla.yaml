@@ -36,7 +36,7 @@ features:
       keywords:
         - Ranged
       name: Do Not Hesitate in the Wode
-      target: Self and each ally
+      target: Self and each minion in their squad
       trigger: An ally ends their turn while the guerrilla hasn't acted this round.
       type: feature
       usage: Free triggered action

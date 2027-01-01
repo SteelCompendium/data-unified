@@ -14,7 +14,7 @@
         },
         {
           "cost": "3 Malice",
-          "effect": "Each target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to their speed and can make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against one enemy of the talent's choice. The target can't be moved in a way that would harm them."
+          "effect": "Each target [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to their speed and can make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against one creature of the talent's choice. The target can't be moved in a way that would harm them."
         }
       ],
       "feature_type": "ability",

@@ -54,7 +54,7 @@ features:
       type: feature
       usage: Main action
     - effects:
-        - effect: When the decrepit skeleton is reduced to 0 [Stamina](../../../../rule/health/stamina.md), their space is [difficult terrain](../../../../movement/difficult-terrain.md). The first time any enemy enters this space, the take 1 damage and the effect end.
+        - effect: When the decrepit skeleton is reduced to 0 [Stamina](../../../../rule/health/stamina.md), their space is [difficult terrain](../../../../movement/difficult-terrain.md). The first time any enemy enters this space, they take 1 damage and the effect ends.
       feature_type: trait
       icon: ⭐️
       name: Bonetrops

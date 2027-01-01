@@ -59,7 +59,7 @@ type: statblock
 > |----------------------------|----------------:|
 > | **📏 6 x 3 line within 1** |  **🎯 Special** |
 >
-> **Effect:** The area is covered in wet concrete and is [difficult terrain](../../../movement/difficult-terrain.md). An enemy who starts their turn in the concrete makes a **Might test**.
+> **Effect:** The area is covered in wet concrete and is [difficult terrain](../../../movement/difficult-terrain.md). Any enemy who starts their turn in the concrete makes a **Might test**.
 >
 > - **≤11:** [Restrained](../../../condition/restrained.md) (EoT)
 > - **12-16:** [Slowed](../../../condition/slowed.md) (EoT)

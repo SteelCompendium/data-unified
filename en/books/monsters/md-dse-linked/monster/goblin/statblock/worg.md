@@ -69,7 +69,7 @@ features:
         - effect: If the worg's rider has the Crafty trait, the worg also has that trait.
       feature_type: trait
       icon: ⭐️
-      name: Shared Craft
+      name: Shared Crafty
       type: feature
 free_strike: 1
 intuition: 0
