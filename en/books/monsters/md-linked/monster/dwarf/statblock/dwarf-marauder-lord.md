@@ -8,11 +8,11 @@ keywords:
     - Humanoid
 level: 3
 might: 3
-name: Dwarf Marauder
+name: Dwarf Marauder Lord
 organization: Leader
 presence: 0
 reason: 2
-scc: mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder
+scc: mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder-lord
 size: 1M
 speed: 5
 stability: 4
@@ -28,33 +28,33 @@ type: statblock
 
 > ⚔️ **Levitating Axes (Signature Ability)**
 >
-> | **Melee, Psionic, Ranged, Strike, Weapon** |                 **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
+> | **Melee, Psionic, Ranged, Strike, Weapon** |                 **[Main action](../../../rule/combat/turn.md)** |
 > |--------------------------------------------|--------------------------------:|
 > | **📏 Melee 1 or ranged 10**                | **🎯 Two creatures or objects** |
 >
 > **Power Roll + 3:**
 >
-> - **≤11:** 8 damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1
-> - **12-16:** 12 damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3
-> - **17+:** 15 damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 5
+> - **≤11:** 8 damage; [slide](../../../movement/forced-movement.md) 1
+> - **12-16:** 12 damage; [slide](../../../movement/forced-movement.md) 3
+> - **17+:** 15 damage; [slide](../../../movement/forced-movement.md) 5
 >
-> **Effect:** A target [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) by a dwarf can be force moved by this ability. This forced movement doesn't end the [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) condition unless the Director determines otherwise.
+> **Effect:** A target [restrained](../../../condition/restrained.md) by a dwarf can be force moved by this ability. This forced movement doesn't end the [restrained](../../../condition/restrained.md) condition unless the Director determines otherwise.
 >
-> **3 [Malice](scc.v1:mcdm.monsters.v1/rule.monster/malice):** A target force moved [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to an ally of the marauder lord is [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) until the end of their next turn.
+> **3 [Malice](../../../rule/monster/malice.md):** A target force moved [adjacent](../../../rule/combat/adjacent.md) to an ally of the marauder lord is [restrained](../../../condition/restrained.md) until the end of their next turn.
 
 > 🏹 **Magnetomancy**
 >
-> | **Psionic, Ranged** |                  **[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
+> | **Psionic, Ranged** |                  **[Maneuver](../../../rule/combat/turn.md)** |
 > |---------------------|------------------------------:|
 > | **📏 Ranged 10**    | **🎯 One creature or object** |
 >
-> **Effect:** The target vertical [slides](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to 5 squares. A target [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) by a dwarf can be force moved by this ability. This forced movement doesn't end the [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) condition unless the Director determines otherwise.
+> **Effect:** The target vertical [slides](../../../movement/forced-movement.md) up to 5 squares. A target [restrained](../../../condition/restrained.md) by a dwarf can be force moved by this ability. This forced movement doesn't end the [restrained](../../../condition/restrained.md) condition unless the Director determines otherwise.
 >
-> **5 [Malice](scc.v1:mcdm.monsters.v1/rule.monster/malice):** This ability takes the Area keyword and loses the Ranged keyword, its distance becomes a 10 burst, and it targets each [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) creature in the area.
+> **5 [Malice](../../../rule/monster/malice.md):** This ability takes the Area keyword and loses the Ranged keyword, its distance becomes a 10 burst, and it targets each [restrained](../../../condition/restrained.md) creature in the area.
 
 > ❗️ **Your Weapon Is Useless**
 >
-> | **Psionic, Ranged** |    **[Triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)** |
+> | **Psionic, Ranged** |    **[Triggered action](../../../rule/combat/triggered-action.md)** |
 > |---------------------|------------------------:|
 > | **📏 Ranged 10**    | **🎯 Self or one ally** |
 >

@@ -6427,7 +6427,7 @@ At the start of any dwarf's turn, you can spend [Malice](../rule/monster/malice.
 >
 > Whenever the warden moves, they can carry an [adjacent](../rule/combat/adjacent.md) [restrained](../condition/restrained.md) enemy as if the enemy were [grabbed](../condition/grabbed.md) by them.
 
-###### Dwarf Marauder {data-scc="mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder"}
+###### Dwarf Marauder Lord {data-scc="mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder-lord"}
 
 |  Dwarf, Humanoid  |         -         |      Level 3       |        Leader         |        EV 20         | 
 |:-----------------:|:-----------------:|:------------------:|:---------------------:|:--------------------:| 
@@ -23439,7 +23439,7 @@ Overminds typically speak Za'hariax. Xorannox also speaks Caelian, Hyrallic, and
 >
 > The compulsion eye has damage immunity 15. When they use a main action, they lose this immunity until the end of the round.
 
-###### Demolition {data-scc="mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition"}
+###### Demolition Eye {data-scc="mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition-eye"}
 
 | Eyestalk, Horror, Overmind |             -              |      Level 6      |       Artillery       |          EV -        |
 |:--------------------------:|:--------------------------:|:-----------------:|:---------------------:|:--------------------:|

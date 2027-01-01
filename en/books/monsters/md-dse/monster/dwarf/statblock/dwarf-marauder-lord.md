@@ -1,3 +1,31 @@
+---
+agility: 0
+ev: "20"
+file_basename: dwarf-marauder-lord
+file_dpath: monster/dwarf/statblock
+free_strike: 5
+intuition: 1
+item_id: dwarf-marauder-lord
+item_name: Dwarf Marauder Lord
+keywords:
+    - Dwarf
+    - Humanoid
+level: 3
+might: 3
+name: Dwarf Marauder Lord
+organization: Leader
+presence: 0
+reason: 2
+scc: mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder-lord
+size: 1M
+source: mcdm.monsters.v1
+speed: 5
+stability: 4
+stamina: "132"
+type: statblock
+---
+
+```ds-sb
 agility: 0
 ev: "20"
 features:
@@ -109,10 +137,10 @@ keywords:
     - Humanoid
 level: 3
 metadata:
-    scc: mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder
+    scc: mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder-lord
     source: mcdm.monsters.v1
 might: 3
-name: Dwarf Marauder
+name: Dwarf Marauder Lord
 organization: Leader
 presence: 0
 reason: 2
@@ -122,3 +150,4 @@ speed: 5
 stability: 4
 stamina: "132"
 type: statblock
+```

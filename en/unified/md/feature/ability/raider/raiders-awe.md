@@ -8,7 +8,7 @@ effects:
       tier3: 8 + M or A damage
     - effect: The target takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
       name: Effect
-flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")
+flavor: You execute a brutal strike that leaves your foe reeling.
 keywords:
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
     - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
@@ -26,7 +26,7 @@ tier3: 8 + M or A damage
 type: ability
 ---
 
-*You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")*
+*You execute a brutal strike that leaves your foe reeling.*
 
 | **[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** |     **Main action** |
 |-----------------------------------|--------------------:|

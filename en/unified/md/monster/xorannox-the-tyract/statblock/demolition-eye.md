@@ -10,11 +10,11 @@ keywords:
 level: 6
 might: -1
 movement: Fly, hover
-name: Demolition
+name: Demolition Eye
 presence: -1
 reason: 4
 role: Artillery
-scc: mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition
+scc: mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition-eye
 size: 1M
 speed: 5
 stability: 0
@@ -28,17 +28,17 @@ type: statblock
 |     **-**<br>Immunity      | **Fly, hover**<br>Movement |         -         | **-**<br>With Captain |  **-**<br>Weakness   |
 |      **-1**<br>Might       |     **+1**<br>Agility      | **+4**<br>Reason  |  **+1**<br>Intuition  |  **-1**<br>Presence  |
 
-> 🔳 **Explosion ([Signature Ability](../../../rule/combat/signature-ability.md))**
+> 🔳 **Explosion ([Signature Ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability))**
 >
-> | **Psionic, Ranged, Strike** |               **[Main action](../../../rule/combat/turn.md)** |
+> | **Psionic, Ranged, Strike** |               **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 > |-----------------------------|------------------------------:|
 > | **📏 4 cube within 10**     | **🎯 Each enemy in the area** |
 >
 > **Power Roll + 4:**
 >
 > - **≤11:** 6 fire damage
-> - **12-16:** 10 fire damage; M < 3 [prone](../../../condition/prone.md)
-> - **17+:** 13 fire damage; M < 4 [prone](../../../condition/prone.md)
+> - **12-16:** 10 fire damage; M < 3 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+> - **17+:** 13 fire damage; M < 4 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
 
 > ⭐️ **Psionic Barrier**
 >

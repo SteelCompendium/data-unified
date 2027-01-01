@@ -46,12 +46,12 @@
   ],
   "level": 6,
   "metadata": {
-    "scc": "mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition",
+    "scc": "mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition-eye",
     "source": "mcdm.monsters.v1"
   },
   "might": -1,
   "movement": "Fly, hover",
-  "name": "Demolition",
+  "name": "Demolition Eye",
   "organization": "",
   "presence": -1,
   "reason": 4,

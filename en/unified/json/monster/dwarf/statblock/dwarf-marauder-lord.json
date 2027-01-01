@@ -159,11 +159,11 @@
   ],
   "level": 3,
   "metadata": {
-    "scc": "mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder",
+    "scc": "mcdm.monsters.v1/monster.dwarf.statblock/dwarf-marauder-lord",
     "source": "mcdm.monsters.v1"
   },
   "might": 3,
-  "name": "Dwarf Marauder",
+  "name": "Dwarf Marauder Lord",
   "organization": "Leader",
   "presence": 0,
   "reason": 2,

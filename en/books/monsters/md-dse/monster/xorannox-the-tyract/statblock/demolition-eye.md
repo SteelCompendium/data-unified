@@ -1,12 +1,12 @@
 ---
 agility: 1
 ev: '-'
-file_basename: demolition
+file_basename: demolition-eye
 file_dpath: monster/xorannox-the-tyract/statblock
 free_strike: 3
 intuition: 1
-item_id: demolition
-item_name: Demolition
+item_id: demolition-eye
+item_name: Demolition Eye
 keywords:
     - Eyestalk
     - Horror
@@ -14,11 +14,11 @@ keywords:
 level: 6
 might: -1
 movement: Fly, hover
-name: Demolition
+name: Demolition Eye
 presence: -1
 reason: 4
 role: Artillery
-scc: mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition
+scc: mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition-eye
 size: 1M
 source: mcdm.monsters.v1
 speed: 5
@@ -62,11 +62,11 @@ keywords:
     - Overmind
 level: 6
 metadata:
-    scc: mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition
+    scc: mcdm.monsters.v1/monster.xorannox-the-tyract.statblock/demolition-eye
     source: mcdm.monsters.v1
 might: -1
 movement: Fly, hover
-name: Demolition
+name: Demolition Eye
 organization: ""
 presence: -1
 reason: 4
