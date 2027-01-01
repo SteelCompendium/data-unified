@@ -15,7 +15,6 @@ keywords:
     - Abyssal
     - Demon
 might: -2
-movement: —
 name: Gushing Spewler
 organization: Minion
 presence: 3
@@ -66,7 +65,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/gushing-spewler
     source: mcdm.summoner.v1
 might: -2
-movement: —
 name: Gushing Spewler
 organization: Minion
 presence: 3

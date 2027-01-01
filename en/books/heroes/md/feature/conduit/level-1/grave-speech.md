@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: You have the following ability.
 level: "1"
 name: Grave Speech
 scc: mcdm.heroes.v1/feature.conduit.level-1/grave-speech

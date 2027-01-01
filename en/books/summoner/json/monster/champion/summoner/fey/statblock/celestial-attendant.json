@@ -80,7 +80,6 @@
       "type": "feature"
     }
   ],
-  "flavor": "Stamina: Your maximum Stamina",
   "free_strike": 9,
   "immunities": [
     "Damage 2"
@@ -104,6 +103,6 @@
   "size": "2",
   "speed": 7,
   "stability": 0,
-  "stamina": "SPECIAL",
+  "stamina": "Your maximum Stamina",
   "type": "statblock"
 }

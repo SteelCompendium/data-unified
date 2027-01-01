@@ -100,7 +100,7 @@ Your hardened scales grant you [damage immunity](../rule/damage/damage-immunity.
 
 ### Purchased Dragon Knight Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](../feature/ability/dragon-knight/dragon-breath.md), Prismatic Scales.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](../feature/trait/dragon-knight/dragon-breath.md), [Prismatic Scales](../feature/trait/dragon-knight/prismatic-scales.md).)
 
 #### Draconian Guard {data-scc="mcdm.heroes.v1/feature.trait.dragon-knight/draconian-guard" data-cost="1 Point"}
 
@@ -110,7 +110,7 @@ Whenever you or an [adjacent](../rule/combat/adjacent.md) creature takes damage 
 
 You have the following [signature ability](../rule/combat/signature-ability.md).
 
-##### Draconian Pride {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/draconian-pride"}
+##### Draconian Pride {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/draconian-pride" data-subtype="signature"}
 
 *You let loose a mighty roar to shake your foes' spirits.*
 
@@ -128,7 +128,7 @@ You have the following [signature ability](../rule/combat/signature-ability.md).
 
 You have the following [signature ability](../rule/combat/signature-ability.md).
 
-##### Dragon Breath {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/dragon-breath"}
+##### Dragon Breath {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/dragon-breath" data-subtype="signature"}
 
 *A furious exhalation of energy washes over your foes.*
 

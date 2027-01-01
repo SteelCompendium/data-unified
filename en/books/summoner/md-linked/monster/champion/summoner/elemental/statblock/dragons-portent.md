@@ -1,7 +1,6 @@
 ---
 agility: 2
 cost: 9 essence for one champion
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 free_strike_damage_type: Affinity
 immunities:
@@ -20,7 +19,7 @@ scc: mcdm.summoner.v1/monster.champion.summoner.elemental.statblock/dragons-port
 size: "2"
 speed: 6
 stability: 4
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ---
 

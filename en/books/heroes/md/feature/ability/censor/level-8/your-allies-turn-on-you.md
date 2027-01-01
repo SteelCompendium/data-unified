@@ -10,7 +10,7 @@ effects:
       tier3: 12 + P damage; I < STRONG, [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) (save ends)
     - effect: While the target is [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) this way, each of their allies who starts their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) within 5 squares of them must use a [free maneuver](scc.v1:mcdm.heroes.v1/rule.combat/free-maneuver) to make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against the target. Additionally, while the target is [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) this way, each of their allies within 5 squares of them who can make a triggered [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against a different creature must make the [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against the target instead.
       name: Effect
-flavor: You [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) your enemies' ire to the target.
+flavor: You turn your enemies' ire to the target.
 keywords:
     - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
     - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
@@ -27,7 +27,7 @@ type: ability
 ---
 
 
-*You [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) your enemies' ire to the target.*
+*You turn your enemies' ire to the target.*
 
 | **[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** |               **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |----------------------------|------------------------------:|

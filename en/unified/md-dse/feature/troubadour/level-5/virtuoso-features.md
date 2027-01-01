@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: Choose one of the following features.
 feature_type: feature
 file_basename: virtuoso-features
 file_dpath: feature/troubadour/level-5
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: Choose one of the following features.
     level: "5"
     name: Virtuoso Features
     scc: mcdm.heroes.v1/feature.troubadour.level-5/virtuoso-features

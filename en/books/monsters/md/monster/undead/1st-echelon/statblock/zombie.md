@@ -42,7 +42,7 @@ type: statblock
 > - **12-16:** 6 damage
 > - **17+:** 7 damage; [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
 >
-> **Effect:** A target who starts their turn [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the Find a Cure downtime project in Draw Steel: Heroes to end this effect.
+> **Effect:** A target who starts their turn [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the [Find a Cure](scc.v1:mcdm.heroes.v1/project/find-a-cure) downtime project in Draw Steel: Heroes to end this effect.
 
 > ❇️ **Zombie Dust (3 [Malice](scc.v1:mcdm.monsters.v1/rule.monster/malice))**
 >

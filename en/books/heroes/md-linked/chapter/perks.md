@@ -91,7 +91,7 @@ You can use the Handle Animals skill to interact with nonsapient creatures who a
 
 #### Put Your Back Into It! {data-scc="mcdm.heroes.v1/perk/put-your-back-into-it"}
 
-During [montage tests](../rule/test/montage-test.md), whenever you make a [test](../rule/test/test.md) to assist a [test](../rule/test/test.md) and obtain a tier 1 outcome, the assisted [test](../rule/test/test.md) doesn't take a [bane](../rule/dice/bane.md). Additionally, once per [montage test](../rule/test/montage-test.md), you can [turn](../rule/combat/turn.md) an ally's tier 1 [test](../rule/test/test.md) outcome into a tier 2 outcome.
+During [montage tests](../rule/test/montage-test.md), whenever you make a [test](../rule/test/test.md) to assist a [test](../rule/test/test.md) and obtain a tier 1 outcome, the assisted [test](../rule/test/test.md) doesn't take a [bane](../rule/dice/bane.md). Additionally, once per [montage test](../rule/test/montage-test.md), you can turn an ally's tier 1 [test](../rule/test/test.md) outcome into a tier 2 outcome.
 
 #### Team Leader {data-scc="mcdm.heroes.v1/perk/team-leader"}
 
@@ -213,7 +213,7 @@ Whenever you make a [test](../rule/test/test.md) to recall lore and don't have a
 
 #### Specialist {data-scc="mcdm.heroes.v1/perk/specialist"}
 
-You are a leading expert on a particular subject. Choose one skill you have from the [lore skill group](../skill/group/lore.md). You always have a double [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to recall lore using this skill. Additionally, your [specialist](../perk/specialist.md) knowledge grants you notoriety in fields related to the chosen skill. You treat your [Renown](../rule/resource/renown.md) as 1 higher when negotiating with an [NPC](../rule/general/npc.md) who knows your reputation, or 2 higher if they have the same skill you chose for this perk.
+You are a leading expert on a particular subject. Choose one skill you have from the [lore skill group](../skill/group/lore.md). You always have a double [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to recall lore using this skill. Additionally, your specialist knowledge grants you notoriety in fields related to the chosen skill. You treat your [Renown](../rule/resource/renown.md) as 1 higher when negotiating with an [NPC](../rule/general/npc.md) who knows your reputation, or 2 higher if they have the same skill you chose for this perk.
 
 #### Traveling Sage {data-scc="mcdm.heroes.v1/perk/traveling-sage"}
 
@@ -285,7 +285,7 @@ You have the following ability.
 > |---------------------|--------------------------:|
 > | **📏 [Ranged](../rule/combat/ranged.md) 10**    | **🎯 One [size](../rule/character/size.md) 1T object** |
 >
-> **Effect:** You can grab or manipulate the target object with your mind, moving the object up to a number of squares equal to your [Reason](../rule/character/reason.md), [Intuition](../rule/character/intuition.md), or [Presence](../rule/character/presence.md) score (your choice). You can use this ability to [turn](../rule/combat/turn.md) doorknobs, pull levers, and so forth. You can manipulate any small movable piece of a larger object as long as the piece is unattended and [size](../rule/character/size.md) 1T. You can't use this ability to break a smaller piece off a larger object.
+> **Effect:** You can grab or manipulate the target object with your mind, moving the object up to a number of squares equal to your [Reason](../rule/character/reason.md), [Intuition](../rule/character/intuition.md), or [Presence](../rule/character/presence.md) score (your choice). You can use this ability to turn doorknobs, pull levers, and so forth. You can manipulate any small movable piece of a larger object as long as the piece is unattended and [size](../rule/character/size.md) 1T. You can't use this ability to break a smaller piece off a larger object.
 
 #### Psychic Whisper {data-scc="mcdm.heroes.v1/perk/psychic-whisper"}
 

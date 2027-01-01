@@ -32,9 +32,9 @@ content: |-
     >
     > The following are sample treasures from a hag's hut. A hag might have two or three of these goodies on hand and know how to obtain the others. These items can be found in Draw Steel: Heroes.
     >
-    > - **Treasures:** Evilest Eye, Imp's Tongue, Float Powder, Buzz Balm
+    > - **Treasures:** [Evilest Eye](scc.v1:mcdm.heroes.v1/treasure.2nd-echelon.trinket/evilest-eye), [Imp's Tongue](scc.v1:mcdm.heroes.v1/treasure.1st-echelon.consumable/imps-tongue), [Float Powder](scc.v1:mcdm.heroes.v1/treasure.2nd-echelon.consumable/float-powder), [Buzz Balm](scc.v1:mcdm.heroes.v1/treasure.1st-echelon.consumable/buzz-balm)
     > - **Components:** Rare or extinct cooking ingredients, hairpins, gecko tails, roses, werewolf blood
-    > - **Project Sources:** Notes in Khelt for the Awe armor enhancement or the Displacing I implement enhancement, notes in Anjali for Stygian Liquor or a Color Cloak (any color)
+    > - **[Project Sources](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Notes in Khelt for the [Awe](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) armor [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) or the [Displacing I](scc.v1:mcdm.heroes.v1/rule.treasure/implement) implement [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), notes in Anjali for [Stygian Liquor](scc.v1:mcdm.heroes.v1/treasure.3rd-echelon.consumable/stygian-liquor) or a Color Cloak (any color)
 name: Hag
 scc: mcdm.monsters.v1/monster.group/hag
 type: monster

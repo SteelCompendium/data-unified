@@ -1,17 +1,17 @@
 ---
-action_type: Maneuver
+action_type: '[Maneuver](../../../../rule/combat/turn.md)'
 class: beastheart
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - effect: The target takes damage equal to 3 + your Might score, and if they have M < AVERAGE, they are knocked [prone](../../../../condition/prone.md).
+    - effect: The target takes damage equal to 3 + your [Might](../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are knocked [prone](../../../../condition/prone.md).
       name: Effect
-    - effect: You can move up to 3 squares before and after you use this ability. During this movement, a [prone](../../../../condition/prone.md) enemy's space doesn't count as difficult terrain, and the first time you enter a [prone](../../../../condition/prone.md) enemy's space, that enemy takes cold damage equal to your Might score.
+    - effect: You can move up to 3 squares before and after you use this ability. During this movement, a [prone](../../../../condition/prone.md) enemy's space doesn't count as [difficult terrain](../../../../movement/difficult-terrain.md), and the first time you enter a [prone](../../../../condition/prone.md) enemy's space, that enemy takes cold damage equal to your [Might](../../../../rule/character/might.md) score.
     - cost: Spend 1 Ferocity
       effect: If the target has M < STRONG, they are knocked [prone](../../../../condition/prone.md).
 flavor: You ride a cascade of ice over your foes.
 keywords:
     - Beastheart
-    - Melee
+    - '[Melee](../../../../rule/combat/melee.md)'
     - Weapon
 level: "1"
 name: Avalanche Rush
@@ -23,12 +23,12 @@ type: ability
 
 *You ride a cascade of ice over your foes.*
 
-| **Beastheart, Melee, Weapon** |        **Maneuver** |
+| **Beastheart, [Melee](../../../../rule/combat/melee.md), Weapon** |        **[Maneuver](../../../../rule/combat/turn.md)** |
 |-------------------------------|--------------------:|
-| **📏 Melee 1**                | **🎯 One creature** |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1**                | **🎯 One creature** |
 
-**Effect:** The target takes damage equal to 3 + your Might score, and if they have M < AVERAGE, they are knocked [prone](../../../../condition/prone.md).
+**Effect:** The target takes damage equal to 3 + your [Might](../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are knocked [prone](../../../../condition/prone.md).
 
-You can move up to 3 squares before and after you use this ability. During this movement, a [prone](../../../../condition/prone.md) enemy's space doesn't count as difficult terrain, and the first time you enter a [prone](../../../../condition/prone.md) enemy's space, that enemy takes cold damage equal to your Might score.
+You can move up to 3 squares before and after you use this ability. During this movement, a [prone](../../../../condition/prone.md) enemy's space doesn't count as [difficult terrain](../../../../movement/difficult-terrain.md), and the first time you enter a [prone](../../../../condition/prone.md) enemy's space, that enemy takes cold damage equal to your [Might](../../../../rule/character/might.md) score.
 
 **Spend 1 Ferocity:** If the target has M < STRONG, they are knocked [prone](../../../../condition/prone.md).

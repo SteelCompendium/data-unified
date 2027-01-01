@@ -2,10 +2,8 @@
   "features": [
     {
       "cost": "3 Malice",
+      "distance": "1 cube within 3",
       "effects": [
-        {
-          "effect": "**Area, Ranged, Weapon** |   **Maneuver** | |--------------------------|---------------:| | **📏 1 cube within 3**   | **🎯 Special** |"
-        },
         {
           "effect": "A lizardfolk acting this turn sets up a net trap into the area. The first time an enemy steps into a square with a net trap, they make an **Agility test**. If the creature was unaware of the trap, they take a bane on the test.",
           "name": "Effect",
@@ -19,7 +17,11 @@
         }
       ],
       "icon": "🔳",
-      "intro": "**Area, Ranged, Weapon** |   **Maneuver** | |--------------------------|---------------:| | **📏 1 cube within 3**   | **🎯 Special** |",
+      "keywords": [
+        "Area",
+        "Ranged",
+        "Weapon"
+      ],
       "name": "Net Trap",
       "power_roll": {
         "tiers": {
@@ -37,7 +39,9 @@
           "label": "Effect",
           "text": "Any creature not also [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) by a net trap who is [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to a creature [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) by the trap can free them as a maneuver."
         }
-      ]
+      ],
+      "target": "Special",
+      "usage": "Maneuver"
     },
     {
       "cost": "5 Malice",

@@ -37,6 +37,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: summoner
+    content: You have the following ability, which replaces both your melee and ranged [free strikes](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike).
     feature_source: summoner
     feature_type: feature
     item_id: summoner-strike

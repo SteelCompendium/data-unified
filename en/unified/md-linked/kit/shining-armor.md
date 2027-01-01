@@ -26,7 +26,7 @@ You wear heavy armor and wield a shield and a medium weapon.
 
 ## Signature Ability
 
-### Protective Attack {data-scc="mcdm.heroes.v1/feature.ability.shining-armor/protective-attack"}
+### Protective Attack {data-scc="mcdm.heroes.v1/feature.ability.shining-armor/protective-attack" data-subtype="signature"}
 
 *The strength of your assault makes it impossible for your foe to ignore you.*
 

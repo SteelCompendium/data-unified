@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: You gain a +6 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), and this [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) increases by 6 at 4th, 7th, and 10th levels. Additionally, you gain a +1 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [stability](scc.v1:mcdm.heroes.v1/rule.character/stability).
 feature_type: feature
 file_basename: density-augmentation
 file_dpath: feature/null/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: You gain a +6 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), and this [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) increases by 6 at 4th, 7th, and 10th levels. Additionally, you gain a +1 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [stability](scc.v1:mcdm.heroes.v1/rule.character/stability).
     level: "1"
     name: Density Augmentation
     scc: mcdm.heroes.v1/feature.null.level-1/density-augmentation

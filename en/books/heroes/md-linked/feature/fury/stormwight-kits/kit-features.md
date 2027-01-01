@@ -1,5 +1,11 @@
 ---
 class: fury
+effects:
+    - effect: All stormwight kits have the following features in common.
+    - effect: |-
+        ##### Signature Ability
+
+        You gain a new [signature ability](../../../rule/combat/signature-ability.md) from your kit.
 name: Kit Features
 scc: mcdm.heroes.v1/feature.fury.stormwight-kits/kit-features
 type: feature
@@ -24,9 +30,9 @@ You have the following ability.
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** You can shapeshift into the animal defined by your stormwight kit, into a hybrid form, or back into your true form. While in [animal form](../../../complication/animal-form.md) or hybrid form, you can speak as you usually do, and you can also speak to animals who share your form. If you are in a negotiation with an animal while in [animal form](../../../complication/animal-form.md), you treat your [Renown](../../../rule/resource/renown.md) as 2 higher than usual.
+**Effect:** You can shapeshift into the animal defined by your stormwight kit, into a hybrid form, or back into your true form. While in [animal form](aspect-benefits-and-animal-form.md) or hybrid form, you can speak as you usually do, and you can also speak to animals who share your form. If you are in a negotiation with an animal while in [animal form](aspect-benefits-and-animal-form.md), you treat your [Renown](../../../rule/resource/renown.md) as 2 higher than usual.
 
-**Spend 1 Ferocity:** As a [free maneuver](../../../rule/combat/free-maneuver.md), you can shapeshift a second time, either into another [animal form](../../../complication/animal-form.md), into your hybrid form, or back into your true form.
+**Spend 1 Ferocity:** As a [free maneuver](../../../rule/combat/free-maneuver.md), you can shapeshift a second time, either into another [animal form](aspect-benefits-and-animal-form.md), into your hybrid form, or back into your true form.
 
 ## Primordial Storm {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/primordial-storm"}
 
@@ -38,7 +44,7 @@ You wear no armor and wield only your unarmed [strikes](../../../rule/combat/str
 
 ## Kit Bonuses {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/kit-bonuses"}
 
-These [bonus](../../../rule/dice/bonuses-and-penalties.md)es apply in your true form, your [animal form](../../../complication/animal-form.md), and your hybrid form. See Chapter 6: [Kits](../../../chapter/kits.md) for information on [kit bonuses](../boren/kit-bonuses.md).
+These [bonuses](../../../rule/dice/bonuses-and-penalties.md) apply in your true form, your [animal form](aspect-benefits-and-animal-form.md), and your hybrid form. See Chapter 6: [Kits](../../../chapter/kits.md) for information on kit bonuses.
 
 ## Signature Ability
 
@@ -46,4 +52,4 @@ You gain a new [signature ability](../../../rule/combat/signature-ability.md) fr
 
 ## Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/growing-ferocity"}
 
-Each stormwight kit grants a set of benefits for your [Growing Ferocity](../boren/growing-ferocity.md) feature.
+Each stormwight kit grants a set of benefits for your [Growing Ferocity](../level-1/growing-ferocity.md) feature.

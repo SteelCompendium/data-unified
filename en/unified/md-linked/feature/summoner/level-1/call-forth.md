@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You have the following ability.
 feature_source: summoner
 level: "1"
 name: Call Forth
@@ -9,7 +11,7 @@ type: feature
 
 You have the following ability.
 
-## Call Forth (1+ Essence) {data-scc="mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth"}
+## Call Forth {data-scc="mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth" data-cost="1+ Essence"}
 
 *My power is yours, and yours, mine. I summon thee.*
 

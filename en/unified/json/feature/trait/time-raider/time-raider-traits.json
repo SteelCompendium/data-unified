@@ -1,12 +1,16 @@
 {
   "effects": [
     {
-      "effect": "[Time raider](scc.v1:mcdm.heroes.v1/ancestry/time-raider) heroes have access to the following traits.\n\n#### Purchased Time Raider Traits\n\nYou have 3 ancestry points to spend on the following traits. (*Quick Build:* Beyondsight, Psionic Gift with [Psionic Bolt](scc.v1:mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt).)"
+      "effect": "[Time raider](scc.v1:mcdm.heroes.v1/ancestry/time-raider) heroes have access to the following traits."
+    },
+    {
+      "effect": "#### Purchased Time Raider Traits\n\nYou have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beyondsight](scc.v1:mcdm.heroes.v1/feature.trait.time-raider/beyondsight), [Psionic Gift](scc.v1:mcdm.heroes.v1/feature.trait.time-raider/psionic-gift) with [Psionic Bolt](scc.v1:mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt).)"
     }
   ],
   "feature_type": "trait",
   "metadata": {
     "action_type": "feature",
+    "content": "[Time raider](scc.v1:mcdm.heroes.v1/ancestry/time-raider) heroes have access to the following traits.\n\n#### Purchased Time Raider Traits\n\nYou have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beyondsight](scc.v1:mcdm.heroes.v1/feature.trait.time-raider/beyondsight), [Psionic Gift](scc.v1:mcdm.heroes.v1/feature.trait.time-raider/psionic-gift) with [Psionic Bolt](scc.v1:mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt).)",
     "feature_type": "trait",
     "item_id": "time-raider-traits",
     "item_name": "Time Raider Traits",

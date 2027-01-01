@@ -1,5 +1,7 @@
 ---
 ancestry: polder
+effects:
+    - effect: You have the following ability.
 name: 'Signature Trait: Shadowmeld'
 scc: mcdm.heroes.v1/feature.trait.polder/shadowmeld
 type: trait
@@ -7,7 +9,7 @@ type: trait
 
 You have the following ability.
 
-### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld"}
+### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld" data-subtype="signature"}
 
 *You become an actual shadow.*
 

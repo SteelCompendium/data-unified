@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: fury
+    content: You gain one crafting, exploration, or intrigue perk of your choice.
     feature_type: feature
     item_id: perk
     item_name: Perk

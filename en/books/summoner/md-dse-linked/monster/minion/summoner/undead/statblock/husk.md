@@ -18,7 +18,6 @@ item_name: Husk
 keywords:
     - Undead
 might: 2
-movement: —
 name: Husk
 organization: Minion
 presence: -1
@@ -58,7 +57,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.undead.statblock/husk
     source: mcdm.summoner.v1
 might: 2
-movement: —
 name: Husk
 organization: Minion
 presence: -1

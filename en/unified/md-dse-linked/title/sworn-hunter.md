@@ -13,7 +13,7 @@ source: mcdm.heroes.v1
 type: title
 ---
 
-*I will follow you to the ends of the earth—just so I can kick you off the [edge](../rule/dice/edge.md).*
+*I will follow you to the ends of the earth—just so I can kick you off the edge.*
 
 **Prerequisite:** You have the [Marshal](marshal.md) title, and you take down an entire criminal organization.
 

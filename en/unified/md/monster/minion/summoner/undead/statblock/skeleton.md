@@ -10,7 +10,6 @@ intuition: -1
 keywords:
     - Undead
 might: 2
-movement: —
 name: Skeleton
 organization: Minion
 presence: -1

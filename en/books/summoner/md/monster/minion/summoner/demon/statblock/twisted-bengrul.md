@@ -9,7 +9,6 @@ keywords:
     - Abyssal
     - Demon
 might: 2
-movement: —
 name: Twisted Bengrul
 organization: Minion
 presence: 0

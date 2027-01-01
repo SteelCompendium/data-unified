@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: 'You can use and gain the benefits of a kit. See Chapter 6: [Kits](../../../chapter/kits.md) for more information. (*Quick Build:* [Warrior Priest](../../../kit/warrior-priest.md).)'
 feature_type: feature
 file_basename: kit
 file_dpath: feature/censor/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: 'You can use and gain the benefits of a kit. See Chapter 6: [Kits](../../../chapter/kits.md) for more information. (*Quick Build:* [Warrior Priest](../../../kit/warrior-priest.md).)'
     level: "1"
     name: Kit
     scc: mcdm.heroes.v1/feature.censor.level-1/kit

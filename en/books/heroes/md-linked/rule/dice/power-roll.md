@@ -84,6 +84,6 @@ Though it might sound as if the math with bonuses and penalties can get confusin
 
 ## Automatic Tier Outcomes
 
-Effects in the game sometimes allow a creature to obtain an automatic tier 1, 2, or 3 outcome on a power roll. Such effects supersede any [edges](edge.md), [banes](bane.md), [bonus](bonuses-and-penalties.md)es, or [penalties](bonuses-and-penalties.md) that might affect the roll. If you obtain an automatic [tier outcome](tier-outcome.md) and the power roll would have an additional effect if you get a specific roll, such as scoring a [critical hit](../combat/critical-hit.md) in combat, you can still make the roll to determine if you obtain the additional effect in addition to the automatic outcome.
+Effects in the game sometimes allow a creature to obtain an automatic tier 1, 2, or 3 outcome on a power roll. Such effects supersede any [edges](edge.md), [banes](bane.md), [bonuses](bonuses-and-penalties.md), or [penalties](bonuses-and-penalties.md) that might affect the roll. If you obtain an automatic [tier outcome](tier-outcome.md) and the power roll would have an additional effect if you get a specific roll, such as scoring a [critical hit](../combat/critical-hit.md) in combat, you can still make the roll to determine if you obtain the additional effect in addition to the automatic outcome.
 
 If you are under multiple effects that each grant you a different automatic outcome, those effects cancel each other out and all automatic outcomes are ignored. If multiple effects grant you the same automatic outcome, you obtain that outcome.

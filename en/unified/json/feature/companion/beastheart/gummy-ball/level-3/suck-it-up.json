@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever the ball makes a strike while rampaging, one target is pulled up to 3 squares into the ball's space. If the target ends this movement and completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball."
+      "effect": "Whenever the ball makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), one target is [pulled](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to 3 squares into the ball's space. If the target ends this movement and completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever the ball makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), one target is [pulled](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to 3 squares into the ball's space. If the target ends this movement and completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.",
     "feature_type": "feature",
     "item_id": "suck-it-up",
     "item_name": "Suck It Up",

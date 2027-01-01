@@ -1,6 +1,12 @@
 ---
 action_type: feature
 ancestry: high-elf
+effects:
+    - effect: '[High elf](../../../ancestry/high-elf.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased High Elf Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](high-senses.md), [Otherworldly Grace](otherworldly-grace.md).)
 feature_type: trait
 file_basename: high-elf-traits
 file_dpath: feature/trait/high-elf
@@ -14,15 +20,20 @@ type: trait
 
 ```ds-feature
 effects:
+    - effect: '[High elf](../../../ancestry/high-elf.md) heroes have access to the following traits.'
     - effect: |-
-        [High elf](../../../ancestry/high-elf.md) heroes have access to the following traits.
-
         #### Purchased High Elf Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* High Senses, Otherworldly Grace.)
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](high-senses.md), [Otherworldly Grace](otherworldly-grace.md).)
 feature_type: trait
 metadata:
     ancestry: high-elf
+    effects:
+        - effect: '[High elf](../../../ancestry/high-elf.md) heroes have access to the following traits.'
+        - effect: |-
+            #### Purchased High Elf Traits
+
+            You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](high-senses.md), [Otherworldly Grace](otherworldly-grace.md).)
     name: High Elf Traits
     scc: mcdm.heroes.v1/feature.trait.high-elf/high-elf-traits
     type: trait

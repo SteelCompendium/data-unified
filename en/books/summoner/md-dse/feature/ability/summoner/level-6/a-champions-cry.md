@@ -1,6 +1,9 @@
 ---
 action_type: Main action
 class: summoner
+cost: 9 Essence
+cost_amount: "9"
+cost_resource: Essence
 distance: 3 burst
 effects:
     - roll: Power Roll + [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)
@@ -33,6 +36,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 9 Essence
 distance: 3 burst
 effects:
     - roll: Power Roll + [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)
@@ -50,6 +54,7 @@ keywords:
 metadata:
     action_type: Main action
     class: summoner
+    cost: 9 Essence
     distance: 3 burst
     effects:
         - roll: Power Roll + [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)

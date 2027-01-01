@@ -1,6 +1,20 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: Your [talent tradition](../level-1/talent-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 2nd-Level Chronopathy Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Telekinesis Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Telepathy Ability
+
+        Choose one of the following abilities.
 feature_type: feature
 file_basename: 2nd-level-tradition-ability
 file_dpath: feature/talent/level-2
@@ -15,23 +29,36 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [talent tradition](../level-1/talent-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
     - effect: |-
-        Your [talent tradition](../level-1/talent-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
-
         ##### 2nd-Level Chronopathy Ability
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 2nd-Level Telekinesis Ability
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 2nd-Level Telepathy Ability
 
         Choose one of the following abilities.
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: Your [talent tradition](../level-1/talent-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+        - effect: |-
+            ##### 2nd-Level Chronopathy Ability
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 2nd-Level Telekinesis Ability
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 2nd-Level Telepathy Ability
+
+            Choose one of the following abilities.
     level: "2"
     name: 2nd-Level Tradition Ability
     scc: mcdm.heroes.v1/feature.talent.level-2/2nd-level-tradition-ability

@@ -42,6 +42,6 @@ Most ogres speak Caelian and High Kuric.
 >
 > The following are sample treasures from an ogre's lair, of which an ogre might have one or two. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Giant's-Blood Flame, Growth Potion, Icemaker Maul
+> - **Treasures:** [Giant's-Blood Flame](../../treasure/1st-echelon/consumable/giants-blood-flame.md), [Growth Potion](../../treasure/1st-echelon/consumable/growth-potion.md), [Icemaker Maul](../../treasure/leveled/weapon/icemaker-maul.md)
 > - **Components:** A lead slingstone that killed a giant, a slaughter demon's horn (used as a drinking horn)
-> - **Project Sources:** Notes in Low Kuric for the Thundering I weapon enhancement, notes in High Kuric for a Bastion Belt or the Devastating weapon enhancement
+> - **[Project Sources](../../rule/downtime/project-source.md):** Notes in Low Kuric for the [Thundering I](../../rule/treasure/imbue-weapon.md) weapon [enhancement](../../project/imbue-treasure.md), notes in High Kuric for a [Bastion Belt](../../treasure/2nd-echelon/trinket/bastion-belt.md) or the [Devastating](../../rule/treasure/imbue-weapon.md) weapon [enhancement](../../project/imbue-treasure.md)

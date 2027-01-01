@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever you or the boar use an ability that deals damage while the boar is rampaging, you gain 10 temporary Stamina."
+      "effect": "Whenever you or the boar use an ability that deals damage while the boar is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you gain 10 [temporary Stamina](scc.v1:mcdm.heroes.v1/rule.health/temporary-stamina)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever you or the boar use an ability that deals damage while the boar is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you gain 10 [temporary Stamina](scc.v1:mcdm.heroes.v1/rule.health/temporary-stamina).",
     "feature_type": "feature",
     "item_id": "immortal-rage",
     "item_name": "Immortal Rage",

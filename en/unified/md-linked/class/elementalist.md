@@ -17,7 +17,7 @@ weak_potency: '[Reason](../rule/character/reason.md) − 2'
 
 Air for movement. Earth for permanence. Fire for destruction. Water for change. Green for growth. Rot for death. Void for the mystery that which cannot be known. Years of study and practice and poring over tomes brought you the revelations that allow you to manipulate these building blocks of reality. Now you use your mastery of the seven elements to destroy, create, and warp the world with magic.
 
-**As an [elementalist](elementalist.md), you can unleash your wrath across a field of foes, debilitate enemies, ward yourself and allies, manipulate terrain, warp space, and more. Your [elemental specialization](../feature/elementalist/level-1/elemental-specialization.md) determines which of these [talents](talent.md) you excel at.**
+**As an [elementalist](elementalist.md), you can unleash your wrath across a field of foes, debilitate enemies, ward yourself and allies, manipulate terrain, warp space, and more. Your [elemental specialization](../feature/elementalist/level-1/elemental-specialization.md) determines which of these talents you excel at.**
 
 > "Understanding the mystery, requires ignorance of the mystery."
 >
@@ -69,7 +69,7 @@ As a 1st-level [elementalist](elementalist.md), you gain the following features.
 
 Through your studies, you know and can manipulate the seven primal elements of the timescape:
 
-- **Air** is the element of movement. Air abilities allow you to manipulate [speed](../rule/character/speed.md), quickness, flight, and breath.
+- **Air** is the element of movement. Air abilities allow you to manipulate speed, quickness, flight, and breath.
 - **Earth** is the element of permanence. Earth abilities bolster your body and grant the power to permanently create and shape physical terrain.
 - **Fire** is the element of destruction. Fire abilities devastate enemies and melt objects to slag.
 - **Green** is the element of creation and growth. Green abilities make and manipulate plants, fungi, and other forms of life to hamper foes and nourish your allies.
@@ -246,7 +246,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 | Green           | [Breath of Dawn Remembered](../feature/ability/elementalist/level-1/breath-of-dawn-remembered.md) |
 | Void            | [Subtle Relocation](../feature/ability/elementalist/level-1/subtle-relocation.md)         |
 
-##### Breath of Dawn Remembered {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/breath-of-dawn-remembered" data-subclass="green"}
+##### Breath of Dawn Remembered {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/breath-of-dawn-remembered" data-subclass="green" data-subtype="triggered"}
 
 
 *The power you channel grants the ability to get back in the fight.*
@@ -261,7 +261,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 
 **Spend 1+ Essence:** The target can spend an additional [Recovery](../rule/health/recoveries.md) for each essence spent.
 
-##### Explosive Assistance {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/explosive-assistance" data-subclass="fire"}
+##### Explosive Assistance {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/explosive-assistance" data-subclass="fire" data-subtype="triggered"}
 
 
 *You add a little magic to an ally's aggression at just the right time.*
@@ -270,13 +270,13 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 |--------------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**         | **🎯 Self or one ally** |
 
-**Trigger:** The target [force move](../movement/forced-movement.md)s a creature or object. 
+**Trigger:** The target [force moves](../movement/forced-movement.md) a creature or object. 
 
 **Effect:** The [forced movement](../movement/forced-movement.md) [distance](../rule/combat/distance.md) gains a [bonus](../rule/dice/bonuses-and-penalties.md) equal to your [Reason](../rule/character/reason.md) score.
 
 **Spend 1 Essence:** The [forced movement](../movement/forced-movement.md) [distance](../rule/combat/distance.md) gains a [bonus](../rule/dice/bonuses-and-penalties.md) equal to twice your [Reason](../rule/character/reason.md) score instead.
 
-##### Skin Like Castle Walls {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/skin-like-castle-walls" data-subclass="earth"}
+##### Skin Like Castle Walls {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/skin-like-castle-walls" data-subclass="earth" data-subtype="triggered"}
 
 
 *You cover yourself or an ally in protective stone.*
@@ -291,7 +291,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 
 **Spend 1 Essence:** If the damage has any [potency](../rule/character/potency.md) effects associated with it, the [potency](../rule/character/potency.md) is reduced by 1 for the target.
 
-##### Subtle Relocation {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/subtle-relocation" data-subclass="void"}
+##### Subtle Relocation {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/subtle-relocation" data-subclass="void" data-subtype="triggered"}
 
 
 *You call on the void to swallow and spit out an ally.*
@@ -360,7 +360,7 @@ Your understanding of elemental magic grants you unique abilities, letting you d
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Bifurcated Incineration](../feature/ability/elementalist/level-1/bifurcated-incineration.md), [Viscous Fire](../feature/ability/elementalist/level-1/viscous-fire.md).)
 
-##### Afflict a Bountiful Decay {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/afflict-a-bountiful-decay"}
+##### Afflict a Bountiful Decay {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/afflict-a-bountiful-decay" data-subtype="signature"}
 
 
 *Your curse causes your foe's flesh to rot off as spores that aid your allies.*
@@ -377,7 +377,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** Choose yourself or one ally within [distance](../rule/combat/distance.md). That character can end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md).
 
-##### Bifurcated Incineration {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/bifurcated-incineration"}
+##### Bifurcated Incineration {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/bifurcated-incineration" data-subtype="signature"}
 
 
 *Two jets of flame lance out at your command.*
@@ -392,7 +392,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 4 fire damage
 - **17+:** 6 fire damage
 
-##### Grasp of Beyond {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/grasp-of-beyond"}
+##### Grasp of Beyond {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/grasp-of-beyond" data-subtype="signature"}
 
 
 *You absorb the life energy of another creature and use it to [teleport](../movement/teleport.md).*
@@ -409,7 +409,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [teleport](../movement/teleport.md) up to a number of squares equal to your [Reason](../rule/character/reason.md) score.
 
-##### The Green Within, the Green Without {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/the-green-within-the-green-without"}
+##### The Green Within, the Green Without {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/the-green-within-the-green-without" data-subtype="signature"}
 
 
 *Whipping vines erupt from a foe's body to grasp at another close by.*
@@ -426,7 +426,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You [slide](../movement/forced-movement.md) one creature within 10 squares of the target up to 2 squares.
 
-##### Meteoric Introduction {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/meteoric-introduction"}
+##### Meteoric Introduction {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/meteoric-introduction" data-subtype="signature"}
 
 
 *You give your enemy a gentle tap-like an asteroid impact.*
@@ -441,7 +441,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + R damage; [push](../movement/forced-movement.md) 3
 - **17+:** 8 + R damage; [push](../movement/forced-movement.md) 4
 
-##### Ray of Agonizing Self-Reflection {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/ray-of-agonizing-self-reflection"}
+##### Ray of Agonizing Self-Reflection {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/ray-of-agonizing-self-reflection" data-subtype="signature"}
 
 
 *You inflict pain and doubt in equal measure.*
@@ -456,7 +456,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 4 + R corruption damage; R < AVERAGE, [slowed](../condition/slowed.md) (save ends)
 - **17+:** 6 + R corruption damage; R < STRONG, [slowed](../condition/slowed.md) (save ends)
 
-##### Unquiet Ground {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/unquiet-ground"}
+##### Unquiet Ground {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/unquiet-ground" data-subtype="signature"}
 
 
 *A sudden storm of detritus assaults your foes and leaves them struggling to move.*
@@ -473,7 +473,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** The ground beneath the area is [difficult terrain](../movement/difficult-terrain.md) for enemies.
 
-##### Viscous Fire {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/viscous-fire"}
+##### Viscous Fire {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/viscous-fire" data-subtype="signature"}
 
 
 *A jet of heavy fire erupts where you strike.*
@@ -560,7 +560,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 - **≤11:** 3 damage
 - **12-16:** 5 damage
-- **17+:** 8 damage; M < STRONG[, prone](../condition/prone.md)
+- **17+:** 8 damage; M < STRONG, [prone](../condition/prone.md)
 
 **Effect:** You must be touching the ground to use this ability. Additionally, you can choose a square of ground in the area that is unoccupied or is occupied by you or any ally. A pillar of earth rises out of the ground in that square, with a height in squares up to your [Reason](../rule/character/reason.md) score. The pillar can't collide with any creatures or objects, nor can it force creatures raised by it to collide with other creatures or objects.
 
@@ -640,7 +640,7 @@ As a 2nd-level [elementalist](elementalist.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/perk"}
 
-You gain one crafting, lore, or [supernatural](../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../chapter/perks.md).
+You gain one crafting, lore, or [supernatural](../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../chapter/heroes/perks.md).
 
 ### 2nd-Level Specialization Feature {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/2nd-level-specialization-feature"}
 
@@ -667,13 +667,13 @@ At the start of a combat encounter, you gain a number of [surges](../rule/resour
 
 #### Disciple of the Green {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/disciple-of-the-green"}
 
-You can use a maneuver to shapeshift into a type of creature on the Green Animal Forms table. While in [animal form](../complication/animal-form.md), you can speak, and you use your [Reason](../rule/character/reason.md) score to make [melee](../rule/combat/melee.md) [free strikes](../feature/common/main-actions/free-strike.md). Your statistics stay the same except as noted on the table.
+You can use a maneuver to shapeshift into a type of creature on the Green Animal Forms table. While in animal form, you can speak, and you use your [Reason](../rule/character/reason.md) score to make [melee](../rule/combat/melee.md) [free strikes](../feature/common/main-actions/free-strike.md). Your statistics stay the same except as noted on the table.
 
 Each form has a prerequisite level that you must attain before you can adopt it. Some animal forms grant you [temporary Stamina](../rule/health/temporary-stamina.md). You lose this [temporary Stamina](../rule/health/temporary-stamina.md) when you revert back to your true form.
 
-You choose a specific animal and appearance while in [animal form](../complication/animal-form.md). For example, if you become a rodent, you might become a mouse, a rat, a shrew, or any other [size](../rule/character/size.md) 1T animal who fits the rodent type. When you take on an [animal form](../complication/animal-form.md), your equipment either melds into your new form or falls undamaged to the ground (your choice). When you return to your true form, any melded gear reappears on your person.
+You choose a specific animal and appearance while in animal form. For example, if you become a rodent, you might become a mouse, a rat, a shrew, or any other [size](../rule/character/size.md) 1T animal who fits the rodent type. When you take on an animal form, your equipment either melds into your new form or falls undamaged to the ground (your choice). When you return to your true form, any melded gear reappears on your person.
 
-You can revert back to your true form as a maneuver. You can't enter an [animal form](../complication/animal-form.md) unless you are in your true form. When you are [dying](../rule/health/dying.md), you revert to your true form and can't [turn](../rule/combat/turn.md) back into an animal until you are no longer [dying](../rule/health/dying.md).
+You can revert back to your true form as a maneuver. You can't enter an animal form unless you are in your true form. When you are [dying](../rule/health/dying.md), you revert to your true form and can't turn back into an animal until you are no longer [dying](../rule/health/dying.md).
 
 ##### Green Animal Forms Table
 
@@ -713,9 +713,9 @@ You have the following ability.
 |-------------------------|---------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**        | **🎯 Special** |
 
-**Effect:** You open two [size](../rule/character/size.md) 1 portals in unoccupied spaces within [distance](../rule/combat/distance.md), which last until you move beyond [distance](../rule/combat/distance.md) from any portal, end the effect as a maneuver, or are [dying](../rule/health/dying.md). Each portal must be placed at a height of no more than 1 square above the ground. When you or any ally touch a portal, that creature can choose to be instantly [teleport](../movement/teleport.md)ed to an unoccupied space of their choice [adjacent](../rule/combat/adjacent.md) to the other portal. If an enemy is force moved into a portal, their [forced movement](../movement/forced-movement.md) ends and they emerge from the other portal in an unoccupied space chosen by the creature who force moved them.
+**Effect:** You open two [size](../rule/character/size.md) 1 portals in unoccupied spaces within [distance](../rule/combat/distance.md), which last until you move beyond [distance](../rule/combat/distance.md) from any portal, end the effect as a maneuver, or are [dying](../rule/health/dying.md). Each portal must be placed at a height of no more than 1 square above the ground. When you or any ally touch a portal, that creature can choose to be instantly [teleported](../movement/teleport.md) to an unoccupied space of their choice [adjacent](../rule/combat/adjacent.md) to the other portal. If an enemy is force moved into a portal, their [forced movement](../movement/forced-movement.md) ends and they emerge from the other portal in an unoccupied space chosen by the creature who force moved them.
 
-At the start of each of your [turns](../rule/combat/turn.md) while the portals are active, you can open a new portal connected to the others. If three or more portals are present, you and your allies choose which portal to emerge from when entering a portal, and a creature who [force move](../movement/forced-movement.md)s an enemy into a portal chooses that enemy's destination portal.
+At the start of each of your [turns](../rule/combat/turn.md) while the portals are active, you can open a new portal connected to the others. If three or more portals are present, you and your allies choose which portal to emerge from when entering a portal, and a creature who [force moves](../movement/forced-movement.md) an enemy into a portal chooses that enemy's destination portal.
 
 ### New 5-Essence Ability {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/new-5-essence-ability"}
 
@@ -764,7 +764,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-------------------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**              | **🎯 Self or one ally** |
 
-**Effect:** The target is [teleport](../movement/teleport.md)ed to another space within [distance](../rule/combat/distance.md). Make a [power roll](../rule/dice/power-roll.md) that affects each enemy [adjacent](../rule/combat/adjacent.md) to the target's new space.
+**Effect:** The target is [teleported](../movement/teleport.md) to another space within [distance](../rule/combat/distance.md). Make a [power roll](../rule/dice/power-roll.md) that affects each enemy [adjacent](../rule/combat/adjacent.md) to the target's new space.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
@@ -982,7 +982,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 
 #### Hide of Tenfold Shields {data-scc="mcdm.heroes.v1/feature.elementalist.level-5/hide-of-tenfold-shields" data-subclass="green"}
 
-Your animal forms become hardier. You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your level when you enter an [animal form](../complication/animal-form.md) in combat, which is added to any [temporary Stamina](../rule/health/temporary-stamina.md) provided by the [animal form](../complication/animal-form.md).
+Your animal forms become hardier. You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your level when you enter an [animal form](../feature/elementalist/level-2/disciple-of-the-green.md) in combat, which is added to any [temporary Stamina](../rule/health/temporary-stamina.md) provided by the [animal form](../feature/elementalist/level-2/disciple-of-the-green.md).
 
 Additionally, an [adjacent](../rule/combat/adjacent.md) ally can use a maneuver to pet you. If they do so, you can lose [temporary Stamina](../rule/health/temporary-stamina.md) down to a minimum of 0. The ally gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to the amount you lost.
 
@@ -1148,7 +1148,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** You [teleport](../movement/teleport.md) the target up to 6 squares.
 - **17+:** You [teleport](../movement/teleport.md) the target up to 8 squares.
 
-**Effect:** If the target is [teleport](../movement/teleport.md)ed to a space where they would fall, they immediately do so, treating the fall as if their [Agility](../rule/character/agility.md) score were 0. The target takes fire damage from the fall, and each enemy within 3 squares of where they land takes the same amount of fire damage. The ground within 3 squares of where the target lands is [difficult terrain](../movement/difficult-terrain.md).
+**Effect:** If the target is [teleported](../movement/teleport.md) to a space where they would fall, they immediately do so, treating the fall as if their [Agility](../rule/character/agility.md) score were 0. The target takes fire damage from the fall, and each enemy within 3 squares of where they land takes the same amount of fire damage. The ground within 3 squares of where the target lands is [difficult terrain](../movement/difficult-terrain.md).
 
 #### The Wode Remembers and Returns {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-6/the-wode-remembers-and-returns" data-cost="9 Essence"}
 
@@ -1214,9 +1214,9 @@ Additionally, your [Mantle of Essence](../feature/elementalist/level-4/mantle-of
 
 #### Chimeric Manifestation {data-scc="mcdm.heroes.v1/feature.elementalist.level-8/chimeric-manifestation" data-subclass="green"}
 
-Nature isn't static and unchanging, and neither are you. You can enter or exit your [animal form](../complication/animal-form.md) as a [free maneuver](../rule/combat/free-maneuver.md) the first time you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature on your [turn](../rule/combat/turn.md).
+Nature isn't static and unchanging, and neither are you. You can enter or exit your [animal form](../feature/elementalist/level-2/disciple-of-the-green.md) as a [free maneuver](../rule/combat/free-maneuver.md) the first time you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature on your [turn](../rule/combat/turn.md).
 
-Additionally, whenever you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature, you can select an additional [animal form](../complication/animal-form.md) and gain the positive benefits from both forms. You can choose the size of either animal, and if both animal forms grant you the same benefit, you can choose whichever you prefer. You gain the highest [speed](../rule/character/speed.md) between the two animal forms and have all types of movement from both forms.
+Additionally, whenever you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature, you can select an additional [animal form](../feature/elementalist/level-2/disciple-of-the-green.md) and gain the positive benefits from both forms. You can choose the size of either animal, and if both animal forms grant you the same benefit, you can choose whichever you prefer. You gain the highest [speed](../rule/character/speed.md) between the two animal forms and have all types of movement from both forms.
 
 You can only combine animal forms whose levels add up to 12 or less. For example, you can combine a shark (8th level) with a horse (4th level), but you can't combine a shark with a bear (5th level).
 
@@ -1233,7 +1233,7 @@ You have the following ability.
 ##### Summon Source of Earth {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-8/summon-source-of-earth" data-subclass="earth"}
 
 
-*The ground rumbles as an elemental [bursts](../rule/combat/burst.md) forth, ready to serve.*
+*The ground rumbles as an elemental bursts forth, ready to serve.*
 
 | **Earth, Magic, [Ranged](../rule/combat/ranged.md)** | **[Main action](../rule/combat/turn.md)** |
 |--------------------------|----------------:|
@@ -1290,7 +1290,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |--------------------------|----------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**         |  **🎯 Special** |
 
-**Effect:** A [size](../rule/character/size.md) 5 tree appears in an unoccupied space within [distance](../rule/combat/distance.md). The tree has 100 [Stamina](../rule/health/stamina.md) and can't be [force moved](../movement/forced-movement.md). You and any ally can touch the tree to use the [Catch Breath](../feature/common/maneuvers/catch-breath.md) maneuver as a [free maneuver](../rule/combat/free-maneuver.md). Additionally, when you start your [turn](../rule/combat/turn.md) with [line of effect](../rule/combat/line-of-effect.md) to the tree, you can end one effect on yourself that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of your [turn](../rule/combat/turn.md), or you can stand up if you [are prone](../condition/prone.md). Each ally within [distance](../rule/combat/distance.md) also gains this benefit.
+**Effect:** A [size](../rule/character/size.md) 5 tree appears in an unoccupied space within [distance](../rule/combat/distance.md). The tree has 100 [Stamina](../rule/health/stamina.md) and can't be [force moved](../movement/forced-movement.md). You and any ally can touch the tree to use the [Catch Breath](../feature/common/maneuvers/catch-breath.md) maneuver as a [free maneuver](../rule/combat/free-maneuver.md). Additionally, when you start your [turn](../rule/combat/turn.md) with [line of effect](../rule/combat/line-of-effect.md) to the tree, you can end one effect on yourself that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of your [turn](../rule/combat/turn.md), or you can stand up if you are [prone](../condition/prone.md). Each ally within [distance](../rule/combat/distance.md) also gains this benefit.
 
 Each enemy who ends their [turn](../rule/combat/turn.md) within 3 squares of the tree is [restrained](../condition/restrained.md) until the end of their next [turn](../rule/combat/turn.md). A creature [restrained](../condition/restrained.md) this way can use a main action to end the effect early.
 
@@ -1333,11 +1333,11 @@ Each enemy who ends their [turn](../rule/combat/turn.md) within 3 squares of the
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
-- **≤11:** M < WEAK[, prone](../condition/prone.md)
-- **12-16:** M < AVERAGE[, prone](../condition/prone.md)
-- **17+:** M < STRONG[, prone](../condition/prone.md)
+- **≤11:** M < WEAK, [prone](../condition/prone.md)
+- **12-16:** M < AVERAGE, [prone](../condition/prone.md)
+- **17+:** M < STRONG, [prone](../condition/prone.md)
 
-**Effect:** You create a fissure in the ground [adjacent](../rule/combat/adjacent.md) to you that is a 10 x 2 line and 6 squares deep. Each creature in the area who [is prone](../condition/prone.md) and [size](../rule/character/size.md) 2 or smaller falls in. Other creatures can enter the fissure or can [shift](../movement/shifting.md) to the nearest unoccupied space of their choice outside it.
+**Effect:** You create a fissure in the ground [adjacent](../rule/combat/adjacent.md) to you that is a 10 x 2 line and 6 squares deep. Each creature in the area who is [prone](../condition/prone.md) and [size](../rule/character/size.md) 2 or smaller falls in. Other creatures can enter the fissure or can [shift](../movement/shifting.md) to the nearest unoccupied space of their choice outside it.
 
 ## 9th-Level Features
 
@@ -1452,7 +1452,7 @@ Additionally, as a [respite](../rule/resource/respite.md) activity, you can shap
 
 The damage [bonus](../rule/dice/bonuses-and-penalties.md) of your Acolyte of Fire feature increases to +5 and applies to all your magic abilities.
 
-Additionally, your [Return to Formlessness](../feature/ability/elementalist/level-1/return-to-formlessness.md) ability can be used on [supernatural](../rule/general/supernatural.md) objects (but not on artifacts). When you melt a treasure (see Chapter 13: [Rewards](../chapter/rewards.md)), you gain breath equal to its [echelon](../rule/general/echelon.md).
+Additionally, your [Return to Formlessness](../feature/ability/elementalist/level-1/return-to-formlessness.md) ability can be used on [supernatural](../rule/general/supernatural.md) objects (but not on artifacts). When you melt a treasure (see Chapter 13: [Rewards](../chapter/heroes/rewards.md)), you gain breath equal to its [echelon](../rule/general/echelon.md).
 
 #### Master of Green {data-scc="mcdm.heroes.v1/feature.elementalist.level-10/master-of-green" data-subclass="green"}
 

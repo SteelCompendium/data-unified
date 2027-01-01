@@ -1,5 +1,24 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one of your domains. You gain a [heroic ability](../../../rule/general/heroic-ability.md) from that domain, as shown on the 6th-Level [Conduit](../../../class/conduit.md) Domain Abilities table.
+    - effect: |-
+        ###### 6th-Level Conduit Domain Abilities Table
+
+        | Domain     | Ability                    |
+        |------------|----------------------------|
+        | Creation   | Gods' Machine              |
+        | Death      | [Aura of Souls](../../ability/conduit/level-6/aura-of-souls.md)              |
+        | Fate       | [Your Story Ends Here](../../ability/conduit/level-6/your-story-ends-here.md)       |
+        | Knowledge  | [Invocation of Undoing](../../ability/conduit/level-6/invocation-of-undoing.md)      |
+        | Life       | [Revitalizing Grace](../../ability/conduit/level-6/revitalizing-grace.md)         |
+        | Love       | [Lauded by God](../../ability/conduit/level-6/lauded-by-god.md)              |
+        | Nature     | [Spirit Stampede](../../ability/conduit/level-6/spirit-stampede.md)            |
+        | Protection | [Cuirass of the Gods](../../ability/conduit/level-6/cuirass-of-the-gods.md)        |
+        | Storm      | [Lightning Lord](../../ability/conduit/level-6/lightning-lord.md)             |
+        | Sun        | [Blessing of the Midday Sun](../../ability/conduit/level-6/blessing-of-the-midday-sun.md) |
+        | Trickery   | [Invocation of Mystery](../../ability/conduit/level-6/invocation-of-mystery.md)      |
+        | War        | [Blade of the Heavens](../../ability/conduit/level-6/blade-of-the-heavens.md)       |
 level: "6"
 name: 6th-Level Domain Ability
 scc: mcdm.heroes.v1/feature.conduit.level-6/6th-level-domain-ability
@@ -47,9 +66,9 @@ Choose one of your domains. You gain a [heroic ability](../../../rule/general/he
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Intuition](../../../rule/character/intuition.md):**
 
-- **≤11:** 8 + I damage; A < WEAK, [prone and](../../../condition/prone.md) [restrained](../../../condition/restrained.md) (save ends)
-- **12-16:** 12 + I damage; A < AVERAGE, [prone and](../../../condition/prone.md) [restrained](../../../condition/restrained.md) (save ends)
-- **17+:** 16 + I damage; A < STRONG, [prone and](../../../condition/prone.md) [restrained](../../../condition/restrained.md) (save ends)
+- **≤11:** 8 + I damage; A < WEAK, [prone](../../../condition/prone.md) and [restrained](../../../condition/restrained.md) (save ends)
+- **12-16:** 12 + I damage; A < AVERAGE, [prone](../../../condition/prone.md) and [restrained](../../../condition/restrained.md) (save ends)
+- **17+:** 16 + I damage; A < STRONG, [prone](../../../condition/prone.md) and [restrained](../../../condition/restrained.md) (save ends)
 
 ### Blessing of the Midday Sun {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/blessing-of-the-midday-sun" data-cost="9 Piety" data-subclass="sun"}
 
@@ -134,7 +153,7 @@ Once on each subsequent [turn](../../../rule/combat/turn.md), you can use a [fre
 ### Lightning Lord {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/lightning-lord" data-cost="9 Piety" data-subclass="storm"}
 
 
-*Lightning [bursts](../../../rule/combat/burst.md) forth from your body in several directions.*
+*Lightning bursts forth from your body in several directions.*
 
 | **Area, Magic**                    |               **[Main action](../../../rule/combat/turn.md)** |
 |------------------------------------|------------------------------:|
@@ -170,9 +189,9 @@ Once on each subsequent [turn](../../../rule/combat/turn.md), you can use a [fre
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Intuition](../../../rule/character/intuition.md):**
 
-- **≤11:** 5 damage; M < WEAK, [prone and](../../../condition/prone.md) can't stand (save ends)
-- **12-16:** 8 damage; M < AVERAGE, [prone and](../../../condition/prone.md) can't stand (save ends)
-- **17+:** 11 damage; M < STRONG, [prone and](../../../condition/prone.md) can't stand (save ends)
+- **≤11:** 5 damage; M < WEAK, [prone](../../../condition/prone.md) and can't stand (save ends)
+- **12-16:** 8 damage; M < AVERAGE, [prone](../../../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 damage; M < STRONG, [prone](../../../condition/prone.md) and can't stand (save ends)
 
 ### Your Story Ends Here {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/your-story-ends-here" data-cost="9 Piety" data-subclass="fate"}
 

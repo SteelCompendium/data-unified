@@ -19,7 +19,7 @@ type: title
 
 **Effect:** Choose one of the following benefits:
 
-- *Dirty Fighting:* While you are standing, your [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) gain a +3 damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) against [prone creature](scc.v1:mcdm.heroes.v1/condition/prone)s. Additionally, being prone doesn't impose a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on your [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike).
+- *Dirty Fighting:* While you are standing, your [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) gain a +3 damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) against [prone creatures](scc.v1:mcdm.heroes.v1/condition/prone). Additionally, being prone doesn't impose a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on your [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike).
 - *Foes as Weapons:* Whenever you have a creature of your [size](scc.v1:mcdm.heroes.v1/rule.character/size) or smaller [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), you can use them as a weapon when you make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) weapon free strike. Both the target and the [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) enemy take the [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'s damage.
 - *Instant Celebrity:* You earn 1 [Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown).
 - *Showstopper:* You have the following ability, which can be paid for using the [Heroic Resource](scc.v1:mcdm.heroes.v1/rule.resource/heroic-resource) of your class.

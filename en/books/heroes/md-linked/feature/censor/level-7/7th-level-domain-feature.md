@@ -1,5 +1,24 @@
 ---
 class: censor
+effects:
+    - effect: You gain a domain feature from your domain, as shown on the 7th-Level [Censor](../../../class/censor.md) Domain Features table.
+    - effect: |-
+        ###### 7th-Level Censor Domain Features Table
+
+        | Domain     | Feature                      |
+        |------------|------------------------------|
+        | Creation   | [Divine Quartermaster](divine-quartermaster.md)         |
+        | Death      | [Word of Death Deferred](word-of-death-deferred.md)       |
+        | Fate       | [Word of Fate Denied](word-of-fate-denied.md)          |
+        | Knowledge  | [Gods' Library](gods-library.md)                |
+        | Life       | [Font of Grace](font-of-grace.md)                |
+        | Love       | [Covenant of the Heart](covenant-of-the-heart.md)        |
+        | Nature     | [Nature's Bounty](natures-bounty.md)              |
+        | Protection | [Blessing of Iron](blessing-of-iron.md)             |
+        | Storm      | [Ride the Lightning](ride-the-lightning.md)           |
+        | Sun        | [Light of the Burning Sun](light-of-the-burning-sun.md)     |
+        | Trickery   | [Trinity of Trickery](../../ability/censor/level-7/trinity-of-trickery.md)          |
+        | War        | [Your Triumphs Are Remembered](your-triumphs-are-remembered.md) |
 level: "7"
 name: 7th-Level Domain Feature
 scc: mcdm.heroes.v1/feature.censor.level-7/7th-level-domain-feature
@@ -15,10 +34,10 @@ You gain a domain feature from your domain, as shown on the 7th-Level [Censor](.
 | Creation   | [Divine Quartermaster](divine-quartermaster.md)         |
 | Death      | [Word of Death Deferred](word-of-death-deferred.md)       |
 | Fate       | [Word of Fate Denied](word-of-fate-denied.md)          |
-| Knowledge  | Gods' Library                |
+| Knowledge  | [Gods' Library](gods-library.md)                |
 | Life       | [Font of Grace](font-of-grace.md)                |
 | Love       | [Covenant of the Heart](covenant-of-the-heart.md)        |
-| Nature     | Nature's Bounty              |
+| Nature     | [Nature's Bounty](natures-bounty.md)              |
 | Protection | [Blessing of Iron](blessing-of-iron.md)             |
 | Storm      | [Ride the Lightning](ride-the-lightning.md)           |
 | Sun        | [Light of the Burning Sun](light-of-the-burning-sun.md)     |
@@ -42,7 +61,7 @@ You can maintain bonds with up to three willing creatures using your [Invocation
 |-------------------|--------------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**  | **🎯 Self and each ally** |
 
-**Effect:** Each target is [teleport](../../../movement/teleport.md)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../../../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
+**Effect:** Each target is [teleported](../../../movement/teleport.md) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../../../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
 
 ## Divine Quartermaster {data-scc="mcdm.heroes.v1/feature.censor.level-7/divine-quartermaster" data-subclass="creation"}
 

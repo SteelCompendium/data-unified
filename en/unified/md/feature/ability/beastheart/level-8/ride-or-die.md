@@ -1,5 +1,5 @@
 ---
-action_type: Main action
+action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
 cost: 11 Ferocity
 distance: Self
@@ -18,7 +18,7 @@ type: ability
 
 *Your enemies might be stronger than you, but that's why you're not alone.*
 
-| **Beastheart** | **Main action** |
+| **Beastheart** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |----------------|----------------:|
 | **📏 Self**    | **🎯 Self**     |
 

@@ -1,9 +1,9 @@
 cost: 11 Ferocity
-distance: Melee 1
+distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1'
 effects:
-    - effect: Your companion [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) up to their speed.
+    - effect: Your companion [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
       tier1: 13 + I psychic damage; P < WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)
       tier2: 20 + I psychic damage; P < AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)
       tier3: 27 + I psychic damage; P < STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)
@@ -12,14 +12,14 @@ flavor: Your companion appears next to their victim in the guise of a heart-stop
 keywords:
     - Companion
     - Magic
-    - Melee
-    - Strike
+    - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+    - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
     - Weapon
 metadata:
-    action_type: Main action
+    action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: beastheart
-    content: "*Your companion appears next to their victim in the guise of a heart-stopping nightmare.*\n\n| **Companion, Magic, Melee, Strike, Weapon** | **Main action** |\n|---------------------------------------------|----------------:|\n| **\U0001F4CF Melee 1**                              | **\U0001F3AF One creature** |\n\n**Effect:** Your companion [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) up to their speed.\n\n**Power Roll + Intuition:**\n\n- **≤11:** 13 + I psychic damage; P < WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **12-16:** 20 + I psychic damage; P < AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **17+:** 27 + I psychic damage; P < STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
-    distance: Melee 1
+    content: "*Your companion appears next to their victim in the guise of a heart-stopping nightmare.*\n\n| **Companion, Magic, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|---------------------------------------------|----------------:|\n| **\U0001F4CF [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1**                              | **\U0001F3AF One creature** |\n\n**Effect:** Your companion [teleports](scc.v1:mcdm.heroes.v1/movement/teleport) up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition):**\n\n- **≤11:** 13 + I psychic damage; P < WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **12-16:** 20 + I psychic damage; P < AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **17+:** 27 + I psychic damage; P < STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
+    distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1'
     feature_type: ability
     flavor: Your companion appears next to their victim in the guise of a heart-stopping nightmare.
     item_id: behold-the-face-of-chaos
@@ -27,8 +27,8 @@ metadata:
     keywords:
         - Companion
         - Magic
-        - Melee
-        - Strike
+        - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+        - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
         - Weapon
     level: 9
     scc:
@@ -39,4 +39,4 @@ metadata:
 name: Behold the Face of Chaos
 target: One creature
 type: feature
-usage: Main action
+usage: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'

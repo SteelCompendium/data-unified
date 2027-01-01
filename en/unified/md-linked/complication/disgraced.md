@@ -7,7 +7,7 @@ scc: mcdm.heroes.v1/complication/disgraced
 type: complication
 ---
 
-You're a [disgraced](disgraced.md) member of a powerful family or guild, having been turned out by your relatives or peers. Those you were once close to won't give you the time of day anymore, much less lend a helping hand, until you clear your name or clean up your act.
+You're a disgraced member of a powerful family or guild, having been turned out by your relatives or peers. Those you were once close to won't give you the time of day anymore, much less lend a helping hand, until you clear your name or clean up your act.
 
 **Benefit:** You earn 1 [Renown](../rule/resource/renown.md), and you have one skill of your choice from the interpersonal or [intrigue skill group](../skill/group/intrigue.md).
 

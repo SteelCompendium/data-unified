@@ -4,10 +4,10 @@ class: beastheart
 companion: basilisk
 distance: Melee 1 or ranged 5
 effects:
-    - effect: The target takes corruption damage equal to 3 + the basilisk's Might score and is stoned (save ends) (see [Stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md)).
+    - effect: The target takes corruption damage equal to 3 + the basilisk's [Might](../../../../../../rule/character/might.md) score and is [stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md) (save ends) (see [Stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md)).
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: While stoned this way, the target is also [slowed](../../../../../../condition/slowed.md).
+      effect: While [stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md) this way, the target is also [slowed](../../../../../../condition/slowed.md).
 feature_type: ability
 file_basename: petrify
 file_dpath: feature/ability/companion/beastheart/basilisk/level-1
@@ -32,10 +32,10 @@ type: ability
 ```ds-feature
 distance: Melee 1 or ranged 5
 effects:
-    - effect: The target takes corruption damage equal to 3 + the basilisk's Might score and is stoned (save ends) (see [Stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md)).
+    - effect: The target takes corruption damage equal to 3 + the basilisk's [Might](../../../../../../rule/character/might.md) score and is [stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md) (save ends) (see [Stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md)).
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: While stoned this way, the target is also [slowed](../../../../../../condition/slowed.md).
+      effect: While [stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md) this way, the target is also [slowed](../../../../../../condition/slowed.md).
 feature_type: ability
 flavor: Transfixed by the basilisk's magical gaze or struck by their poisoned claws, the foe's body begins to calcify.
 keywords:
@@ -50,10 +50,10 @@ metadata:
     companion: basilisk
     distance: Melee 1 or ranged 5
     effects:
-        - effect: The target takes corruption damage equal to 3 + the basilisk's Might score and is stoned (save ends) (see [Stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md)).
+        - effect: The target takes corruption damage equal to 3 + the basilisk's [Might](../../../../../../rule/character/might.md) score and is [stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md) (save ends) (see [Stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md)).
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: While stoned this way, the target is also [slowed](../../../../../../condition/slowed.md).
+          effect: While [stoned](../../../../../companion/beastheart/basilisk/level-1/stoned.md) this way, the target is also [slowed](../../../../../../condition/slowed.md).
     flavor: Transfixed by the basilisk's magical gaze or struck by their poisoned claws, the foe's body begins to calcify.
     keywords:
         - Companion

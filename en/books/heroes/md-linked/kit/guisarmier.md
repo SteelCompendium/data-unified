@@ -29,7 +29,7 @@ You wear medium armor and wield a polearm.
 
 ## Signature Ability
 
-### Forward Thrust, Backward Smash {data-scc="mcdm.heroes.v1/feature.ability.guisarmier/forward-thrust-backward-smash"}
+### Forward Thrust, Backward Smash {data-scc="mcdm.heroes.v1/feature.ability.guisarmier/forward-thrust-backward-smash" data-subtype="signature"}
 
 *In your hands, the haft is as good as the head.*
 

@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: All of your [characteristics](../../../rule/character/characteristic.md) increase by 1, to a maximum score of 4.
 feature_source: summoner
 level: "7"
 name: Characteristic Increase

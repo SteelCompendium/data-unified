@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: Your [Reason](../../../rule/character/reason.md) and [Presence](../../../rule/character/presence.md) scores each increase to 3.
 feature_type: feature
 file_basename: characteristic-increase
 file_dpath: feature/talent/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: Your [Reason](../../../rule/character/reason.md) and [Presence](../../../rule/character/presence.md) scores each increase to 3.
     level: "4"
     name: Characteristic Increase
     scc: mcdm.heroes.v1/feature.talent.level-4/characteristic-increase

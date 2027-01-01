@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You exhibit a small spark of your deity's power, causing creatures to trust or fear you, depending on what you need. You gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) made to intimidate or persuade others.
 feature_type: feature
 file_basename: stalwart-icon
 file_dpath: feature/censor/level-2
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You exhibit a small spark of your deity's power, causing creatures to trust or fear you, depending on what you need. You gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) made to intimidate or persuade others.
     level: "2"
     name: Stalwart Icon
     scc: mcdm.heroes.v1/feature.censor.level-2/stalwart-icon

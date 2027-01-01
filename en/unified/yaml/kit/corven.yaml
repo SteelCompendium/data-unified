@@ -1,6 +1,9 @@
-content: "With this stormwight kit, you channel your [primordial ferocity](scc.v1:mcdm.heroes.v1/feature.fury.level-10/primordial-ferocity) into the form of a crow, becoming stealthy and quick. [Corven](scc.v1:mcdm.heroes.v1/kit/corven) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.\n\n##### Signature Ability\n\n###### Wing Buffet\n\n*Foes who try to close in around you do so at their peril.*\n\n| **Area, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), Weapon** |               **Main action** |\n|-------------------------|------------------------------:|\n| **\U0001F4CF 1 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)**          | **\U0001F3AF Each enemy in the area** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility):**\n\n- **≤11:** 3 damage\n- **12-16:** 6 damage\n- **17+:** 8 damage\n\n**Effect:** You can [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares before or after making the [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll)."
+content: "With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. [Corven](scc.v1:mcdm.heroes.v1/kit/corven) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.\n\n##### Signature Ability\n\n###### Wing Buffet\n\n*Foes who try to close in around you do so at their peril.*\n\n| **Area, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), Weapon** |               **Main action** |\n|-------------------------|------------------------------:|\n| **\U0001F4CF 1 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)**          | **\U0001F3AF Each enemy in the area** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility):**\n\n- **≤11:** 3 damage\n- **12-16:** 6 damage\n- **17+:** 8 damage\n\n**Effect:** You can [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares before or after making the [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll)."
+disengage_bonus: "+1"
+equipment_text: You wear no armor and wield only your unarmed [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike)—which become devastating natural weapons as your ferocity grows.
 flavor: With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. Corven are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 kit_type: Martial
+melee_damage_bonus: +2/+2/+2
 name: Corven
 scc: mcdm.heroes.v1/kit/corven
 signature_ability:
@@ -38,4 +41,6 @@ signature_ability:
     target: Each enemy in the area
     type: feature
     usage: Main action
+speed_bonus: "+3"
+stamina_bonus: +3 per [echelon](scc.v1:mcdm.heroes.v1/rule.general/echelon)
 type: kit

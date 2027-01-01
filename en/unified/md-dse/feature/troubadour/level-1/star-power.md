@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: star-power
 file_dpath: feature/troubadour/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Star Power
     scc: mcdm.heroes.v1/feature.troubadour.level-1/star-power

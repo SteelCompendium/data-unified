@@ -1,5 +1,19 @@
 ---
 class: shadow
+effects:
+    - effect: Your [shadow college](../level-1/shadow-college.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Black Ash Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Caustic Alchemy Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Harlequin Mask Abilities
+
+        Choose one of the following abilities.
 level: "6"
 name: 6th-Level College Ability
 scc: mcdm.heroes.v1/feature.shadow.level-6/6th-level-college-ability
@@ -53,7 +67,7 @@ Choose one of the following abilities.
 |------------------|-----------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10** | **🎯 Three creatures** |
 
-**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../../common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its [potency](../../../rule/character/potency.md) at the end of the encounter.
+**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../../common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its potency at the end of the encounter.
 
 A creature who drinks the potion can spend up to 2 [Recoveries](../../../rule/health/recoveries.md), and has acid immunity, fire immunity, or poison immunity (their choice) equal to your level until the end of the encounter.
 
@@ -66,7 +80,7 @@ A creature who drinks the potion can spend up to 2 [Recoveries](../../../rule/he
 |------------------|-----------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10** | **🎯 Three creatures** |
 
-**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../../common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its [potency](../../../rule/character/potency.md) at the end of the encounter.
+**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../../common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its potency at the end of the encounter.
 
 A creature who drinks the potion receives benefits based on your [power roll](../../../rule/dice/power-roll.md).
 
@@ -74,7 +88,7 @@ A creature who drinks the potion receives benefits based on your [power roll](..
 
 - **≤11:** The creature's [speed](../../../rule/character/speed.md) is increased by 2 until the end of the encounter.
 - **12-16:** The creature can [fly](../../../movement/fly.md) until the end of the encounter.
-- **17+:** The creature [turns](../../../rule/combat/turn.md) invisible until the end of their next [turn](../../../rule/combat/turn.md).
+- **17+:** The creature turns invisible until the end of their next [turn](../../../rule/combat/turn.md).
 
 ## 6th-Level Harlequin Mask Abilities
 

@@ -1,20 +1,20 @@
 ---
-action_type: Maneuver
+action_type: '[Maneuver](../../../../rule/combat/turn.md)'
 class: beastheart
 distance: Self
 effects:
-    - effect: You must spend a Recovery without regaining Stamina. Your partner gains temporary Stamina equal to your recovery value as they leap out of your chest. Your partner [teleports](../../../../movement/teleport.md) to your space from any distance, even if they don't have line of effect to you.
+    - effect: You must spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md). Your partner gains [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md) as they leap out of your chest. Your partner [teleports](../../../../movement/teleport.md) to your space from any distance, even if they don't have [line of effect](../../../../rule/combat/line-of-effect.md) to you.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: Your partner can [shift](../../../../movement/shifting.md) up to their speed.
+      effect: Your partner can [shift](../../../../movement/shifting.md) up to their [speed](../../../../rule/character/speed.md).
     - cost: Spend 1–5 Ferocity
-      effect: Your partner gains additional temporary Stamina equal to their Might score for each ferocity spent this way.
+      effect: Your partner gains additional [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to their [Might](../../../../rule/character/might.md) score for each ferocity spent this way.
     - cost: Spend 5 Ferocity
-      effect: You restore your dead partner to life with 1 Stamina, even if their body was destroyed. They gain no temporary Stamina if you use this ability this way.
+      effect: You restore your dead partner to life with 1 [Stamina](../../../../rule/health/stamina.md), even if their body was destroyed. They gain no [temporary Stamina](../../../../rule/health/temporary-stamina.md) if you use this ability this way.
 flavor: '"Better look away—this might not be pretty."'
 keywords:
     - Magic
-    - Ranged
+    - '[Ranged](../../../../rule/combat/ranged.md)'
 level: "1"
 name: Heart of the Beast
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-1/heart-of-the-beast
@@ -24,14 +24,14 @@ type: ability
 
 *"Better look away—this might not be pretty."*
 
-| **Magic, Ranged** | **Maneuver** |
+| **Magic, [Ranged](../../../../rule/combat/ranged.md)** | **[Maneuver](../../../../rule/combat/turn.md)** |
 |-------------------|-------------:|
 | **📏 Self**       | **🎯 Self**  |
 
-**Effect:** You must spend a Recovery without regaining Stamina. Your partner gains temporary Stamina equal to your recovery value as they leap out of your chest. Your partner [teleports](../../../../movement/teleport.md) to your space from any distance, even if they don't have line of effect to you.
+**Effect:** You must spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md). Your partner gains [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md) as they leap out of your chest. Your partner [teleports](../../../../movement/teleport.md) to your space from any distance, even if they don't have [line of effect](../../../../rule/combat/line-of-effect.md) to you.
 
-**Spend 1 Ferocity:** Your partner can [shift](../../../../movement/shifting.md) up to their speed.
+**Spend 1 Ferocity:** Your partner can [shift](../../../../movement/shifting.md) up to their [speed](../../../../rule/character/speed.md).
 
-**Spend 1–5 Ferocity:** Your partner gains additional temporary Stamina equal to their Might score for each ferocity spent this way.
+**Spend 1–5 Ferocity:** Your partner gains additional [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to their [Might](../../../../rule/character/might.md) score for each ferocity spent this way.
 
-**Spend 5 Ferocity:** You restore your dead partner to life with 1 Stamina, even if their body was destroyed. They gain no temporary Stamina if you use this ability this way.
+**Spend 5 Ferocity:** You restore your dead partner to life with 1 [Stamina](../../../../rule/health/stamina.md), even if their body was destroyed. They gain no [temporary Stamina](../../../../rule/health/temporary-stamina.md) if you use this ability this way.

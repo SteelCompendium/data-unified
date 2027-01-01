@@ -1,12 +1,14 @@
 ---
 class: conduit
+effects:
+    - effect: Your god answers a prayer with enhancements to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](conduit-ward.md) below) by praying to your god as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](prayer-of-distance.md).)
 level: "1"
 name: Prayer
 scc: mcdm.heroes.v1/feature.conduit.level-1/prayer
 type: feature
 ---
 
-Your god answers a prayer with [enhancements](../../../rule/treasure/enhancement.md) to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](conduit-ward.md) below) by praying to your god as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](prayer-of-distance.md).)
+Your god answers a prayer with enhancements to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](conduit-ward.md) below) by praying to your god as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](prayer-of-distance.md).)
 
 ## Prayer of Destruction {data-scc="mcdm.heroes.v1/feature.conduit.level-1/prayer-of-destruction"}
 

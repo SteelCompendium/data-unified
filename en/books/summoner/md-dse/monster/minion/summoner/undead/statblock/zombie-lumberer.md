@@ -16,7 +16,6 @@ item_name: Zombie Lumberer
 keywords:
     - Undead
 might: 2
-movement: —
 name: Zombie Lumberer
 organization: Minion
 presence: 1
@@ -60,7 +59,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.undead.statblock/zombie-lumberer
     source: mcdm.summoner.v1
 might: 2
-movement: —
 name: Zombie Lumberer
 organization: Minion
 presence: 1

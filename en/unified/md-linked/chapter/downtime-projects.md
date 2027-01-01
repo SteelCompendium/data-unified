@@ -61,7 +61,7 @@ If you know the language of a [project source](../rule/downtime/project-source.m
 
 Heroes sometimes find guides—special books, schematics, knowledgeable [NPCs](../rule/general/npc.md), [supernatural](../rule/general/supernatural.md) recordings, and so forth—providing important and easy-to-understand information relating to a downtime project. Each guide has a knowledge value and a connection to a specific project that greatly decreases the time required to complete the project. When a hero studies a guide as a [respite](../rule/resource/respite.md) activity, they gain the guide's knowledge value as [project points](../rule/downtime/project-points.md) toward its project. The guide can't be used with that specific instance of the project again, though it can be used for a different project of the same type.
 
-Guides are awarded at the Director's discretion, usually as a tool that can be used to increase the [speed](../rule/character/speed.md) of complex projects for campaigns with little downtime. For example, the Build Airship downtime project has a project goal of 3,000, requiring a fair bit of downtime. But if a hero finds a manual that describes how to craft an airship and grants them 1,000 or more [project points](../rule/downtime/project-points.md) toward the Build Airship project, the crafting time can be significantly reduced.
+Guides are awarded at the Director's discretion, usually as a tool that can be used to increase the speed of complex projects for campaigns with little downtime. For example, the Build Airship downtime project has a project goal of 3,000, requiring a fair bit of downtime. But if a hero finds a manual that describes how to craft an airship and grants them 1,000 or more [project points](../rule/downtime/project-points.md) toward the Build Airship project, the crafting time can be significantly reduced.
 
 A guide must provide its information in a language you understand for you to gain its full benefit. If a guide uses a language related to one you know, you gain only half the guide's knowledge value (rounded down) as [project points](../rule/downtime/project-points.md) toward your project.
 
@@ -122,9 +122,9 @@ Unless a project has an event table of its own, the Director uses the Crafting a
 
 When you start this project, you hire a crew of carpenters, mages, and shipwrights who work in the area where the project is undertaken, with these artisans building the ship for you. You can make a [project roll](../rule/downtime/project-roll.md) whenever you are overseeing the project, which you might be able to do remotely through the use of magic or psionics.
 
-When the project is completed, you have an airship. You and any creatures you designate can operate the ship by touching the ship's wheel. During combat, a creature touching the wheel can use a maneuver to make the ship move up to 10 squares. The ship can be moved only once per round. Out of combat, the ship has a [speed](../rule/character/speed.md) of 130 miles per day.
+When the project is completed, you have an airship. You and any creatures you designate can operate the ship by touching the ship's wheel. During combat, a creature touching the wheel can use a maneuver to make the ship move up to 10 squares. The ship can be moved only once per round. Out of combat, the ship has a speed of 130 miles per day.
 
-An airship is an object (giving it [damage immunity](../rule/damage/damage-immunity.md) all to poison and psychic damage) and can take 200 damage before it is destroyed. If the damage the ship takes is not too severe (as the Director determines), as long as you have access to materials that can repair the ship, you can restore it back to its original [condition](../rule/combat/condition.md) as a [respite](../rule/resource/respite.md) activity.
+An airship is an object (giving it [damage immunity](../rule/damage/damage-immunity.md) all to poison and psychic damage) and can take 200 damage before it is destroyed. If the damage the ship takes is not too severe (as the Director determines), as long as you have access to materials that can repair the ship, you can restore it back to its original condition as a [respite](../rule/resource/respite.md) activity.
 
 #### Build or Repair Road {data-scc="mcdm.heroes.v1/project/build-or-repair-road"}
 
@@ -177,13 +177,13 @@ Time spent traveling between locations on the road is cut in half. Access to res
 
 **Project Goal:** 1,500
 
-When you complete this project, you end up with a 3-square-by-3 square [teleport](../movement/teleport.md)ation platform activated by a [supernatural](../rule/general/supernatural.md) password. The platform is permanently affixed to the ground in the location where you create it. Any creature with the password can use the [teleport](../movement/teleport.md)ation platform to instantly [teleport](../movement/teleport.md) any creatures or objects on the platform to a location they know, including another [teleport](../movement/teleport.md)ation platform whose [supernatural](../rule/general/supernatural.md) password they know. You and any creature you designate upon completion of the activity can change the password as a [respite](../rule/resource/respite.md) activity.
+When you complete this project, you end up with a 3-square-by-3 square [teleportation](../movement/teleport.md) platform activated by a [supernatural](../rule/general/supernatural.md) password. The platform is permanently affixed to the ground in the location where you create it. Any creature with the password can use the [teleportation](../movement/teleport.md) platform to instantly [teleport](../movement/teleport.md) any creatures or objects on the platform to a location they know, including another [teleportation](../movement/teleport.md) platform whose [supernatural](../rule/general/supernatural.md) password they know. You and any creature you designate upon completion of the activity can change the password as a [respite](../rule/resource/respite.md) activity.
 
-Each time the [teleport](../movement/teleport.md)ation platform is used, the chance of it malfunctioning and [teleporting](../movement/teleport.md) creatures or objects on it to a random platform increases by 1 percent (to a maximum of 50 percent). You can restore the platform back to its original [condition](../rule/combat/condition.md) and reset this chance of malfunction as a [respite](../rule/resource/respite.md) activity.
+Each time the [teleportation](../movement/teleport.md) platform is used, the chance of it malfunctioning and [teleporting](../movement/teleport.md) creatures or objects on it to a random platform increases by 1 percent (to a maximum of 50 percent). You can restore the platform back to its original condition and reset this chance of malfunction as a [respite](../rule/resource/respite.md) activity.
 
 #### Craft Treasure {data-scc="mcdm.heroes.v1/project/craft-treasure"}
 
-You can craft the items found in Treasures in Chapter 13: [Rewards](rewards.md). Each treasure notes its [item prerequisite](../rule/downtime/item-prerequisite.md), [project source](../rule/downtime/project-source.md), [project roll](../rule/downtime/project-roll.md) [characteristic](../rule/character/characteristic.md), and project goal.
+You can craft the items found in Treasures in Chapter 13: [Rewards](heroes/rewards.md). Each treasure notes its [item prerequisite](../rule/downtime/item-prerequisite.md), [project source](../rule/downtime/project-source.md), [project roll](../rule/downtime/project-roll.md) [characteristic](../rule/character/characteristic.md), and project goal.
 
 #### Find a Cure {data-scc="mcdm.heroes.v1/project/find-a-cure"}
 
@@ -205,17 +205,17 @@ When you complete this project, you craft one dose of an alchemical cure for the
 
 You can create [leveled treasures](../rule/treasure/leveled-treasure.md) by imbuing items with magic or psionic power. You must have a mundane version of the item you plan to imbue, such as a sword or shield, when you start this project.
 
-You can imbue any item three times. The first time you imbue it, you pick a 1st-level [enhancement](../rule/treasure/enhancement.md). The second time you imbue it, you pick a 5th-level [enhancement](../rule/treasure/enhancement.md). The third time you imbue it, you pick a 9th-level [enhancement](../rule/treasure/enhancement.md). A hero using armor or a weapon can't benefit from an [enhancement](../rule/treasure/enhancement.md) unless they are using a kit that includes the armor or weapon type, and their level matches the [enhancement](../rule/treasure/enhancement.md)'s level.
+You can imbue any item three times. The first time you imbue it, you pick a 1st-level enhancement. The second time you imbue it, you pick a 5th-level enhancement. The third time you imbue it, you pick a 9th-level enhancement. A hero using armor or a weapon can't benefit from an enhancement unless they are using a kit that includes the armor or weapon type, and their level matches the enhancement's level.
 
-If an [enhancement](../rule/treasure/enhancement.md) has a Roman numeral greater than I after it, such as the Phasing III [enhancement](../rule/treasure/enhancement.md), that [enhancement](../rule/treasure/enhancement.md) can't be applied unless the item has all previous versions of the [enhancement](../rule/treasure/enhancement.md). This means you can't imbue armor with the Phasing III [enhancement](../rule/treasure/enhancement.md) unless it has the Phasing I and Phasing II [enhancements](../rule/treasure/enhancement.md) first. The effects of numbered [enhancements](../rule/treasure/enhancement.md) are cumulative unless otherwise noted.
+If an enhancement has a Roman numeral greater than I after it, such as the Phasing III enhancement, that enhancement can't be applied unless the item has all previous versions of the enhancement. This means you can't imbue armor with the Phasing III enhancement unless it has the Phasing I and Phasing II enhancements first. The effects of numbered enhancements are cumulative unless otherwise noted.
 
-[Enhancements](../rule/treasure/enhancement.md) are broken out by item type (armor, [implement](../rule/treasure/implement.md), or weapon) and level. Each item type and level features a table showing the name, [item prerequisite](../rule/downtime/item-prerequisite.md), and [project source](../rule/downtime/project-source.md) language of each [enhancement](../rule/treasure/enhancement.md). Imbued items take the Magic or Psionic keyword (your choice) and are part of any kit categories appropriate to the type of item (light armor, medium weapon, and so forth).
+Enhancements are broken out by item type (armor, [implement](../rule/treasure/implement.md), or weapon) and level. Each item type and level features a table showing the name, [item prerequisite](../rule/downtime/item-prerequisite.md), and [project source](../rule/downtime/project-source.md) language of each enhancement. Imbued items take the Magic or Psionic keyword (your choice) and are part of any kit categories appropriate to the type of item (light armor, medium weapon, and so forth).
 
 Imbuing treasure with [supernatural](../rule/general/supernatural.md) power as a downtime project typically means you undertake that project to make use of the treasure yourself. As such, all the features of imbuing refer to "you" as the user of the item. However, imbued items can be created for other creatures, or created by other creatures and found as treasure.
 
 ##### Imbue Armor {data-scc="mcdm.heroes.v1/rule.treasure/enhancement"}
 
-Armor imbued with an enhancement grants you special benefits while it is worn. Additionally, when your armor receives its 1st-level enhancement, it also grants a +6 [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md). A 5th-level enhancement increases the [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md) to +12, and a 9th-level enhancement increases it to +21.
+Armor imbued with an [enhancement](../project/imbue-treasure.md) grants you special benefits while it is worn. Additionally, when your armor receives its 1st-level [enhancement](../project/imbue-treasure.md), it also grants a +6 [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md). A 5th-level [enhancement](../project/imbue-treasure.md) increases the [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md) to +12, and a 9th-level [enhancement](../project/imbue-treasure.md) increases it to +21.
 
 > **Clothing as Armor Treasures**
 >
@@ -225,7 +225,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -237,7 +237,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 **Disguise:** You can use a maneuver to cause this armor to take the form of any type of clothing that you have been in the presence of—a noble's dress, a guard's uniform, a cultist's robes, and so forth. The armor loses none of its protective qualities while transformed into other clothing.
 
-**Iridescent:** When you are the sole target of an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to reveal that the ability was targeting an afterimage of you in the same space as you. The [power roll](../rule/dice/power-roll.md) for the ability is treated as an 11. You can't use this [enhancement](../rule/treasure/enhancement.md) again until you earn 1 or more [Victories](../rule/resource/victories.md).
+**Iridescent:** When you are the sole target of an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to reveal that the ability was targeting an afterimage of you in the same space as you. The [power roll](../rule/dice/power-roll.md) for the ability is treated as an 11. You can't use this [enhancement](../project/imbue-treasure.md) again until you earn 1 or more [Victories](../rule/resource/victories.md).
 
 **Magic Resistance I:** Your [characteristic](../rule/character/characteristic.md) scores are treated as 1 higher (to a maximum of 2) for the purpose of resisting the [potencies](../rule/character/potency.md) of magic abilities.
 
@@ -253,7 +253,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 ###### 1st-Level Armor Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)          | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                                | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)          | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                                | [Project Source](../rule/downtime/project-source.md) Language |
 |----------------------|--------------------------------------------------------------------------------------------------|-------------------------|
 | Awe                  | A lock of hair from a fey, taken in amicable bargain for Charming or in violence for Threatening | Khelt                   |
 | [Damage Immunity](../rule/damage/damage-immunity.md) I    | Elemental sand left behind when an elemental enters [Orden](../rule/world/orden.md) from Quintessence                      | Zaliac                  |
@@ -268,9 +268,9 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 ###### 5th-Level Armor Enhancement
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Armor with a 1st-level [enhancement](../rule/treasure/enhancement.md); varies
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Armor with a 1st-level [enhancement](../project/imbue-treasure.md); varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -294,7 +294,7 @@ You can use an absorbed ability as if you knew it, making [power rolls](../rule/
 
 **Magic Resistance II:** Your [characteristic](../rule/character/characteristic.md) scores are treated as 2 higher (to a maximum of 3) for the purpose of resisting the [potencies](../rule/character/potency.md) of magic abilities. This benefit replaces Magic Resistance I.
 
-**Phasing II:** When you use the armor's Phasing I [enhancement](../rule/treasure/enhancement.md), you can move through 3 squares of solid matter per [turn](../rule/combat/turn.md).
+**Phasing II:** When you use the armor's Phasing I [enhancement](../project/imbue-treasure.md), you can move through 3 squares of solid matter per [turn](../rule/combat/turn.md).
 
 **Psionic Resistance II:** Your [characteristic](../rule/character/characteristic.md) scores are treated as 2 higher (to a maximum of 3) for the purpose of resisting the [potencies](../rule/character/potency.md) of psionic abilities. This benefit replaces Psionic Resistance I.
 
@@ -304,11 +304,11 @@ You can use an absorbed ability as if you knew it, making [power rolls](../rule/
 
 **Shattering:** Whenever an enemy scores a [critical hit](../rule/combat/critical-hit.md) against you, they take 10 sonic damage.
 
-**Tempest II:** When you use the armor's Tempest I [enhancement](../rule/treasure/enhancement.md), the affected creature takes 8 lightning damage and you [push](../movement/forced-movement.md) them up to 3 squares.
+**Tempest II:** When you use the armor's Tempest I [enhancement](../project/imbue-treasure.md), the affected creature takes 8 lightning damage and you [push](../movement/forced-movement.md) them up to 3 squares.
 
 ###### 5th-Level Armor Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)           | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                 | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)           | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                 | [Project Source](../rule/downtime/project-source.md) Language |
 |-----------------------|-----------------------------------------------------------------------------------|-------------------------|
 | Absorption            | A mirror blessed by a priest of a god of magic                                    | The First Language      |
 | [Damage Immunity](../rule/damage/damage-immunity.md) II    | The essence of an elemental who is still alive                                    | Zaliac                  |
@@ -324,9 +324,9 @@ You can use an absorbed ability as if you knew it, making [power rolls](../rule/
 
 ###### 9th-Level Armor Enhancement
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Armor with a 5th-level [enhancement](../rule/treasure/enhancement.md); varies
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Armor with a 5th-level [enhancement](../project/imbue-treasure.md); varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -340,17 +340,17 @@ You can use an absorbed ability as if you knew it, making [power rolls](../rule/
 
 **Life:** Whenever you would die, you can spend a [Recovery](../rule/health/recoveries.md) to regain [Stamina](../rule/health/stamina.md) instead. If you have no [Recoveries](../rule/health/recoveries.md) to spend, you die.
 
-**Magic Resistance III:** The benefit of the armor's Magic Resistance II [enhancement](../rule/treasure/enhancement.md) extends to each ally within 3 squares of you.
+**Magic Resistance III:** The benefit of the armor's Magic Resistance II [enhancement](../project/imbue-treasure.md) extends to each ally within 3 squares of you.
 
 **Phasing III:** Your movement doesn't provoke [opportunity attacks](../rule/combat/opportunity-attack.md), and you can move through the space of any enemy as if they were an ally. You can't end your [turn](../rule/combat/turn.md) in an enemy's space.
 
-**Psionic Resistance III:** The benefit of the armor's Psionic Resistance II [enhancement](../rule/treasure/enhancement.md) extends to each ally within 3 squares of you.
+**Psionic Resistance III:** The benefit of the armor's Psionic Resistance II [enhancement](../project/imbue-treasure.md) extends to each ally within 3 squares of you.
 
 **Temporal Flux:** Whenever you move out of a square, you can choose to leave an imprint behind that lasts until the end of the encounter, until your imprint takes 20 or more damage, or until you create a new imprint. The square is occupied by your imprint, and you can share that space with it.
 
 On your [turn](../rule/combat/turn.md), you can [teleport](../movement/teleport.md) to the imprint's space as a [free maneuver](../rule/combat/free-maneuver.md). When you are targeted by an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) to your imprint, and the [power roll](../rule/dice/power-roll.md) for the ability is an automatic tier 1 result.
 
-**Unbending:** You can't be subjected to [forced movement](../movement/forced-movement.md) unless you choose to be. Effects that ignore [Stability](../rule/character/stability.md) also ignore this [enhancement](../rule/treasure/enhancement.md).
+**Unbending:** You can't be subjected to [forced movement](../movement/forced-movement.md) unless you choose to be. Effects that ignore [Stability](../rule/character/stability.md) also ignore this [enhancement](../project/imbue-treasure.md).
 
 **Dragon Soul II:** While you are [winded](../rule/health/winded.md), your head transforms into a dragon's head and you have the following ability.
 
@@ -370,7 +370,7 @@ On your [turn](../rule/combat/turn.md), you can [teleport](../movement/teleport.
 
 ###### 9th-Level Armor Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)            | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                                    | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)            | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                                    | [Project Source](../rule/downtime/project-source.md) Language |
 |------------------------|------------------------------------------------------------------------------------------------------|-------------------------|
 | Devil's Bargain        | The wing of an archdevil                                                                             | Anjali                  |
 | Dragon Soul II         | An offering of gems, coins, and art stolen from a dragon's hoard, sacrificed in ritual fire          | Vastariax               |
@@ -387,13 +387,13 @@ On your [turn](../rule/combat/turn.md), you can [teleport](../movement/teleport.
 
 Implements are jewelry, spectacles, orbs, staffs, tomes, wands, weapons, and other objects used by those who channel magic and psionic power to focus that power. You decide what object to imbue when you create an implement treasure, but it must be an object you can carry or wear. You must have a mundane version of the item you plan to imbue when you start this project.
 
-An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](../rule/treasure/enhancement.md), it grants your magic or psionic abilities that deal [rolled damage](../rule/damage/rolled-damage.md) a +1 damage [bonus](../rule/dice/bonuses-and-penalties.md). A 5th-level [enhancement](../rule/treasure/enhancement.md) increases the [bonus](../rule/dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../rule/treasure/enhancement.md) increases it to +3. [Censors](../class/censor.md), [conduits](../class/conduit.md), [elementalists](../class/elementalist.md), [nulls](../class/null.md), [talents](../class/talent.md), and [troubadours](../class/troubadour.md) benefit from using implements more than the other classes in this book.
+An implement imbued with an [enhancement](../project/imbue-treasure.md) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](../project/imbue-treasure.md), it grants your magic or psionic abilities that deal [rolled damage](../rule/damage/rolled-damage.md) a +1 damage [bonus](../rule/dice/bonuses-and-penalties.md). A 5th-level [enhancement](../project/imbue-treasure.md) increases the [bonus](../rule/dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../project/imbue-treasure.md) increases it to +3. [Censors](../class/censor.md), [conduits](../class/conduit.md), [elementalists](../class/elementalist.md), [nulls](../class/null.md), [talents](../class/talent.md), and [troubadours](../class/troubadour.md) benefit from using implements more than the other classes in this book.
 
 ###### 1st-Level Implement Enhancement
 
 **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -419,7 +419,7 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 
 ###### 1st-Level Implement Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)     | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                               | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)     | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                               | [Project Source](../rule/downtime/project-source.md) Language |
 |-----------------|-------------------------------------------------|-------------------------|
 | Berserking      | The tusk of a feral boar                        | Kalliak                 |
 | Displacing I    | Slime from an ooze                              | Khelt                   |
@@ -433,9 +433,9 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 
 ###### 5th-Level Implement Enhancement
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An [implement](../rule/treasure/implement.md) with a 1st-level [enhancement](../rule/treasure/enhancement.md); varies
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An [implement](../rule/treasure/implement.md) with a 1st-level [enhancement](../project/imbue-treasure.md); varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -445,23 +445,23 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 
 **Celestine:** As a main action, you conjure up to three stars, which [hover](../movement/hover.md) in unoccupied squares of your choice within 5 squares of you. The stars remain in place, and disappear if you create more stars. When an enemy enters any star's space, the star detonates and is destroyed, and the enemy takes 10 fire damage. If you have [line of effect](../rule/combat/line-of-effect.md) to the enemy, you can also [slide](../movement/forced-movement.md) them 1 square. Otherwise, the enemy [slides](../movement/forced-movement.md) 1 square in a random direction.
 
-**Displacing II:** When you use the [implement](../rule/treasure/implement.md)'s Displacing I [enhancement](../rule/treasure/enhancement.md), you can [teleport](../movement/teleport.md) the creature up to 4 squares. Additionally, the creature takes a [bane](../rule/dice/bane.md) on their next [power roll](../rule/dice/power-roll.md) made before the end of their next [turn](../rule/combat/turn.md).
+**Displacing II:** When you use the [implement](../rule/treasure/implement.md)'s Displacing I [enhancement](../project/imbue-treasure.md), you can [teleport](../movement/teleport.md) the creature up to 4 squares. Additionally, the creature takes a [bane](../rule/dice/bane.md) on their next [power roll](../rule/dice/power-roll.md) made before the end of their next [turn](../rule/combat/turn.md).
 
 **Erupting I:** Whenever you damage a creature using a magic or psionic ability that targets only a single creature and obtain a tier 3 outcome, each enemy within 2 squares of the creature takes 3 fire damage after the ability's effects resolve.
 
 **Forceful II:** Whenever you use a magic or psionic ability to [push](../movement/forced-movement.md) or [pull](../movement/forced-movement.md) a creature, you can move that creature an additional 3 squares. This replaces the benefit of Forceful I.
 
-**Hallucinatory:** As a maneuver, you create an area of sensory in[stability](../rule/character/stability.md) in a 2 [aura](../rule/combat/aura.md) centered on yourself. The area is [difficult terrain](../movement/difficult-terrain.md) for your enemies until the end of the encounter.
+**Hallucinatory:** As a maneuver, you create an area of sensory instability in a 2 [aura](../rule/combat/aura.md) centered on yourself. The area is [difficult terrain](../movement/difficult-terrain.md) for your enemies until the end of the encounter.
 
 **Lingering I:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature takes 8 damage at the start of your next [turn](../rule/combat/turn.md).
 
 **Rejuvenating II:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](../rule/resource/heroic-resource.md), roll a d10. On an 8 or higher, you gain 1 [Heroic Resource](../rule/resource/heroic-resource.md) and you can spend a [Recovery](../rule/health/recoveries.md). This replaces the benefit of Rejuvenating I.
 
-**Warding II:** The [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md) for the Warding I [enhancement](../rule/treasure/enhancement.md) becomes +12. Additionally, your [characteristic](../rule/character/characteristic.md) scores are treated as 1 higher for the purpose of resisting [potencies](../rule/character/potency.md).
+**Warding II:** The [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md) for the Warding I [enhancement](../project/imbue-treasure.md) becomes +12. Additionally, your [characteristic](../rule/character/characteristic.md) scores are treated as 1 higher for the purpose of resisting [potencies](../rule/character/potency.md).
 
 ###### 5th-Level Implement Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)     | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                 | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)     | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                 | [Project Source](../rule/downtime/project-source.md) Language |
 |-----------------|---------------------------------------------------|-------------------------|
 | Celerity        | A dire falcon's beak                              | Khelt                   |
 | Celestine       | A still-warm piece of a meteorite                 | Ullorvic                |
@@ -475,9 +475,9 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 
 ###### 9th-Level Implement Enhancement
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An [implement](../rule/treasure/implement.md) with a 5th-level [enhancement](../rule/treasure/enhancement.md); varies
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An [implement](../rule/treasure/implement.md) with a 5th-level [enhancement](../project/imbue-treasure.md); varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -485,9 +485,9 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 
 **Anathema:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature is also [weakened](../condition/weakened.md) (save ends). If the creature is within 10 squares when this [weakened](../condition/weakened.md) effect ends, you can use a free [triggered action](../rule/combat/triggered-action.md) to make a [free strike](../feature/common/main-actions/free-strike.md) against them.
 
-**Displacing III:** When you use the [implement](../rule/treasure/implement.md)'s Displacing I [enhancement](../rule/treasure/enhancement.md), you can [teleport](../movement/teleport.md) the creature up to 5 squares. Additionally, the creature takes a [bane](../rule/dice/bane.md) on their next [power roll](../rule/dice/power-roll.md) made before the end of their next [turn](../rule/combat/turn.md).
+**Displacing III:** When you use the [implement](../rule/treasure/implement.md)'s Displacing I [enhancement](../project/imbue-treasure.md), you can [teleport](../movement/teleport.md) the creature up to 5 squares. Additionally, the creature takes a [bane](../rule/dice/bane.md) on their next [power roll](../rule/dice/power-roll.md) made before the end of their next [turn](../rule/combat/turn.md).
 
-**Erupting II:** The fire damage dealt by the [implement](../rule/treasure/implement.md)'s Erupting I [enhancement](../rule/treasure/enhancement.md) increases to 6.
+**Erupting II:** The fire damage dealt by the [implement](../rule/treasure/implement.md)'s Erupting I [enhancement](../project/imbue-treasure.md) increases to 6.
 
 **Forceful III:** Whenever you use a magic or psionic ability to [push](../movement/forced-movement.md) or [pull](../movement/forced-movement.md) a creature, you can move that creature an additional 3 squares and that movement can be vertical. This replaces the benefit of Forceful II.
 
@@ -499,11 +499,11 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 
 **Rejuvenating III:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](../rule/resource/heroic-resource.md), roll a d10. On a 7 or higher, you gain 1 [Heroic Resource](../rule/resource/heroic-resource.md), and you or a creature of your choice within 3 squares can spend a [Recovery](../rule/health/recoveries.md). This replaces the benefit of Rejuvenating II.
 
-**Warding III:** The [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md) for the Warding I [enhancement](../rule/treasure/enhancement.md) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](../rule/character/characteristic.md) scores treated as 1 higher for the purpose of resisting [potencies](../rule/character/potency.md). This replaces the benefit of Warding II.
+**Warding III:** The [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md) for the Warding I [enhancement](../project/imbue-treasure.md) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](../rule/character/characteristic.md) scores treated as 1 higher for the purpose of resisting [potencies](../rule/character/potency.md). This replaces the benefit of Warding II.
 
 ###### 9th-Level Implement Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)      | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                         | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)      | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                         | [Project Source](../rule/downtime/project-source.md) Language |
 |------------------|-----------------------------------------------------------|-------------------------|
 | Anathema         | An olothec tentacle                                       | Variac                  |
 | Displacing III   | The keystone from a gate used for crossing between worlds | Voll                    |
@@ -515,9 +515,9 @@ An implement imbued with an [enhancement](../rule/treasure/enhancement.md) grant
 | Rejuvenating III | A live flower that blooms only once a decade              | The First Language      |
 | Warding III      | Heartwood from a two-century-old tree                     | Zaliac                  |
 
-##### Imbue Weapon
+##### Imbue Weapon {data-scc="mcdm.heroes.v1/rule.treasure/imbue-weapon"}
 
-A weapon imbued with an [enhancement](../rule/treasure/enhancement.md) grants you special benefits while it is wielded. Additionally, when a weapon receives its 1st-level [enhancement](../rule/treasure/enhancement.md), it grants your weapon abilities that deal [rolled damage](../rule/damage/rolled-damage.md) a +1 damage [bonus](../rule/dice/bonuses-and-penalties.md). A 5th-level [enhancement](../rule/treasure/enhancement.md) increases the damage [bonus](../rule/dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../rule/treasure/enhancement.md) increases it to +3.
+A weapon imbued with an [enhancement](../project/imbue-treasure.md) grants you special benefits while it is wielded. Additionally, when a weapon receives its 1st-level [enhancement](../project/imbue-treasure.md), it grants your weapon abilities that deal [rolled damage](../rule/damage/rolled-damage.md) a +1 damage [bonus](../rule/dice/bonuses-and-penalties.md). A 5th-level [enhancement](../project/imbue-treasure.md) increases the damage [bonus](../rule/dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../project/imbue-treasure.md) increases it to +3.
 
 ###### Unarmed Strike Treasures
 
@@ -527,7 +527,7 @@ A hero who has a kit that uses unarmed [strikes](../rule/combat/strike.md), such
 
 **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -553,7 +553,7 @@ A hero who has a kit that uses unarmed [strikes](../rule/combat/strike.md), such
 
 ###### 1st-Level Weapon Enhancements Table
 
-| [Enhancement](../rule/treasure/enhancement.md)   | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                    | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)   | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                    | [Project Source](../rule/downtime/project-source.md) Language |
 |---------------|----------------------------------------------------------------------|-------------------------|
 | Blood Bargain | The blood of a [devil](../ancestry/devil.md)                                                 | Anjali                  |
 | Chilling I    | A piece of ice from Quintessence that never melts                    | Yllyric                 |
@@ -567,9 +567,9 @@ A hero who has a kit that uses unarmed [strikes](../rule/combat/strike.md), such
 
 ###### 5th-Level Weapon Enhancement
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A weapon with a 1st-level [enhancement](../rule/treasure/enhancement.md); varies
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A weapon with a 1st-level [enhancement](../project/imbue-treasure.md); varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -625,9 +625,9 @@ A hero who has a kit that uses unarmed [strikes](../rule/combat/strike.md), such
 
 ###### 9th-Level Weapon Enhancement
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A weapon with a 5th-level [enhancement](../rule/treasure/enhancement.md); varies
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A weapon with a 5th-level [enhancement](../project/imbue-treasure.md); varies
 
-**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../rule/treasure/enhancement.md)
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../project/imbue-treasure.md)
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
@@ -667,7 +667,7 @@ A hero who has a kit that uses unarmed [strikes](../rule/combat/strike.md), such
 
 ###### 9th-Level Weapon Enhancements
 
-| [Enhancement](../rule/treasure/enhancement.md)    | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                                                                     | [Project Source](../rule/downtime/project-source.md) Language |
+| [Enhancement](../project/imbue-treasure.md)    | [Item Prerequisite](../rule/downtime/item-prerequisite.md)                                                                                                                     | [Project Source](../rule/downtime/project-source.md) Language |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
 | Chilling III   | The weapon must be dipped in the Glacial Forge in the coldest depths of Hell                                                          | Yllyric                 |
 | Disrupting III | Wrappings from a mummy buried at least a century ago                                                                                  | Anjali                  |
@@ -722,7 +722,7 @@ Lost knowledge is so esoteric that even among a field's most dedicated scholars,
 
 ##### Forbidden Knowledge
 
-Forbidden knowledge is lore that a powerful individual or organization is attempting to keep secret. Those who know the secrets speak of them in whispered codes after passwords are exchanged, and write texts using ciphers. Hunting down leads and making sense of them typically takes weeks. The location of the dagger that slit the throat of the god of death is hidden behind layers of encoded text and written in a dead language known only to that god's most devout [followers](../rule/general/follower.md).
+Forbidden knowledge is lore that a powerful individual or organization is attempting to keep secret. Those who know the secrets speak of them in whispered codes after passwords are exchanged, and write texts using ciphers. Hunting down leads and making sense of them typically takes weeks. The location of the dagger that slit the throat of the god of death is hidden behind layers of encoded text and written in a dead language known only to that god's most devout followers.
 
 #### Go Undercover {data-scc="mcdm.heroes.v1/project/go-undercover"}
 
@@ -899,7 +899,7 @@ A creature can benefit from the food of only one recipe at a time, and can't ben
 | 41-42  | After the roll, a physical [project source](../rule/downtime/project-source.md) or crafting components come to life and attack the hero. Magic within these items has become corrupted! If the hero can fix the corruption without destroying the items, the project is saved, but doing so requires a special ritual.                                                                                                                                                                                                                                |
 | 43-44  | After the roll, an otherworldly specter appears and warns the hero not to complete the project, explaining that they died attempting the same project and are now attached to the [project source](../rule/downtime/project-source.md). If the hero can convince the spirit that they will not die similarly, the creature shares their knowledge, contributing one [project roll](../rule/downtime/project-roll.md) to the project with a +3 modifier.                                                                                                                                   |
 | 45-46  | Before the roll, the servants of a dragon appear and demand that the hero hand over the [project source](../rule/downtime/project-source.md). If the hero refuses, the servants warn that the dragon will come to claim the [project source](../rule/downtime/project-source.md) for themself.                                                                                                                                                                                                                                                                                              |
-| 47-48  | Before the roll, the hero notices a contract written on a physical [project source](../rule/downtime/project-source.md) or other accompanying materials that appears only under certain [conditions](../rule/combat/condition.md) (in the presence of magic, in the light of a full moon, and so forth). The contract promises that anyone who signs it in blood will receive the true and full answer to three questions, in exchange for a week of service to the hag Corrine Withersnipe. The hag appears instantly if the contract is signed.                                    |
+| 47-48  | Before the roll, the hero notices a contract written on a physical [project source](../rule/downtime/project-source.md) or other accompanying materials that appears only under certain conditions (in the presence of magic, in the light of a full moon, and so forth). The contract promises that anyone who signs it in blood will receive the true and full answer to three questions, in exchange for a week of service to the hag Corrine Withersnipe. The hag appears instantly if the contract is signed.                                    |
 | 49-50  | After the roll, an unexpected total eclipse of the sun occurs, lasting 1 hour. Once per [respite](../rule/resource/respite.md) when any creature makes another [project roll](../rule/downtime/project-roll.md) for the project, another eclipse occurs and lasts twice as long as the previous. Some take this phenomenon as a sign of impending doom that will descend when the project is completed. Others believe that a powerful enemy is trying to scare the heroes into not finishing the project.                                                                         |
 | 51-52  | Before the roll, the hero gets a visit from an [NPC](../rule/general/npc.md) who they helped in the past. The [NPC](../rule/general/npc.md) has found a [guide](../rule/downtime/guide.md) that relates to the project and gives it to the hero as a gift of thanks.                                                                                                                                                                                                                                                                                                                             |
 | 53-54  | After the roll, a local officer of the law appears and tells the hero to stop working on their project. The nature of the hero's project has just become outlawed in the region, and the constable insists on locking up the [project source](../rule/downtime/project-source.md) and arresting anyone who gets in the way.                                                                                                                                                                                                                           |
@@ -922,7 +922,7 @@ A creature can benefit from the food of only one recipe at a time, and can't ben
 | 87-88  | Before the roll, the hero's rival reluctantly comes seeking the hero's help on their own project. If the hero agrees, the hero makes their [project roll](../rule/downtime/project-roll.md) toward the rival's project, and the Director makes the rival's [project roll](../rule/downtime/project-roll.md) toward the hero's project.                                                                                                                                                                                                                                                  |
 | 89-90  | After the roll, the hero completes their work on the project earlier than expected, and can either relax or go carousing with other heroes who are free. The hero and every character who joins them starts the next encounter with 10 [temporary Stamina](../rule/health/temporary-stamina.md).                                                                                                                                                                                                                                                       |
 | 91-92  | Before the roll, the hero is approached by a wagoneer who needs help fixing their wagon. If the hero helps, they find out that the wagoneer is allied with the campaign's villain. If the hero doesn't attack or threaten the wagoneer, then in some future combat, an [NPC](../rule/general/npc.md) of the Director's choice turns out to be a friend or relative of the wagoneer. They leave the battle peacefully when they recognize the hero.                                                                                        |
-| 93-94  | After the roll, the [project source](../rule/downtime/project-source.md) and any evidence of the project disappear into thin air. Any investigation of the area [turns](../rule/combat/turn.md) up footprints fleeing the scene and traces of gnoll hair.                                                                                                                                                                                                                                                                                                                       |
+| 93-94  | After the roll, the [project source](../rule/downtime/project-source.md) and any evidence of the project disappear into thin air. Any investigation of the area turns up footprints fleeing the scene and traces of gnoll hair.                                                                                                                                                                                                                                                                                                                       |
 | 95-96  | After the roll, the hero suddenly no longer understands or comprehends the [project source](../rule/downtime/project-source.md) after focusing on those materials for too long. If they continue with the project, they take a [bane](../rule/dice/bane.md) on its [project rolls](../rule/downtime/project-roll.md) for the next two [respites](../rule/resource/respite.md). If they leave the project alone for the next two [respites](../rule/resource/respite.md), they'll be able to comprehend the research again, gaining an automatic breakthrough before the next [project roll](../rule/downtime/project-roll.md).                                                                                      |
 | 97-98  | Before the roll, part of the hero's [project source](../rule/downtime/project-source.md) or other materials shrinks and is pulled through a mousehole. A group of radenwights sent magical mice to steal the resources so they can finish their own project. The radenwights are willing to negotiate if the hero doesn't approach them aggressively.                                                                                                                                                                                                 |
 | 99-100 | Before the roll, an elemental springs forth from the [project source](../rule/downtime/project-source.md) and pulls the hero into a duel. If the hero can survive 3 rounds of combat with the elemental on their own, the elemental vanishes and leaves behind a completed project. If the hero flees, falls unconscious, or gets help from an ally, the elemental destroys the [project source](../rule/downtime/project-source.md) as they disappear.                                                                                                                                     |
@@ -955,7 +955,7 @@ While undertaking this project, you provide help to people in need, doing odd jo
 | 4   | Before the roll, a sympathetic [NPC](../rule/general/npc.md)—perhaps a friend or ally from the community or from the hero's past—offers to assist with the project. The hero gains a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to the [project roll](../rule/downtime/project-roll.md).                                                                                                                                                                                                                                         |
 | 5   | Before the roll, work on the project unearths a previously lost detail of the community—a lost or hidden section of a settlement, a surprising historical detail, a secret regarding a prominent local, and so forth. The locals take a keen interest in the development, but the revelation threatens to tear the community apart. If the character can't take steps to undo this strife, they take a [bane](../rule/dice/bane.md) on the [project roll](../rule/downtime/project-roll.md). |
 | 6   | After the roll, a seemingly benign action taken by the hero curses them with bad luck. Until they break the curse, all [project rolls](../rule/downtime/project-roll.md) they make are halved.                                                                                                                                                                                                                                                                       |
-| 7   | After the roll, a [saint](../rule/world/saint.md) blesses the hero's work. The hero feels [supernatural](../rule/general/supernatural.md)ly rejuvenated, increasing their [Recoveries](../rule/health/recoveries.md) by 1 until the end of their next [respite](../rule/resource/respite.md). If the character is a [conduit](../class/conduit.md), they also gain an automatic breakthrough on the project.                                                                                                                                                                        |
+| 7   | After the roll, a [saint](../rule/world/saint.md) blesses the hero's work. The hero feels [supernaturally](../rule/general/supernatural.md) rejuvenated, increasing their [Recoveries](../rule/health/recoveries.md) by 1 until the end of their next [respite](../rule/resource/respite.md). If the character is a [conduit](../class/conduit.md), they also gain an automatic breakthrough on the project.                                                                                                                                                                        |
 | 8   | Before the roll, the hero becomes aware of a previously unknown radenwight warren within the community, which has the potential to become a point of tension and conflict. The hero must engage with the radenwights and other locals to create understanding between the two communities or take a [bane](../rule/dice/bane.md) on the [project roll](../rule/downtime/project-roll.md).                                                                                                    |
 | 9   | Before the roll, a local malcontent has turned their focus on the hero and roused the people against them. The hero must either contend with angry locals preventing them from resting (losing the usual benefit of the [respite](../rule/resource/respite.md)) or find the malcontent and win them over before proceeding.                                                                                                                                     | 
 | 10  | Before the roll, a thief, assassin, or other criminal offers to assist the hero. They can offer 50 points toward the completion of the project, as long as the hero looks the other way if they ever cross paths again.                                                                                                                                                                                                          |

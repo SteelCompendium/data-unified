@@ -1,13 +1,17 @@
 {
   "effects": [
     {
-      "effect": "Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) grants you a feature, as shown on the 5th-Level Aspect Features table.\n\n###### 5th-Level Aspect Features Table\n\n| Aspect     | Feature    |\n|------------|------------|\n| Berserker  | [Bounder](scc.v1:mcdm.heroes.v1/feature.fury.level-5/bounder)    |\n| Reaver     | [Unfettered](scc.v1:mcdm.heroes.v1/feature.fury.level-5/unfettered) |\n| Stormwight | [Stormborn](scc.v1:mcdm.heroes.v1/feature.fury.level-5/stormborn)  |"
+      "effect": "Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) grants you a feature, as shown on the 5th-Level Aspect Features table."
+    },
+    {
+      "effect": "###### 5th-Level Aspect Features Table\n\n| Aspect     | Feature    |\n|------------|------------|\n| Berserker  | [Bounder](scc.v1:mcdm.heroes.v1/feature.fury.level-5/bounder)    |\n| Reaver     | [Unfettered](scc.v1:mcdm.heroes.v1/feature.fury.level-5/unfettered) |\n| Stormwight | [Stormborn](scc.v1:mcdm.heroes.v1/feature.fury.level-5/stormborn)  |"
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) grants you a feature, as shown on the 5th-Level Aspect Features table.\n\n###### 5th-Level Aspect Features Table\n\n| Aspect     | Feature    |\n|------------|------------|\n| Berserker  | [Bounder](scc.v1:mcdm.heroes.v1/feature.fury.level-5/bounder)    |\n| Reaver     | [Unfettered](scc.v1:mcdm.heroes.v1/feature.fury.level-5/unfettered) |\n| Stormwight | [Stormborn](scc.v1:mcdm.heroes.v1/feature.fury.level-5/stormborn)  |",
     "feature_type": "feature",
     "item_id": "5th-level-aspect-feature",
     "item_name": "5th-Level Aspect Feature",

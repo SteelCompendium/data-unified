@@ -1,6 +1,9 @@
 ---
 action_type: Main action
 class: summoner
+cost: 11 Essence
+cost_amount: "11"
+cost_resource: Essence
 distance: Special
 effects:
     - effect: Until the end of the encounter or you are [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), each square on the ground is considered teeming with minions. An enemy that ends their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) in an affected square takes 5 [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage). This [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) can't be reduced.
@@ -24,6 +27,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 11 Essence
 distance: Special
 effects:
     - effect: Until the end of the encounter or you are [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), each square on the ground is considered teeming with minions. An enemy that ends their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) in an affected square takes 5 [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage). This [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) can't be reduced.
@@ -36,6 +40,7 @@ keywords:
 metadata:
     action_type: Main action
     class: summoner
+    cost: 11 Essence
     distance: Special
     effects:
         - effect: Until the end of the encounter or you are [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), each square on the ground is considered teeming with minions. An enemy that ends their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) in an affected square takes 5 [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage). This [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) can't be reduced.

@@ -1,5 +1,7 @@
 ---
 class: troubadour
+effects:
+    - effect: Choose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 11 drama to use.
 level: "8"
 name: 11-Drama Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-8/11-drama-ability

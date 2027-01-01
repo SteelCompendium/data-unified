@@ -35,7 +35,7 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](../../../../condition/weakened.md) while adjacent to the condor until the end of your next turn.
+        - effect: The target takes damage equal to 3 + the condor's [Might](../../../../rule/character/might.md) score. Additionally, enemies are [weakened](../../../../condition/weakened.md) while [adjacent](../../../../rule/combat/adjacent.md) to the condor until the end of your next [turn](../../../../rule/combat/turn.md).
           name: Effect
         - cost: Spend 1 Ferocity
           effect: An enemy who would be [weakened](../../../../condition/weakened.md) by this ability is [taunted](../../../../condition/taunted.md) instead.
@@ -53,7 +53,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: While the condor is [flying](../../../../movement/fly.md) and has a speed greater than 0, ranged strikes against them take a bane.
+        - effect: While the condor is [flying](../../../../movement/fly.md) and has a [speed](../../../../rule/character/speed.md) greater than 0, [ranged](../../../../rule/combat/ranged.md) [strikes](../../../../rule/combat/strike.md) against them take a [bane](../../../../rule/dice/bane.md).
       feature_type: feature
       metadata:
         scc:

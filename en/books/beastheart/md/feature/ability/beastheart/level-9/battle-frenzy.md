@@ -1,18 +1,18 @@
 ---
-action_type: Main action
+action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
 cost: 11 Ferocity
-distance: 5 burst
+distance: 5 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)
 effects:
-    - effect: This ability targets only creatures you choose within distance.
+    - effect: This ability targets only creatures you choose within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
       name: Special
-      roll: Power Roll + Might
+      roll: Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
       tier1: P < WEAK the target is battle-frenzied
       tier2: P < AVERAGE the target is battle-frenzied
       tier3: The target is battle-frenzied
-    - effect: If a target resists the potency, they can choose to become battle-frenzied.
+    - effect: If a target resists the [potency](scc.v1:mcdm.heroes.v1/rule.character/potency), they can choose to become battle-frenzied.
       name: Effect
-    - effect: A battle-frenzied creature must use a free triggered action to make a melee free strike against themself or a creature adjacent to them. You choose each creature's target. After making this strike, they are no longer battle frenzied.
+    - effect: A battle-frenzied creature must use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against themself or a creature [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to them. You choose each creature's target. After making this [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), they are no longer battle frenzied.
 flavor: Your companion shatters the floodgates that keep their rampage dammed up, and it cascades into the unprepared minds of nearby creatures.
 keywords:
     - Area
@@ -20,7 +20,7 @@ keywords:
     - Magic
 level: "9"
 name: Battle Frenzy
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/battle-frenzy
 subclass: punisher
 target: Special
@@ -32,18 +32,18 @@ type: ability
 
 *Your companion shatters the floodgates that keep their rampage dammed up, and it cascades into the unprepared minds of nearby creatures.*
 
-| **Area, Companion, Magic** | **Main action** |
+| **Area, Companion, Magic** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |----------------------------|----------------:|
-| **📏 5 burst**             | **🎯 Special**  |
+| **📏 5 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)**             | **🎯 Special**  |
 
-**Special:** This ability targets only creatures you choose within distance.
+**Special:** This ability targets only creatures you choose within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
 
-**Power Roll + Might:**
+**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**
 
 - **≤11:** P < WEAK the target is battle-frenzied
 - **12-16:** P < AVERAGE the target is battle-frenzied
 - **17+:** The target is battle-frenzied
 
-**Effect:** If a target resists the potency, they can choose to become battle-frenzied.
+**Effect:** If a target resists the [potency](scc.v1:mcdm.heroes.v1/rule.character/potency), they can choose to become battle-frenzied.
 
-A battle-frenzied creature must use a free triggered action to make a melee free strike against themself or a creature adjacent to them. You choose each creature's target. After making this strike, they are no longer battle frenzied.
+A battle-frenzied creature must use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against themself or a creature [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to them. You choose each creature's target. After making this [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), they are no longer battle frenzied.

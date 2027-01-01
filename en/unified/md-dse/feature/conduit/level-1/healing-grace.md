@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: You have the following ability, which you can use once on your [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 feature_type: feature
 file_basename: healing-grace
 file_dpath: feature/conduit/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: You have the following ability, which you can use once on your [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
     level: "1"
     name: Healing Grace
     scc: mcdm.heroes.v1/feature.conduit.level-1/healing-grace

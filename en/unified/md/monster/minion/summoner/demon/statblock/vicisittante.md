@@ -9,7 +9,6 @@ keywords:
     - Abyssal
     - Demon
 might: 3
-movement: —
 name: Vicisittante
 organization: Minion
 presence: -1

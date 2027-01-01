@@ -1,6 +1,9 @@
 ---
 action_type: Main action
 class: summoner
+cost: 9 Essence
+cost_amount: "9"
+cost_resource: Essence
 distance: 4 cube within 1
 effects:
     - roll: Power Roll + [Reason](../../../../rule/character/reason.md)
@@ -36,6 +39,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 9 Essence
 distance: 4 cube within 1
 effects:
     - roll: Power Roll + [Reason](../../../../rule/character/reason.md)
@@ -56,6 +60,7 @@ keywords:
 metadata:
     action_type: Main action
     class: summoner
+    cost: 9 Essence
     distance: 4 cube within 1
     effects:
         - roll: Power Roll + [Reason](../../../../rule/character/reason.md)

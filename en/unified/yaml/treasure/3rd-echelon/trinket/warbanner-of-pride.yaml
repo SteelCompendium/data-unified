@@ -3,11 +3,11 @@ content: |-
 
     **Keywords:** Magic
 
-    **Item Prerequisite:** A king's cape and a solid gold flagpole
+    **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** A king's cape and a solid gold flagpole
 
-    **Project Source:** Texts or lore in Caelian
+    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in Caelian
 
-    **Project Roll Characteristic:** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
+    **[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
     **Project Goal:** 450
 

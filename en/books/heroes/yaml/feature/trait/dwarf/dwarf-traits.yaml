@@ -1,13 +1,18 @@
 effects:
+    - effect: '[Dwarf](scc.v1:mcdm.heroes.v1/ancestry/dwarf) heroes have access to the following traits.'
     - effect: |-
+        #### Purchased Dwarf Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Grounded](scc.v1:mcdm.heroes.v1/feature.trait.dwarf/grounded), [Spark Off Your Skin](scc.v1:mcdm.heroes.v1/feature.trait.dwarf/spark-off-your-skin).)
+feature_type: trait
+metadata:
+    action_type: feature
+    content: |-
         [Dwarf](scc.v1:mcdm.heroes.v1/ancestry/dwarf) heroes have access to the following traits.
 
         #### Purchased Dwarf Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* Grounded, Spark Off Your Skin.)
-feature_type: trait
-metadata:
-    action_type: feature
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Grounded](scc.v1:mcdm.heroes.v1/feature.trait.dwarf/grounded), [Spark Off Your Skin](scc.v1:mcdm.heroes.v1/feature.trait.dwarf/spark-off-your-skin).)
     feature_type: trait
     item_id: dwarf-traits
     item_name: Dwarf Traits

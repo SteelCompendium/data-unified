@@ -15,7 +15,7 @@ type: class
 weak_potency: '[Intuition](../rule/character/intuition.md) - 2'
 ---
 
-The power of the gods flows through you! As a vessel for [divine power](../feature/conduit/level-10/divine-power.md), you don't just keep your allies in the fight. You make those allies more effective, even as you rain divine energy down upon your foes. Though the deity or [saint](../rule/world/saint.md) you serve might have other faithful and clergy, you are special among worshippers, receiving your abilities from the highest source.
+The power of the gods flows through you! As a vessel for divine power, you don't just keep your allies in the fight. You make those allies more effective, even as you rain divine energy down upon your foes. Though the deity or [saint](../rule/world/saint.md) you serve might have other faithful and clergy, you are special among worshippers, receiving your abilities from the highest source.
 
 **As a [conduit](conduit.md), you heal and buff your allies, and debuff your foes while smiting them with divine magic. The spark of divinity within you shines, filling your enemies with awe and making you more worldly and aware.**
 
@@ -122,7 +122,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 ##### Life Domain Piety and Effect
 
 - **Piety:** You gain 2 piety the first time in an encounter that a creature within 10 squares regains [Stamina](../rule/health/stamina.md).
-- **Prayer Effect:** Choose yourself or one ally within 10 squares. That character can spend a [Recovery](../rule/health/recoveries.md), can end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or can stand up if they [are prone](../condition/prone.md). Alternatively, you or one ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to two times your [Intuition](../rule/character/intuition.md) score.
+- **Prayer Effect:** Choose yourself or one ally within 10 squares. That character can spend a [Recovery](../rule/health/recoveries.md), can end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or can stand up if they are [prone](../condition/prone.md). Alternatively, you or one ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to two times your [Intuition](../rule/character/intuition.md) score.
 
 ##### Love Domain Piety and Effect
 
@@ -136,7 +136,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 
 ##### Protection Domain Piety and Effect
 
-- **Piety:** You gain 2 piety the first time in an encounter that you or any ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md), or uses a [triggered action](../feature/conduit/level-1/triggered-action.md) to reduce incoming damage or to impose a [bane](../rule/dice/bane.md) or double [bane](../rule/dice/bane.md) on an enemy's [power roll](../rule/dice/power-roll.md).
+- **Piety:** You gain 2 piety the first time in an encounter that you or any ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md), or uses a [triggered action](../rule/combat/triggered-action.md) to reduce incoming damage or to impose a [bane](../rule/dice/bane.md) or double [bane](../rule/dice/bane.md) on an enemy's [power roll](../rule/dice/power-roll.md).
 - **Prayer Effect:** One ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to four times your [Intuition](../rule/character/intuition.md) score.
 
 ##### Storm Domain Piety and Effect
@@ -151,7 +151,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 
 ##### Trickery Domain Piety and Effect
 
-- **Piety:** You gain 2 piety the first time in an encounter that you or a creature within 10 squares takes the [Aid Attack](../feature/common/maneuvers/aid-attack.md) or [Hide](../skill/intrigue/hide.md) maneuver.
+- **Piety:** You gain 2 piety the first time in an encounter that you or a creature within 10 squares takes the [Aid Attack](../feature/common/maneuvers/aid-attack.md) or [Hide](../feature/common/maneuvers/hide.md) maneuver.
 - **Prayer Effect:** You [slide](../movement/forced-movement.md) one creature within 10 squares of you up to a number of squares equal to 5 + your [conduit](conduit.md) level.
 
 ##### War Domain Piety and Effect
@@ -161,24 +161,24 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 
 ### 1st-Level Domain Feature {data-scc="mcdm.heroes.v1/feature.conduit.level-1/1st-level-domain-feature"}
 
-Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](../feature/censor/level-1/revitalizing-ritual.md) and the [Heal](../skill/exploration/heal.md) skill from the Life domain.)
+Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](../feature/conduit/level-1/revitalizing-ritual.md) and the [Heal](../skill/exploration/heal.md) skill from the Life domain.)
 
 ##### 1st-Level Conduit Domain Features Table
 
 | Domain     | Feature                       | Skill Group   |
 |------------|-------------------------------|---------------|
-| Creation   | [Hands of the Maker](../feature/ability/censor/level-1/hands-of-the-maker.md)            | Crafting      |
-| Death      | [Grave Speech](../feature/ability/censor/level-1/grave-speech.md)                  | Lore          |
-| Fate       | [Oracular Visions](../feature/censor/level-1/oracular-visions.md)              | Lore          |
-| Knowledge  | [Blessing of Comprehension](../feature/censor/level-1/blessing-of-comprehension.md)     | Lore          |
-| Life       | [Revitalizing Ritual](../feature/censor/level-1/revitalizing-ritual.md)           | Exploration   |
-| Love       | [Blessing of Compassion](../feature/censor/level-1/blessing-of-compassion.md)        | Interpersonal |
-| Nature     | [Faithful Friend](../feature/ability/censor/level-1/faithful-friend.md)               | Exploration   |
-| Protection | [Protective Circle](../feature/censor/level-1/protective-circle.md)             | Exploration   |
-| Storm      | [Blessing of Fortunate Weather](../feature/censor/level-1/blessing-of-fortunate-weather.md) | Exploration   |
-| Sun        | [Inner Light](../feature/censor/level-1/inner-light.md)                   | Lore          |
-| Trickery   | [Inspired Deception](../feature/censor/level-1/inspired-deception.md)            | Intrigue      |
-| War        | [Sanctified Weapon](../feature/censor/level-1/sanctified-weapon.md)             | Exploration   |
+| Creation   | [Hands of the Maker](../feature/ability/conduit/level-1/hands-of-the-maker.md)            | Crafting      |
+| Death      | [Grave Speech](../feature/ability/conduit/level-1/grave-speech.md)                  | Lore          |
+| Fate       | [Oracular Visions](../feature/conduit/level-1/oracular-visions.md)              | Lore          |
+| Knowledge  | [Blessing of Comprehension](../feature/conduit/level-1/blessing-of-comprehension.md)     | Lore          |
+| Life       | [Revitalizing Ritual](../feature/conduit/level-1/revitalizing-ritual.md)           | Exploration   |
+| Love       | [Blessing of Compassion](../feature/conduit/level-1/blessing-of-compassion.md)        | Interpersonal |
+| Nature     | [Faithful Friend](../feature/ability/conduit/level-1/faithful-friend.md)               | Exploration   |
+| Protection | [Protective Circle](../feature/conduit/level-1/protective-circle.md)             | Exploration   |
+| Storm      | [Blessing of Fortunate Weather](../feature/conduit/level-1/blessing-of-fortunate-weather.md) | Exploration   |
+| Sun        | [Inner Light](../feature/conduit/level-1/inner-light.md)                   | Lore          |
+| Trickery   | [Inspired Deception](../feature/conduit/level-1/inspired-deception.md)            | Intrigue      |
+| War        | [Sanctified Weapon](../feature/conduit/level-1/sanctified-weapon.md)             | Exploration   |
 
 #### Blessing of Compassion {data-scc="mcdm.heroes.v1/feature.conduit.level-1/blessing-of-compassion" data-subclass="love"}
 
@@ -196,7 +196,9 @@ Each time you finish a [respite](../rule/resource/respite.md), you can decide th
 
 **Clear:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Search or Navigate skills.
 
-**Foggy:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Hide skill. **Overcast:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the [Endurance](../skill/exploration/endurance.md) skill.
+**Foggy:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Hide skill.
+
+**Overcast:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the [Endurance](../skill/exploration/endurance.md) skill.
 
 **Precipitation:** When the ground is muddy or snowy, you and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the [Track](../skill/intrigue/track.md) skill.
 
@@ -230,7 +232,7 @@ You have the following ability.
 |----------------|-------------------------:|
 | **📏 [Melee](../rule/combat/melee.md) 1** | **🎯 One dead creature** |
 
-**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of [dying](../rule/health/dying.md) can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
+**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of dying can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
 
 #### Hands of the Maker {data-scc="mcdm.heroes.v1/feature.conduit.level-1/hands-of-the-maker" data-subclass="creation"}
 
@@ -249,7 +251,7 @@ You have the following ability.
 
 #### Inner Light {data-scc="mcdm.heroes.v1/feature.conduit.level-1/inner-light" data-subclass="sun"}
 
-Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of [morning light](../feature/ability/conduit/level-2/morning-light.md) into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
+Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of morning light into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
 
 #### Inspired Deception {data-scc="mcdm.heroes.v1/feature.conduit.level-1/inspired-deception" data-subclass="trickery"}
 
@@ -261,7 +263,7 @@ Your deity rewards you with hazy visions of things to come. Each time you earn 1
 
 #### Protective Circle {data-scc="mcdm.heroes.v1/feature.conduit.level-1/protective-circle" data-subclass="protection"}
 
-You can spend 10 uninterrupted minutes to create a [protective circle](../feature/censor/level-1/protective-circle.md) on the ground large enough to hold one [size](../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](../feature/censor/level-1/protective-circle.md), a creature can't be targeted by strikes.
+You can spend 10 uninterrupted minutes to create a [protective circle](../feature/conduit/level-1/protective-circle.md) on the ground large enough to hold one [size](../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](../feature/conduit/level-1/protective-circle.md), a creature can't be targeted by strikes.
 
 #### Revitalizing Ritual {data-scc="mcdm.heroes.v1/feature.conduit.level-1/revitalizing-ritual" data-subclass="life"}
 
@@ -286,7 +288,7 @@ You have the following ability, which you can use once on your [turn](../rule/co
 
 **Effect:** The target can spend a [Recovery](../rule/health/recoveries.md).
 
-**Spend 1+ Piety:** For each piety spent, choose one of the following [enhancements](../rule/treasure/enhancement.md):
+**Spend 1+ Piety:** For each piety spent, choose one of the following enhancements:
 
 - You can target one additional ally within [distance](../rule/combat/distance.md).
 - You can end one effect on a target that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md).
@@ -318,7 +320,7 @@ You have the following ability, which can be used as a [ranged](../rule/combat/r
 
 Choose one of the following [triggered actions](../rule/combat/triggered-action.md). (*Quick Build:* [Word of Guidance](../feature/ability/conduit/level-1/word-of-guidance.md).)
 
-#### Word of Guidance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-guidance"}
+#### Word of Guidance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-guidance" data-subtype="triggered"}
 
 
 *You invigorate an attacking ally with divine energy.*
@@ -333,7 +335,7 @@ Choose one of the following [triggered actions](../rule/combat/triggered-action.
 
 **Spend 1 Piety:** The [power roll](../rule/dice/power-roll.md) has a double [edge](../rule/dice/edge.md).
 
-#### Word of Judgment {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-judgment"}
+#### Word of Judgment {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-judgment" data-subtype="triggered"}
 
 
 *Your holy word saps an attacking enemy's strength.*
@@ -350,7 +352,7 @@ Choose one of the following [triggered actions](../rule/combat/triggered-action.
 
 ### Prayer {data-scc="mcdm.heroes.v1/feature.conduit.level-1/prayer"}
 
-Your god answers a prayer with [enhancements](../rule/treasure/enhancement.md) to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](../feature/conduit/level-1/conduit-ward.md) below) by praying to your god as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](../feature/conduit/level-1/prayer-of-distance.md).)
+Your god answers a prayer with enhancements to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](../feature/conduit/level-1/conduit-ward.md) below) by praying to your god as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](../feature/conduit/level-1/prayer-of-distance.md).)
 
 #### Prayer of Destruction {data-scc="mcdm.heroes.v1/feature.conduit.level-1/prayer-of-destruction"}
 
@@ -402,7 +404,7 @@ Your training and faith let you specialize in magic that buffs your allies, debu
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Blessed Light](../feature/ability/conduit/level-1/blessed-light.md), [Staggering Curse](../feature/ability/conduit/level-1/staggering-curse.md).)
 
-##### Blessed Light {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/blessed-light"}
+##### Blessed Light {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/blessed-light" data-subtype="signature"}
 
 
 *Burning radiance falls upon your foe, transferring some of their energy to a nearby ally.*
@@ -419,7 +421,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** One ally within [distance](../rule/combat/distance.md) gains a number of [surges](../rule/resource/surge.md) equal to the [tier outcome](../rule/dice/tier-outcome.md) of your [power roll](../rule/dice/power-roll.md).
 
-##### Drain {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/drain"}
+##### Drain {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/drain" data-subtype="signature"}
 
 
 *You drain the energy from your target to revitalize yourself or an ally.*
@@ -436,7 +438,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You or one ally within [distance](../rule/combat/distance.md) can spend a [Recovery](../rule/health/recoveries.md).
 
-##### Holy Lash {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/holy-lash"}
+##### Holy Lash {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/holy-lash" data-subtype="signature"}
 
 
 *A tendril of divine energy shoots forth to draw in your foe.*
@@ -451,7 +453,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + I holy damage; vertical [pull](../movement/forced-movement.md) 3
 - **17+:** 8 + I holy damage; vertical [pull](../movement/forced-movement.md) 4
 
-##### Lightfall {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/lightfall"}
+##### Lightfall {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/lightfall" data-subtype="signature"}
 
 
 *A rain of holy light scours your enemies and repositions your allies.*
@@ -468,7 +470,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [teleport](../movement/teleport.md) yourself and each ally in the area to unoccupied spaces in the area.
 
-##### Sacrificial Offer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/sacrificial-offer"}
+##### Sacrificial Offer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/sacrificial-offer" data-subtype="signature"}
 
 
 *Divine magic tears at your foe and defends a nearby friend.*
@@ -485,7 +487,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** Choose yourself or one ally within [distance](../rule/combat/distance.md). That character can impose a [bane](../rule/dice/bane.md) on one [power roll](../rule/dice/power-roll.md) made against them before the end of their next [turn](../rule/combat/turn.md).
 
-##### Staggering Curse {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/staggering-curse"}
+##### Staggering Curse {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/staggering-curse" data-subtype="signature"}
 
 
 *A blast of judgment disorients your foe.*
@@ -500,7 +502,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + I holy damage; [slide](../movement/forced-movement.md) 2
 - **17+:** 8 + I holy damage; [slide](../movement/forced-movement.md) 3
 
-##### Warrior's Prayer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/warriors-prayer"}
+##### Warrior's Prayer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/warriors-prayer" data-subtype="signature"}
 
 
 *Your quickly uttered prayer lends aggressive divine energy to a friend engaged in [melee](../rule/combat/melee.md).*
@@ -517,7 +519,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You or one ally within [distance](../rule/combat/distance.md) gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to your [Intuition](../rule/character/intuition.md) score.
 
-##### Wither {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/wither"}
+##### Wither {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/wither" data-subtype="signature"}
 
 
 *A bolt of holy energy saps the life from a foe.*
@@ -571,7 +573,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Judgment's Hammer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/judgments-hammer" data-cost="3 Piety"}
 
 
-*Your divine [fury](fury.md) is a hammer that crashes down upon the unrighteous.*
+*Your divine fury is a hammer that crashes down upon the unrighteous.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md)**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -579,9 +581,9 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 3 + I holy damage; A < WEAK[, prone](../condition/prone.md)
-- **12-16:** 6 + I holy damage; A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 9 + I holy damage; A < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 3 + I holy damage; A < WEAK, [prone](../condition/prone.md)
+- **12-16:** 6 + I holy damage; A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 9 + I holy damage; A < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ##### Violence Will Not Aid Thee {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/violence-will-not-aid-thee" data-cost="3 Piety"}
 
@@ -660,7 +662,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-----------------|-----------------------------:|
 | **📏 4 [burst](../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Each target can spend a [Recovery](../rule/health/recoveries.md). Additionally, each target can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or to stand up if [prone](../condition/prone.md).
+**Effect:** Each target can spend a [Recovery](../rule/health/recoveries.md). Additionally, each target can use a free [triggered action](../rule/combat/triggered-action.md) to end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or to stand up if [prone](../condition/prone.md).
 
 ## 2nd-Level Features
 
@@ -694,7 +696,7 @@ Choose one of your domains. You gain a [heroic ability](../rule/general/heroic-a
 | Love       | [Our Hearts Your Strength](../feature/ability/conduit/level-2/our-hearts-your-strength.md)     |
 | Nature     | [Nature Judges Thee](../feature/ability/conduit/level-2/nature-judges-thee.md)           |
 | Protection | [Sacred Bond](../feature/ability/conduit/level-2/sacred-bond.md)                  |
-| Storm      | [Saint](../rule/world/saint.md)'s Tempest              |
+| Storm      | [Saint's Tempest](../feature/ability/conduit/level-2/saints-tempest.md)              |
 | Sun        | [Morning Light](../feature/ability/conduit/level-2/morning-light.md)                |
 | Trickery   | [Divine Comedy](../feature/ability/conduit/level-2/divine-comedy.md)                |
 | War        | [Blessing of Insight](../feature/ability/conduit/level-2/blessing-of-insight.md)          |
@@ -813,7 +815,7 @@ Choose one of your domains. You gain a [heroic ability](../rule/general/heroic-a
 |--------------------|-------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self and one ally** |
 
-**Effect:** Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../rule/health/recoveries.md), the other target can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to spend a [Recovery](../rule/health/recoveries.md).
+**Effect:** Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../rule/combat/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../rule/health/recoveries.md), the other target can use a free [triggered action](../rule/combat/triggered-action.md) to spend a [Recovery](../rule/health/recoveries.md).
 
 ##### Saint's Tempest {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-2/saints-tempest" data-cost="5 Piety" data-subclass="storm"}
 
@@ -956,24 +958,24 @@ Choose one of your domains. You gain a domain feature for that domain, as shown 
 
 | Domain     | Feature                     |
 |------------|-----------------------------|
-| Creation   | Improved [Hands of the Maker](../feature/ability/conduit/level-1/hands-of-the-maker.md) |
-| Death      | Seance                      |
-| Fate       | [Oracular Warning](../feature/censor/level-4/oracular-warning.md)            |
-| Knowledge  | [Saint](../rule/world/saint.md)'s Epiphany            |
-| Life       | [Blessing of Life](../feature/censor/level-4/blessing-of-life.md)            |
-| Love       | Invocation of the Heart     |
-| Nature     | [Wode Road](../feature/censor/level-4/wode-road.md)                   |
-| Protection | [Impervious Touch](../feature/censor/level-4/impervious-touch.md)            |
-| Storm      | Windwalk                    |
-| Sun        | [Light of Revelation](../feature/censor/level-4/light-of-revelation.md)         |
+| Creation   | [Improved Hands of the Maker](../feature/conduit/level-4/improved-hands-of-the-maker.md) |
+| Death      | [Seance](../feature/conduit/level-4/seance.md)                      |
+| Fate       | [Oracular Warning](../feature/conduit/level-4/oracular-warning.md)            |
+| Knowledge  | [Saint's Epiphany](../feature/conduit/level-4/saints-epiphany.md)            |
+| Life       | [Blessing of Life](../feature/conduit/level-4/blessing-of-life.md)            |
+| Love       | [Invocation of the Heart](../feature/conduit/level-4/invocation-of-the-heart.md)     |
+| Nature     | [Wode Road](../feature/conduit/level-4/wode-road.md)                   |
+| Protection | [Impervious Touch](../feature/conduit/level-4/impervious-touch.md)            |
+| Storm      | [Windwalk](../feature/conduit/level-4/windwalk.md)                    |
+| Sun        | [Light of Revelation](../feature/conduit/level-4/light-of-revelation.md)         |
 | Trickery   | [Blessing of Secrets](../feature/ability/conduit/level-4/blessing-of-secrets.md)         |
-| War        | [Improved Sanctified Weapon](../feature/censor/level-4/improved-sanctified-weapon.md)  |
+| War        | [Improved Sanctified Weapon](../feature/conduit/level-4/improved-sanctified-weapon.md)  |
 
-##### Blessing of Life
+#### Blessing of Life {data-scc="mcdm.heroes.v1/feature.conduit.level-4/blessing-of-life" data-subclass="life"}
 
 Your divine presence causes those you deem worthy to recover quickly from a fight. Whenever an ally within [distance](../rule/combat/distance.md) of your [Healing Grace](../feature/ability/conduit/level-1/healing-grace.md) ability regains [Stamina](../rule/health/stamina.md), they regain additional [Stamina](../rule/health/stamina.md) equal to your [Intuition](../rule/character/intuition.md) score.
 
-##### Blessing of Secrets
+#### Blessing of Secrets {data-scc="mcdm.heroes.v1/feature.conduit.level-4/blessing-of-secrets" data-subclass="trickery"}
 
 You have the following ability.
 
@@ -988,45 +990,45 @@ You have the following ability.
 
 **Effect:** Each creature in the area has a double [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to [hide](../skill/intrigue/hide.md) or [sneak](../skill/intrigue/sneak.md). The [aura](../rule/combat/aura.md) lasts until you end it (no action required) or until a target harms or deals damage to a creature or object.
 
-##### Impervious Touch
+#### Impervious Touch {data-scc="mcdm.heroes.v1/feature.conduit.level-4/impervious-touch" data-subclass="protection"}
 
 As a maneuver, you can touch an object with a [size](../rule/character/size.md) equal to your [Intuition](../rule/character/intuition.md) score or smaller and place a protective spell on it. The object has immunity all to untyped damage. You can maintain this spell on a number of objects equal to your [Intuition](../rule/character/intuition.md) score, and you can end the spell on any object at any time (no action required).
 
 Additionally, you can place this spell on a building or vehicle (or a similar structure with the Director's approval) that is of a [size](../rule/character/size.md) larger than your [Intuition](../rule/character/intuition.md) score. You can place the spell on only one such target at a time, and you can maintain the spell on a larger target and a number of objects equal to your [Intuition](../rule/character/intuition.md) score simultaneously.
 
-##### Improved Hands of the Maker
+#### Improved Hands of the Maker {data-scc="mcdm.heroes.v1/feature.conduit.level-4/improved-hands-of-the-maker" data-subclass="creation"}
 
-When you use your [Hands of the Maker](../feature/ability/censor/level-1/hands-of-the-maker.md) ability, you can create a mundane object that is [size](../rule/character/size.md) 2 or smaller.
+When you use your [Hands of the Maker](../feature/ability/conduit/level-1/hands-of-the-maker.md) ability, you can create a mundane object that is [size](../rule/character/size.md) 2 or smaller.
 
-##### Improved Sanctified Weapon
+#### Improved Sanctified Weapon {data-scc="mcdm.heroes.v1/feature.conduit.level-4/improved-sanctified-weapon" data-subclass="war"}
 
-The weapon improved by your [Sanctified Weapon](../feature/censor/level-1/sanctified-weapon.md) feature grants a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [rolled damage](../rule/damage/rolled-damage.md) instead of +1.
+The weapon improved by your [Sanctified Weapon](../feature/conduit/level-1/sanctified-weapon.md) feature grants a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [rolled damage](../rule/damage/rolled-damage.md) instead of +1.
 
-##### Invocation of the Heart
+#### Invocation of the Heart {data-scc="mcdm.heroes.v1/feature.conduit.level-4/invocation-of-the-heart" data-subclass="love"}
 
-As a main action, you forge a bond of love and friendship with a willing creature you touch. While this bond is active, you can telepathically speak with the creature over any [distance](../rule/combat/distance.md), including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
+As a main action, you forge a bond of love and friendship with a willing creature you touch. While this bond is active, you can telepathically speak with the creature over any distance, including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
 
-##### Light of Revelation
+#### Light of Revelation {data-scc="mcdm.heroes.v1/feature.conduit.level-4/light-of-revelation" data-subclass="sun"}
 
 As a maneuver, you make your body shine brightly, illuminating your space and each square within 5 squares. This light shines through any darkness. Hidden creatures in the area are automatically revealed, and creatures in the light, including you, can't hide. While this feature is active, you gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to notice hidden objects and entrances and to detect [supernatural](../rule/general/supernatural.md) illusions.
 
-##### Oracular Warning
+#### Oracular Warning {data-scc="mcdm.heroes.v1/feature.conduit.level-4/oracular-warning" data-subclass="fate"}
 
 Each time you finish a [respite](../rule/resource/respite.md), you can share the vague dreams of the future granted to you by the gods with allies who finished the [respite](../rule/resource/respite.md) with you. These premonitions help you and your allies stay alive, granting each of you [temporary Stamina](../rule/health/temporary-stamina.md) equal to 10 + your level that lasts until you finish a [respite](../rule/resource/respite.md).
 
-##### Seance
+#### Seance {data-scc="mcdm.heroes.v1/feature.conduit.level-4/seance" data-subclass="death"}
 
 You can commune with a network of spirits. As a [respite](../rule/resource/respite.md) activity, you speak the name of a creature who died and isn't undead. If the creature's spirit is free and willing to speak with you, they appear and you can have a conversation with them. During this time, the creature responds to you as they would have in life. If the creature isn't free or willing to appear, you can speak another name or choose another [respite](../rule/resource/respite.md) activity.
 
-##### Saint's Epiphany
+#### Saint's Epiphany {data-scc="mcdm.heroes.v1/feature.conduit.level-4/saints-epiphany" data-subclass="knowledge"}
 
 At the start of a [respite](../rule/resource/respite.md), you can inspire yourself or another creature taking the same [respite](../rule/resource/respite.md) with divine knowledge. If the target makes a [project roll](../rule/downtime/project-roll.md) during this [respite](../rule/resource/respite.md), they can add 1d10 plus your [Intuition](../rule/character/intuition.md) score to the roll.
 
-##### Windwalk
+#### Windwalk {data-scc="mcdm.heroes.v1/feature.conduit.level-4/windwalk" data-subclass="storm"}
 
 While you have 5 or more [Victories](../rule/resource/victories.md), you can [fly](../movement/fly.md). If you can already [fly](../movement/fly.md), you have a +2 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/character/speed.md) while [flying](../movement/fly.md) instead.
 
-##### Wode Road
+#### Wode Road {data-scc="mcdm.heroes.v1/feature.conduit.level-4/wode-road" data-subclass="nature"}
 
 As a main action, you touch a living tree and make it part of a divine transportation network. You can maintain a number of trees in your network equal to your [Intuition](../rule/character/intuition.md) score. Whenever you touch any tree in your network, you can use a main action to [teleport](../movement/teleport.md) yourself and any willing creatures within 10 squares of you to a tree in your network on the same world. If a tree in your network dies, it is no longer part of the network. You can remove a tree from your network no matter your [distance](../rule/combat/distance.md) from it, including across different worlds (no action required).
 
@@ -1057,7 +1059,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** 13 + I holy damage
 - **17+:** 17 + I holy damage
 
-**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to move this effect to another creature within [distance](../rule/combat/distance.md).
+**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../rule/combat/triggered-action.md) to move this effect to another creature within [distance](../rule/combat/distance.md).
 
 #### Penance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-5/penance" data-cost="9 Piety"}
 
@@ -1070,9 +1072,9 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 4 corruption damage; I < WEAK, [prone and](../condition/prone.md) can't stand (save ends)
-- **12-16:** 7 corruption damage; I < AVERAGE, [prone and](../condition/prone.md) can't stand (save ends)
-- **17+:** 11 corruption damage; I < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 4 corruption damage; I < WEAK, [prone](../condition/prone.md) and can't stand (save ends)
+- **12-16:** 7 corruption damage; I < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 corruption damage; I < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 #### Sanctuary {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-5/sanctuary" data-cost="9 Piety"}
 
@@ -1156,9 +1158,9 @@ Choose one of your domains. You gain a [heroic ability](../rule/general/heroic-a
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 8 + I damage; A < WEAK, [prone and](../condition/prone.md) [restrained](../condition/restrained.md) (save ends)
-- **12-16:** 12 + I damage; A < AVERAGE, [prone and](../condition/prone.md) [restrained](../condition/restrained.md) (save ends)
-- **17+:** 16 + I damage; A < STRONG, [prone and](../condition/prone.md) [restrained](../condition/restrained.md) (save ends)
+- **≤11:** 8 + I damage; A < WEAK, [prone](../condition/prone.md) and [restrained](../condition/restrained.md) (save ends)
+- **12-16:** 12 + I damage; A < AVERAGE, [prone](../condition/prone.md) and [restrained](../condition/restrained.md) (save ends)
+- **17+:** 16 + I damage; A < STRONG, [prone](../condition/prone.md) and [restrained](../condition/restrained.md) (save ends)
 
 ##### Blessing of the Midday Sun {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/blessing-of-the-midday-sun" data-cost="9 Piety" data-subclass="sun"}
 
@@ -1243,7 +1245,7 @@ Once on each subsequent [turn](../rule/combat/turn.md), you can use a [free mane
 ##### Lightning Lord {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/lightning-lord" data-cost="9 Piety" data-subclass="storm"}
 
 
-*Lightning [bursts](../rule/combat/burst.md) forth from your body in several directions.*
+*Lightning bursts forth from your body in several directions.*
 
 | **Area, Magic**                    |               **[Main action](../rule/combat/turn.md)** |
 |------------------------------------|------------------------------:|
@@ -1279,9 +1281,9 @@ Once on each subsequent [turn](../rule/combat/turn.md), you can use a [free mane
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 5 damage; M < WEAK, [prone and](../condition/prone.md) can't stand (save ends)
-- **12-16:** 8 damage; M < AVERAGE, [prone and](../condition/prone.md) can't stand (save ends)
-- **17+:** 11 damage; M < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 5 damage; M < WEAK, [prone](../condition/prone.md) and can't stand (save ends)
+- **12-16:** 8 damage; M < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ##### Your Story Ends Here {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/your-story-ends-here" data-cost="9 Piety" data-subclass="fate"}
 
@@ -1324,18 +1326,18 @@ Choose one of your domains. You gain a domain feature for that domain, as shown 
 
 | Domain     | Feature                      |
 |------------|------------------------------|
-| Creation   | [Divine Quartermaster](../feature/censor/level-7/divine-quartermaster.md)         |
-| Death      | [Word of Death Deferred](../feature/censor/level-7/word-of-death-deferred.md)       |
-| Fate       | [Word of Fate Denied](../feature/censor/level-7/word-of-fate-denied.md)          |
-| Knowledge  | Gods' Library                |
-| Life       | [Font of Grace](../feature/censor/level-7/font-of-grace.md)                |
-| Love       | [Covenant of the Heart](../feature/censor/level-7/covenant-of-the-heart.md)        |
-| Nature     | Nature's Bounty              |
-| Protection | [Blessing of Iron](../feature/censor/level-7/blessing-of-iron.md)             |
+| Creation   | [Divine Quartermaster](../feature/conduit/level-7/divine-quartermaster.md)         |
+| Death      | [Word of Death Deferred](../feature/conduit/level-7/word-of-death-deferred.md)       |
+| Fate       | [Word of Fate Denied](../feature/conduit/level-7/word-of-fate-denied.md)          |
+| Knowledge  | [Gods' Library](../feature/conduit/level-7/gods-library.md)                |
+| Life       | [Font of Grace](../feature/conduit/level-7/font-of-grace.md)                |
+| Love       | [Covenant of the Heart](../feature/conduit/level-7/covenant-of-the-heart.md)        |
+| Nature     | [Nature's Bounty](../feature/conduit/level-7/natures-bounty.md)              |
+| Protection | [Blessing of Iron](../feature/conduit/level-7/blessing-of-iron.md)             |
 | Storm      | [Thunderstruck](../feature/conduit/level-7/thunderstruck.md)                |
-| Sun        | [Light of the Burning Sun](../feature/censor/level-7/light-of-the-burning-sun.md)     |
-| Trickery   | [Trinity of Trickery](../feature/ability/censor/level-7/trinity-of-trickery.md)          |
-| War        | [Your Triumphs Are Remembered](../feature/censor/level-7/your-triumphs-are-remembered.md) |
+| Sun        | [Light of the Burning Sun](../feature/conduit/level-7/light-of-the-burning-sun.md)     |
+| Trickery   | [Trinity of Trickery](../feature/ability/conduit/level-7/trinity-of-trickery.md)          |
+| War        | [Your Triumphs Are Remembered](../feature/conduit/level-7/your-triumphs-are-remembered.md) |
 
 #### Blessing of Iron {data-scc="mcdm.heroes.v1/feature.conduit.level-7/blessing-of-iron" data-subclass="protection"}
 
@@ -1343,7 +1345,7 @@ The gods send divine favor to you and your allies. While you are not [dying](../
 
 #### Covenant of the Heart {data-scc="mcdm.heroes.v1/feature.conduit.level-7/covenant-of-the-heart" data-subclass="love"}
 
-You can maintain bonds with up to three willing creatures using your Invocation of the Heart feature. Additionally, you have the following ability.
+You can maintain bonds with up to three willing creatures using your [Invocation of the Heart](../feature/conduit/level-4/invocation-of-the-heart.md) feature. Additionally, you have the following ability.
 
 ##### Guided to Your Side {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-7/guided-to-your-side" data-subclass="love"}
 
@@ -1354,7 +1356,7 @@ You can maintain bonds with up to three willing creatures using your Invocation 
 |--------------------|--------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self and each ally** |
 
-**Effect:** Each target is [teleport](../movement/teleport.md)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your Invocation of the Heart feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
+**Effect:** Each target is [teleported](../movement/teleport.md) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../feature/conduit/level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
 
 #### Divine Quartermaster {data-scc="mcdm.heroes.v1/feature.conduit.level-7/divine-quartermaster" data-subclass="creation"}
 
@@ -1401,17 +1403,17 @@ You have the following ability.
 |--------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self or one ally** |
 
-**Effect:** You create two illusory duplicates of the target, which appear anywhere within [distance](../rule/combat/distance.md). These duplicates last until the end of the encounter. On each of their [turns](../rule/combat/turn.md), the target can move each duplicate up to their [speed](../rule/character/speed.md). If the target is targeted by an ability, they can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to switch places with a duplicate within their [line of effect](../rule/combat/line-of-effect.md), making the duplicate the target of the ability instead. When either duplicate takes damage, it is destroyed.
+**Effect:** You create two illusory duplicates of the target, which appear anywhere within [distance](../rule/combat/distance.md). These duplicates last until the end of the encounter. On each of their [turns](../rule/combat/turn.md), the target can move each duplicate up to their [speed](../rule/character/speed.md). If the target is targeted by an ability, they can use a free [triggered action](../rule/combat/triggered-action.md) to switch places with a duplicate within their [line of effect](../rule/combat/line-of-effect.md), making the duplicate the target of the ability instead. When either duplicate takes damage, it is destroyed.
 
 #### Word of Death Deferred {data-scc="mcdm.heroes.v1/feature.conduit.level-7/word-of-death-deferred" data-subclass="death"}
 
-You can stop death from taking your allies. When an ally within [distance](../rule/combat/distance.md) of your [Healing Grace](../feature/ability/conduit/level-1/healing-grace.md) ability dies and you are not [dying](../rule/health/dying.md), you can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to instead have that ally fall unconscious until they regain [Stamina](../rule/health/stamina.md).
+You can stop death from taking your allies. When an ally within [distance](../rule/combat/distance.md) of your [Healing Grace](../feature/ability/conduit/level-1/healing-grace.md) ability dies and you are not [dying](../rule/health/dying.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to instead have that ally fall unconscious until they regain [Stamina](../rule/health/stamina.md).
 
 Additionally, your abilities deal an extra 5 damage to [winded](../rule/health/winded.md) creatures.
 
 #### Word of Fate Denied {data-scc="mcdm.heroes.v1/feature.conduit.level-7/word-of-fate-denied" data-subclass="fate"}
 
-When an ally within 10 squares takes damage that would leave them [dying](../rule/health/dying.md), you can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to make yourself or another willing creature within 10 squares of you the target of the triggering damage instead. The creature you choose takes the damage and suffers any effects associated with it, and that damage can't be reduced in any way.
+When an ally within 10 squares takes damage that would leave them [dying](../rule/health/dying.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to make yourself or another willing creature within 10 squares of you the target of the triggering damage instead. The creature you choose takes the damage and suffers any effects associated with it, and that damage can't be reduced in any way.
 
 #### Your Triumphs Are Remembered {data-scc="mcdm.heroes.v1/feature.conduit.level-7/your-triumphs-are-remembered" data-subclass="war"}
 
@@ -1442,7 +1444,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |--------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self or one ally** |
 
-**Effect:** The target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they [are prone](../condition/prone.md). Additionally, at the start of each of their [turns](../rule/combat/turn.md) until the end of the encounter or until they are [dying](../rule/health/dying.md), the target gains 3 [surges](../rule/resource/surge.md).
+**Effect:** The target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they are [prone](../condition/prone.md). Additionally, at the start of each of their [turns](../rule/combat/turn.md) until the end of the encounter or until they are [dying](../rule/health/dying.md), the target gains 3 [surges](../rule/resource/surge.md).
 
 #### Blessing of Steel {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-8/blessing-of-steel" data-cost="11 Piety"}
 
@@ -1613,7 +1615,7 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../r
 |--------------------|-------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Four allies** |
 
-**Effect:** You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they [are prone](../condition/prone.md).
+**Effect:** You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they are [prone](../condition/prone.md).
 
 ##### Righteous Phalanx {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/righteous-phalanx" data-cost="11 Piety" data-subclass="war"}
 
@@ -1644,7 +1646,7 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../r
 ##### Thorn Cage {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/thorn-cage" data-cost="11 Piety" data-subclass="nature"}
 
 
-*Vines [burst](../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.*
+*Vines burst forth from the ground and bind your foe, slowly closing around them.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md)**  |     **[Main action](../rule/combat/turn.md)** |
 |----------------------------|--------------------:|
@@ -1658,10 +1660,10 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../r
 
 **Effect:** While [restrained](../condition/restrained.md) this way, the target takes 10 damage at the start of each of your [turns](../rule/combat/turn.md).
 
-##### Word of Final Redemption {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/word-of-final-redemption" data-cost="11 Piety" data-subclass="death"}
+##### Word of Final Redemption {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/word-of-final-redemption" data-cost="11 Piety" data-subclass="death" data-subtype="triggered"}
 
 
-*Your death will fuel our [victory](../rule/resource/victories.md).*
+*Your death will fuel our victory.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md)**  |  **Free [triggered](../rule/combat/triggered-action.md)** |
 |--------------------|--------------------:|
@@ -1694,7 +1696,7 @@ As a 10th-level [conduit](conduit.md), you gain the following features.
 
 ### Avatar {data-scc="mcdm.heroes.v1/feature.conduit.level-10/avatar"}
 
-You are now an [avatar](../feature/conduit/level-10/avatar.md) of your god! When you use your Prayer feature, you can be affected by up to three prayers at once, and you can change all those prayers and your ward as a [respite](../rule/resource/respite.md) activity. You can also use a maneuver to activate one of your domain effects (see [Domain Piety and Effects](../feature/conduit/level-1/domain-piety-and-effects.md)) without needing to pray.
+You are now an avatar of your god! When you use your Prayer feature, you can be affected by up to three prayers at once, and you can change all those prayers and your ward as a [respite](../rule/resource/respite.md) activity. You can also use a maneuver to activate one of your domain effects (see [Domain Piety and Effects](../feature/conduit/level-1/domain-piety-and-effects.md)) without needing to pray.
 
 Additionally, whenever you take a [respite](../rule/resource/respite.md), you can open a portal to rest in the presence of your deity and bring along any allies. When you do, you can ask your deity three questions, which the Director must answer honestly if your deity knows the answers (though they might answer cryptically or incompletely). When you finish your [respite](../rule/resource/respite.md), you and your allies can appear at any location in the timescape where someone worships your deity.
 

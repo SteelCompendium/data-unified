@@ -12,7 +12,7 @@ type: monster
 
 They take the jobs you were eyeing on the local town's job board. They sit at your favorite table in the tavern with the best drinks, food, and entertainment. You know their names, and they know yours. They're rivals—heroes just like you. Maybe even better.
 
-Rivals are NPCs built around the mechanics of seven of the classes in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*-the conduit, elementalist, fury, null, shadow, tactician, and talent (see Chapter 5: Classes in that book). Their stat blocks are streamlined and modular, meant to be easy to adjust on the fly with ancestral traits or signature abilities. Examples of each type of rival are presented at every tier, capturing their foray into renown as they inevitably cross, clash with, and impede the player characters' own heroic journey.
+Rivals are NPCs built around the mechanics of seven of the classes in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*-the [conduit](../../class/conduit.md), [elementalist](../../class/elementalist.md), [fury](../../class/fury.md), [null](../../class/null.md), [shadow](../../class/shadow.md), [tactician](../../class/tactician.md), and [talent](../../class/talent.md) (see Chapter 5: [Classes](../../chapter/classes.md) in that book). Their stat blocks are streamlined and modular, meant to be easy to adjust on the fly with ancestral traits or signature abilities. Examples of each type of rival are presented at every tier, capturing their foray into renown as they inevitably cross, clash with, and impede the player characters' own heroic journey.
 
 | Echelon | Name               | Level | Organization | Role       | EV |
 |---------|--------------------|-------|--------------|------------|----|
@@ -57,7 +57,7 @@ You can adjust any rival stat block to more closely model a player character of 
 
 #### Rival Abilities
 
-Any rival can replace their signature ability with a signature ability a hero has access to. The fury, shadow, and tactician can select a signature ability from any kit (see Chapter 6: Kits in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*), and other rivals can select a signature ability from their respective class. If you replace a rival's signature ability, the replacement ability deals extra damage equal to the rival's level and targets two creatures or objects if the original ability targets only one.
+Any rival can replace their signature ability with a signature ability a hero has access to. The [fury](../../class/fury.md), [shadow](../../class/shadow.md), and [tactician](../../class/tactician.md) can select a signature ability from any kit (see Chapter 6: [Kits](../../chapter/kits.md) in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*), and other rivals can select a signature ability from their respective class. If you replace a rival's signature ability, the replacement ability deals extra damage equal to the rival's level and targets two creatures or objects if the original ability targets only one.
 
 #### Rival Languages
 
@@ -78,3 +78,61 @@ Most rivals speak Caelian and two other languages.
 | Polder                               | 1S              | 0                    | **Nimblestep:** The rival ignores [difficult terrain](../../movement/difficult-terrain.md) and can move at full speed while sneaking.                                                                                                                                                                                                 |
 | Revenant                             | 1M              | +1                   | **Vengeance Mark:** The rival places a magic sigil on an enemy within 10 squares of them. The rival always knows the direction to that enemy while the sigil is active on them. As a main action, the rival can detonate the sigil, dealing damage to the target equal to the rival's free strike and [sliding](../../movement/forced-movement.md) the target up to 2 squares. |
 | Time Raider                          | 1M              | 0                    | **Four-Armed Martial Arts:** Whenever the rival uses the [Grab](../../feature/common/maneuvers/grab.md) or Knockback maneuver, they can target one additional creature.                                                                                                                                                              |
+
+### Rivals-1st Echelon
+
+It's possible that these rivals gained a head start on their adventures and will pose a significant challenge to the heroes if they weren't expecting them.
+
+###### Customizing Rivals
+
+> **Customizing Rivals**
+>
+> Rival stat blocks fill out a typical party in terms of roles, but you can easily change them to represent a class that isn't presented here. For example, you can make a [troubadour](../../class/troubadour.md) by using the elementalist as a starting point and making the following changes:
+>
+> - Make Presence their highest characteristic.
+> - Replace their signature ability with the [troubadour's](../../class/troubadour.md) [Cutting Sarcasm](../../feature/ability/troubadour/level-1/cutting-sarcasm.md) ability (adjusting it to target two creatures and deal extra damage equal to the [troubadour's](../../class/troubadour.md) level).
+> - Replace their second main action with [Quick Rewrite](../../feature/ability/troubadour/level-1/quick-rewrite.md).
+> - Replace their triggered action with [Turnabout Is Fair Play](../../feature/ability/troubadour/level-1/turnabout-is-fair-play.md).
+>
+> You can also use the fury as a starting point for a [censor](../../class/censor.md) by making the following changes:
+>
+> - Reverse their Might and Agility scores.
+> - Replace their signature ability with the [censor's](../../class/censor.md) [Your Allies Cannot Save You](../../feature/ability/censor/level-1/your-allies-cannot-save-you.md) ability (adjusting it to target two creatures and deal extra damage equal to the [censor's](../../class/censor.md) level).
+> - Replace their second main action with [Behold a Shield of Faith](../../feature/ability/censor/level-1/behold-a-shield-of-faith.md).
+> - Replace their trait with [Lead By Example](../../feature/censor/level-2/lead-by-example.md).
+
+### Rivals-2nd Echelon
+
+The rivals have learned a few new tricks since they last encountered the heroes. Rivalry is a two way street, however, and they'll be sorely disappointed if the heroes can't keep up.
+
+#### The Black Iron Pact
+
+A secret society created to overthrow Capital's political and cultural structure, the Black Iron Pact draws its name from Ajax's sobriquet, the Iron Saint. Iron is a metal with deep symbolism to the tyrannical saint.
+
+The five most powerful members of the pact—the High Command formally lead the society and serve as its strike team. The identity and whereabouts of the Black Iron Pact's original founder are closely guarded secrets, known only to Ajax and the High Command.
+
+The pact's true numbers also remain a mystery, and many citizens work for them unknowingly. Such subterfuge ensures the pact's agents can't be traced back to the High Command.
+
+###### Goals
+
+The Black Iron Pact's primary goal is the conquest of Capital and the installation of Ajax as its ruler and god. The pact's agents are true believers of Ajax's gospel, which seeks change through force and violence. Their evil belief is that humans are the true owners of this world, and as such, only humans can join the Black Iron Pact, though the society employs nonhuman pawns when risk of capture or death is high.
+
+Additionally, many members of the pact—notably senior member Erasmus and his wife Avalla—openly sneer at the idea of guilds (essentially scorning everyone in the middle class), and they object to anyone but a human man holding public office, owning any assets, or even learning to read.
+
+**Running the Black Iron Pact**
+
+The Black Iron Pact is an example of a 5th-level rival party. You can use the following statblocks, modifying each rival with the human ancestry.
+
+- **Lord Erasmus Deseo:** Rival Tactician
+- **Canon Athenodorus:** Rival Conduit
+- **Cloak:** Rival Shadow
+- **Lady Avalla Deseo:** Rival Elementalist
+- **Qar, Master of Jackals:** Rival Null
+
+### Rivals-3rd Echelon
+
+Rivals at the 3rd Echelon have been through quite a few adventures the heroes might not know anything about. Even if they've clashed with the heroes a few times in the past, there's something different about the rivals now.
+
+### Rivals-4th Echelon
+
+This is what peak performance looks like. Few bands of monsters can put up a fight with the heroes like the rivals can. Even if they somehow lose, the rivals will always find a way back to the heroes for a rematch.

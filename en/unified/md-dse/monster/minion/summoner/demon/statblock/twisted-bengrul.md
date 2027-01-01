@@ -15,7 +15,6 @@ keywords:
     - Abyssal
     - Demon
 might: 2
-movement: —
 name: Twisted Bengrul
 organization: Minion
 presence: 0
@@ -73,7 +72,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/twisted-bengrul
     source: mcdm.summoner.v1
 might: 2
-movement: —
 name: Twisted Bengrul
 organization: Minion
 presence: 0

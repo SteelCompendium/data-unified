@@ -80,9 +80,9 @@ Llyander turned and marched off. "Come!" they called. The children ran to catch 
 
 "I enjoy the favor of Lord Tear," Llyander said. "We are old friends. With me as your guide, he will treat you well—likely bestow favor upon you! You should be in anticipation of great treasure." They smiled.
 
-The elf stopped suddenly and spun toward them, serious but kindly. They pointed to each of the children in [turn](../rule/combat/turn.md).
+The elf stopped suddenly and spun toward them, serious but kindly. They pointed to each of the children in turn.
 
-"I will instruct you on the proper etiquette, but remember this: Lord Tear will [test](../rule/test/test.md) us. Some [tests](../rule/test/test.md) for you and some for me. The [high elves](high-elf.md) and the [wode elves](wode-elf.md) are but distant cousins. You will hear much that is polite, much that is flattering, but it is all another kind of glamor. It hides deep tensions, recently exacerbated by the treaty with Ajax."
+"I will instruct you on the proper etiquette, but remember this: Lord Tear will test us. Some tests for you and some for me. The [high elves](high-elf.md) and the [wode elves](wode-elf.md) are but distant cousins. You will hear much that is polite, much that is flattering, but it is all another kind of glamor. It hides deep tensions, recently exacerbated by the treaty with Ajax."
 
 The children nodded. The elf, satisfied, marched off and they followed.
 
@@ -98,7 +98,7 @@ You can magically alter your appearance to better blend in with your surrounding
 
 ### Purchased Wode Elf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Swift, Otherworldly Grace.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Swift](../feature/trait/wode-elf/swift.md), [Otherworldly Grace](../feature/trait/wode-elf/otherworldly-grace.md).)
 
 #### Forest Walk {data-scc="mcdm.heroes.v1/feature.trait.wode-elf/forest-walk" data-cost="1 Point"}
 
@@ -124,7 +124,7 @@ You have [speed](../rule/character/speed.md) 6.
 
 You have the following [signature ability](../rule/combat/signature-ability.md). [Signature abilities](../rule/combat/signature-ability.md) can be used at will.
 
-##### The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends"}
+##### The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends" data-subtype="signature"}
 
 *Thorny vines erupt from every surface and attempt to bind your foe.*
 

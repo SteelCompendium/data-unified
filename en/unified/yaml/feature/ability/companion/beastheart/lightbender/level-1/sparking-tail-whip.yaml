@@ -1,10 +1,10 @@
 ability_type: Signature
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the lightbender's Might score, and if they have M < AVERAGE, they are dazzled until the end of their next turn. A dazzled creature has line of effect only within 1 square.
+    - effect: The target takes damage equal to 3 + the lightbender's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have M < AVERAGE, they are dazzled until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn). A dazzled creature has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) only within 1 square.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: A dazzled creature also takes a bane on strikes.
+      effect: A dazzled creature also takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike).
 feature_type: ability
 flavor: The lightbender swings their tail, sending gouts of sparks in their foe's face.
 keywords:
@@ -15,7 +15,7 @@ metadata:
     ability_type: Signature
     action_type: Maneuver
     class: beastheart
-    content: "*The lightbender swings their tail, sending gouts of sparks in their foe's face.*\n\n| **Companion, Melee, Weapon** |     **Maneuver** |\n|------------------------------|-----------------:|\n| **\U0001F4CF Melee 1**               | **\U0001F3AF One enemy** |\n\n**Effect:** The target takes damage equal to 3 + the lightbender's Might score, and if they have M < AVERAGE, they are dazzled until the end of their next turn. A dazzled creature has line of effect only within 1 square.\n\n**Spend 1 Ferocity:** A dazzled creature also takes a bane on strikes."
+    content: "*The lightbender swings their tail, sending gouts of sparks in their foe's face.*\n\n| **Companion, Melee, Weapon** |     **Maneuver** |\n|------------------------------|-----------------:|\n| **\U0001F4CF Melee 1**               | **\U0001F3AF One enemy** |\n\n**Effect:** The target takes damage equal to 3 + the lightbender's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have M < AVERAGE, they are dazzled until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn). A dazzled creature has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) only within 1 square.\n\n**Spend 1 Ferocity:** A dazzled creature also takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike)."
     distance: Melee 1
     feature_type: ability
     flavor: The lightbender swings their tail, sending gouts of sparks in their foe's face.

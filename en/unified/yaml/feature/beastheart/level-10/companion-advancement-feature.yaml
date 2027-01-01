@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: Your companion gains the level 10 advancement feature granted by their stat block.
     feature_type: feature
     item_id: companion-advancement-feature
     item_name: Companion Advancement Feature

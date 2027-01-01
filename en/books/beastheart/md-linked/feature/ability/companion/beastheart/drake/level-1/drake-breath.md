@@ -4,10 +4,10 @@ class: beastheart
 companion: drake
 distance: 1 or 2 cube within 1
 effects:
-    - effect: The target takes damage of the drake's attuned damage type (see [Elementally Attuned](../../../../../companion/beastheart/drake/level-1/elementally-attuned.md)) equal to the drake's Might score.
+    - effect: The target takes damage of the drake's attuned [damage type](../../../../../../rule/damage/damage-type.md) (see [Elementally Attuned](../../../../../companion/beastheart/drake/level-1/elementally-attuned.md)) equal to the drake's [Might](../../../../../../rule/character/might.md) score.
       name: Effect
     - cost: Spend 1 or 2 Ferocity
-      effect: This ability affects a 3 cube (if you spend 1 ferocity) or a 4 cube (if you spend 2 ferocity) within 1.
+      effect: This ability affects a 3 [cube](../../../../../../rule/combat/cube.md) (if you spend 1 ferocity) or a 4 [cube](../../../../../../rule/combat/cube.md) (if you spend 2 ferocity) within 1.
 flavor: The drake exhales a blast of flesh-melting energy.
 keywords:
     - Area
@@ -27,6 +27,6 @@ type: ability
 |-----------------------------|---------------------------------:|
 | **📏 1 or 2 cube within 1** | **🎯 Each creature in the area** |
 
-**Effect:** The target takes damage of the drake's attuned damage type (see [Elementally Attuned](../../../../../companion/beastheart/drake/level-1/elementally-attuned.md)) equal to the drake's Might score.
+**Effect:** The target takes damage of the drake's attuned [damage type](../../../../../../rule/damage/damage-type.md) (see [Elementally Attuned](../../../../../companion/beastheart/drake/level-1/elementally-attuned.md)) equal to the drake's [Might](../../../../../../rule/character/might.md) score.
 
-**Spend 1 or 2 Ferocity:** This ability affects a 3 cube (if you spend 1 ferocity) or a 4 cube (if you spend 2 ferocity) within 1.
+**Spend 1 or 2 Ferocity:** This ability affects a 3 [cube](../../../../../../rule/combat/cube.md) (if you spend 1 ferocity) or a 4 [cube](../../../../../../rule/combat/cube.md) (if you spend 2 ferocity) within 1.

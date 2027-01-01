@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: You can long jump and high jump a [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance) equal to twice your [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) score without needing to make a [test](scc.v1:mcdm.heroes.v1/rule.test/test).
 feature_type: feature
 file_basename: psionic-leap
 file_dpath: feature/null/level-3
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: You can long jump and high jump a [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance) equal to twice your [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) score without needing to make a [test](scc.v1:mcdm.heroes.v1/rule.test/test).
     level: "3"
     name: Psionic Leap
     scc: mcdm.heroes.v1/feature.null.level-3/psionic-leap

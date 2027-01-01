@@ -52,7 +52,7 @@ He poked the tip of his boot at the chalk symbol surrounding him on the floor. N
 
 He walked out of the circle. Nothing happened. No one, it seemed, cared.
 
-A few moments later, the door to a small home, little more than a wooden shack, on the outskirts of a small village opened. A well-dressed [devil](devil.md) peeked out and then slowly emerged, stepping onto the dirt road that led through the center of the village. A keep stood atop a hill in the [distance](../rule/combat/distance.md).
+A few moments later, the door to a small home, little more than a wooden shack, on the outskirts of a small village opened. A well-dressed [devil](devil.md) peeked out and then slowly emerged, stepping onto the dirt road that led through the center of the village. A keep stood atop a hill in the distance.
 
 "Ah," the [devil](devil.md) said.
 
@@ -120,7 +120,7 @@ Your innate magic allows you to twist how your words are perceived to get a bett
 
 ### Purchased Devil Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Beast Legs, Impressive Horns.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beast Legs](../feature/trait/devil/beast-legs.md), [Impressive Horns](../feature/trait/devil/impressive-horns.md).)
 
 #### Barbed Tail {data-scc="mcdm.heroes.v1/feature.trait.devil/barbed-tail" data-cost="1 Point"}
 

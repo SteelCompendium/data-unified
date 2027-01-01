@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: Invisible spirits surround you if you are harmed. Whenever an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) creature deals damage to you, they take corruption damage equal to your [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score.
 level: "1"
 name: Spirit Ward
 scc: mcdm.heroes.v1/feature.conduit.level-1/spirit-ward

@@ -1,5 +1,7 @@
 ---
 class: "null"
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 discipline to use.
 level: "8"
 name: 11-Discipline Ability
 scc: mcdm.heroes.v1/feature.null.level-8/11-discipline-ability
@@ -57,10 +59,10 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 - **12-16:** 17 psychic damage; [push](../../../movement/forced-movement.md) 5
 - **17+:** 23 psychic damage; [push](../../../movement/forced-movement.md) 7
 
-## Synaptic Anchor {data-scc="mcdm.heroes.v1/feature.ability.null.level-8/synaptic-anchor" data-cost="11 Discipline"}
+## Synaptic Anchor {data-scc="mcdm.heroes.v1/feature.ability.null.level-8/synaptic-anchor" data-cost="11 Discipline" data-subtype="triggered"}
 
 
-*You disrupt an enemy's strike and create a [feedback loop](../../ability/talent/level-1/feedback-loop.md) in their mind, preventing them from focusing on future attacks.*
+*You disrupt an enemy's strike and create a feedback loop in their mind, preventing them from focusing on future attacks.*
 
 | **Psionic**            |           **Free [triggered](../../../rule/combat/triggered-action.md)** |
 |------------------------|-----------------------------:|

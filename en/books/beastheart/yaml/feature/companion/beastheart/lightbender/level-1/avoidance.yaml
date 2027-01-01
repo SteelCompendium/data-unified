@@ -1,9 +1,10 @@
 effects:
-    - effect: Any effect on the lightbender that would be ended by a saving throw instead ends automatically at the end of their next turn.
+    - effect: Any effect on the lightbender that would be ended by a [saving throw](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) instead ends automatically at the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: Any effect on the lightbender that would be ended by a [saving throw](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) instead ends automatically at the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
     feature_type: feature
     item_id: avoidance
     item_name: Avoidance

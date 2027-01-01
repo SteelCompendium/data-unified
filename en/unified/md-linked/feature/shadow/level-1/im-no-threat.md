@@ -1,5 +1,7 @@
 ---
 class: shadow
+effects:
+    - effect: You have the following ability.
 level: "1"
 name: I'm No Threat
 scc: mcdm.heroes.v1/feature.shadow.level-1/im-no-threat
@@ -12,7 +14,7 @@ You have the following ability.
 ## I'm No Threat {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/im-no-threat" data-subclass="harlequin-mask"}
 
 
-*Taking on an illusory countenance gives you an advantage on [subterfuge](../level-10/subterfuge.md).*
+*Taking on an illusory countenance gives you an advantage on subterfuge.*
 
 | **Magic**   | **[Maneuver](../../../rule/combat/turn.md)** |
 |-------------|-------------:|

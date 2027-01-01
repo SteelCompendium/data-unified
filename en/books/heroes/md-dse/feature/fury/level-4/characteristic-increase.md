@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: Your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) and [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) scores each increase to 3.
 feature_type: feature
 file_basename: characteristic-increase
 file_dpath: feature/fury/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: Your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) and [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) scores each increase to 3.
     level: "4"
     name: Characteristic Increase
     scc: mcdm.heroes.v1/feature.fury.level-4/characteristic-increase

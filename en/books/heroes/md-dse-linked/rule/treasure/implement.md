@@ -11,13 +11,13 @@ type: rule
 
 Implements are jewelry, spectacles, orbs, staffs, tomes, wands, weapons, and other objects used by those who channel magic and psionic power to focus that power. You decide what object to imbue when you create an implement treasure, but it must be an object you can carry or wear. You must have a mundane version of the item you plan to imbue when you start this project.
 
-An implement imbued with an [enhancement](enhancement.md) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](enhancement.md), it grants your magic or psionic abilities that deal [rolled damage](../damage/rolled-damage.md) a +1 damage [bonus](../dice/bonuses-and-penalties.md). A 5th-level [enhancement](enhancement.md) increases the [bonus](../dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](enhancement.md) increases it to +3. [Censors](../../class/censor.md), [conduits](../../class/conduit.md), [elementalists](../../class/elementalist.md), [nulls](../../class/null.md), [talents](../../class/talent.md), and [troubadours](../../class/troubadour.md) benefit from using implements more than the other classes in this book.
+An implement imbued with an [enhancement](../../project/imbue-treasure.md) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](../../project/imbue-treasure.md), it grants your magic or psionic abilities that deal [rolled damage](../damage/rolled-damage.md) a +1 damage [bonus](../dice/bonuses-and-penalties.md). A 5th-level [enhancement](../../project/imbue-treasure.md) increases the [bonus](../dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../../project/imbue-treasure.md) increases it to +3. [Censors](../../class/censor.md), [conduits](../../class/conduit.md), [elementalists](../../class/elementalist.md), [nulls](../../class/null.md), [talents](../../class/talent.md), and [troubadours](../../class/troubadour.md) benefit from using implements more than the other classes in this book.
 
 ###### 1st-Level Implement Enhancement
 
 **[Item Prerequisite](../downtime/item-prerequisite.md):** Varies
 
-**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](enhancement.md)
+**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](../downtime/project-roll.md) [Characteristic](../character/characteristic.md):** [Agility](../character/agility.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -43,7 +43,7 @@ An implement imbued with an [enhancement](enhancement.md) grants you special ben
 
 ###### 1st-Level Implement Enhancements Table
 
-| [Enhancement](enhancement.md)     | [Item Prerequisite](../downtime/item-prerequisite.md)                               | [Project Source](../downtime/project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)     | [Item Prerequisite](../downtime/item-prerequisite.md)                               | [Project Source](../downtime/project-source.md) Language |
 |-----------------|-------------------------------------------------|-------------------------|
 | Berserking      | The tusk of a feral boar                        | Kalliak                 |
 | Displacing I    | Slime from an ooze                              | Khelt                   |
@@ -57,9 +57,9 @@ An implement imbued with an [enhancement](enhancement.md) grants you special ben
 
 ###### 5th-Level Implement Enhancement
 
-**[Item Prerequisite](../downtime/item-prerequisite.md):** An [implement](implement.md) with a 1st-level [enhancement](enhancement.md); varies
+**[Item Prerequisite](../downtime/item-prerequisite.md):** An [implement](implement.md) with a 1st-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](enhancement.md)
+**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](../downtime/project-roll.md) [Characteristic](../character/characteristic.md):** [Agility](../character/agility.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -69,23 +69,23 @@ An implement imbued with an [enhancement](enhancement.md) grants you special ben
 
 **Celestine:** As a main action, you conjure up to three stars, which [hover](../../movement/hover.md) in unoccupied squares of your choice within 5 squares of you. The stars remain in place, and disappear if you create more stars. When an enemy enters any star's space, the star detonates and is destroyed, and the enemy takes 10 fire damage. If you have [line of effect](../combat/line-of-effect.md) to the enemy, you can also [slide](../../movement/forced-movement.md) them 1 square. Otherwise, the enemy [slides](../../movement/forced-movement.md) 1 square in a random direction.
 
-**Displacing II:** When you use the [implement](implement.md)'s Displacing I [enhancement](enhancement.md), you can [teleport](../../movement/teleport.md) the creature up to 4 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
+**Displacing II:** When you use the [implement](implement.md)'s Displacing I [enhancement](../../project/imbue-treasure.md), you can [teleport](../../movement/teleport.md) the creature up to 4 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
 
 **Erupting I:** Whenever you damage a creature using a magic or psionic ability that targets only a single creature and obtain a tier 3 outcome, each enemy within 2 squares of the creature takes 3 fire damage after the ability's effects resolve.
 
 **Forceful II:** Whenever you use a magic or psionic ability to [push](../../movement/forced-movement.md) or [pull](../../movement/forced-movement.md) a creature, you can move that creature an additional 3 squares. This replaces the benefit of Forceful I.
 
-**Hallucinatory:** As a maneuver, you create an area of sensory in[stability](../character/stability.md) in a 2 [aura](../combat/aura.md) centered on yourself. The area is [difficult terrain](../../movement/difficult-terrain.md) for your enemies until the end of the encounter.
+**Hallucinatory:** As a maneuver, you create an area of sensory instability in a 2 [aura](../combat/aura.md) centered on yourself. The area is [difficult terrain](../../movement/difficult-terrain.md) for your enemies until the end of the encounter.
 
 **Lingering I:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature takes 8 damage at the start of your next [turn](../combat/turn.md).
 
 **Rejuvenating II:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](../resource/heroic-resource.md), roll a d10. On an 8 or higher, you gain 1 [Heroic Resource](../resource/heroic-resource.md) and you can spend a [Recovery](../health/recoveries.md). This replaces the benefit of Rejuvenating I.
 
-**Warding II:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](enhancement.md) becomes +12. Additionally, your [characteristic](../character/characteristic.md) scores are treated as 1 higher for the purpose of resisting [potencies](../character/potency.md).
+**Warding II:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](../../project/imbue-treasure.md) becomes +12. Additionally, your [characteristic](../character/characteristic.md) scores are treated as 1 higher for the purpose of resisting [potencies](../character/potency.md).
 
 ###### 5th-Level Implement Enhancements Table
 
-| [Enhancement](enhancement.md)     | [Item Prerequisite](../downtime/item-prerequisite.md)                                 | [Project Source](../downtime/project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)     | [Item Prerequisite](../downtime/item-prerequisite.md)                                 | [Project Source](../downtime/project-source.md) Language |
 |-----------------|---------------------------------------------------|-------------------------|
 | Celerity        | A dire falcon's beak                              | Khelt                   |
 | Celestine       | A still-warm piece of a meteorite                 | Ullorvic                |
@@ -99,9 +99,9 @@ An implement imbued with an [enhancement](enhancement.md) grants you special ben
 
 ###### 9th-Level Implement Enhancement
 
-**[Item Prerequisite](../downtime/item-prerequisite.md):** An [implement](implement.md) with a 5th-level [enhancement](enhancement.md); varies
+**[Item Prerequisite](../downtime/item-prerequisite.md):** An [implement](implement.md) with a 5th-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](enhancement.md)
+**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](../downtime/project-roll.md) [Characteristic](../character/characteristic.md):** [Agility](../character/agility.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -109,9 +109,9 @@ An implement imbued with an [enhancement](enhancement.md) grants you special ben
 
 **Anathema:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature is also [weakened](../../condition/weakened.md) (save ends). If the creature is within 10 squares when this [weakened](../../condition/weakened.md) effect ends, you can use a free [triggered action](../combat/triggered-action.md) to make a [free strike](../../feature/common/main-actions/free-strike.md) against them.
 
-**Displacing III:** When you use the [implement](implement.md)'s Displacing I [enhancement](enhancement.md), you can [teleport](../../movement/teleport.md) the creature up to 5 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
+**Displacing III:** When you use the [implement](implement.md)'s Displacing I [enhancement](../../project/imbue-treasure.md), you can [teleport](../../movement/teleport.md) the creature up to 5 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
 
-**Erupting II:** The fire damage dealt by the [implement](implement.md)'s Erupting I [enhancement](enhancement.md) increases to 6.
+**Erupting II:** The fire damage dealt by the [implement](implement.md)'s Erupting I [enhancement](../../project/imbue-treasure.md) increases to 6.
 
 **Forceful III:** Whenever you use a magic or psionic ability to [push](../../movement/forced-movement.md) or [pull](../../movement/forced-movement.md) a creature, you can move that creature an additional 3 squares and that movement can be vertical. This replaces the benefit of Forceful II.
 
@@ -123,11 +123,11 @@ An implement imbued with an [enhancement](enhancement.md) grants you special ben
 
 **Rejuvenating III:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](../resource/heroic-resource.md), roll a d10. On a 7 or higher, you gain 1 [Heroic Resource](../resource/heroic-resource.md), and you or a creature of your choice within 3 squares can spend a [Recovery](../health/recoveries.md). This replaces the benefit of Rejuvenating II.
 
-**Warding III:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](enhancement.md) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](../character/characteristic.md) scores treated as 1 higher for the purpose of resisting [potencies](../character/potency.md). This replaces the benefit of Warding II.
+**Warding III:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](../../project/imbue-treasure.md) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](../character/characteristic.md) scores treated as 1 higher for the purpose of resisting [potencies](../character/potency.md). This replaces the benefit of Warding II.
 
 ###### 9th-Level Implement Enhancements Table
 
-| [Enhancement](enhancement.md)      | [Item Prerequisite](../downtime/item-prerequisite.md)                                         | [Project Source](../downtime/project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)      | [Item Prerequisite](../downtime/item-prerequisite.md)                                         | [Project Source](../downtime/project-source.md) Language |
 |------------------|-----------------------------------------------------------|-------------------------|
 | Anathema         | An olothec tentacle                                       | Variac                  |
 | Displacing III   | The keystone from a gate used for crossing between worlds | Voll                    |

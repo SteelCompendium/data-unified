@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 clarity to use.
 feature_type: feature
 file_basename: 9-clarity-ability
 file_dpath: feature/talent/level-5
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 clarity to use.
     level: "5"
     name: 9-Clarity Ability
     scc: mcdm.heroes.v1/feature.talent.level-5/9-clarity-ability

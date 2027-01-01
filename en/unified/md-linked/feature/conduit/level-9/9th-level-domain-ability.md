@@ -1,5 +1,24 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one of your domains. You gain a [heroic ability](../../../rule/general/heroic-ability.md) from that domain, as shown on the 9th-Level [Conduit](../../../class/conduit.md) Domain Abilities table.
+    - effect: |-
+        ###### 9th-Level Conduit Domain Abilities Table
+
+        | Domain     | Ability                  |
+        |------------|--------------------------|
+        | Creation   | [Divine Dragon](../../ability/conduit/level-9/divine-dragon.md)            |
+        | Death      | [Word of Final Redemption](../../ability/conduit/level-9/word-of-final-redemption.md) |
+        | Fate       | [Bend Fate](../../ability/conduit/level-9/bend-fate.md)                |
+        | Knowledge  | [Word of Weakening](../../ability/conduit/level-9/word-of-weakening.md)        |
+        | Life       | [Radiance of Grace](../../ability/conduit/level-9/radiance-of-grace.md)        |
+        | Love       | [Alacrity of the Heart](../../ability/conduit/level-9/alacrity-of-the-heart.md)    |
+        | Nature     | [Thorn Cage](../../ability/conduit/level-9/thorn-cage.md)               |
+        | Protection | [Blessing of the Fortress](../../ability/conduit/level-9/blessing-of-the-fortress.md) |
+        | Storm      | [Godstorm](../../ability/conduit/level-9/godstorm.md)                 |
+        | Sun        | [Solar Flare](../../ability/conduit/level-9/solar-flare.md)              |
+        | Trickery   | [Night Falls](../../ability/conduit/level-9/night-falls.md)              |
+        | War        | [Righteous Phalanx](../../ability/conduit/level-9/righteous-phalanx.md)        |
 level: "9"
 name: 9th-Level Domain Ability
 scc: mcdm.heroes.v1/feature.conduit.level-9/9th-level-domain-ability
@@ -122,7 +141,7 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../.
 |--------------------|-------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**   | **🎯 Four allies** |
 
-**Effect:** You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../rule/combat/turn.md), and can stand up if they [are prone](../../../condition/prone.md).
+**Effect:** You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../rule/combat/turn.md), and can stand up if they are [prone](../../../condition/prone.md).
 
 ### Righteous Phalanx {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/righteous-phalanx" data-cost="11 Piety" data-subclass="war"}
 
@@ -153,7 +172,7 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../.
 ### Thorn Cage {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/thorn-cage" data-cost="11 Piety" data-subclass="nature"}
 
 
-*Vines [burst](../../../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.*
+*Vines burst forth from the ground and bind your foe, slowly closing around them.*
 
 | **Magic, [Ranged](../../../rule/combat/ranged.md), [Strike](../../../rule/combat/strike.md)**  |     **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------|--------------------:|
@@ -167,10 +186,10 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../.
 
 **Effect:** While [restrained](../../../condition/restrained.md) this way, the target takes 10 damage at the start of each of your [turns](../../../rule/combat/turn.md).
 
-### Word of Final Redemption {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/word-of-final-redemption" data-cost="11 Piety" data-subclass="death"}
+### Word of Final Redemption {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/word-of-final-redemption" data-cost="11 Piety" data-subclass="death" data-subtype="triggered"}
 
 
-*Your death will fuel our [victory](../../../rule/resource/victories.md).*
+*Your death will fuel our victory.*
 
 | **Magic, [Ranged](../../../rule/combat/ranged.md)**  |  **Free [triggered](../../../rule/combat/triggered-action.md)** |
 |--------------------|--------------------:|

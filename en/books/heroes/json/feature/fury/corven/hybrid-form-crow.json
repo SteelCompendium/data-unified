@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "While you are in your hybrid form, your [size](scc.v1:mcdm.heroes.v1/rule.character/size) is your choice of 1S or 1M. At 4th level, you can [fly](scc.v1:mcdm.heroes.v1/movement/fly).",
     "feature_type": "feature",
     "item_id": "hybrid-form-crow",
     "item_name": "Hybrid Form: Crow",

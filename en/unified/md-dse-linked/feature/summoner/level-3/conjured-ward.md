@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: You are clad in the natural defenses of your [portfolio](../level-1/portfolio.md) (bones, fairy wood, stone, writhing flesh). You gain a +3 bonus to [Stamina](../../../rule/health/stamina.md) and that bonus increases by 3 at 4th, 7th, and 10th levels.
 feature_source: summoner
 feature_type: feature
 file_basename: conjured-ward
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: You are clad in the natural defenses of your [portfolio](../level-1/portfolio.md) (bones, fairy wood, stone, writhing flesh). You gain a +3 bonus to [Stamina](../../../rule/health/stamina.md) and that bonus increases by 3 at 4th, 7th, and 10th levels.
     feature_source: summoner
     level: "3"
     name: Conjured Ward

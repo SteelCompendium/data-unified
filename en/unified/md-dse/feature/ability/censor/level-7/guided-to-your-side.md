@@ -3,7 +3,7 @@ action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: censor
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: Each target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. You don't need [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the bonded creature but you must be on the same world.
+    - effect: Each target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. You don't need [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the bonded creature but you must be on the same world.
       name: Effect
 feature_type: ability
 file_basename: guided-to-your-side
@@ -26,7 +26,7 @@ type: ability
 ```ds-feature
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: Each target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. You don't need [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the bonded creature but you must be on the same world.
+    - effect: Each target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. You don't need [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the bonded creature but you must be on the same world.
       name: Effect
 feature_type: ability
 flavor: You concentrate on a friend and [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to them.
@@ -38,7 +38,7 @@ metadata:
     class: censor
     distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
     effects:
-        - effect: Each target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. You don't need [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the bonded creature but you must be on the same world.
+        - effect: Each target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. You don't need [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the bonded creature but you must be on the same world.
           name: Effect
     flavor: You concentrate on a friend and [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to them.
     keywords:

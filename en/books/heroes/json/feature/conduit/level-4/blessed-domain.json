@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "conduit",
+    "content": "Whenever you gain piety from a domain effect, you gain 1 additional piety.",
     "feature_type": "feature",
     "item_id": "blessed-domain",
     "item_name": "Blessed Domain",

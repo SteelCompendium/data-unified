@@ -15,7 +15,7 @@ type: class
 weak_potency: '[Agility](../rule/character/agility.md) − 2'
 ---
 
-Subtlety is your art, the tip of the blade your brush. You studied at a secret college, specializing in alchemy, illusion, or [shadow](shadow.md)-magics. Your training and knowledge place you among the elite ranks of assassins, spies, and commandos. But more potent than any weapon or sorcery is your insight into your enemies' weaknesses.
+Subtlety is your art, the tip of the blade your brush. You studied at a secret college, specializing in alchemy, illusion, or shadow-magics. Your training and knowledge place you among the elite ranks of assassins, spies, and commandos. But more potent than any weapon or sorcery is your insight into your enemies' weaknesses.
 
 **As a [shadow](shadow.md), you possess abilities that deal significant damage, enable you to move swiftly across the battlefield and evade hazards, and allow you to fade from notice even in the midst of the most intense combat encounters. You also possess more skills than any other hero.**
 
@@ -67,7 +67,7 @@ As a 1st-level [shadow](shadow.md), you gain the following features.
 
 ### Shadow College {data-scc="mcdm.heroes.v1/feature.shadow.level-1/shadow-college"}
 
-[Shadow](shadow.md) colleges are secret institutions that [turn](../rule/combat/turn.md) ordinary folk into something else. Finding a college is the first step in a rigorous initiation process that [tests](../rule/test/test.md) the mettle of an applicant. Even those who make the cut often wash out—or are kicked out—as the master [shadows](shadow.md) who teach stealth, magic, and assassination to their students are often less than gentle in their approach.
+[Shadow](shadow.md) colleges are secret institutions that turn ordinary folk into something else. Finding a college is the first step in a rigorous initiation process that tests the mettle of an applicant. Even those who make the cut often wash out—or are kicked out—as the master [shadows](shadow.md) who teach stealth, magic, and assassination to their students are often less than gentle in their approach.
 
 You graduated from a [shadow college](../feature/shadow/level-1/shadow-college.md) chosen from the following options, each of which grants you a skill. (*Quick Build:* College of Black Ash.)
 
@@ -150,7 +150,7 @@ You have the following ability.
 ##### I'm No Threat {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/im-no-threat" data-subclass="harlequin-mask"}
 
 
-*Taking on an illusory countenance gives you an advantage on [subterfuge](../feature/shadow/level-10/subterfuge.md).*
+*Taking on an illusory countenance gives you an advantage on subterfuge.*
 
 | **Magic**   | **[Maneuver](../rule/combat/turn.md)** |
 |-------------|-------------:|
@@ -178,7 +178,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 | Caustic Alchemy | [Defensive Roll](../feature/ability/shadow/level-1/defensive-roll.md)        |
 | Harlequin Mask  | [Clever Trick](../feature/ability/shadow/level-1/clever-trick.md)          |
 
-##### Clever Trick {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/clever-trick" data-cost="1 Insight" data-subclass="harlequin-mask"}
+##### Clever Trick {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/clever-trick" data-cost="1 Insight" data-subclass="harlequin-mask" data-subtype="triggered"}
 
 
 *You sow a moment of confusion in combat, to your enemy's peril.*
@@ -191,7 +191,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 
 **Effect:** Choose an enemy within [distance](../rule/combat/distance.md) of the triggering strike, including the enemy who targeted you. The [strike](../rule/combat/strike.md) targets that enemy instead.
 
-##### Defensive Roll {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll" data-subclass="caustic-alchemy"}
+##### Defensive Roll {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll" data-subclass="caustic-alchemy" data-subtype="triggered"}
 
 
 *When an enemy attacks, you roll with the impact to reduce the harm.*
@@ -206,7 +206,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 
 **Spend 1 Insight:** The [potency](../rule/character/potency.md) of any effects associated with the damage are reduced by 1 for you.
 
-##### In All This Confusion {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/in-all-this-confusion" data-subclass="black-ash"}
+##### In All This Confusion {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/in-all-this-confusion" data-subclass="black-ash" data-subtype="triggered"}
 
 
 *You vanish in a plume of black smoke to avoid danger.*
@@ -225,7 +225,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 
 You have the following ability.
 
-#### Hesitation Is Weakness {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness" data-cost="1 Insight"}
+#### Hesitation Is Weakness {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness" data-cost="1 Insight" data-subtype="triggered"}
 
 
 *Keep up the attack. Never give them a moment's grace.*
@@ -250,7 +250,7 @@ You specialize in dealing damage, then getting out of harm's way before the inev
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Teamwork Has Its Place](../feature/ability/shadow/level-1/teamwork-has-its-place.md).)
 
-##### Gasping in Pain {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/gasping-in-pain"}
+##### Gasping in Pain {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/gasping-in-pain" data-subtype="signature"}
 
 
 *Your precise strikes let your allies take advantage of a target's agony.*
@@ -263,11 +263,11 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 - **≤11:** 3 + A damage
 - **12-16:** 5 + A damage
-- **17+:** 8 + A damage; I < STRONG[, prone](../condition/prone.md)
+- **17+:** 8 + A damage; I < STRONG, [prone](../condition/prone.md)
 
 **Effect:** One ally within 5 squares of the target gains 1 [surge](../rule/resource/surge.md).
 
-##### I Work Better Alone {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/i-work-better-alone"}
+##### I Work Better Alone {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/i-work-better-alone" data-subtype="signature"}
 
 
 *"It's better, just you and me. Isn't it?"*
@@ -284,7 +284,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** If the target has none of your allies [adjacent](../rule/combat/adjacent.md) to them, you gain 1 [surge](../rule/resource/surge.md) before making the [power roll](../rule/dice/power-roll.md).
 
-##### Teamwork Has Its Place {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/teamwork-has-its-place"}
+##### Teamwork Has Its Place {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/teamwork-has-its-place" data-subtype="signature"}
 
 
 *You attack an enemy as an ally exposes their weakness.*
@@ -301,7 +301,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** If any ally is [adjacent](../rule/combat/adjacent.md) to the target, you gain 1 [surge](../rule/resource/surge.md) before making the [power roll](../rule/dice/power-roll.md).
 
-##### You Were Watching the Wrong One {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/you-were-watching-the-wrong-one"}
+##### You Were Watching the Wrong One {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/you-were-watching-the-wrong-one" data-subtype="signature"}
 
 
 *They can't watch both of you at once.*
@@ -458,7 +458,7 @@ As a 2nd-level [shadow](shadow.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.heroes.v1/feature.shadow.level-2/perk"}
 
-You gain one exploration, interpersonal, or intrigue perk of your choice. See Chapter 7: [Perks](../chapter/perks.md).
+You gain one exploration, interpersonal, or intrigue perk of your choice. See Chapter 7: [Perks](../chapter/heroes/perks.md).
 
 ### 2nd-Level College Feature {data-scc="mcdm.heroes.v1/feature.shadow.level-2/2nd-level-college-feature"}
 
@@ -497,7 +497,7 @@ Choose one of the following abilities.
 ##### In a Puff of Ash {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/in-a-puff-of-ash" data-cost="5 Insight" data-subclass="black-ash"}
 
 
-*You enchant a [strike](../rule/combat/strike.md) with your [teleport](../movement/teleport.md)ation magic.*
+*You enchant a [strike](../rule/combat/strike.md) with your [teleportation](../movement/teleport.md) magic.*
 
 | **Magic, [Melee](../rule/combat/melee.md), [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md), Weapon** |     **[Main action](../rule/combat/turn.md)** |
 |------------------------------------------|--------------------:|
@@ -509,7 +509,7 @@ Choose one of the following abilities.
 - **12-16:** 10 + A damage; you can [teleport](../movement/teleport.md) the target up to 3 squares
 - **17+:** 14 + A damage; you can [teleport](../movement/teleport.md) the target up to 5 squares
 
-##### Too Slow {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow" data-cost="5 Insight" data-subclass="black-ash"}
+##### Too Slow {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow" data-cost="5 Insight" data-subclass="black-ash" data-subtype="triggered"}
 
 
 *Your foe made a big mistake.*
@@ -581,7 +581,7 @@ Choose one of the following abilities.
 
 **Effect:** This [forced movement](../movement/forced-movement.md) ignores [stability](../rule/character/stability.md). Instead, the [forced movement](../movement/forced-movement.md) is reduced by a number equal to the target's [Intuition](../rule/character/intuition.md) score.
 
-##### So Gullible {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/so-gullible" data-cost="5 Insight" data-subclass="harlequin-mask"}
+##### So Gullible {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/so-gullible" data-cost="5 Insight" data-subclass="harlequin-mask" data-subtype="triggered"}
 
 
 *When your enemy strikes, you reveal you were in a different place all along.*
@@ -672,8 +672,8 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 **[Power Roll](../rule/dice/power-roll.md) + [Agility](../rule/character/agility.md):**
 
 - **≤11:** 7 + A damage; M < WEAK, [slowed](../condition/slowed.md) (save ends)
-- **12-16:** 11 + A damage; M < AVERAGE, [prone and](../condition/prone.md) can't stand (save ends)
-- **17+:** 16 + A damage; M < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **12-16:** 11 + A damage; M < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+- **17+:** 16 + A damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ## 4th-Level Features
 
@@ -693,7 +693,7 @@ Your sense for stealth shows those around you how to evade notice. While you are
 
 Additionally, you have the following ability.
 
-#### Night Watch {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-4/night-watch"}
+#### Night Watch {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-4/night-watch" data-subtype="triggered"}
 
 
 *A steely dagger from out of the blue knocks another weapon off course.*
@@ -744,7 +744,7 @@ If the creature is the same [size](../rule/character/size.md) as you, you can di
 
 Whenever you reduce a non-minion creature to 0 [Stamina](../rule/health/stamina.md), you can immediately use a [free maneuver](../rule/combat/free-maneuver.md) to use your [Black Ash Teleport](../feature/ability/shadow/level-1/black-ash-teleport.md) ability.
 
-Additionally, you can now bring an [adjacent](../rule/combat/adjacent.md) willing creature along with you whenever you use a shadow ability to [teleport](../movement/teleport.md). The creature appears in an unoccupied space [adjacent](../rule/combat/adjacent.md) to the space into which you [teleport](../movement/teleport.md)ed. If no such space exists, they can't [teleport](../movement/teleport.md) with you.
+Additionally, you can now bring an [adjacent](../rule/combat/adjacent.md) willing creature along with you whenever you use a shadow ability to [teleport](../movement/teleport.md). The creature appears in an unoccupied space [adjacent](../rule/combat/adjacent.md) to the space into which you [teleported](../movement/teleport.md). If no such space exists, they can't [teleport](../movement/teleport.md) with you.
 
 #### Volatile Reagents {data-scc="mcdm.heroes.v1/feature.shadow.level-5/volatile-reagents" data-subclass="caustic-alchemy"}
 
@@ -887,7 +887,7 @@ Choose one of the following abilities.
 |------------------|-----------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10** | **🎯 Three creatures** |
 
-**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its [potency](../rule/character/potency.md) at the end of the encounter.
+**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its potency at the end of the encounter.
 
 A creature who drinks the potion can spend up to 2 [Recoveries](../rule/health/recoveries.md), and has acid immunity, fire immunity, or poison immunity (their choice) equal to your level until the end of the encounter.
 
@@ -900,7 +900,7 @@ A creature who drinks the potion can spend up to 2 [Recoveries](../rule/health/r
 |------------------|-----------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10** | **🎯 Three creatures** |
 
-**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its [potency](../rule/character/potency.md) at the end of the encounter.
+**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its potency at the end of the encounter.
 
 A creature who drinks the potion receives benefits based on your [power roll](../rule/dice/power-roll.md).
 
@@ -908,7 +908,7 @@ A creature who drinks the potion receives benefits based on your [power roll](..
 
 - **≤11:** The creature's [speed](../rule/character/speed.md) is increased by 2 until the end of the encounter.
 - **12-16:** The creature can [fly](../movement/fly.md) until the end of the encounter.
-- **17+:** The creature [turns](../rule/combat/turn.md) invisible until the end of their next [turn](../rule/combat/turn.md).
+- **17+:** The creature turns invisible until the end of their next [turn](../rule/combat/turn.md).
 
 #### 6th-Level Harlequin Mask Abilities
 
@@ -1223,7 +1223,7 @@ You can target three creatures simultaneously with your [Careful Observation](..
 
 ### Improved Umbral Form {data-scc="mcdm.heroes.v1/feature.shadow.level-10/improved-umbral-form"}
 
-You gain full control over the [shadow](shadow.md) creature you become with your [Umbral Form](../feature/shadow/level-6/umbral-form.md) feature, and you can end the transformation at will (no action required). Additionally, you are always wreathed in darkness that grants you [concealment](../rule/combat/concealment.md) while in this form, and creatures no longer gain an [edge](../rule/dice/edge.md) on [strikes](../rule/combat/strike.md) against you.
+You gain full control over the shadow creature you become with your [Umbral Form](../feature/shadow/level-6/umbral-form.md) feature, and you can end the transformation at will (no action required). Additionally, you are always wreathed in darkness that grants you [concealment](../rule/combat/concealment.md) while in this form, and creatures no longer gain an [edge](../rule/dice/edge.md) on [strikes](../rule/combat/strike.md) against you.
 
 While you are in your [umbral form](../feature/shadow/level-6/umbral-form.md), you can spend 1 uninterrupted minute concentrating on a location where you've been before. At the end of that minute, you and each willing creature of your choice within 10 squares of you can [teleport](../movement/teleport.md) to unoccupied spaces of your choice within that location. Each creature who [teleports](../movement/teleport.md) this way is invisible for 1 hour or until they use an ability.
 

@@ -17,7 +17,7 @@ Each kit's equipment entry details the armor and weapons the kit provides. It's 
 
 The description of equipment in your kit is limited to broad categories, leaving you free to decide the specifics that best align with your vision of your character. For instance, the [Guisarmier](../kit/guisarmier.md) kit provides medium armor and a polearm. One player using this kit could wear heavy layers of hide and wield a longspear, while another might wear a shining breastplate and carry a halberd into battle.
 
-You can wear armor and wield weapons that aren't part of your kit, but if you do, you don't get your kit's [bonus](../rule/dice/bonuses-and-penalties.md)es.
+You can wear armor and wield weapons that aren't part of your kit, but if you do, you don't get your kit's [bonuses](../rule/dice/bonuses-and-penalties.md).
 
 > **Customizing Equipment Appearances**
 >
@@ -87,7 +87,7 @@ Whip weapons include the standard whip, spiked chains, flails, and any similarly
 
 #### Kits and Treasures
 
-When you find a [supernatural](../rule/general/supernatural.md) treasure such as a magic sword, you can use the item as long as it's in one of your kit's equipment categories. A Blade of Quintessence is a medium weapon, so you can use it with the [Ranger](../kit/ranger.md) or [Shining Armor](../kit/shining-armor.md) kits. However, you can't use it with the [Cloak and Dagger](../kit/cloak-and-dagger.md) or [Stick and Robe](../kit/stick-and-robe.md) kits because those kits don't include medium weapons, meaning you haven't done the necessary preparations to use the weapon effectively. You can still swing a Blade of Quintessence around as an improvised weapon, but you don't get any of its [bonus](../rule/dice/bonuses-and-penalties.md)es or benefits.
+When you find a [supernatural](../rule/general/supernatural.md) treasure such as a magic sword, you can use the item as long as it's in one of your kit's equipment categories. A Blade of Quintessence is a medium weapon, so you can use it with the [Ranger](../kit/ranger.md) or [Shining Armor](../kit/shining-armor.md) kits. However, you can't use it with the [Cloak and Dagger](../kit/cloak-and-dagger.md) or [Stick and Robe](../kit/stick-and-robe.md) kits because those kits don't include medium weapons, meaning you haven't done the necessary preparations to use the weapon effectively. You can still swing a Blade of Quintessence around as an improvised weapon, but you don't get any of its [bonuses](../rule/dice/bonuses-and-penalties.md) or benefits.
 
 If you find a piece of equipment you really want to use that isn't part of your kit, you can always change your kit as a [respite](../rule/resource/respite.md) activity.
 
@@ -113,7 +113,7 @@ Kits can grant you a [bonus](../rule/dice/bonuses-and-penalties.md) to damage wi
 
 ##### Bonuses Across Tiers
 
-Kit damage [bonus](../rule/dice/bonuses-and-penalties.md)es increase based on the [tier outcome](../rule/dice/tier-outcome.md) of the [power roll](../rule/dice/power-roll.md) for a weapon ability, and are presented as "+X/+Y/+Z." The X [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 1 outcome, the Y [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 2 outcome, and the Z [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 3 outcome.
+Kit damage [bonuses](../rule/dice/bonuses-and-penalties.md) increase based on the [tier outcome](../rule/dice/tier-outcome.md) of the [power roll](../rule/dice/power-roll.md) for a weapon ability, and are presented as "+X/+Y/+Z." The X [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 1 outcome, the Y [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 2 outcome, and the Z [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 3 outcome.
 
 For example, the [Shining Armor](../kit/shining-armor.md) kit has a +2/+2/+2 [melee](../rule/combat/melee.md) damage [bonus](../rule/dice/bonuses-and-penalties.md), increasing the damage of [melee](../rule/combat/melee.md) weapon abilities across all [tier outcomes](../rule/dice/tier-outcome.md). The [Sniper](../kit/sniper.md) kit has a +0/+0/+4 [ranged](../rule/combat/ranged.md) damage [bonus](../rule/dice/bonuses-and-penalties.md), having no effect on a tier 1 or tier 2 outcome on an [ability roll](../rule/dice/ability-roll.md), but increasing the damage of tier 3 outcomes by +4 for your [ranged](../rule/combat/ranged.md) weapon abilities.
 
@@ -129,19 +129,19 @@ A kit that has a disengage [bonus](../rule/dice/bonuses-and-penalties.md) increa
 
 ### Kit Signature Ability
 
-Each kit grants a [signature ability](../rule/combat/signature-ability.md), **whose [distance](../rule/combat/distance.md) and damage already includes the kit's [bonus](../rule/dice/bonuses-and-penalties.md)es**. For instance, the [Guisarmier](../kit/guisarmier.md) kit's Forward Thrust, Backward Smash ability has a [distance](../rule/combat/distance.md) of [melee](../rule/combat/melee.md) 2 and deals 4, 7, or 9 damage depending on the [tier outcome](../rule/dice/tier-outcome.md), with that [distance](../rule/combat/distance.md) and damage including the [bonus](../rule/dice/bonuses-and-penalties.md)es from the kit.
+Each kit grants a [signature ability](../rule/combat/signature-ability.md), **whose [distance](../rule/combat/distance.md) and damage already includes the kit's [bonuses](../rule/dice/bonuses-and-penalties.md)**. For instance, the [Guisarmier](../kit/guisarmier.md) kit's Forward Thrust, Backward Smash ability has a [distance](../rule/combat/distance.md) of [melee](../rule/combat/melee.md) 2 and deals 4, 7, or 9 damage depending on the [tier outcome](../rule/dice/tier-outcome.md), with that [distance](../rule/combat/distance.md) and damage including the [bonuses](../rule/dice/bonuses-and-penalties.md) from the kit.
 
 For details on the ability format, see Abilities in Chapter 5: [Classes](classes.md).
 
 ### Kits A to Z
 
-This section details each kit, whose [bonus](../rule/dice/bonuses-and-penalties.md)es and benefits are summarized in the Kits table.
+This section details each kit, whose [bonuses](../rule/dice/bonuses-and-penalties.md) and benefits are summarized in the Kits table.
 
 > **Improvised Weapons**
 >
 > Improvised weapons include rocks, bottles, plates, furniture, and anything else you pick up that can be bashed, hurled, or stabbed into an enemy. As well, any weapons that aren't part of your kit count as improvised weapons for you. If you're not using a kit with unarmed [strikes](../rule/combat/strike.md), then your feet and fists are improvised weapons. If you're not using any kit and pick up a sword to use as part of a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md), the sword counts as an improvised weapon.
 >
-> Improvised weapons can be used with weapon abilities you gain from your class. For instance, many [melee](../rule/combat/melee.md)-focused heroes choose a kit that maximizes their [melee](../rule/combat/melee.md) capabilities, then make [ranged](../rule/combat/ranged.md) [free strikes](../feature/common/main-actions/free-strike.md) with improvised weapons. However, you can't use improvised weapons with weapon abilities gained from your kit, and you add no special [bonus](../rule/dice/bonuses-and-penalties.md)es from your kit to a weapon ability used with an improvised weapon.
+> Improvised weapons can be used with weapon abilities you gain from your class. For instance, many [melee](../rule/combat/melee.md)-focused heroes choose a kit that maximizes their [melee](../rule/combat/melee.md) capabilities, then make [ranged](../rule/combat/ranged.md) [free strikes](../feature/common/main-actions/free-strike.md) with improvised weapons. However, you can't use improvised weapons with weapon abilities gained from your kit, and you add no special [bonuses](../rule/dice/bonuses-and-penalties.md) from your kit to a weapon ability used with an improvised weapon.
 
 #### Arcane Archer {data-scc="mcdm.heroes.v1/kit/arcane-archer"}
 
@@ -163,7 +163,7 @@ You wear no armor and wield a bow.
 
 ##### Signature Ability
 
-###### Exploding Arrow {data-scc="mcdm.heroes.v1/feature.ability.arcane-archer/exploding-arrow"}
+###### Exploding Arrow {data-scc="mcdm.heroes.v1/feature.ability.arcane-archer/exploding-arrow" data-subtype="signature"}
 
 *Your ammunition explodes with magical energy.*
 
@@ -199,7 +199,7 @@ You wear light armor and wield a medium weapon.
 
 ##### Signature Ability
 
-###### Unmooring {data-scc="mcdm.heroes.v1/feature.ability.battlemind/unmooring"}
+###### Unmooring {data-scc="mcdm.heroes.v1/feature.ability.battlemind/unmooring" data-subtype="signature"}
 
 *Your weapon unleashes psionic energy that reduces your target's weight.*
 
@@ -239,7 +239,7 @@ You wear light armor and wield one or two light weapons.
 
 ##### Signature Ability
 
-###### Fade {data-scc="mcdm.heroes.v1/feature.ability.cloak-and-dagger/fade"}
+###### Fade {data-scc="mcdm.heroes.v1/feature.ability.cloak-and-dagger/fade" data-subtype="signature"}
 
 *A stab, and a few quick, careful steps back.*
 
@@ -273,7 +273,7 @@ You wear medium armor and wield a light weapon and a medium weapon.
 
 ##### Signature Ability
 
-###### Double Strike {data-scc="mcdm.heroes.v1/feature.ability.dual-wielder/double-strike"}
+###### Double Strike {data-scc="mcdm.heroes.v1/feature.ability.dual-wielder/double-strike" data-subtype="signature"}
 
 *Why strike once when you could do it twice?*
 
@@ -309,7 +309,7 @@ You wear medium armor and wield a polearm.
 
 ##### Signature Ability
 
-###### Forward Thrust, Backward Smash {data-scc="mcdm.heroes.v1/feature.ability.guisarmier/forward-thrust-backward-smash"}
+###### Forward Thrust, Backward Smash {data-scc="mcdm.heroes.v1/feature.ability.guisarmier/forward-thrust-backward-smash" data-subtype="signature"}
 
 *In your hands, the haft is as good as the head.*
 
@@ -343,7 +343,7 @@ You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md
 
 ##### Signature Ability
 
-###### Battle Grace {data-scc="mcdm.heroes.v1/feature.ability.martial-artist/battle-grace"}
+###### Battle Grace {data-scc="mcdm.heroes.v1/feature.ability.martial-artist/battle-grace" data-subtype="signature"}
 
 *You feint to move your enemies into perfect position.*
 
@@ -377,7 +377,7 @@ You wear heavy armor and wield a heavy weapon.
 
 ##### Signature Ability
 
-###### Pain for Pain {data-scc="mcdm.heroes.v1/feature.ability.mountain/pain-for-pain"}
+###### Pain for Pain {data-scc="mcdm.heroes.v1/feature.ability.mountain/pain-for-pain" data-subtype="signature"}
 
 *An enemy who tagged you will pay for that.*
 
@@ -413,7 +413,7 @@ You wear no armor and wield a heavy weapon.
 
 ##### Signature Ability
 
-###### Devastating Rush {data-scc="mcdm.heroes.v1/feature.ability.panther/devastating-rush"}
+###### Devastating Rush {data-scc="mcdm.heroes.v1/feature.ability.panther/devastating-rush" data-subtype="signature"}
 
 *The faster you move, the harder you hit.*
 
@@ -449,7 +449,7 @@ You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md
 
 ##### Signature Ability
 
-###### Let's Dance {data-scc="mcdm.heroes.v1/feature.ability.pugilist/lets-dance"}
+###### Let's Dance {data-scc="mcdm.heroes.v1/feature.ability.pugilist/lets-dance" data-subtype="signature"}
 
 *Keeping your enemies stumbling around the battlefield is second nature to you.*
 
@@ -489,9 +489,9 @@ You wear light armor and wield a shield and a light weapon.
 
 ##### Signature Ability
 
-###### Raider's Awe {data-scc="mcdm.heroes.v1/feature.ability.raider/raiders-awe"}
+###### Raider's Awe {data-scc="mcdm.heroes.v1/feature.ability.raider/raiders-awe" data-subtype="signature"}
 
-*You execute a brutal strike that leaves your foe reeling. (Previously known as "[Shock and Awe](../feature/tactician/level-7/shock-and-awe.md)")*
+*You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")*
 
 | **[Melee](../rule/combat/melee.md), [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md), Weapon** |     **Main action** |
 |-----------------------------------|--------------------:|
@@ -507,7 +507,7 @@ You wear light armor and wield a shield and a light weapon.
 
 #### Ranger {data-scc="mcdm.heroes.v1/kit/ranger"}
 
-The [Ranger](../kit/ranger.md) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](../rule/combat/melee.md) and [ranged](../rule/combat/ranged.md) combat. This kit provides a good balance of [bonus](../rule/dice/bonuses-and-penalties.md)es to defense and offense to create a hero who is a jack-of-all-trades.
+The [Ranger](../kit/ranger.md) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](../rule/combat/melee.md) and [ranged](../rule/combat/ranged.md) combat. This kit provides a good balance of [bonuses](../rule/dice/bonuses-and-penalties.md) to defense and offense to create a hero who is a jack-of-all-trades.
 
 ##### Equipment
 
@@ -529,7 +529,7 @@ You wear medium armor and wield a bow and a medium weapon.
 
 ##### Signature Ability
 
-###### Hamstring Shot {data-scc="mcdm.heroes.v1/feature.ability.ranger/hamstring-shot"}
+###### Hamstring Shot {data-scc="mcdm.heroes.v1/feature.ability.ranger/hamstring-shot" data-subtype="signature"}
 
 *A well-placed shot leaves your enemy struggling to move.*
 
@@ -565,7 +565,7 @@ You wear light armor and wield a bow.
 
 ##### Signature Ability
 
-###### Two Shot {data-scc="mcdm.heroes.v1/feature.ability.rapid-fire/two-shot"}
+###### Two Shot {data-scc="mcdm.heroes.v1/feature.ability.rapid-fire/two-shot" data-subtype="signature"}
 
 *When you fire two arrows back-to-back, both hit their mark.*
 
@@ -601,7 +601,7 @@ You wear light armor and wield several ensnaring weapons and a polearm.
 
 ##### Signature Ability
 
-###### Net and Stab {data-scc="mcdm.heroes.v1/feature.ability.retiarius/net-and-stab"}
+###### Net and Stab {data-scc="mcdm.heroes.v1/feature.ability.retiarius/net-and-stab" data-subtype="signature"}
 
 *The well-thrown net that follows your main attack leaves your foes right where you want them.*
 
@@ -633,7 +633,7 @@ You wear heavy armor and wield a shield and a medium weapon.
 
 ##### Signature Ability
 
-###### Protective Attack {data-scc="mcdm.heroes.v1/feature.ability.shining-armor/protective-attack"}
+###### Protective Attack {data-scc="mcdm.heroes.v1/feature.ability.shining-armor/protective-attack" data-subtype="signature"}
 
 *The strength of your assault makes it impossible for your foe to ignore you.*
 
@@ -669,7 +669,7 @@ You wear no armor and wield a bow.
 
 ##### Signature Ability
 
-###### Patient Shot {data-scc="mcdm.heroes.v1/feature.ability.sniper/patient-shot"}
+###### Patient Shot {data-scc="mcdm.heroes.v1/feature.ability.sniper/patient-shot" data-subtype="signature"}
 
 *Breathe... aim... wait... then strike!*
 
@@ -705,7 +705,7 @@ You wear light armor and wield a shield and a medium weapon.
 
 ##### Signature Ability
 
-###### Leaping Lightning {data-scc="mcdm.heroes.v1/feature.ability.spellsword/leaping-lightning"}
+###### Leaping Lightning {data-scc="mcdm.heroes.v1/feature.ability.spellsword/leaping-lightning" data-subtype="signature"}
 
 *Lightning jumps from your weapon as you strike to harm a nearby foe.*
 
@@ -743,7 +743,7 @@ You wear light armor and wield a polearm.
 
 ##### Signature Ability
 
-###### Where I Want You {data-scc="mcdm.heroes.v1/feature.ability.stick-and-robe/where-i-want-you"}
+###### Where I Want You {data-scc="mcdm.heroes.v1/feature.ability.stick-and-robe/where-i-want-you" data-subtype="signature"}
 
 *When your stick speaks, your enemy moves.*
 
@@ -777,7 +777,7 @@ You wear light armor and wield a medium weapon.
 
 ##### Signature Ability
 
-###### Fancy Footwork {data-scc="mcdm.heroes.v1/feature.ability.swashbuckler/fancy-footwork"}
+###### Fancy Footwork {data-scc="mcdm.heroes.v1/feature.ability.swashbuckler/fancy-footwork" data-subtype="signature"}
 
 *All combat is a dance—and you'll be the one leading.*
 
@@ -813,7 +813,7 @@ You wear medium armor and wield a shield and a medium weapon.
 
 ##### Signature Ability
 
-###### Shield Bash {data-scc="mcdm.heroes.v1/feature.ability.sword-and-board/shield-bash"}
+###### Shield Bash {data-scc="mcdm.heroes.v1/feature.ability.sword-and-board/shield-bash" data-subtype="signature"}
 
 *In your hands, a shield isn't just for protection.*
 
@@ -825,7 +825,7 @@ You wear medium armor and wield a shield and a medium weapon.
 
 - **≤11:** 4 + M or A damage; [push](../movement/forced-movement.md) 1
 - **12-16:** 7 + M or A damage; [push](../movement/forced-movement.md) 2
-- **17+:** 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG[, prone](../condition/prone.md)
+- **17+:** 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG, [prone](../condition/prone.md)
 
 #### Warrior Priest {data-scc="mcdm.heroes.v1/kit/warrior-priest"}
 
@@ -847,7 +847,7 @@ You wear heavy armor and wield a light weapon.
 
 ##### Signature Ability
 
-###### Weakening Brand {data-scc="mcdm.heroes.v1/feature.ability.warrior-priest/weakening-brand"}
+###### Weakening Brand {data-scc="mcdm.heroes.v1/feature.ability.warrior-priest/weakening-brand" data-subtype="signature"}
 
 *The impact of your weapon brands your target for destruction.*
 
@@ -883,7 +883,7 @@ You wear no armor and wield a whip.
 
 ##### Signature Ability
 
-###### Extension of My Arm {data-scc="mcdm.heroes.v1/feature.ability.whirlwind/extension-of-my-arm"}
+###### Extension of My Arm {data-scc="mcdm.heroes.v1/feature.ability.whirlwind/extension-of-my-arm" data-subtype="signature"}
 
 *When you draw your whip back after an attack, your enemy is drawn ever closer.*
 

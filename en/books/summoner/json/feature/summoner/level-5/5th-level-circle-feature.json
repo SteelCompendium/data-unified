@@ -1,13 +1,17 @@
 {
   "effects": [
     {
-      "effect": "Your circle grants you a feature as shown on the 5th-Level Summoner Circle Features table.\n\n###### 5th-Level Summoner Circle Features\n\n| Circle | Feature |\n|--------|---------|\n| Blight | Shaping, Soul Flense |\n| Graves | Channel, Dread March |\n| Spring | Flash Powder, Pixie Lift |\n| Storms | Nature Watch, Split |"
+      "effect": "Your circle grants you a feature as shown on the 5th-Level Summoner Circle Features table."
+    },
+    {
+      "effect": "###### 5th-Level Summoner Circle Features\n\n| Circle | Feature |\n|--------|---------|\n| Blight | Shaping, Soul Flense |\n| Graves | Channel, Dread March |\n| Spring | Flash Powder, Pixie Lift |\n| Storms | Nature Watch, Split |"
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "summoner",
+    "content": "Your circle grants you a feature as shown on the 5th-Level Summoner Circle Features table.\n\n###### 5th-Level Summoner Circle Features\n\n| Circle | Feature |\n|--------|---------|\n| Blight | Shaping, Soul Flense |\n| Graves | Channel, Dread March |\n| Spring | Flash Powder, Pixie Lift |\n| Storms | Nature Watch, Split |",
     "feature_source": "circle",
     "feature_type": "feature",
     "item_id": "5th-level-circle-feature",

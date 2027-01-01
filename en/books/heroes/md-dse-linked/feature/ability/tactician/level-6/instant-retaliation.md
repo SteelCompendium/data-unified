@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: instant-retaliation
 file_dpath: feature/ability/tactician/level-6
-flavor: You [parry](../level-1/parry.md) with almost [supernatural](../../../../rule/general/supernatural.md) [speed](../../../../rule/character/speed.md).
+flavor: You parry with almost [supernatural](../../../../rule/general/supernatural.md) speed.
 item_id: instant-retaliation
 item_name: Instant Retaliation
 keywords:
@@ -47,7 +47,7 @@ effects:
       tier2: A < AVERAGE, [dazed](../../../../condition/dazed.md) (save ends)
       tier3: A < STRONG, [dazed](../../../../condition/dazed.md) (save ends)
 feature_type: ability
-flavor: You [parry](../level-1/parry.md) with almost [supernatural](../../../../rule/general/supernatural.md) [speed](../../../../rule/character/speed.md).
+flavor: You parry with almost [supernatural](../../../../rule/general/supernatural.md) speed.
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - Weapon
@@ -63,7 +63,7 @@ metadata:
           tier1: A < WEAK, [dazed](../../../../condition/dazed.md) (save ends)
           tier2: A < AVERAGE, [dazed](../../../../condition/dazed.md) (save ends)
           tier3: A < STRONG, [dazed](../../../../condition/dazed.md) (save ends)
-    flavor: You [parry](../level-1/parry.md) with almost [supernatural](../../../../rule/general/supernatural.md) [speed](../../../../rule/character/speed.md).
+    flavor: You parry with almost [supernatural](../../../../rule/general/supernatural.md) speed.
     keywords:
         - '[Melee](../../../../rule/combat/melee.md)'
         - Weapon

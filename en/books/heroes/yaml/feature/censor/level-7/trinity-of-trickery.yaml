@@ -33,6 +33,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: censor
+    content: You have the following ability.
     feature_type: feature
     item_id: trinity-of-trickery
     item_name: Trinity of Trickery

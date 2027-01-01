@@ -120,7 +120,7 @@ This ability remains active even after an encounter ends. It ends only if you ar
 
 Your instincts for danger let you predict attacks before they happen.
 
-#### Inertial Shield {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-shield"}
+#### Inertial Shield {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-shield" data-subtype="triggered"}
 
 
 *You intuit the course of an incoming attack, reducing its effects.*
@@ -224,7 +224,7 @@ You rely on a unique blend of martial techniques and psionic prowess to take dow
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Faster Than the Eye](../feature/ability/null/level-1/faster-than-the-eye.md), [Inertial Step](../feature/ability/null/level-1/inertial-step.md).)
 
-##### Dance of Blows {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/dance-of-blows"}
+##### Dance of Blows {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/dance-of-blows" data-subtype="signature"}
 
 
 *You strike everywhere at once, tricking an enemy into moving out of position.*
@@ -241,7 +241,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [slide](../movement/forced-movement.md) one [adjacent](../rule/combat/adjacent.md) enemy up to a number of squares equal to your [Intuition](../rule/character/intuition.md) score.
 
-##### Faster Than the Eye {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/faster-than-the-eye"}
+##### Faster Than the Eye {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/faster-than-the-eye" data-subtype="signature"}
 
 
 *You strike so quickly that your hands become a blur.*
@@ -258,7 +258,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can deal damage equal to your [Agility](../rule/character/agility.md) score to one creature or object [adjacent](../rule/combat/adjacent.md) to you.
 
-##### Inertial Step {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-step"}
+##### Inertial Step {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-step" data-subtype="signature"}
 
 
 *You flit about the battlefield and take an opportunistic strike.*
@@ -275,7 +275,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [shift](../movement/shifting.md) up to half your [speed](../rule/character/speed.md) before or after you make this [strike](../rule/combat/strike.md).
 
-##### Joint Lock {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/joint-lock"}
+##### Joint Lock {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/joint-lock" data-subtype="signature"}
 
 
 *You contort your enemy's body into a stance they struggle to escape from.*
@@ -290,7 +290,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 7 + A damage; A < AVERAGE, [grabbed](../condition/grabbed.md)
 - **17+:** 9 + A damage; A < STRONG, [grabbed](../condition/grabbed.md)
 
-##### Kinetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/kinetic-strike"}
+##### Kinetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/kinetic-strike" data-subtype="signature"}
 
 
 *Your opponent staggers. They cannot ignore you.*
@@ -305,7 +305,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + A damage; [taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)), [slide](../movement/forced-movement.md) 1
 - **17+:** 6 + A damage; [taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)), [slide](../movement/forced-movement.md) 2
 
-##### Magnetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/magnetic-strike"}
+##### Magnetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/magnetic-strike" data-subtype="signature"}
 
 
 *The force of your blow extends past the limits of your body, pulling your enemy closer.*
@@ -320,7 +320,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 8 + A psychic damage; vertical [pull](../movement/forced-movement.md) 2
 - **17+:** 11 + A psychic damage; vertical [pull](../movement/forced-movement.md) 3
 
-##### Phase Inversion Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/phase-inversion-strike"}
+##### Phase Inversion Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/phase-inversion-strike" data-subtype="signature"}
 
 
 *You step momentarily out of phase as you pull an enemy through you.*
@@ -335,9 +335,9 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 6 + A damage; [push](../movement/forced-movement.md) 4
 - **17+:** 8 + A damage; [push](../movement/forced-movement.md) 6
 
-**Effect:** Before the [push](../movement/forced-movement.md) is resolved, you [teleport](../movement/teleport.md) the target to a square [adjacent](../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleport](../movement/teleport.md)ed this way, you can't [push](../movement/forced-movement.md) them.
+**Effect:** Before the [push](../movement/forced-movement.md) is resolved, you [teleport](../movement/teleport.md) the target to a square [adjacent](../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleported](../movement/teleport.md) this way, you can't [push](../movement/forced-movement.md) them.
 
-##### Pressure Points {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/pressure-points"}
+##### Pressure Points {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/pressure-points" data-subtype="signature"}
 
 
 *You strike at key nerve clusters to leave your foe staggered.*
@@ -746,7 +746,7 @@ If you're not [surprised](../rule/combat/surprised.md) at the start of your firs
 
 Choose one [heroic ability](../rule/general/heroic-ability.md) from the following options, each of which costs 9 discipline to use.
 
-#### Anticipating Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-5/anticipating-strike" data-cost="9 Discipline"}
+#### Anticipating Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-5/anticipating-strike" data-cost="9 Discipline" data-subtype="triggered"}
 
 
 *You suddenly strike an enemy, then grab them in a psionically enhanced grip.*
@@ -880,7 +880,7 @@ Choose one of the following abilities.
 ##### Wall of Ice {data-scc="mcdm.heroes.v1/feature.ability.null.level-6/wall-of-ice" data-cost="9 Discipline" data-subclass="cryokinetic"}
 
 
-*You create a [wall of ice](../feature/ability/null/level-6/wall-of-ice.md).*
+*You create a wall of ice.*
 
 | **Area, Psionic, [Ranged](../rule/combat/ranged.md)** | **[Main action](../rule/combat/turn.md)** |
 |---------------------------|----------------:|
@@ -907,7 +907,7 @@ Choose one of the following abilities.
 - **12-16:** Vertical [slide](../movement/forced-movement.md) 7
 - **17+:** Vertical [slide](../movement/forced-movement.md) 9
 
-**Effect:** This movement ignores [stability](../rule/character/stability.md). If you [slide](../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force move](../movement/forced-movement.md)ment had ended, but you keep moving through that creature's space.
+**Effect:** This movement ignores [stability](../rule/character/stability.md). If you [slide](../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force movement](../movement/forced-movement.md) had ended, but you keep moving through that creature's space.
 
 ##### Iron Body {data-scc="mcdm.heroes.v1/feature.ability.null.level-6/iron-body" data-cost="9 Discipline" data-subclass="metakinetic"}
 
@@ -1057,10 +1057,10 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** 17 psychic damage; [push](../movement/forced-movement.md) 5
 - **17+:** 23 psychic damage; [push](../movement/forced-movement.md) 7
 
-#### Synaptic Anchor {data-scc="mcdm.heroes.v1/feature.ability.null.level-8/synaptic-anchor" data-cost="11 Discipline"}
+#### Synaptic Anchor {data-scc="mcdm.heroes.v1/feature.ability.null.level-8/synaptic-anchor" data-cost="11 Discipline" data-subtype="triggered"}
 
 
-*You disrupt an enemy's strike and create a [feedback loop](../feature/ability/talent/level-1/feedback-loop.md) in their mind, preventing them from focusing on future attacks.*
+*You disrupt an enemy's strike and create a feedback loop in their mind, preventing them from focusing on future attacks.*
 
 | **Psionic**            |           **Free [triggered](../rule/combat/triggered-action.md)** |
 |------------------------|-----------------------------:|
@@ -1086,7 +1086,7 @@ Your [null tradition](../feature/null/level-1/null-tradition.md) grants your cho
 
 Choose one of the following abilities.
 
-##### Arrestor Cycle {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/arrestor-cycle" data-cost="11 Discipline" data-subclass="chronokinetic"}
+##### Arrestor Cycle {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/arrestor-cycle" data-cost="11 Discipline" data-subclass="chronokinetic" data-subtype="triggered"}
 
 
 *You trap your foe in a looping cycle of time, where they relive the last few seconds over and over again.*
@@ -1105,10 +1105,10 @@ Choose one of the following abilities.
 
 **Effect:** If the target loses their [turn](../rule/combat/turn.md), the round continues as if they had acted. A target who doesn't lose their [turn](../rule/combat/turn.md) takes psychic damage equal to twice your [Intuition](../rule/character/intuition.md) score for each main action they take until the end of their next [turn](../rule/combat/turn.md).
 
-##### Time Loop {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/time-loop" data-cost="11 Discipline" data-subclass="chronokinetic"}
+##### Time Loop {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/time-loop" data-cost="11 Discipline" data-subclass="chronokinetic" data-subtype="triggered"}
 
 
-*You show shadows what true [speed](../rule/character/speed.md) is.*
+*You show shadows what true speed is.*
 
 | **Psionic** | **Free [triggered](../rule/combat/triggered-action.md)** |
 |-------------|-------------------:|
@@ -1116,7 +1116,7 @@ Choose one of the following abilities.
 
 **Trigger:** Another creature on the encounter map ends their [turn](../rule/combat/turn.md).
 
-**Effect:** You take a [bonus](../rule/dice/bonuses-and-penalties.md) [turn](../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../rule/combat/combat-round.md).
+**Effect:** You take a bonus [turn](../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../rule/combat/combat-round.md).
 
 #### 9th-Level Cryokinetic Abilities
 
@@ -1160,7 +1160,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-##### Inertial Absorption {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/inertial-absorption" data-cost="11 Discipline" data-subclass="metakinetic"}
+##### Inertial Absorption {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/inertial-absorption" data-cost="11 Discipline" data-subclass="metakinetic" data-subtype="triggered"}
 
 
 *You absorb an attack to empower your body.*

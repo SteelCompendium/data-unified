@@ -1,5 +1,23 @@
 ---
 class: shadow
+effects:
+    - effect: You specialize in dealing damage, then getting out of harm's way before the inevitable counterattack. You know a number of unique martial abilities that define your presence on the battlefield.
+    - effect: |-
+        ##### Signature Ability
+
+        Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Teamwork Has Its Place](../../ability/shadow/level-1/teamwork-has-its-place.md).)
+    - effect: |-
+        ##### Heroic Abilities
+
+        A range of [heroic abilities](../../../rule/general/heroic-ability.md) define your combat prowess, all of which make use of your insight.
+    - effect: |-
+        ###### 3-Insight Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 insight to use. (*Quick Build:* [Get In Get Out](../../ability/shadow/level-1/get-in-get-out.md).)
+    - effect: |-
+        ##### 5-Insight Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 insight to use. (Quick Build: [Coup de Grace](../../ability/shadow/level-1/coup-de-grace.md).)
 level: "1"
 name: Shadow Abilities
 scc: mcdm.heroes.v1/feature.shadow.level-1/shadow-abilities
@@ -12,7 +30,7 @@ You specialize in dealing damage, then getting out of harm's way before the inev
 
 Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Teamwork Has Its Place](../../ability/shadow/level-1/teamwork-has-its-place.md).)
 
-### Gasping in Pain {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/gasping-in-pain"}
+### Gasping in Pain {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/gasping-in-pain" data-subtype="signature"}
 
 
 *Your precise strikes let your allies take advantage of a target's agony.*
@@ -25,11 +43,11 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 - **≤11:** 3 + A damage
 - **12-16:** 5 + A damage
-- **17+:** 8 + A damage; I < STRONG[, prone](../../../condition/prone.md)
+- **17+:** 8 + A damage; I < STRONG, [prone](../../../condition/prone.md)
 
 **Effect:** One ally within 5 squares of the target gains 1 [surge](../../../rule/resource/surge.md).
 
-### I Work Better Alone {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/i-work-better-alone"}
+### I Work Better Alone {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/i-work-better-alone" data-subtype="signature"}
 
 
 *"It's better, just you and me. Isn't it?"*
@@ -46,7 +64,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Effect:** If the target has none of your allies [adjacent](../../../rule/combat/adjacent.md) to them, you gain 1 [surge](../../../rule/resource/surge.md) before making the [power roll](../../../rule/dice/power-roll.md).
 
-### Teamwork Has Its Place {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/teamwork-has-its-place"}
+### Teamwork Has Its Place {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/teamwork-has-its-place" data-subtype="signature"}
 
 
 *You attack an enemy as an ally exposes their weakness.*
@@ -63,7 +81,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Effect:** If any ally is [adjacent](../../../rule/combat/adjacent.md) to the target, you gain 1 [surge](../../../rule/resource/surge.md) before making the [power roll](../../../rule/dice/power-roll.md).
 
-### You Were Watching the Wrong One {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/you-were-watching-the-wrong-one"}
+### You Were Watching the Wrong One {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/you-were-watching-the-wrong-one" data-subtype="signature"}
 
 
 *They can't watch both of you at once.*

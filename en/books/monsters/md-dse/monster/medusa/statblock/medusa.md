@@ -158,10 +158,6 @@ features:
     - cost: Villain Action 3
       distance: 10 burst
       effects:
-        - roll: Power Roll + 4
-          tier1: 8 acid damage; P < 3 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
-          tier2: 13 acid damage; P < 4 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
-          tier3: 17 acid damage; P < 5 [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends)
         - effect: As a free triggered action, each stone statue and creature [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) or [slowed](scc.v1:mcdm.heroes.v1/condition/slowed) by Petrify within distance moves up to their speed and uses a [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) that gains an edge, targeting an enemy of the medusa's choice. A stone statue without its own statistics has speed 5 and uses the medusa's [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike).
           name: Effect
       feature_type: ability

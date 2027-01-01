@@ -1,13 +1,13 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 11 Ferocity
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - effect: You, your companion, and the target enter the heart of an eternal storm on Quintessence. The three of you can't affect or be affected by any creatures except each other. Creatures in this area are always adjacent to each other and can't move or [teleport](../../../../movement/teleport.md) away from each other, but can otherwise act normally.
+    - effect: You, your companion, and the target enter the heart of an eternal storm on Quintessence. The three of you can't affect or be affected by any creatures except each other. Creatures in this area are always [adjacent](../../../../rule/combat/adjacent.md) to each other and can't move or [teleport](../../../../movement/teleport.md) away from each other, but can otherwise act normally.
       name: Effect
-    - effect: While on Quintessence, the target takes 5 cold damage, 5 fire damage, 5 lightning damage, and 5 sonic damage at the start of each of your turns.
-    - effect: The effect ends when one of you dies or you end it as a free maneuver. The target can make a save at the end of each of their turns to end the effect early. When the effect ends, you each reappear in the space you left or the nearest unoccupied space. If the target dies on Quintessence, their remains do not return.
+    - effect: While on Quintessence, the target takes 5 cold damage, 5 fire damage, 5 lightning damage, and 5 sonic damage at the start of each of your [turns](../../../../rule/combat/turn.md).
+    - effect: The effect ends when one of you dies or you end it as a [free maneuver](../../../../rule/combat/free-maneuver.md). The target can make a [save](../../../../rule/general/saving-throw.md) at the end of each of their [turns](../../../../rule/combat/turn.md) to end the effect early. When the effect ends, you each reappear in the space you left or the nearest unoccupied space. If the target dies on Quintessence, their remains do not return.
 flavor: Your companion drags your chosen foe into storms of the Primordial Plane.
 keywords:
     - Companion
@@ -22,12 +22,12 @@ type: ability
 
 *Your companion drags your chosen foe into storms of the Primordial Plane.*
 
-| **Companion, Magic** | **Main action** |
+| **Companion, Magic** | **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------|----------------:|
-| **📏 Melee 1**       | **🎯 One creature** |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1**       | **🎯 One creature** |
 
-**Effect:** You, your companion, and the target enter the heart of an eternal storm on Quintessence. The three of you can't affect or be affected by any creatures except each other. Creatures in this area are always adjacent to each other and can't move or [teleport](../../../../movement/teleport.md) away from each other, but can otherwise act normally.
+**Effect:** You, your companion, and the target enter the heart of an eternal storm on Quintessence. The three of you can't affect or be affected by any creatures except each other. Creatures in this area are always [adjacent](../../../../rule/combat/adjacent.md) to each other and can't move or [teleport](../../../../movement/teleport.md) away from each other, but can otherwise act normally.
 
-While on Quintessence, the target takes 5 cold damage, 5 fire damage, 5 lightning damage, and 5 sonic damage at the start of each of your turns.
+While on Quintessence, the target takes 5 cold damage, 5 fire damage, 5 lightning damage, and 5 sonic damage at the start of each of your [turns](../../../../rule/combat/turn.md).
 
-The effect ends when one of you dies or you end it as a free maneuver. The target can make a save at the end of each of their turns to end the effect early. When the effect ends, you each reappear in the space you left or the nearest unoccupied space. If the target dies on Quintessence, their remains do not return.
+The effect ends when one of you dies or you end it as a [free maneuver](../../../../rule/combat/free-maneuver.md). The target can make a [save](../../../../rule/general/saving-throw.md) at the end of each of their [turns](../../../../rule/combat/turn.md) to end the effect early. When the effect ends, you each reappear in the space you left or the nearest unoccupied space. If the target dies on Quintessence, their remains do not return.

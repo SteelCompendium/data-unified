@@ -46,6 +46,7 @@
   "feature_type": "trait",
   "metadata": {
     "action_type": "feature",
+    "content": "You have the following [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability).",
     "feature_type": "trait",
     "item_id": "draconian-pride",
     "item_name": "Draconian Pride",

@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: action-hero
 file_dpath: feature/ability/troubadour/level-5
-flavor: You wield your weapon at blistering [speed](../../../../rule/character/speed.md), leaving everyone around you fighting for their lives.
+flavor: You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.
 item_id: action-hero
 item_name: Action Hero
 keywords:
@@ -45,7 +45,7 @@ effects:
     - effect: Unless you score a [critical hit](../../../../rule/combat/critical-hit.md), this ability can't reduce a non-minion target below 1 [Stamina](../../../../rule/health/stamina.md).
       name: Effect
 feature_type: ability
-flavor: You wield your weapon at blistering [speed](../../../../rule/character/speed.md), leaving everyone around you fighting for their lives.
+flavor: You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.
 keywords:
     - Area
     - '[Melee](../../../../rule/combat/melee.md)'
@@ -62,7 +62,7 @@ metadata:
           tier3: 20 damage
         - effect: Unless you score a [critical hit](../../../../rule/combat/critical-hit.md), this ability can't reduce a non-minion target below 1 [Stamina](../../../../rule/health/stamina.md).
           name: Effect
-    flavor: You wield your weapon at blistering [speed](../../../../rule/character/speed.md), leaving everyone around you fighting for their lives.
+    flavor: You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.
     keywords:
         - Area
         - '[Melee](../../../../rule/combat/melee.md)'

@@ -10,7 +10,6 @@ intuition: 0
 keywords:
     - Elemental (Fire)
 might: -2
-movement: —
 name: Fire Plume
 organization: Minion
 presence: 2

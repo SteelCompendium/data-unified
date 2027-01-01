@@ -48,7 +48,7 @@ During a game session, the [conduit](../../class/conduit.md) uses Judgment's Ham
 
 [Potencies](potency.md) are presented in an abbreviated style in abilities so they don't take up too much space, and so you can read them by saying: "If the target's [characteristic] is less than [potency value], they [suffer effect]." If our 1st-level [conduit](../../class/conduit.md) obtained a tier 2 outcome when using Judgment's Hammer, the player would say, "I deal 8 holy damage, and if the bandit's [Agility](agility.md) is less than 1, they fall [prone](../../condition/prone.md)."
 
-Reading the ability this way prevents a lot of back and forth. You don't need to ask, "What's the target's [Agility](agility.md) score?", wait for a response, and then give the outcome. You can simply say, "If they don't have an [Agility](agility.md) of 1 or higher, they [fall prone](../../condition/prone.md)." Players can let the Director figure out whether the target [is prone](../../condition/prone.md) and keep the game moving, with the Director doing the same in reverse when monsters and other foes use abilities with [potencies](potency.md) against the heroes.
+Reading the ability this way prevents a lot of back and forth. You don't need to ask, "What's the target's [Agility](agility.md) score?", wait for a response, and then give the outcome. You can simply say, "If they don't have an [Agility](agility.md) of 1 or higher, they [fall prone](../../condition/prone.md)." Players can let the Director figure out whether the target is [prone](../../condition/prone.md) and keep the game moving, with the Director doing the same in reverse when monsters and other foes use abilities with [potencies](potency.md) against the heroes.
 
 ## Adjusting Potencies
 

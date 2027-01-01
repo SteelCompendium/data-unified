@@ -89,7 +89,7 @@ Choose your hero's class. This choice has the biggest impact on how your hero in
 
 #### 6. Kit
 
-Your class might grant your hero a kit that helps define your approach to martial combat. The kit you choose provides you with equipment and a fighting style that grants a [signature ability](../rule/combat/signature-ability.md), as well as [bonus](../rule/dice/bonuses-and-penalties.md)es to one or more of your game statistics. See Chapter 6: [Kits](kits.md) for more information.
+Your class might grant your hero a kit that helps define your approach to martial combat. The kit you choose provides you with equipment and a fighting style that grants a [signature ability](../rule/combat/signature-ability.md), as well as [bonuses](../rule/dice/bonuses-and-penalties.md) to one or more of your game statistics. See Chapter 6: [Kits](kits.md) for more information.
 
 #### 7. Add Free Strikes
 
@@ -117,7 +117,7 @@ Ask the Director if all the heroes start the campaign knowing each other. If the
 - What's one thing your fellow heroes know about you that other people do not?
 - What's your favorite way to bond with your fellow heroes?
 - You've known one of the other heroes in your party longer than the rest. Who is it, and how did you meet?
-- Another hero creates food, music, clothing, [trinkets](../rule/treasure/trinket.md), or something else that you enjoy. Who is that hero, and what do they make?
+- Another hero creates food, music, clothing, trinkets, or something else that you enjoy. Who is that hero, and what do they make?
 - Another hero is teaching you a new skill. Who is it, and what are they teaching you?
 
 Answer these questions with the other players present, and be sure to get a player's approval if your answer makes use of their character.
@@ -156,7 +156,7 @@ Some Directors prefer that heroes gain new levels faster or slower to suit the p
 
 ##### Milestone Advancement
 
-Rather than tracking [XP](../rule/resource/experience.md), some games have the heroes advance in level when they achieve a particular story milestone. For example, when a party defeats the main villain of an adventure and foils their dastardly plot, each hero gains a level for achieving this [objective](../rule/combat/objective.md), no matter how many obstacles they faced along the way.
+Rather than tracking [XP](../rule/resource/experience.md), some games have the heroes advance in level when they achieve a particular story milestone. For example, when a party defeats the main villain of an adventure and foils their dastardly plot, each hero gains a level for achieving this objective, no matter how many obstacles they faced along the way.
 
 For many Directors using milestone advancement, the end of each adventure within a campaign serves as a milestone for gaining a new level. The Director can share these milestones with the players to encourage them to work toward particular goals, and to engage with the story and world the Director has prepared. For example, in a campaign where the heroes have to face nine evil mages, it makes sense that each time the heroes defeat a mage, they gain a level. The Director should keep milestone goals flexible, though. Defeating a mage could mean stopping them with violence, using negotiation to make them stand down, or anything else that thwarts their evil plans.
 
@@ -176,7 +176,7 @@ Some games don't track [XP](../rule/resource/experience.md) or goals at all. The
 
 ###### Adjusted XP Advancement Table
 
-| Level | [XP](../rule/resource/experience.md) for Double [Speed](../rule/character/speed.md) | [XP](../rule/resource/experience.md) for Half [Speed](../rule/character/speed.md) |
+| Level | [XP](../rule/resource/experience.md) for Double Speed | [XP](../rule/resource/experience.md) for Half Speed |
 |-------|---------------------|-------------------|
 | 1st   | 0-7                 | 0-31              |
 | 2nd   | 8-15                | 32-63             |

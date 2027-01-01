@@ -34,6 +34,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: "null"
+    content: Your instincts for danger let you predict attacks before they happen.
     feature_type: feature
     item_id: inertial-shield
     item_name: Inertial Shield

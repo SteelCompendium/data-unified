@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You gain one interpersonal, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice.
 feature_type: feature
 file_basename: perk
 file_dpath: feature/censor/level-6
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You gain one interpersonal, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice.
     level: "6"
     name: Perk
     scc: mcdm.heroes.v1/feature.censor.level-6/perk

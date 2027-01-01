@@ -1,5 +1,7 @@
 ---
 class: tactician
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 focus to use. (*Quick Build:* [Hammer and Anvil](../../ability/tactician/level-1/hammer-and-anvil.md).)
 level: "1"
 name: 5-Focus Ability
 scc: mcdm.heroes.v1/feature.tactician.level-1/5-focus-ability

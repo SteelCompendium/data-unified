@@ -1,5 +1,7 @@
 ---
 class: fury
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 ferocity to use.
 level: "8"
 name: 11-Ferocity Ability
 scc: mcdm.heroes.v1/feature.fury.level-8/11-ferocity-ability
@@ -39,7 +41,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ## Primordial Rage {data-scc="mcdm.heroes.v1/feature.ability.fury.level-8/primordial-rage" data-cost="11 Ferocity"}
 
 
-*Your ferocity manifests into [primordial power](../level-10/primordial-power.md).*
+*Your ferocity manifests into primordial power.*
 
 | **Magic**   | **[Maneuver](../../../rule/combat/turn.md)** |
 |-------------|-------------:|

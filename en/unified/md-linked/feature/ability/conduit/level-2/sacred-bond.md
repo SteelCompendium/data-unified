@@ -4,7 +4,7 @@ class: conduit
 cost: 5 Piety
 distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
-    - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../../../../rule/health/recoveries.md), the other target can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to spend a [Recovery](../../../../rule/health/recoveries.md).
+    - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../../../../rule/combat/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../../../../rule/health/recoveries.md), the other target can use a free [triggered action](../../../../rule/combat/triggered-action.md) to spend a [Recovery](../../../../rule/health/recoveries.md).
       name: Effect
 flavor: You forge a divine connection between two creatures.
 keywords:
@@ -25,4 +25,4 @@ type: ability
 |--------------------|-------------------------:|
 | **📏 [Ranged](../../../../rule/combat/ranged.md) 10**   | **🎯 Self and one ally** |
 
-**Effect:** Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../../../../rule/health/recoveries.md), the other target can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to spend a [Recovery](../../../../rule/health/recoveries.md).
+**Effect:** Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../../../../rule/combat/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../../../../rule/health/recoveries.md), the other target can use a free [triggered action](../../../../rule/combat/triggered-action.md) to spend a [Recovery](../../../../rule/health/recoveries.md).

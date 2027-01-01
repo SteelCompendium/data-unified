@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: 'You gain one skill of your choice. See Skills in Chapter 9: [Tests](scc.v1:mcdm.heroes.v1/chapter/tests).'
 feature_type: feature
 file_basename: skill
 file_dpath: feature/conduit/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: 'You gain one skill of your choice. See Skills in Chapter 9: [Tests](scc.v1:mcdm.heroes.v1/chapter/tests).'
     level: "4"
     name: Skill
     scc: mcdm.heroes.v1/feature.conduit.level-4/skill

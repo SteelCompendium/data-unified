@@ -1,30 +1,30 @@
 {
   "features": [
     {
-      "body": "Whenever the condor makes a strike while rampaging, they deal extra damage equal to the number of squares they've moved on their turn (to a maximum of 5).",
+      "body": "Whenever the condor makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they deal extra damage equal to the number of squares they've moved on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) (to a maximum of 5).",
       "effects": [
         {
-          "effect": "Whenever the condor makes a strike while rampaging, they deal extra damage equal to the number of squares they've moved on their turn (to a maximum of 5)."
+          "effect": "Whenever the condor makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they deal extra damage equal to the number of squares they've moved on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) (to a maximum of 5)."
         }
       ],
       "level": 3,
       "name": "Dive Bomb"
     },
     {
-      "body": "While the condor is rampaging, you gain wings and can [fly](scc.v1:mcdm.heroes.v1/movement/fly). While flying, you gain a +2 bonus to speed. If you are midair when the condor's rampage ends, you take no damage from the fall.",
+      "body": "While the condor is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you gain wings and can [fly](scc.v1:mcdm.heroes.v1/movement/fly). While [flying](scc.v1:mcdm.heroes.v1/movement/fly), you gain a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed). If you are midair when the condor's [rampage](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage) ends, you take no damage from the fall.",
       "effects": [
         {
-          "effect": "While the condor is rampaging, you gain wings and can [fly](scc.v1:mcdm.heroes.v1/movement/fly). While flying, you gain a +2 bonus to speed. If you are midair when the condor's rampage ends, you take no damage from the fall."
+          "effect": "While the condor is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you gain wings and can [fly](scc.v1:mcdm.heroes.v1/movement/fly). While [flying](scc.v1:mcdm.heroes.v1/movement/fly), you gain a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed). If you are midair when the condor's [rampage](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage) ends, you take no damage from the fall."
         }
       ],
       "level": 6,
       "name": "Borne Aloft"
     },
     {
-      "body": "While the condor is rampaging, you and the condor gain a +5 bonus to speed.",
+      "body": "While the condor is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the condor gain a +5 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).",
       "effects": [
         {
-          "effect": "While the condor is rampaging, you and the condor gain a +5 bonus to speed."
+          "effect": "While the condor is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the condor gain a +5 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed)."
         }
       ],
       "level": 10,

@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "The first time you take damage each [combat round](scc.v1:mcdm.heroes.v1/rule.combat/combat-round), you gain 2 ferocity instead of 1.",
     "feature_type": "feature",
     "item_id": "damaging-ferocity",
     "item_name": "Damaging Ferocity",

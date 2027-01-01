@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: fury
+    content: At the end of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn), each enemy [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you takes damage equal to your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score.
     feature_type: feature
     item_id: tooth-and-claw
     item_name: Tooth and Claw

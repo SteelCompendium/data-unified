@@ -10,7 +10,7 @@ effects:
       tier1: A < WEAK, [dazed](../../../../condition/dazed.md) (save ends)
       tier2: A < AVERAGE, [dazed](../../../../condition/dazed.md) (save ends)
       tier3: A < STRONG, [dazed](../../../../condition/dazed.md) (save ends)
-flavor: You [parry](../level-1/parry.md) with almost [supernatural](../../../../rule/general/supernatural.md) [speed](../../../../rule/character/speed.md).
+flavor: You parry with almost [supernatural](../../../../rule/general/supernatural.md) speed.
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - Weapon
@@ -29,7 +29,7 @@ type: ability
 ---
 
 
-*You [parry](../level-1/parry.md) with almost [supernatural](../../../../rule/general/supernatural.md) [speed](../../../../rule/character/speed.md).*
+*You parry with almost [supernatural](../../../../rule/general/supernatural.md) speed.*
 
 | **[Melee](../../../../rule/combat/melee.md), Weapon** | **Free [triggered](../../../../rule/combat/triggered-action.md)** |
 | ------------------------------------|-------------------:|

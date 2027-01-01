@@ -1,5 +1,15 @@
 ---
 class: shadow
+effects:
+    - effect: Your [shadow college](shadow-college.md) grants you a [triggered action](../../../rule/combat/triggered-action.md), as shown on the College [Triggered Actions](../../../rule/combat/triggered-action.md) table.
+    - effect: |-
+        ###### College Triggered Actions Table
+
+        | College         | [Triggered Action](../../../rule/combat/triggered-action.md)      |
+        |-----------------|-----------------------|
+        | Black Ash       | [In All This Confusion](../../ability/shadow/level-1/in-all-this-confusion.md) |
+        | Caustic Alchemy | [Defensive Roll](../../ability/shadow/level-1/defensive-roll.md)        |
+        | Harlequin Mask  | [Clever Trick](../../ability/shadow/level-1/clever-trick.md)          |
 level: "1"
 name: College Triggered Action
 scc: mcdm.heroes.v1/feature.shadow.level-1/college-triggered-action
@@ -16,7 +26,7 @@ Your [shadow college](shadow-college.md) grants you a [triggered action](../../.
 | Caustic Alchemy | [Defensive Roll](../../ability/shadow/level-1/defensive-roll.md)        |
 | Harlequin Mask  | [Clever Trick](../../ability/shadow/level-1/clever-trick.md)          |
 
-### Clever Trick {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/clever-trick" data-cost="1 Insight" data-subclass="harlequin-mask"}
+### Clever Trick {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/clever-trick" data-cost="1 Insight" data-subclass="harlequin-mask" data-subtype="triggered"}
 
 
 *You sow a moment of confusion in combat, to your enemy's peril.*
@@ -29,7 +39,7 @@ Your [shadow college](shadow-college.md) grants you a [triggered action](../../.
 
 **Effect:** Choose an enemy within [distance](../../../rule/combat/distance.md) of the triggering strike, including the enemy who targeted you. The [strike](../../../rule/combat/strike.md) targets that enemy instead.
 
-### Defensive Roll {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll" data-subclass="caustic-alchemy"}
+### Defensive Roll {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll" data-subclass="caustic-alchemy" data-subtype="triggered"}
 
 
 *When an enemy attacks, you roll with the impact to reduce the harm.*
@@ -44,7 +54,7 @@ Your [shadow college](shadow-college.md) grants you a [triggered action](../../.
 
 **Spend 1 Insight:** The [potency](../../../rule/character/potency.md) of any effects associated with the damage are reduced by 1 for you.
 
-### In All This Confusion {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/in-all-this-confusion" data-subclass="black-ash"}
+### In All This Confusion {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/in-all-this-confusion" data-subclass="black-ash" data-subtype="triggered"}
 
 
 *You vanish in a plume of black smoke to avoid danger.*

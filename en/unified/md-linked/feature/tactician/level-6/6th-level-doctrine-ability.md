@@ -1,5 +1,19 @@
 ---
 class: tactician
+effects:
+    - effect: Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Insurgent Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Mastermind Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Vanguard Abilities
+
+        Choose one of the following abilities.
 level: "6"
 name: 6th-Level Doctrine Ability
 scc: mcdm.heroes.v1/feature.tactician.level-6/6th-level-doctrine-ability
@@ -12,7 +26,7 @@ Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of 
 
 Choose one of the following abilities.
 
-### Coordinated Execution {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/coordinated-execution" data-cost="9 Focus" data-subclass="insurgent"}
+### Coordinated Execution {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/coordinated-execution" data-cost="9 Focus" data-subclass="insurgent" data-subtype="triggered"}
 
 
 *You direct your ally to make a killing blow.*
@@ -74,10 +88,10 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-### Instant Retaliation {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/instant-retaliation" data-cost="9 Focus" data-subclass="vanguard"}
+### Instant Retaliation {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/instant-retaliation" data-cost="9 Focus" data-subclass="vanguard" data-subtype="triggered"}
 
 
-*You [parry](../../ability/tactician/level-1/parry.md) with almost [supernatural](../../../rule/general/supernatural.md) [speed](../../../rule/character/speed.md).*
+*You parry with almost [supernatural](../../../rule/general/supernatural.md) speed.*
 
 | **[Melee](../../../rule/combat/melee.md), Weapon** | **Free [triggered](../../../rule/combat/triggered-action.md)** |
 | ------------------------------------|-------------------:|

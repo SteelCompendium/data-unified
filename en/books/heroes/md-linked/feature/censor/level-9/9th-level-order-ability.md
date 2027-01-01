@@ -1,5 +1,19 @@
 ---
 class: censor
+effects:
+    - effect: Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Exorcist Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Oracle Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Paragon Abilities
+
+        Choose one of the following abilities.
 level: "9"
 name: 9th-Level Order Ability
 scc: mcdm.heroes.v1/feature.censor.level-9/9th-level-order-ability
@@ -50,7 +64,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-### Blessing and a Curse {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/blessing-and-a-curse" data-cost="11 Wrath" data-subclass="oracle"}
+### Blessing and a Curse {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/blessing-and-a-curse" data-cost="11 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *The gods bless and damn in equal measure.*
@@ -63,7 +77,7 @@ Choose one of the following abilities.
 
 **Effect:** The target obtains a tier 1 or tier 3 outcome on their [power roll](../../../rule/dice/power-roll.md) (your choice). You can then choose another target within [distance](../../../rule/combat/distance.md), who obtains the opposite outcome on their next [power roll](../../../rule/dice/power-roll.md).
 
-### Fulfill Your Destiny {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/fulfill-your-destiny" data-cost="11 Wrath" data-subclass="oracle"}
+### Fulfill Your Destiny {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/fulfill-your-destiny" data-cost="11 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *You have looked at various futures, and only this one works.*

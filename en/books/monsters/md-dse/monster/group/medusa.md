@@ -20,7 +20,7 @@ Followers of the gods who impose this punishment spread terrifying myths about m
 
 #### Petrification
 
-Petrification can take a character out of the game permanently. If you want to give the heroes a chance to recover an ally petrified after an encounter with a medusa, you can let them use the Find a Cure downtime project in *Draw Steel: Heroes* to discover an ancient ritual that can return a petrified creature to life. Alternatively, a medusa might have the power to reverse the state of a petrified victim if left alive, or there might be a temple nearby with a priest who knows how to cure petrification... for a price.
+Petrification can take a character out of the game permanently. If you want to give the heroes a chance to recover an ally petrified after an encounter with a medusa, you can let them use the [Find a Cure](scc.v1:mcdm.heroes.v1/project/find-a-cure) downtime project in *Draw Steel: Heroes* to discover an ancient ritual that can return a petrified creature to life. Alternatively, a medusa might have the power to reverse the state of a petrified victim if left alive, or there might be a temple nearby with a priest who knows how to cure petrification... for a price.
 
 #### Serpentine Reflexes
 

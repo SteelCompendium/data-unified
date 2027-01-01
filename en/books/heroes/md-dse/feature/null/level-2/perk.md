@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: 'You gain one exploration, interpersonal, or intrigue perk of your choice. See Chapter 7: [Perks](scc.v1:mcdm.heroes.v1/chapter/perks).'
 feature_type: feature
 file_basename: perk
 file_dpath: feature/null/level-2
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: 'You gain one exploration, interpersonal, or intrigue perk of your choice. See Chapter 7: [Perks](scc.v1:mcdm.heroes.v1/chapter/perks).'
     level: "2"
     name: Perk
     scc: mcdm.heroes.v1/feature.null.level-2/perk

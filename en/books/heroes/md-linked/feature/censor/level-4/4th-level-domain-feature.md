@@ -1,5 +1,24 @@
 ---
 class: censor
+effects:
+    - effect: You gain a domain feature from your domain, as shown on the 4th-Level [Censor](../../../class/censor.md) Domain Features table.
+    - effect: |-
+        ###### 4th-Level Censor Domain Features Table
+
+        | Domain                           | Feature                     |
+        |----------------------------------|-----------------------------|
+        | Creation                         | [Improved Hands of the Maker](improved-hands-of-the-maker.md) |
+        | Death                            | [Seance](seance.md)                      |
+        | Fate                             | [Oracular Warning](oracular-warning.md)            |
+        | Knowledge                        | [Saint's Epiphany](saints-epiphany.md)            |
+        | Life                             | [Blessing of Life](blessing-of-life.md)            |
+        | Love                             | [Invocation of the Heart](invocation-of-the-heart.md)     |
+        | Nature                           | [Wode Road](wode-road.md)                   |
+        | Protection                       | [Impervious Touch](impervious-touch.md)            |
+        | Storm                            | [Windwalk](windwalk.md)                    |
+        | Sun                              | [Light of Revelation](light-of-revelation.md)         |
+        | Trickery                         | [Blessing of Secrets](../../ability/censor/level-4/blessing-of-secrets.md)         |
+        | War                              | [Improved Sanctified Weapon](improved-sanctified-weapon.md)  |
 level: "4"
 name: 4th-Level Domain Feature
 scc: mcdm.heroes.v1/feature.censor.level-4/4th-level-domain-feature
@@ -15,7 +34,7 @@ You gain a domain feature from your domain, as shown on the 4th-Level [Censor](.
 | Creation                         | [Improved Hands of the Maker](improved-hands-of-the-maker.md) |
 | Death                            | [Seance](seance.md)                      |
 | Fate                             | [Oracular Warning](oracular-warning.md)            |
-| Knowledge                        | [Saint](../../../rule/world/saint.md)'s Epiphany            |
+| Knowledge                        | [Saint's Epiphany](saints-epiphany.md)            |
 | Life                             | [Blessing of Life](blessing-of-life.md)            |
 | Love                             | [Invocation of the Heart](invocation-of-the-heart.md)     |
 | Nature                           | [Wode Road](wode-road.md)                   |
@@ -60,7 +79,7 @@ The weapon improved by your [Sanctified Weapon](../level-1/sanctified-weapon.md)
 
 ## Invocation of the Heart {data-scc="mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart" data-subclass="love"}
 
-As a main action, you forge a bond of love and friendship with one willing creature you touch. While this bond is active, you can telepathically speak with the creature over any [distance](../../../rule/combat/distance.md), including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../../../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
+As a main action, you forge a bond of love and friendship with one willing creature you touch. While this bond is active, you can telepathically speak with the creature over any distance, including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../../../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
 
 ## Light of Revelation {data-scc="mcdm.heroes.v1/feature.censor.level-4/light-of-revelation" data-subclass="sun"}
 

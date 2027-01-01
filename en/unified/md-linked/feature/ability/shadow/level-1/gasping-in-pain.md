@@ -6,7 +6,7 @@ effects:
     - roll: Power Roll + [Agility](../../../../rule/character/agility.md)
       tier1: 3 + A damage
       tier2: 5 + A damage
-      tier3: 8 + A damage; I < STRONG[, prone](../../../../condition/prone.md)
+      tier3: 8 + A damage; I < STRONG, [prone](../../../../condition/prone.md)
     - effect: One ally within 5 squares of the target gains 1 [surge](../../../../rule/resource/surge.md).
       name: Effect
 flavor: Your precise strikes let your allies take advantage of a target's agony.
@@ -22,7 +22,7 @@ subtype: signature
 target: One creature
 tier1: 3 + A damage
 tier2: 5 + A damage
-tier3: 8 + A damage; I < STRONG[, prone](../../../../condition/prone.md)
+tier3: 8 + A damage; I < STRONG, [prone](../../../../condition/prone.md)
 type: ability
 ---
 
@@ -37,6 +37,6 @@ type: ability
 
 - **≤11:** 3 + A damage
 - **12-16:** 5 + A damage
-- **17+:** 8 + A damage; I < STRONG[, prone](../../../../condition/prone.md)
+- **17+:** 8 + A damage; I < STRONG, [prone](../../../../condition/prone.md)
 
 **Effect:** One ally within 5 squares of the target gains 1 [surge](../../../../rule/resource/surge.md).

@@ -1,5 +1,7 @@
 ---
 class: shadow
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 insight to use.
 level: "8"
 name: 11-Insight Ability
 scc: mcdm.heroes.v1/feature.shadow.level-8/11-insight-ability

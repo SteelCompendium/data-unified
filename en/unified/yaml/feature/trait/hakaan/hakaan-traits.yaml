@@ -1,13 +1,18 @@
 effects:
+    - effect: '[Hakaan](scc.v1:mcdm.heroes.v1/ancestry/hakaan) heroes have access to the following traits.'
     - effect: |-
+        #### Purchased Hakaan Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](scc.v1:mcdm.heroes.v1/feature.trait.hakaan/doomsight), [Forceful](scc.v1:mcdm.heroes.v1/feature.trait.hakaan/forceful).)
+feature_type: trait
+metadata:
+    action_type: feature
+    content: |-
         [Hakaan](scc.v1:mcdm.heroes.v1/ancestry/hakaan) heroes have access to the following traits.
 
         #### Purchased Hakaan Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* Doomsight, Forceful.)
-feature_type: trait
-metadata:
-    action_type: feature
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](scc.v1:mcdm.heroes.v1/feature.trait.hakaan/doomsight), [Forceful](scc.v1:mcdm.heroes.v1/feature.trait.hakaan/forceful).)
     feature_type: trait
     item_id: hakaan-traits
     item_name: Hakaan Traits

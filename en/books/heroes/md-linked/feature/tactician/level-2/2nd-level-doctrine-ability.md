@@ -1,5 +1,19 @@
 ---
 class: tactician
+effects:
+    - effect: Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 2nd-Level Insurgent Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Mastermind Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Vanguard Ability
+
+        Choose one of the following abilities.
 level: "2"
 name: 2nd-Level Doctrine Ability
 scc: mcdm.heroes.v1/feature.tactician.level-2/2nd-level-doctrine-ability
@@ -28,7 +42,7 @@ Choose one of the following abilities.
 ### Try Me Instead {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/try-me-instead" data-cost="5 Focus" data-subclass="insurgent"}
 
 
-*"Try picking on someone my [size](../../../rule/character/size.md)."*
+*"Try picking on someone my size."*
 
 | **[Melee](../../../rule/combat/melee.md), [Strike](../../../rule/combat/strike.md), Weapon** | **[Main action](../../../rule/combat/turn.md)** |
 |---------------------------|----------------:|
@@ -80,7 +94,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-### No Dying on My Watch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/no-dying-on-my-watch" data-cost="5 Focus" data-subclass="vanguard"}
+### No Dying on My Watch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/no-dying-on-my-watch" data-cost="5 Focus" data-subclass="vanguard" data-subtype="triggered"}
 
 
 *You prioritize saving an ally over your own safety.*

@@ -3,6 +3,7 @@ effects:
 feature_type: feature
 metadata:
     action_type: feature
+    content: The boil is now size 3.
     feature_type: feature
     item_id: size-increase
     item_name: Size Increase

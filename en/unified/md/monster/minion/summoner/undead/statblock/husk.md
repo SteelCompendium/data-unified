@@ -12,7 +12,6 @@ intuition: -1
 keywords:
     - Undead
 might: 2
-movement: —
 name: Husk
 organization: Minion
 presence: -1

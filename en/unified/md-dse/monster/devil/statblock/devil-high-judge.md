@@ -5,7 +5,7 @@ file_basename: devil-high-judge
 file_dpath: monster/devil/statblock
 free_strike: 6
 immunities:
-    - Fire 5
+    - Fire 8
 intuition: 1
 item_id: devil-high-judge
 item_name: Devil High Judge
@@ -17,8 +17,8 @@ might: 1
 movement: Fly
 name: Devil High Judge
 organization: Leader
-presence: 2
-reason: 0
+presence: 4
+reason: 2
 scc: mcdm.monsters.v1/monster.devil.statblock/devil-high-judge
 size: 1M
 source: mcdm.monsters.v1
@@ -147,7 +147,7 @@ features:
       usage: '-'
 free_strike: 6
 immunities:
-    - Fire 5
+    - Fire 8
 intuition: 1
 keywords:
     - Devil
@@ -160,8 +160,8 @@ might: 1
 movement: Fly
 name: Devil High Judge
 organization: Leader
-presence: 2
-reason: 0
+presence: 4
+reason: 2
 role: ""
 size: 1M
 speed: 7

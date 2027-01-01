@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You and your allies are now welcome in your circle's source manifold. Negotiations with native denizens of your circle's source manifold have their [patience](scc.v1:mcdm.heroes.v1/rule.negotiation/patience) increased by 2.
 feature_source: summoner
 level: "9"
 name: Steward of Two Worlds

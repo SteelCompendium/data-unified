@@ -23,7 +23,7 @@ features:
           name: Effect
       icon: "\U0001F533"
       keywords:
-        - '- Area'
+        - Area
         - Ranged
         - Weapon
       name: Arrow Storm
@@ -137,7 +137,7 @@ A small wooden cart uses alchemical rockets to launch up to a hundred arrows at 
 
 > 🔳 **Arrow Storm**
 >
-> | **- Area, Ranged, Weapon** |         **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn) (Adjacent creature)** |
+> | **Area, Ranged, Weapon**   |         **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn) (Adjacent creature)** |
 > |----------------------------|--------------------------------------------:|
 > | **📏 5 cube within 20**    | **🎯 Each creature and object in the area** |
 >

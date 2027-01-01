@@ -18,11 +18,11 @@ type: treasure
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A mundane broom, a hag's hut, and a hag's kiss
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A mundane broom, a hag's hut, and a hag's kiss
 
-**Project Source:** Texts or lore in Khelt
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Khelt
 
-**Project Roll Characteristic:** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
 
 **Project Goal:** 600
 

@@ -1,6 +1,9 @@
 ---
 action_type: Triggered
 class: summoner
+cost: 3 Essence
+cost_amount: "3"
+cost_resource: Essence
 distance: Summoner's Range
 effects:
     - effect: If the target is a minion, they must be the only minion remaining in their squad.
@@ -24,6 +27,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 3 Essence
 distance: Summoner's Range
 effects:
     - effect: If the target is a minion, they must be the only minion remaining in their squad.
@@ -35,6 +39,7 @@ flavor: I command you to not die.
 metadata:
     action_type: Triggered
     class: summoner
+    cost: 3 Essence
     distance: Summoner's Range
     effects:
         - effect: If the target is a minion, they must be the only minion remaining in their squad.

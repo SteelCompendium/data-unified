@@ -1,5 +1,15 @@
 ---
 class: tactician
+effects:
+    - effect: You are a formidable combatant in your own right, but your greatest strength is the abilities you wield that let you shape control of the battlefield.
+    - effect: |-
+        ##### Heroic Abilities
+
+        Your [heroic abilities](../../../rule/general/heroic-ability.md) cover a range of combat tactics, all of which require focus to use.
+    - effect: |-
+        ###### 3-Focus Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 focus to use. (*Quick Build:* [Inspiring Strike](../../ability/tactician/level-1/inspiring-strike.md).)
 level: "1"
 name: Tactician Abilities
 scc: mcdm.heroes.v1/feature.tactician.level-1/tactician-abilities

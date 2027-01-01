@@ -38,7 +38,7 @@ The king tapped the scroll against his lap, seeming to have reached a decision.
 
 Llyander nodded deferentially, silently congratulating the king on his insight.
 
-"Alas, your escort's efforts are for naught." Then the king's face became softer. He held up the heavy scroll. "But this is not nothing," he said. "We made a treaty with Ajax to deliver unto him any artifacts our search teams discover from the ruins of this city. He benefits from this bargain more than we. But this, methinks, will stay with us. It was written by my grandmother's grandmother in the youth of the world, and there are some things which must be denied the Iron [Saint](../rule/world/saint.md), even should they violate the treaty."
+"Alas, your escort's efforts are for naught." Then the king's face became softer. He held up the heavy scroll. "But this is not nothing," he said. "We made a treaty with Ajax to deliver unto him any artifacts our search teams discover from the ruins of this city. He benefits from this bargain more than we. But this, methinks, will stay with us. It was written by my grandmother's grandmother in the youth of the world, and there are some things which must be denied the Iron Saint, even should they violate the treaty."
 
 Llyander turned to the children and smiled brilliantly, eyebrows waggling in a show of glee. Wenna and Credan couldn't help but smile. "Well, you see children?" Llyander said. "We only have *more* to do, not everything to do."
 
@@ -54,7 +54,7 @@ Lord Tear glided down the steps until he was standing, as tall as Llyander, befo
 
 "And smart," Meliora said.
 
-"I'm [surprised](../rule/combat/surprised.md) how kind he is," Jeremy said. "He seems a good king." Llyander chuckled. Wenna noticed. She didn't say anything at first, but eventually she couldn't resist. "What?"
+"I'm surprised how kind he is," Jeremy said. "He seems a good king." Llyander chuckled. Wenna noticed. She didn't say anything at first, but eventually she couldn't resist. "What?"
 
 Llyander raised an eyebrow, then walked in front of the children so that as the [wode elf](wode-elf.md) spoke, their back was to the king.
 
@@ -86,7 +86,7 @@ A magic glamor makes others perceive you as interesting and engaging, granting y
 
 ### Purchased High Elf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* High Senses, Otherworldly Grace.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](../feature/trait/high-elf/high-senses.md), [Otherworldly Grace](../feature/trait/high-elf/otherworldly-grace.md).)
 
 #### Glamor of Terror {data-scc="mcdm.heroes.v1/feature.trait.high-elf/glamor-of-terror" data-cost="2 Points"}
 

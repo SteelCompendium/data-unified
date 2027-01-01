@@ -70,7 +70,7 @@ Her mother raced to her mother's corpse. And Eriarwen called out.
 
 Eriarwen did not scream or cry, nor call out for aid or even mercy. She did not call to Viras, nor any of her [saints](../../rule/world/saint.md). She called out to Salorna the Summer Storm and demanded the Woodland Mistress act.
 
-Eriarwen felt a growing heat and joy in her heart, and, feeling like she could [fly](../../movement/fly.md), she suddenly saw the world through a million eyes all at once, and where she had stood, a humanoid figure composed entirely of bees filled the space. Eriarwen the Swarm exploded in a cloud of bees and each bee was Eriarwen. She sped across the countryside from one village to the next, stinging every animal affected by the Red Blight, and the villagers watched as the woodland creatures, their own pets and livestock, returned to normal. Good as new! None knew then that it was Eriarwen who saved them, but all knew it must be a member of her family. Who else?
+Eriarwen felt a growing heat and joy in her heart, and, feeling like she could fly, she suddenly saw the world through a million eyes all at once, and where she had stood, a humanoid figure composed entirely of bees filled the space. Eriarwen the Swarm exploded in a cloud of bees and each bee was Eriarwen. She sped across the countryside from one village to the next, stinging every animal affected by the Red Blight, and the villagers watched as the woodland creatures, their own pets and livestock, returned to normal. Good as new! None knew then that it was Eriarwen who saved them, but all knew it must be a member of her family. Who else?
 
 But Eriarwen was just getting started. Returning to her grandmother's corpse, the swarm coalesced and Eriarwen emerged, a young woman again. But her hair was flame and lightning crackled where she walked.
 
@@ -88,4 +88,4 @@ Eriarwen returned to herself, and though she was now an immortal [saint](../../r
 
 Eriarwen smiled, and knew the task before her. She conjured lightning from her fingertip, and her grandmother was renewed. Mothers and daughters reunited.
 
-Eriarwen teaches that nature holds the power to destroy—that Mother Nature is also the [fury](../../class/fury.md) of a hurricane. She preaches revenge against those who would pervert the natural world. And that those who seek to preserve the balance between [humans](../../ancestry/human.md) and nature must be willing to take violent action if necessary.
+Eriarwen teaches that nature holds the power to destroy—that Mother Nature is also the fury of a hurricane. She preaches revenge against those who would pervert the natural world. And that those who seek to preserve the balance between [humans](../../ancestry/human.md) and nature must be willing to take violent action if necessary.

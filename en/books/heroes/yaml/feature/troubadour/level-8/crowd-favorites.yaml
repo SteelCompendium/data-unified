@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: You have the following performance abilities, which are usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature.
     feature_type: feature
     item_id: crowd-favorites
     item_name: Crowd Favorites

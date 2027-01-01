@@ -17,7 +17,6 @@ item_name: Shrieker
 keywords:
     - Undead
 might: -2
-movement: —
 name: Shrieker
 organization: Minion
 presence: 2
@@ -62,7 +61,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.undead.statblock/shrieker
     source: mcdm.summoner.v1
 might: -2
-movement: —
 name: Shrieker
 organization: Minion
 presence: 2

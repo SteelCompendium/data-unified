@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: tactician
+    content: You gain one perk of your choice.
     feature_type: feature
     item_id: perk
     item_name: Perk

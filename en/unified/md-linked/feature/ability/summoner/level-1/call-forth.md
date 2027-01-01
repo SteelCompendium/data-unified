@@ -1,6 +1,7 @@
 ---
 action_type: Main action
 class: summoner
+cost: 1+ Essence
 distance: Summoner's Range
 effects:
     - effect: 'You summon one or more minions from your [portfolio](../../../summoner/level-1/portfolio.md) into unoccupied spaces within distance. Choose one of the following options:'
@@ -15,7 +16,7 @@ keywords:
     - Magic
     - Ranged
 level: "1"
-name: Call Forth (1+ Essence)
+name: Call Forth
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth
 target: Self
 type: ability

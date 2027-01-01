@@ -35,7 +35,7 @@ features:
         - roll: Power Roll + 2
           tier1: 7 damage
           tier2: 11 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1; M < 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
-          tier3: 14 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2; M < 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier3: 14 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2; M < 2 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
       feature_type: ability
       icon: "\U0001F5E1"
       keywords:

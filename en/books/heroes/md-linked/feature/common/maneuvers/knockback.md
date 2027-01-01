@@ -1,4 +1,6 @@
 ---
+effects:
+    - effect: A creature wanting to [push](../../../movement/forced-movement.md) an [adjacent](../../../rule/combat/adjacent.md) creature away from them can attempt to shove that creature using the following ability.
 name: Knockback
 scc: mcdm.heroes.v1/feature.common.maneuvers/knockback
 type: feature

@@ -54,7 +54,10 @@ features:
       effects:
         - effect: For every 2 [Malice](../../../../rule/monster/malice.md) spent, each target gains one of the following effects until the start of the iron priest's next turn.
           name: Effect
-        - effect: '- The target has damage immunity 2. - The target''s strikes deal an extra 3 holy damage. - The target has a +3 bonus to speed.'
+        - effect: |-
+            - The target has damage immunity 2.
+            - The target's strikes deal an extra 3 holy damage.
+            - The target has a +3 bonus to speed.
       feature_type: ability
       icon: ❇️
       keywords:

@@ -23,7 +23,7 @@ features:
           name: Effect
       icon: "\U0001F533"
       keywords:
-        - '- Area'
+        - Area
         - Ranged
         - Weapon
       name: Arcing Shot
@@ -126,7 +126,7 @@ features:
           name: Effect
       icon: "\U0001F533"
       keywords:
-        - '- Area'
+        - Area
         - Ranged
         - Weapon
       name: Arcing Shot

@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever the panther makes a strike against a creature while rampaging, the panther can knock the target [prone](scc.v1:mcdm.heroes.v1/condition/prone)."
+      "effect": "Whenever the panther makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the panther can knock the target [prone](scc.v1:mcdm.heroes.v1/condition/prone)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever the panther makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the panther can knock the target [prone](scc.v1:mcdm.heroes.v1/condition/prone).",
     "feature_type": "feature",
     "item_id": "cat-and-mouse",
     "item_name": "Cat and Mouse",

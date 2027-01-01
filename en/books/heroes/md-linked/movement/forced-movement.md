@@ -36,7 +36,7 @@ When you force move a creature into another creature, the movement ends and both
 
 It's possible to move a creature or object of a larger [size](../rule/character/size.md) into several creatures of a smaller [size](../rule/character/size.md) at the same time. When this happens, the larger creature in the collision takes damage only once, not once for each smaller creature they slam into.
 
-If a creature is killed by damage from an ability or effect that also [force move](forced-movement.md)s them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
+If a creature is killed by damage from an ability or effect that also [force moves](forced-movement.md) them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
 
 You can [force move](forced-movement.md) another creature into yourself with a pull or a slide.
 

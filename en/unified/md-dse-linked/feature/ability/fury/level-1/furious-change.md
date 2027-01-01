@@ -3,7 +3,7 @@ action_type: '[Triggered](../../../../rule/combat/triggered-action.md)'
 class: fury
 distance: Self
 effects:
-    - effect: You gain [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [Might](../../../../rule/character/might.md) score and can enter your [animal form](../../../../complication/animal-form.md) or hybrid form.
+    - effect: You gain [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [Might](../../../../rule/character/might.md) score and can enter your [animal form](../../../fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form.
       name: Effect
     - cost: Spend 1 Ferocity
       effect: If you are not [dying](../../../../rule/health/dying.md), you can spend a [Recovery](../../../../rule/health/recoveries.md).
@@ -27,7 +27,7 @@ type: ability
 ```ds-feature
 distance: Self
 effects:
-    - effect: You gain [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [Might](../../../../rule/character/might.md) score and can enter your [animal form](../../../../complication/animal-form.md) or hybrid form.
+    - effect: You gain [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [Might](../../../../rule/character/might.md) score and can enter your [animal form](../../../fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form.
       name: Effect
     - cost: Spend 1 Ferocity
       effect: If you are not [dying](../../../../rule/health/dying.md), you can spend a [Recovery](../../../../rule/health/recoveries.md).
@@ -38,7 +38,7 @@ metadata:
     class: fury
     distance: Self
     effects:
-        - effect: You gain [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [Might](../../../../rule/character/might.md) score and can enter your [animal form](../../../../complication/animal-form.md) or hybrid form.
+        - effect: You gain [temporary Stamina](../../../../rule/health/temporary-stamina.md) equal to your [Might](../../../../rule/character/might.md) score and can enter your [animal form](../../../fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form.
           name: Effect
         - cost: Spend 1 Ferocity
           effect: If you are not [dying](../../../../rule/health/dying.md), you can spend a [Recovery](../../../../rule/health/recoveries.md).

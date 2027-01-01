@@ -87,7 +87,7 @@ After choosing your deity, pick one domain from their portfolio. Your choice of 
 
 ### Wrath {data-scc="mcdm.heroes.v1/feature.censor.level-1/wrath"}
 
-The power you serve grants you a [Heroic Resource](../rule/resource/heroic-resource.md) called wrath, fueling your abilities as you [censor](censor.md) those your church deems to be heretics.
+The power you serve grants you a [Heroic Resource](../rule/resource/heroic-resource.md) called wrath, fueling your abilities as you censor those your church deems to be heretics.
 
 #### Wrath in Combat
 
@@ -105,7 +105,7 @@ When you use an ability outside of combat that lets you spend unlimited wrath on
 
 ### Judgment {data-scc="mcdm.heroes.v1/feature.censor.level-1/judgment"}
 
-You pick out the enemies most worthy of your wrath and place a divine [judgment](../feature/ability/censor/level-1/judgment.md) upon them, censoring them with the power of your god. You have the following ability.
+You pick out the enemies most worthy of your wrath and place a divine judgment upon them, censoring them with the power of your god. You have the following ability.
 
 #### Judgment {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/judgment"}
 
@@ -147,7 +147,7 @@ You can use and gain the benefits of a kit. See Chapter 6: [Kits](../chapter/kit
 
 You channel your will to mend your wounds or the wounds of your allies. You have the following ability.
 
-#### My Life for Yours {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/my-life-for-yours"}
+#### My Life for Yours {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/my-life-for-yours" data-subtype="triggered"}
 
 
 *You channel some of your vitality into more resilience for you or an ally.*
@@ -235,7 +235,7 @@ You have the following ability.
 |----------------|-------------------------:|
 | **📏 [Melee](../rule/combat/melee.md) 1** | **🎯 One dead creature** |
 
-**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of [dying](../rule/health/dying.md) can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
+**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of dying can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
 
 #### Hands of the Maker {data-scc="mcdm.heroes.v1/feature.censor.level-1/hands-of-the-maker" data-subclass="creation"}
 
@@ -254,7 +254,7 @@ You have the following ability.
 
 #### Inner Light {data-scc="mcdm.heroes.v1/feature.censor.level-1/inner-light" data-subclass="sun"}
 
-Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of [morning light](../feature/ability/conduit/level-2/morning-light.md) into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
+Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of morning light into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
 
 #### Inspired Deception {data-scc="mcdm.heroes.v1/feature.censor.level-1/inspired-deception" data-subclass="trickery"}
 
@@ -284,7 +284,7 @@ You use a blend of martial techniques and divine magic to attack your foes and d
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Your Allies Cannot Save You](../feature/ability/censor/level-1/your-allies-cannot-save-you.md)!)
 
-##### Back Blasphemer! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/back-blasphemer"}
+##### Back Blasphemer! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/back-blasphemer" data-subtype="signature"}
 
 
 *You channel power through your weapon to repel foes.*
@@ -299,7 +299,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 4 holy damage; [push](../movement/forced-movement.md) 2
 - **17+:** 6 holy damage; [push](../movement/forced-movement.md) 3
 
-##### Every Step... Death! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/every-step-death"}
+##### Every Step... Death! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/every-step-death" data-subtype="signature"}
 
 
 *You show your foe a glimpse of their fate after death.*
@@ -316,7 +316,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** Each time the target willingly moves before the end of your next [turn](../rule/combat/turn.md), they take 1 psychic damage for each square they move.
 
-##### Halt Miscreant! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/halt-miscreant"}
+##### Halt Miscreant! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/halt-miscreant" data-subtype="signature"}
 
 
 *You infuse your weapon with holy magic that makes it difficult for your foe to get away.*
@@ -331,10 +331,10 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + M holy damage; P < AVERAGE, [slowed](../condition/slowed.md) (save ends)
 - **17+:** 7 + M holy damage; P < STRONG, [slowed](../condition/slowed.md) (save ends)
 
-##### Your Allies Cannot Save You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/your-allies-cannot-save-you"}
+##### Your Allies Cannot Save You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/your-allies-cannot-save-you" data-subtype="signature"}
 
 
-*Your magic [strike](../rule/combat/strike.md) [turns](../rule/combat/turn.md) your foe's guilt into a burst of holy power.*
+*Your magic [strike](../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -359,7 +359,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Behold a Shield of Faith! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/behold-a-shield-of-faith" data-cost="3 Wrath"}
 
 
-*A mighty blow [turns](../rule/combat/turn.md) your foe's vitality into a holy light that envelops you and an ally, discouraging enemies who might attack you.*
+*A mighty blow turns your foe's vitality into a holy light that envelops you and an ally, discouraging enemies who might attack you.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -463,7 +463,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Censored {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/censored" data-cost="5 Wrath"}
 
 
-*Judged and [sentenced](../feature/ability/censor/level-2/sentenced.md).*
+*Judged and sentenced.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -510,7 +510,7 @@ Your [censor order](../feature/censor/level-1/censor-order.md) grants you two fe
 
 | Order                    | Features                             |
 |--------------------------|--------------------------------------|
-| Exorcist                 | [Saint](../rule/world/saint.md)'s Vigilance, [A Sense for Truth](../feature/censor/level-2/a-sense-for-truth.md) |
+| Exorcist                 | [Saint's Vigilance](../feature/censor/level-2/saints-vigilance.md), [A Sense for Truth](../feature/censor/level-2/a-sense-for-truth.md) |
 | Oracle                   | [It Was Foretold](../feature/censor/level-2/it-was-foretold.md), [Judge of Character](../feature/censor/level-2/judge-of-character.md)  |
 | Paragon                  | [Lead by Example](../feature/censor/level-2/lead-by-example.md), [Stalwart Icon](../feature/censor/level-2/stalwart-icon.md)       |
 
@@ -578,7 +578,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-##### Prescient Grace {data-scc="mcdm.heroes.v1/feature.ability.censor.level-2/prescient-grace" data-cost="5 Wrath" data-subclass="oracle"}
+##### Prescient Grace {data-scc="mcdm.heroes.v1/feature.ability.censor.level-2/prescient-grace" data-cost="5 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *Gifted by a prescient vision, you warn an ally of an impending attack.*
@@ -640,7 +640,7 @@ As a 3rd-level [censor](censor.md), you gain the following features.
 
 ### Look On My Work and Despair {data-scc="mcdm.heroes.v1/feature.censor.level-3/look-on-my-work-and-despair"}
 
-Your [judgment](../feature/ability/censor/level-1/judgment.md) has grown in [divine power](../feature/conduit/level-10/divine-power.md), instilling fear in those you condemn. Whenever you use your [Judgment](../feature/ability/censor/level-1/judgment.md) ability, you can spend 1 wrath, and if the target has P < AVERAGE, they are [frightened](../condition/frightened.md) of you (save ends). Additionally, whenever a creature judged by you is reduced to 0 [Stamina](../rule/health/stamina.md) and you use [Judgment](../feature/ability/censor/level-1/judgment.md) as a free [triggered action](../rule/combat/triggered-action.md), if the new target has P < STRONG, they are [frightened](../condition/frightened.md) of you (save ends). If the target is already [frightened](../condition/frightened.md) of you, they instead take holy damage equal to twice your [Presence](../rule/character/presence.md) score.
+Your [judgment](../feature/ability/censor/level-1/judgment.md) has grown in divine power, instilling fear in those you condemn. Whenever you use your [Judgment](../feature/ability/censor/level-1/judgment.md) ability, you can spend 1 wrath, and if the target has P < AVERAGE, they are [frightened](../condition/frightened.md) of you (save ends). Additionally, whenever a creature judged by you is reduced to 0 [Stamina](../rule/health/stamina.md) and you use [Judgment](../feature/ability/censor/level-1/judgment.md) as a free [triggered action](../rule/combat/triggered-action.md), if the new target has P < STRONG, they are [frightened](../condition/frightened.md) of you (save ends). If the target is already [frightened](../condition/frightened.md) of you, they instead take holy damage equal to twice your [Presence](../rule/character/presence.md) score.
 
 ### 7-Wrath Ability {data-scc="mcdm.heroes.v1/feature.censor.level-3/7-wrath-ability"}
 
@@ -721,7 +721,7 @@ You gain a domain feature from your domain, as shown on the 4th-Level [Censor](c
 | Creation                         | [Improved Hands of the Maker](../feature/censor/level-4/improved-hands-of-the-maker.md) |
 | Death                            | [Seance](../feature/censor/level-4/seance.md)                      |
 | Fate                             | [Oracular Warning](../feature/censor/level-4/oracular-warning.md)            |
-| Knowledge                        | [Saint](../rule/world/saint.md)'s Epiphany            |
+| Knowledge                        | [Saint's Epiphany](../feature/censor/level-4/saints-epiphany.md)            |
 | Life                             | [Blessing of Life](../feature/censor/level-4/blessing-of-life.md)            |
 | Love                             | [Invocation of the Heart](../feature/censor/level-4/invocation-of-the-heart.md)     |
 | Nature                           | [Wode Road](../feature/censor/level-4/wode-road.md)                   |
@@ -766,7 +766,7 @@ The weapon improved by your [Sanctified Weapon](../feature/censor/level-1/sancti
 
 #### Invocation of the Heart {data-scc="mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart" data-subclass="love"}
 
-As a main action, you forge a bond of love and friendship with one willing creature you touch. While this bond is active, you can telepathically speak with the creature over any [distance](../rule/combat/distance.md), including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
+As a main action, you forge a bond of love and friendship with one willing creature you touch. While this bond is active, you can telepathically speak with the creature over any distance, including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
 
 #### Light of Revelation {data-scc="mcdm.heroes.v1/feature.censor.level-4/light-of-revelation" data-subclass="sun"}
 
@@ -892,7 +892,7 @@ As a 6th-level [censor](censor.md), you gain the following features.
 
 ### Implement of Wrath {data-scc="mcdm.heroes.v1/feature.censor.level-6/implement-of-wrath"}
 
-Each time you finish a [respite](../rule/resource/respite.md), you can choose one hero's weapon, including your own, to channel [supernatural](../rule/general/supernatural.md) power as an [implement](../rule/treasure/implement.md) of your god's wrath. The weapon becomes magic and gains the following benefits until your next [respite](../rule/resource/respite.md):
+Each time you finish a [respite](../rule/resource/respite.md), you can choose one hero's weapon, including your own, to channel [supernatural](../rule/general/supernatural.md) power as an implement of your god's wrath. The weapon becomes magic and gains the following benefits until your next [respite](../rule/resource/respite.md):
 
 - Strikes with the weapon deal extra holy damage equal to the wielder's highest [characteristic](../rule/character/characteristic.md) score.
 - Any creature struck by the weapon who has holy weakness and has P < STRONG is [frightened](../condition/frightened.md) and [weakened](../condition/weakened.md) (save ends).
@@ -926,7 +926,7 @@ Choose one of the following abilities.
 - **12-16:** 6 psychic damage; [slide](../movement/forced-movement.md) 5
 - **17+:** 8 psychic damage; [slide](../movement/forced-movement.md) 7
 
-##### Pain of Your Own Making {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/pain-of-your-own-making" data-cost="9 Wrath" data-subclass="exorcist"}
+##### Pain of Your Own Making {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/pain-of-your-own-making" data-cost="9 Wrath" data-subclass="exorcist" data-subtype="triggered"}
 
 
 *You reverse the effects from an evildoer.*
@@ -990,7 +990,7 @@ Choose one of the following abilities.
 
 **Effect:** Each ally can [shift](../movement/shifting.md) up to 2 squares and gains 2 [surges](../rule/resource/surge.md) before making the [strike](../rule/combat/strike.md).
 
-##### Intercede {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/intercede" data-cost="9 Wrath" data-subclass="paragon"}
+##### Intercede {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/intercede" data-cost="9 Wrath" data-subclass="paragon" data-subtype="triggered"}
 
 
 *You take your ally's place.*
@@ -1022,10 +1022,10 @@ You gain a domain feature from your domain, as shown on the 7th-Level [Censor](c
 | Creation   | [Divine Quartermaster](../feature/censor/level-7/divine-quartermaster.md)         |
 | Death      | [Word of Death Deferred](../feature/censor/level-7/word-of-death-deferred.md)       |
 | Fate       | [Word of Fate Denied](../feature/censor/level-7/word-of-fate-denied.md)          |
-| Knowledge  | Gods' Library                |
+| Knowledge  | [Gods' Library](../feature/censor/level-7/gods-library.md)                |
 | Life       | [Font of Grace](../feature/censor/level-7/font-of-grace.md)                |
 | Love       | [Covenant of the Heart](../feature/censor/level-7/covenant-of-the-heart.md)        |
-| Nature     | Nature's Bounty              |
+| Nature     | [Nature's Bounty](../feature/censor/level-7/natures-bounty.md)              |
 | Protection | [Blessing of Iron](../feature/censor/level-7/blessing-of-iron.md)             |
 | Storm      | [Ride the Lightning](../feature/censor/level-7/ride-the-lightning.md)           |
 | Sun        | [Light of the Burning Sun](../feature/censor/level-7/light-of-the-burning-sun.md)     |
@@ -1049,7 +1049,7 @@ You can maintain bonds with up to three willing creatures using your [Invocation
 |-------------------|--------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**  | **🎯 Self and each ally** |
 
-**Effect:** Each target is [teleport](../movement/teleport.md)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../feature/censor/level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
+**Effect:** Each target is [teleported](../movement/teleport.md) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../feature/censor/level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
 
 #### Divine Quartermaster {data-scc="mcdm.heroes.v1/feature.censor.level-7/divine-quartermaster" data-subclass="creation"}
 
@@ -1210,7 +1210,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 #### Your Allies Turn on You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-8/your-allies-turn-on-you" data-cost="11 Wrath"}
 
 
-*You [turn](../rule/combat/turn.md) your enemies' ire to the target.*
+*You turn your enemies' ire to the target.*
 
 | **[Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md), Weapon** |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -1282,7 +1282,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-##### Blessing and a Curse {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/blessing-and-a-curse" data-cost="11 Wrath" data-subclass="oracle"}
+##### Blessing and a Curse {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/blessing-and-a-curse" data-cost="11 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *The gods bless and damn in equal measure.*
@@ -1295,7 +1295,7 @@ Choose one of the following abilities.
 
 **Effect:** The target obtains a tier 1 or tier 3 outcome on their [power roll](../rule/dice/power-roll.md) (your choice). You can then choose another target within [distance](../rule/combat/distance.md), who obtains the opposite outcome on their next [power roll](../rule/dice/power-roll.md).
 
-##### Fulfill Your Destiny {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/fulfill-your-destiny" data-cost="11 Wrath" data-subclass="oracle"}
+##### Fulfill Your Destiny {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/fulfill-your-destiny" data-cost="11 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *You have looked at various futures, and only this one works.*

@@ -1,9 +1,10 @@
 effects:
-    - effect: When you gain this companion, you choose their attuned damage type from acid, cold, corruption, fire, lightning, poison, or sonic. The drake's attuned damage type affects their other features.
+    - effect: When you gain this companion, you choose their attuned [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) from acid, cold, corruption, fire, lightning, poison, or sonic. The drake's attuned [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) affects their other features.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: When you gain this companion, you choose their attuned [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) from acid, cold, corruption, fire, lightning, poison, or sonic. The drake's attuned [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) affects their other features.
     feature_type: feature
     item_id: elementally-attuned
     item_name: Elementally Attuned

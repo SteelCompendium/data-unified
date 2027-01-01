@@ -1,5 +1,7 @@
 ---
 class: shadow
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 insight to use.
 level: "3"
 name: 7-Insight Ability
 scc: mcdm.heroes.v1/feature.shadow.level-3/7-insight-ability
@@ -63,5 +65,5 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 **[Power Roll](../../../rule/dice/power-roll.md) + [Agility](../../../rule/character/agility.md):**
 
 - **≤11:** 7 + A damage; M < WEAK, [slowed](../../../condition/slowed.md) (save ends)
-- **12-16:** 11 + A damage; M < AVERAGE, [prone and](../../../condition/prone.md) can't stand (save ends)
-- **17+:** 16 + A damage; M < STRONG, [prone and](../../../condition/prone.md) can't stand (save ends)
+- **12-16:** 11 + A damage; M < AVERAGE, [prone](../../../condition/prone.md) and can't stand (save ends)
+- **17+:** 16 + A damage; M < STRONG, [prone](../../../condition/prone.md) and can't stand (save ends)

@@ -12,7 +12,7 @@ effects:
       tier3: 24 sonic damage
     - effect: If you obtain a tier 2 outcome or better, you are [slowed](../../../../condition/slowed.md) until the end of your [turn](../../../../rule/combat/turn.md) and each target is [slowed](../../../../condition/slowed.md) until the end of their [turn](../../../../rule/combat/turn.md).
       name: Strained
-flavor: You move fast enough to [turn](../../../../rule/combat/turn.md) around and watch your foes feel the aftermath.
+flavor: You move fast enough to turn around and watch your foes feel the aftermath.
 keywords:
     - Area
     - Charge
@@ -30,7 +30,7 @@ type: ability
 ---
 
 
-*You move fast enough to [turn](../../../../rule/combat/turn.md) around and watch your foes feel the aftermath.*
+*You move fast enough to turn around and watch your foes feel the aftermath.*
 
 | **Area, Charge, Psionic, Telekinesis** |               **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------------------------|------------------------------:|

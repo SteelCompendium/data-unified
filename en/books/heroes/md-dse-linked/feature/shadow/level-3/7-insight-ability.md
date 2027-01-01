@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 insight to use.
 feature_type: feature
 file_basename: 7-insight-ability
 file_dpath: feature/shadow/level-3
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 insight to use.
     level: "3"
     name: 7-Insight Ability
     scc: mcdm.heroes.v1/feature.shadow.level-3/7-insight-ability

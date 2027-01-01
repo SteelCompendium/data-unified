@@ -1,5 +1,7 @@
 ---
 class: troubadour
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 drama to use.
 level: "8"
 name: 11-Drama Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-8/11-drama-ability
@@ -17,7 +19,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** Until the end of the encounter, whenever you reduce a creature to 0 [Stamina](../../../rule/health/stamina.md) using an ability, you can use a free [triggered action](../../../rule/combat/triggered-action.md) to [teleport](../../../movement/teleport.md) an ally within [distance](../../../rule/combat/distance.md) of that ability into the creature's space in a plume of rose petals. You or the [teleport](../../../movement/teleport.md)ed ally can then make a [melee](../../../rule/combat/melee.md) [free strike](../../common/main-actions/free-strike.md).
+**Effect:** Until the end of the encounter, whenever you reduce a creature to 0 [Stamina](../../../rule/health/stamina.md) using an ability, you can use a free [triggered action](../../../rule/combat/triggered-action.md) to [teleport](../../../movement/teleport.md) an ally within [distance](../../../rule/combat/distance.md) of that ability into the creature's space in a plume of rose petals. You or the [teleported](../../../movement/teleport.md) ally can then make a [melee](../../../rule/combat/melee.md) [free strike](../../common/main-actions/free-strike.md).
 
 ## Power Ballad {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-8/power-ballad" data-cost="11 Drama"}
 

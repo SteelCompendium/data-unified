@@ -1,6 +1,8 @@
 ---
 action_type: feature
 ancestry: polder
+effects:
+    - effect: Your diminutive stature lets you easily get out of—or into—trouble. Your [size](scc.v1:mcdm.heroes.v1/rule.character/size) is 1S.
 feature_type: trait
 file_basename: small
 file_dpath: feature/trait/polder
@@ -18,6 +20,8 @@ effects:
 feature_type: trait
 metadata:
     ancestry: polder
+    effects:
+        - effect: Your diminutive stature lets you easily get out of—or into—trouble. Your [size](scc.v1:mcdm.heroes.v1/rule.character/size) is 1S.
     name: 'Signature Trait: Small!'
     scc: mcdm.heroes.v1/feature.trait.polder/small
     type: trait

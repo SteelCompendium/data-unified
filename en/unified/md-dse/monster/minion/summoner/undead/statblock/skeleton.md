@@ -16,7 +16,6 @@ item_name: Skeleton
 keywords:
     - Undead
 might: 2
-movement: —
 name: Skeleton
 organization: Minion
 presence: -1
@@ -55,7 +54,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.undead.statblock/skeleton
     source: mcdm.summoner.v1
 might: 2
-movement: —
 name: Skeleton
 organization: Minion
 presence: -1

@@ -29,7 +29,7 @@ You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md
 
 ## Signature Ability
 
-### Let's Dance {data-scc="mcdm.heroes.v1/feature.ability.pugilist/lets-dance"}
+### Let's Dance {data-scc="mcdm.heroes.v1/feature.ability.pugilist/lets-dance" data-subtype="signature"}
 
 *Keeping your enemies stumbling around the battlefield is second nature to you.*
 

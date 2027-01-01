@@ -13,7 +13,7 @@ stamina_bonus: +6 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-The [Ranger](ranger.md) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](../rule/combat/melee.md) and [ranged](../rule/combat/ranged.md) combat. This kit provides a good balance of [bonus](../rule/dice/bonuses-and-penalties.md)es to defense and offense to create a hero who is a jack-of-all-trades.
+The [Ranger](ranger.md) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](../rule/combat/melee.md) and [ranged](../rule/combat/ranged.md) combat. This kit provides a good balance of [bonuses](../rule/dice/bonuses-and-penalties.md) to defense and offense to create a hero who is a jack-of-all-trades.
 
 ## Equipment
 
@@ -35,7 +35,7 @@ You wear medium armor and wield a bow and a medium weapon.
 
 ## Signature Ability
 
-### Hamstring Shot {data-scc="mcdm.heroes.v1/feature.ability.ranger/hamstring-shot"}
+### Hamstring Shot {data-scc="mcdm.heroes.v1/feature.ability.ranger/hamstring-shot" data-subtype="signature"}
 
 *A well-placed shot leaves your enemy struggling to move.*
 

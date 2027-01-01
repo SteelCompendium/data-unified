@@ -16,7 +16,6 @@ item_name: Zombie Titan
 keywords:
     - Undead
 might: 4
-movement: —
 name: Zombie Titan
 organization: Minion
 presence: 3
@@ -66,7 +65,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.undead.statblock/zombie-titan
     source: mcdm.summoner.v1
 might: 4
-movement: —
 name: Zombie Titan
 organization: Minion
 presence: 3

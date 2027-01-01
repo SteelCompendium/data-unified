@@ -9,7 +9,6 @@ keywords:
     - Infernal
 level: 1
 might: -1
-movement: —
 name: Devil Detective
 organization: Retainer
 presence: 0

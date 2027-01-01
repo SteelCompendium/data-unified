@@ -1,13 +1,26 @@
 {
   "effects": [
     {
-      "effect": "Your wild nature grants your choice of one of two heroic abilities.\n\n##### 6th-Level Guardian Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Prowler Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Punisher Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Spark Abilities\n\nChoose one of the following abilities."
+      "effect": "Your [wild nature](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/wild-nature) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability)."
+    },
+    {
+      "effect": "##### 6th-Level Guardian Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 6th-Level Prowler Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 6th-Level Punisher Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 6th-Level Spark Abilities\n\nChoose one of the following abilities."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Your [wild nature](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/wild-nature) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).\n\n##### 6th-Level Guardian Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Prowler Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Punisher Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Spark Abilities\n\nChoose one of the following abilities.",
     "feature_type": "feature",
     "item_id": "6th-level-wild-nature-ability",
     "item_name": "6th-Level Wild Nature Ability",

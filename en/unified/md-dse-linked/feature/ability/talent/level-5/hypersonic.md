@@ -17,7 +17,7 @@ effects:
 feature_type: ability
 file_basename: hypersonic
 file_dpath: feature/ability/talent/level-5
-flavor: You move fast enough to [turn](../../../../rule/combat/turn.md) around and watch your foes feel the aftermath.
+flavor: You move fast enough to turn around and watch your foes feel the aftermath.
 item_id: hypersonic
 item_name: Hypersonic
 keywords:
@@ -50,7 +50,7 @@ effects:
     - effect: If you obtain a tier 2 outcome or better, you are [slowed](../../../../condition/slowed.md) until the end of your [turn](../../../../rule/combat/turn.md) and each target is [slowed](../../../../condition/slowed.md) until the end of their [turn](../../../../rule/combat/turn.md).
       name: Strained
 feature_type: ability
-flavor: You move fast enough to [turn](../../../../rule/combat/turn.md) around and watch your foes feel the aftermath.
+flavor: You move fast enough to turn around and watch your foes feel the aftermath.
 keywords:
     - Area
     - Charge
@@ -70,7 +70,7 @@ metadata:
           tier3: 24 sonic damage
         - effect: If you obtain a tier 2 outcome or better, you are [slowed](../../../../condition/slowed.md) until the end of your [turn](../../../../rule/combat/turn.md) and each target is [slowed](../../../../condition/slowed.md) until the end of their [turn](../../../../rule/combat/turn.md).
           name: Strained
-    flavor: You move fast enough to [turn](../../../../rule/combat/turn.md) around and watch your foes feel the aftermath.
+    flavor: You move fast enough to turn around and watch your foes feel the aftermath.
     keywords:
         - Area
         - Charge

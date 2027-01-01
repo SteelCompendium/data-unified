@@ -1,25 +1,25 @@
 ---
-action_type: Main action
+action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
 cost: 7 Ferocity
-distance: Melee 1 or ranged 5
+distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
       tier1: 9 + M damage
       tier2: 14 + M damage
       tier3: 19 + M damage
-    - effect: The next creature who damages the target before the start of your next turn gains 3 surges, which they can use on the triggering damage.
+    - effect: The next creature who damages the target before the start of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) gains 3 [surges](scc.v1:mcdm.heroes.v1/rule.resource/surge), which they can use on the triggering damage.
       name: Effect
 flavor: You smash through their guard and shatter their armor, leaving them wide open.
 keywords:
     - Beastheart
-    - Melee
-    - Ranged
-    - Strike
+    - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+    - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
+    - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
     - Weapon
 level: "3"
 name: Shieldbreaker
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-3/shieldbreaker
 target: One creature
 tier1: 9 + M damage
@@ -30,14 +30,14 @@ type: ability
 
 *You smash through their guard and shatter their armor, leaving them wide open.*
 
-| **Beastheart, Melee, Ranged, Strike, Weapon** | **Main action** |
+| **Beastheart, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |-----------------------------------------------|----------------:|
-| **📏 Melee 1 or ranged 5**                    | **🎯 One creature** |
+| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5**                    | **🎯 One creature** |
 
-**Power Roll + Might:**
+**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**
 
 - **≤11:** 9 + M damage
 - **12-16:** 14 + M damage
 - **17+:** 19 + M damage
 
-**Effect:** The next creature who damages the target before the start of your next turn gains 3 surges, which they can use on the triggering damage.
+**Effect:** The next creature who damages the target before the start of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) gains 3 [surges](scc.v1:mcdm.heroes.v1/rule.resource/surge), which they can use on the triggering damage.

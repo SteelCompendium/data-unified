@@ -9,7 +9,7 @@ source: mcdm.heroes.v1
 type: rule
 ---
 
-As part of their initial request to an [NPC](../general/npc.md) in a negotiation, a hero makes an argument as to why the [NPC](../general/npc.md) should give the heroes what they want. The hero might offer to do something in exchange as part of their argument, such as clearing bandits from a forest, handing over a piece of treasure, or slaying a dragon for the [NPC](../general/npc.md). Or instead of offering something, the hero could attempt to convince the [NPC](../general/npc.md) that it's in their own best [interest](interest.md) to help—or even that it's a moral imperative. For example, a hero could appeal to a knight's sense of duty, the potential wealth a mercenary could make, or the final wish of a queen's dearly departed grandmother as part of an argument. [NPCs](../general/npc.md) who admire the heroes are more likely to respond to compliments and buttering up, while those who fear the heroes are more likely to respond to intimidation and awe.
+As part of their initial request to an [NPC](../general/npc.md) in a negotiation, a hero makes an argument as to why the [NPC](../general/npc.md) should give the heroes what they want. The hero might offer to do something in exchange as part of their argument, such as clearing bandits from a forest, handing over a piece of treasure, or slaying a dragon for the [NPC](../general/npc.md). Or instead of offering something, the hero could attempt to convince the [NPC](../general/npc.md) that it's in their own best interest to help—or even that it's a moral imperative. For example, a hero could appeal to a knight's sense of duty, the potential wealth a mercenary could make, or the final wish of a queen's dearly departed grandmother as part of an argument. [NPCs](../general/npc.md) who admire the heroes are more likely to respond to compliments and buttering up, while those who fear the heroes are more likely to respond to intimidation and awe.
 
 Arguments need a justification as to why they're true. "Helping us defeat Lord Saxton is good for you in the long run," is half an argument, but the hero also needs to explain why this is the case. "Helping us defeat Lord Saxton is good for you in the long run, because we know he's coming for your kingdom after Bedegar falls!" If a hero makes half an argument, the [NPC](../general/npc.md) might follow up with questions such as, "Why do you say that?" or "What makes you think that's true?" to get the full argument from them.
 
@@ -65,7 +65,7 @@ If an argument uses one of the [NPC](../general/npc.md)'s [pitfalls](pitfall.md)
 
 [Renown](../resource/renown.md) determines whether a hero's fame (or infamy) has any sway over an [NPC](../general/npc.md). A hero's reputation can make a negotiation easier, provided that hero knows how to capitalize on it.
 
-During a negotiation, an [NPC](../general/npc.md) has an **Impression score** that determines the amount of [Renown](../resource/renown.md) needed to influence them with fame alone (see [Renown](../resource/renown.md) in Chapter 13: [Rewards](../../chapter/rewards.md)). This score matters only if the [NPC](../general/npc.md) knows of the heroes. A dragon who slumbered away the last hundred years and was just woken up to negotiate can't be influenced by a hero's [Renown](../resource/renown.md). (By the way, it's a terrible idea to wake a dragon, even if they do know you're famous.) If the [NPC](../general/npc.md) does know of the hero and has an Impression score that is equal to or lower than the hero's [Renown](../resource/renown.md), the [NPC](../general/npc.md) can be influenced by that hero's reputation.
+During a negotiation, an [NPC](../general/npc.md) has an **Impression score** that determines the amount of [Renown](../resource/renown.md) needed to influence them with fame alone (see [Renown](../resource/renown.md) in Chapter 13: [Rewards](../../chapter/heroes/rewards.md)). This score matters only if the [NPC](../general/npc.md) knows of the heroes. A dragon who slumbered away the last hundred years and was just woken up to negotiate can't be influenced by a hero's [Renown](../resource/renown.md). (By the way, it's a terrible idea to wake a dragon, even if they do know you're famous.) If the [NPC](../general/npc.md) does know of the hero and has an Impression score that is equal to or lower than the hero's [Renown](../resource/renown.md), the [NPC](../general/npc.md) can be influenced by that hero's reputation.
 
 The higher an [NPC](../general/npc.md)'s Impression score, the harder they are to influence with [Renown](../resource/renown.md). A small-time brigand has a lower Impression score than a monarch who meets with powerful and famous people all the time. The [NPCs](../general/npc.md) and Impression table provides examples of different archetypical [NPC](../general/npc.md) Impression scores. If a creature has a level, then their Impression score equals their level unless the Director deems otherwise.
 
@@ -83,11 +83,11 @@ If a hero has enough [Renown](../resource/renown.md) for their score to influenc
 | 4          | Assassin, baron, locally famous entertainer                 |
 | 5          | Captain of the watch in a large city, high priest, viscount |
 | 6          | Count, warlord                                              |
-| 7          | Marquis, world-[renown](../resource/renown.md)ed entertainer                         |
+| 7          | Marquis, world-renowned entertainer                         |
 | 8          | Duke, spymaster                                             |
 | 9          | Archmage, prince                                            |
 | 10         | Demon lord, monarch                                         |
-| 11         | Archdevil, archfey, [demigod](../../title/demigod.md)                                 |
+| 11         | Archdevil, archfey, demigod                                 |
 | 12         | Deity, titan                                                |
 
 ##### Influencing Tests

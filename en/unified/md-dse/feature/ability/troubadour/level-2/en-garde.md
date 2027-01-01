@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: en-garde
 file_dpath: feature/ability/troubadour/level-2
-flavor: Wait, it's... Guard! [Turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)! Parry! Dodge! Spin! Thrust! Ha!
+flavor: Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!
 item_id: en-garde
 item_name: En Garde!
 keywords:
@@ -46,7 +46,7 @@ effects:
     - effect: The target can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against you. If they do, you can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against the target.
       name: Effect
 feature_type: ability
-flavor: Wait, it's... Guard! [Turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)! Parry! Dodge! Spin! Thrust! Ha!
+flavor: Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!
 keywords:
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
     - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
@@ -63,7 +63,7 @@ metadata:
           tier3: 16 + **A** damage
         - effect: The target can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against you. If they do, you can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against the target.
           name: Effect
-    flavor: Wait, it's... Guard! [Turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)! Parry! Dodge! Spin! Thrust! Ha!
+    flavor: Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!
     keywords:
         - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
         - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'

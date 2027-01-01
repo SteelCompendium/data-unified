@@ -1,5 +1,15 @@
 ---
 class: fury
+effects:
+    - effect: Your [primordial aspect](../level-1/primordial-aspect.md) grants you a feature, as shown on the 5th-Level Aspect Features table.
+    - effect: |-
+        ###### 5th-Level Aspect Features Table
+
+        | Aspect     | Feature    |
+        |------------|------------|
+        | Berserker  | [Bounder](bounder.md)    |
+        | Reaver     | [Unfettered](unfettered.md) |
+        | Stormwight | [Stormborn](stormborn.md)  |
 level: "5"
 name: 5th-Level Aspect Feature
 scc: mcdm.heroes.v1/feature.fury.level-5/5th-level-aspect-feature
@@ -18,7 +28,7 @@ Your [primordial aspect](../level-1/primordial-aspect.md) grants you a feature, 
 
 ## Bounder {data-scc="mcdm.heroes.v1/feature.fury.level-5/bounder" data-subclass="berserker"}
 
-Your jump [distance](../../../rule/combat/distance.md) and height double (see Movement Types in Chapter 10: [Combat](../../../chapter/combat.md)). Additionally, when you fall, you reduce the effective height of your fall by a number of squares equal to your jump [distance](../../../rule/combat/distance.md) for the purpose of determining damage and whether you [land prone](../../../condition/prone.md) (see Falling in Chapter 10). You [are not prone](../../../condition/prone.md) after falling and landing on another creature.
+Your jump [distance](../../../rule/combat/distance.md) and height double (see Movement Types in Chapter 10: [Combat](../../../chapter/combat.md)). Additionally, when you fall, you reduce the effective height of your fall by a number of squares equal to your jump [distance](../../../rule/combat/distance.md) for the purpose of determining damage and whether you [land prone](../../../condition/prone.md) (see Falling in Chapter 10). You are not [prone](../../../condition/prone.md) after falling and landing on another creature.
 
 ## Stormborn {data-scc="mcdm.heroes.v1/feature.fury.level-5/stormborn" data-subclass="stormwight"}
 

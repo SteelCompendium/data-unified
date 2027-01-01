@@ -31,7 +31,7 @@ Most manticores can mimic Caelian and one language commonly spoken in the region
 >
 > The following are sample treasures from a manticore's cave, of which a manticore might have one or two. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Blade of the Luxurious Fop, Bull Shot, Stop-'n-Go Coin
+> - **Treasures:** [Blade of the Luxurious Fop](scc.v1:mcdm.heroes.v1/treasure.leveled.weapon/blade-of-the-luxurious-fop), [Bull Shot](scc.v1:mcdm.heroes.v1/treasure.2nd-echelon.consumable/bull-shot), [Stop-'n-Go Coin](scc.v1:mcdm.heroes.v1/treasure.2nd-echelon.trinket/stop-n-go-coin)
 > - **Components:** Adamatine spearheads, a mirror blessed by a priest, pixie wings
-> - **Project Sources:** Notes in Zaliac for the Warding II armor enhancement, notes in Khelt for the Celerity implement enhancement, notes in Variac for an Onerous Bow
-> - **Wealth:** If the heroes follow blood trails back to a nearby abandoned caravan, each hero earns 1 wealth
+> - **[Project Sources](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Notes in Zaliac for the [Warding II](scc.v1:mcdm.heroes.v1/rule.treasure/implement) armor [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), notes in Khelt for the [Celerity](scc.v1:mcdm.heroes.v1/rule.treasure/implement) implement [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), notes in Variac for an [Onerous Bow](scc.v1:mcdm.heroes.v1/treasure.leveled.weapon/onerous-bow)
+> - **[Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth):** If the heroes follow blood trails back to a nearby abandoned caravan, each hero earns 1 [wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth)

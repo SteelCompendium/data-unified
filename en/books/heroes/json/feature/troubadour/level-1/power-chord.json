@@ -45,6 +45,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "troubadour",
+    "content": "You have the following ability.",
     "feature_type": "feature",
     "item_id": "power-chord",
     "item_name": "Power Chord",

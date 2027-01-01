@@ -13,4 +13,4 @@ A willing creature with the Mount role (see Creature Roles in *Draw Steel: Monst
 
 If a creature riding a mount is [force moved](../../movement/forced-movement.md), they are knocked off the mount and must make a [test](../test/test.md) to determine how they land (see Climbing Other Creatures\). If a mount is [force moved](../../movement/forced-movement.md), they carry any riders with them. Riders and mounts [teleport](../../movement/teleport.md) separately.
 
-If your mount dies, they [fall prone](../../condition/prone.md), and you fall off them and l[and prone](../../condition/prone.md) in the nearest unoccupied space of your choice.
+If your mount dies, they [fall prone](../../condition/prone.md), and you fall off them and land [prone](../../condition/prone.md) in the nearest unoccupied space of your choice.

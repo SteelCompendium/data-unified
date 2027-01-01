@@ -2,6 +2,8 @@
 action_type: feature
 class: beastheart
 companion: lightbender
+effects:
+    - effect: Any effect on the lightbender that would be ended by a [saving throw](../../../../../rule/general/saving-throw.md) instead ends automatically at the end of their next [turn](../../../../../rule/combat/turn.md).
 feature_type: feature
 file_basename: avoidance
 file_dpath: feature/companion/beastheart/lightbender/level-1
@@ -16,11 +18,13 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: Any effect on the lightbender that would be ended by a saving throw instead ends automatically at the end of their next turn.
+    - effect: Any effect on the lightbender that would be ended by a [saving throw](../../../../../rule/general/saving-throw.md) instead ends automatically at the end of their next [turn](../../../../../rule/combat/turn.md).
 feature_type: feature
 metadata:
     class: beastheart
     companion: lightbender
+    effects:
+        - effect: Any effect on the lightbender that would be ended by a [saving throw](../../../../../rule/general/saving-throw.md) instead ends automatically at the end of their next [turn](../../../../../rule/combat/turn.md).
     level: "1"
     name: Avoidance
     scc: mcdm.beastheart.v1/feature.companion.beastheart.lightbender.level-1/avoidance

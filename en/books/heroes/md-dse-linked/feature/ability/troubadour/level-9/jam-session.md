@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: jam-session
 file_dpath: feature/ability/troubadour/level-9
-flavor: Your [jam session](jam-session.md) creates new genres that compel everyone to get up and move.
+flavor: Your jam session creates new genres that compel everyone to get up and move.
 item_id: jam-session
 item_name: Jam Session
 keywords:
@@ -45,7 +45,7 @@ effects:
     - effect: Each creature within [distance](../../../../rule/combat/distance.md) gains a +5 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) until the end of their next [turn](../../../../rule/combat/turn.md). While under this effect, each target must use their full movement during their [turn](../../../../rule/combat/turn.md).
       name: Effect
 feature_type: ability
-flavor: Your [jam session](jam-session.md) creates new genres that compel everyone to get up and move.
+flavor: Your jam session creates new genres that compel everyone to get up and move.
 keywords:
     - Area
     - Magic
@@ -61,7 +61,7 @@ metadata:
           tier3: 15 sonic damage
         - effect: Each creature within [distance](../../../../rule/combat/distance.md) gains a +5 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) until the end of their next [turn](../../../../rule/combat/turn.md). While under this effect, each target must use their full movement during their [turn](../../../../rule/combat/turn.md).
           name: Effect
-    flavor: Your [jam session](jam-session.md) creates new genres that compel everyone to get up and move.
+    flavor: Your jam session creates new genres that compel everyone to get up and move.
     keywords:
         - Area
         - Magic

@@ -43,6 +43,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "elementalist",
+    "content": "You have the following ability.",
     "feature_type": "feature",
     "item_id": "earth-accepts-me",
     "item_name": "Earth Accepts Me",

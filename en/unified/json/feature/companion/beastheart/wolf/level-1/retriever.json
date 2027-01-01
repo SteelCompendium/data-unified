@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "The wolf can move at full speed while they have a creature [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), no matter the [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) creature's size."
+      "effect": "The wolf can move at full [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) while they have a creature [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), no matter the [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) creature's [size](scc.v1:mcdm.heroes.v1/rule.character/size)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "The wolf can move at full [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) while they have a creature [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), no matter the [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) creature's [size](scc.v1:mcdm.heroes.v1/rule.character/size).",
     "feature_type": "feature",
     "item_id": "retriever",
     "item_name": "Retriever",

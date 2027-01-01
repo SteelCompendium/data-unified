@@ -36,10 +36,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../condition/grabbed.md) by the ball.
+        - effect: The target takes acid damage equal to 3 + the ball's [Might](../../../../rule/character/might.md) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../condition/grabbed.md) by the ball.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: A target [grabbed](../../../../condition/grabbed.md) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns.
+          effect: A target [grabbed](../../../../condition/grabbed.md) this way takes acid damage equal to the ball's [Might](../../../../rule/character/might.md) score at the end of each of the ball's [turns](../../../../rule/combat/turn.md).
       feature_type: ability
       flavor: With a sickening squelch, the ball oozes around their hapless prey.
       keywords:
@@ -54,7 +54,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: The ball can occupy another creature's space. While occupying a creature's space, the ball has line of effect to that creature. If the creature completely fits within the ball's space, the creature has line of effect only to the ball and creatures outside the ball don't have line of effect to the creature. The ball's space is [difficult terrain](../../../../movement/difficult-terrain.md).
+        - effect: The ball can occupy another creature's space. While occupying a creature's space, the ball has [line of effect](../../../../rule/combat/line-of-effect.md) to that creature. If the creature completely fits within the ball's space, the creature has [line of effect](../../../../rule/combat/line-of-effect.md) only to the ball and creatures outside the ball don't have [line of effect](../../../../rule/combat/line-of-effect.md) to the creature. The ball's space is [difficult terrain](../../../../movement/difficult-terrain.md).
       feature_type: feature
       metadata:
         scc:

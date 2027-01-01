@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: You gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) made using the [Track](../../../skill/intrigue/track.md) skill.
 feature_type: feature
 file_basename: relentless-hunter
 file_dpath: feature/fury/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: You gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) made using the [Track](../../../skill/intrigue/track.md) skill.
     level: "1"
     name: Relentless Hunter
     scc: mcdm.heroes.v1/feature.fury.level-1/relentless-hunter

@@ -8,8 +8,8 @@ distance: '[Melee](../../../../rule/combat/melee.md) 1 or [ranged](../../../../r
 effects:
     - roll: Power Roll + [Agility](../../../../rule/character/agility.md)
       tier1: 7 + A damage; M < WEAK, [slowed](../../../../condition/slowed.md) (save ends)
-      tier2: 11 + A damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier3: 16 + A damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier2: 11 + A damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier3: 16 + A damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 feature_type: ability
 file_basename: staggering-blow
 file_dpath: feature/ability/shadow/level-3
@@ -28,8 +28,8 @@ scc: mcdm.heroes.v1/feature.ability.shadow.level-3/staggering-blow
 source: mcdm.heroes.v1
 target: One creature
 tier1: 7 + A damage; M < WEAK, [slowed](../../../../condition/slowed.md) (save ends)
-tier2: 11 + A damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-tier3: 16 + A damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+tier2: 11 + A damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+tier3: 16 + A damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 type: ability
 ---
 
@@ -39,8 +39,8 @@ distance: '[Melee](../../../../rule/combat/melee.md) 1 or [ranged](../../../../r
 effects:
     - roll: Power Roll + [Agility](../../../../rule/character/agility.md)
       tier1: 7 + A damage; M < WEAK, [slowed](../../../../condition/slowed.md) (save ends)
-      tier2: 11 + A damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier3: 16 + A damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier2: 11 + A damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier3: 16 + A damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 feature_type: ability
 flavor: There's no recovering from this.
 keywords:
@@ -56,8 +56,8 @@ metadata:
     effects:
         - roll: Power Roll + [Agility](../../../../rule/character/agility.md)
           tier1: 7 + A damage; M < WEAK, [slowed](../../../../condition/slowed.md) (save ends)
-          tier2: 11 + A damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-          tier3: 16 + A damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+          tier2: 11 + A damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+          tier3: 16 + A damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
     flavor: There's no recovering from this.
     keywords:
         - '[Melee](../../../../rule/combat/melee.md)'
@@ -70,8 +70,8 @@ metadata:
     scc: mcdm.heroes.v1/feature.ability.shadow.level-3/staggering-blow
     target: One creature
     tier1: 7 + A damage; M < WEAK, [slowed](../../../../condition/slowed.md) (save ends)
-    tier2: 11 + A damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-    tier3: 16 + A damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+    tier2: 11 + A damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+    tier3: 16 + A damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
     type: ability
 name: Staggering Blow
 target: One creature

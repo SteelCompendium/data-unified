@@ -1,5 +1,7 @@
 ---
 class: troubadour
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 drama to use.
 level: "5"
 name: 9-Drama Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-5/9-drama-ability
@@ -11,7 +13,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ## Action Hero {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-5/action-hero" data-cost="9 Drama"}
 
 
-*You wield your weapon at blistering [speed](../../../rule/character/speed.md), leaving everyone around you fighting for their lives.*
+*You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.*
 
 | **Area, [Melee](../../../rule/combat/melee.md), Weapon** |               **[Main action](../../../rule/combat/turn.md)** |
 |-------------------------|------------------------------:|

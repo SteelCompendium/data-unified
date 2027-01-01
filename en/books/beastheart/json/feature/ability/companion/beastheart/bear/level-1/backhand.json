@@ -3,12 +3,12 @@
   "distance": "Melee 1",
   "effects": [
     {
-      "effect": "The target takes damage equal to 4 + the bear's Might score and is pushed up to 2 squares.",
+      "effect": "The target takes damage equal to 4 + the bear's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score and is [pushed](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to 2 squares.",
       "name": "Effect"
     },
     {
       "cost": "Spend 1 Ferocity",
-      "effect": "The target is [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to a number of additional squares equal to the bear's Might score."
+      "effect": "The target is [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to a number of additional squares equal to the bear's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score."
     }
   ],
   "feature_type": "ability",
@@ -22,7 +22,7 @@
     "ability_type": "Signature",
     "action_type": "Maneuver",
     "class": "beastheart",
-    "content": "*The bear casually swats the pesky foe into next week.*\n\n| **Companion, Melee, Weapon** |                  **Maneuver** |\n|------------------------------|------------------------------:|\n| **📏 Melee 1**               | **🎯 One creature or object** |\n\n**Effect:** The target takes damage equal to 4 + the bear's Might score and is pushed up to 2 squares.\n\n**Spend 1 Ferocity:** The target is [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to a number of additional squares equal to the bear's Might score.",
+    "content": "*The bear casually swats the pesky foe into next week.*\n\n| **Companion, Melee, Weapon** |                  **Maneuver** |\n|------------------------------|------------------------------:|\n| **📏 Melee 1**               | **🎯 One creature or object** |\n\n**Effect:** The target takes damage equal to 4 + the bear's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score and is [pushed](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to 2 squares.\n\n**Spend 1 Ferocity:** The target is [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) up to a number of additional squares equal to the bear's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score.",
     "distance": "Melee 1",
     "feature_type": "ability",
     "flavor": "The bear casually swats the pesky foe into next week.",

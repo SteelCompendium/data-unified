@@ -11,7 +11,7 @@ effects:
 feature_type: ability
 file_basename: death-strike
 file_dpath: feature/ability/fury/level-6
-flavor: Once you taste your foe's blood, you become more efficient and [turn](../../../../rule/combat/turn.md) every killing blow into an opportunity.
+flavor: Once you taste your foe's blood, you become more efficient and turn every killing blow into an opportunity.
 item_id: death-strike
 item_name: Death Strike
 keywords:
@@ -36,7 +36,7 @@ effects:
     - effect: You target a creature [adjacent](../../../../rule/combat/adjacent.md) to you with the same strike, using the same [power roll](../../../../rule/dice/power-roll.md) as the triggering strike.
       name: Effect
 feature_type: ability
-flavor: Once you taste your foe's blood, you become more efficient and [turn](../../../../rule/combat/turn.md) every killing blow into an opportunity.
+flavor: Once you taste your foe's blood, you become more efficient and turn every killing blow into an opportunity.
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -49,7 +49,7 @@ metadata:
     effects:
         - effect: You target a creature [adjacent](../../../../rule/combat/adjacent.md) to you with the same strike, using the same [power roll](../../../../rule/dice/power-roll.md) as the triggering strike.
           name: Effect
-    flavor: Once you taste your foe's blood, you become more efficient and [turn](../../../../rule/combat/turn.md) every killing blow into an opportunity.
+    flavor: Once you taste your foe's blood, you become more efficient and turn every killing blow into an opportunity.
     keywords:
         - '[Melee](../../../../rule/combat/melee.md)'
         - '[Strike](../../../../rule/combat/strike.md)'

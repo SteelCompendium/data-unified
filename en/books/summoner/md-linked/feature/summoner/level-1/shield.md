@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You have the following triggered action.
 feature_source: summoner
 level: "1"
 name: Shield!

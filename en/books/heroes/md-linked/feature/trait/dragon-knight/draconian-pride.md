@@ -1,6 +1,8 @@
 ---
 ancestry: dragon-knight
 cost: 2 Points
+effects:
+    - effect: You have the following [signature ability](../../../rule/combat/signature-ability.md).
 name: Draconian Pride
 scc: mcdm.heroes.v1/feature.trait.dragon-knight/draconian-pride
 type: trait
@@ -8,7 +10,7 @@ type: trait
 
 You have the following [signature ability](../../../rule/combat/signature-ability.md).
 
-## Draconian Pride {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/draconian-pride"}
+## Draconian Pride {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/draconian-pride" data-subtype="signature"}
 
 *You let loose a mighty roar to shake your foes' spirits.*
 

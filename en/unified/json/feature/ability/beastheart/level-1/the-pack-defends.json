@@ -1,5 +1,5 @@
 {
-  "distance": "Melee 1",
+  "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
   "effects": [
     {
       "effect": "The target takes half the damage.",
@@ -7,7 +7,7 @@
     },
     {
       "cost": "Spend 1 Ferocity",
-      "effect": "You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value."
+      "effect": "You spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries) without regaining [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), and the target regains [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) equal to your [recovery value](scc.v1:mcdm.heroes.v1/rule.health/recoveries)."
     }
   ],
   "feature_type": "ability",
@@ -16,10 +16,10 @@
     "Magic"
   ],
   "metadata": {
-    "action_type": "Triggered Action",
+    "action_type": "[Triggered Action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)",
     "class": "beastheart",
-    "content": "*You siphon away the pain and endure it yourself.*\n\n| **Magic**      | **Triggered Action** |\n|----------------|---------------------:|\n| **📏 Melee 1** |      **🎯 One ally** |\n\n**Trigger:** The target takes damage.\n\n**Effect:** The target takes half the damage.\n\n**Spend 1 Ferocity:** You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value.",
-    "distance": "Melee 1",
+    "content": "*You siphon away the pain and endure it yourself.*\n\n| **Magic**      | **[Triggered Action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)** |\n|----------------|---------------------:|\n| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1** |      **🎯 One ally** |\n\n**Trigger:** The target takes damage.\n\n**Effect:** The target takes half the damage.\n\n**Spend 1 Ferocity:** You spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries) without regaining [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), and the target regains [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) equal to your [recovery value](scc.v1:mcdm.heroes.v1/rule.health/recoveries).",
+    "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
     "feature_type": "ability",
     "flavor": "You siphon away the pain and endure it yourself.",
     "item_id": "the-pack-defends",
@@ -39,5 +39,5 @@
   "target": "One ally",
   "trigger": "The target takes damage.",
   "type": "feature",
-  "usage": "Triggered Action"
+  "usage": "[Triggered Action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)"
 }

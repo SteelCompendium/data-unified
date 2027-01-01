@@ -11,7 +11,7 @@ effects:
 feature_type: ability
 file_basename: synaptic-anchor
 file_dpath: feature/ability/null/level-8
-flavor: You disrupt an enemy's strike and create a [feedback loop](../../talent/level-1/feedback-loop.md) in their mind, preventing them from focusing on future attacks.
+flavor: You disrupt an enemy's strike and create a feedback loop in their mind, preventing them from focusing on future attacks.
 item_id: synaptic-anchor
 item_name: Synaptic Anchor
 keywords:
@@ -33,7 +33,7 @@ effects:
     - effect: The target takes half the damage, and if the triggering creature has I < AVERAGE, they are [dazed](../../../../condition/dazed.md) (save ends). While the triggering creature is [dazed](../../../../condition/dazed.md) this way, they take psychic damage equal to your [Intuition](../../../../rule/character/intuition.md) score whenever they use a main action.
       name: Effect
 feature_type: ability
-flavor: You disrupt an enemy's strike and create a [feedback loop](../../talent/level-1/feedback-loop.md) in their mind, preventing them from focusing on future attacks.
+flavor: You disrupt an enemy's strike and create a feedback loop in their mind, preventing them from focusing on future attacks.
 keywords:
     - Psionic
 metadata:
@@ -44,7 +44,7 @@ metadata:
     effects:
         - effect: The target takes half the damage, and if the triggering creature has I < AVERAGE, they are [dazed](../../../../condition/dazed.md) (save ends). While the triggering creature is [dazed](../../../../condition/dazed.md) this way, they take psychic damage equal to your [Intuition](../../../../rule/character/intuition.md) score whenever they use a main action.
           name: Effect
-    flavor: You disrupt an enemy's strike and create a [feedback loop](../../talent/level-1/feedback-loop.md) in their mind, preventing them from focusing on future attacks.
+    flavor: You disrupt an enemy's strike and create a feedback loop in their mind, preventing them from focusing on future attacks.
     keywords:
         - Psionic
     level: "8"

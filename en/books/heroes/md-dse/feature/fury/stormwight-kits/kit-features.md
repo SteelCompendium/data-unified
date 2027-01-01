@@ -1,6 +1,12 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: All stormwight kits have the following features in common.
+    - effect: |-
+        ##### Signature Ability
+
+        You gain a new [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from your kit.
 feature_type: feature
 file_basename: kit-features
 file_dpath: feature/fury/stormwight-kits
@@ -14,15 +20,20 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: All stormwight kits have the following features in common.
     - effect: |-
-        All stormwight kits have the following features in common.
-
         ##### Signature Ability
 
         You gain a new [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from your kit.
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: All stormwight kits have the following features in common.
+        - effect: |-
+            ##### Signature Ability
+
+            You gain a new [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from your kit.
     name: Kit Features
     scc: mcdm.heroes.v1/feature.fury.stormwight-kits/kit-features
     type: feature

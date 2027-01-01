@@ -10,7 +10,7 @@ effects:
       tier3: 15 sonic damage
     - effect: Each creature within [distance](../../../../rule/combat/distance.md) gains a +5 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) until the end of their next [turn](../../../../rule/combat/turn.md). While under this effect, each target must use their full movement during their [turn](../../../../rule/combat/turn.md).
       name: Effect
-flavor: Your [jam session](jam-session.md) creates new genres that compel everyone to get up and move.
+flavor: Your jam session creates new genres that compel everyone to get up and move.
 keywords:
     - Area
     - Magic
@@ -27,7 +27,7 @@ type: ability
 ---
 
 
-*Your [jam session](jam-session.md) creates new genres that compel everyone to get up and move.*
+*Your jam session creates new genres that compel everyone to get up and move.*
 
 | **Area, Magic** |               **[Main action](../../../../rule/combat/turn.md)** |
 |-----------------|------------------------------:|

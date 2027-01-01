@@ -1,10 +1,12 @@
 ---
 class: beastheart
 companion: panther
+effects:
+    - effect: Whenever the panther makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the panther can knock the target [prone](scc.v1:mcdm.heroes.v1/condition/prone).
 level: "3"
 name: Cat and Mouse
 scc: mcdm.beastheart.v1/feature.companion.beastheart.panther.level-3/cat-and-mouse
 type: feature
 ---
 
-Whenever the panther makes a strike against a creature while rampaging, the panther can knock the target [prone](scc.v1:mcdm.heroes.v1/condition/prone).
+Whenever the panther makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the panther can knock the target [prone](scc.v1:mcdm.heroes.v1/condition/prone).

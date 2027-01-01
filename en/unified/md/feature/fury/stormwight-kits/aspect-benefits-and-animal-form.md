@@ -1,5 +1,7 @@
 ---
 class: fury
+effects:
+    - effect: Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) benefits are always available to you, and you gain additional benefits while in the animal or hybrid form granted by your stormwight kit.
 name: Aspect Benefits and Animal Form
 scc: mcdm.heroes.v1/feature.fury.stormwight-kits/aspect-benefits-and-animal-form
 type: feature

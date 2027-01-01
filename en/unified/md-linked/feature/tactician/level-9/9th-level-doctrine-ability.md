@@ -1,5 +1,19 @@
 ---
 class: tactician
+effects:
+    - effect: Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Insurgent Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Mastermind Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Vanguard Abilities
+
+        Choose one of the following abilities.
 level: "9"
 name: 9th-Level Doctrine Ability
 scc: mcdm.heroes.v1/feature.tactician.level-9/9th-level-doctrine-ability
@@ -15,7 +29,7 @@ Choose one of the following abilities.
 ### Squad! Hit and Run! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-9/squad-hit-and-run" data-cost="11 Focus" data-subclass="insurgent"}
 
 
-*I had to pry this secret from the [shadow college](../../shadow/level-1/shadow-college.md)s.*
+*I had to pry this secret from the [shadow colleges](../../shadow/level-1/shadow-college.md).*
 
 | **[Ranged](../../../rule/combat/ranged.md)**       |            **[Main action](../../../rule/combat/turn.md)** |
 |------------------|---------------------------:|

@@ -23,7 +23,7 @@ features:
           name: Effect
       icon: "\U0001F533"
       keywords:
-        - '- Area'
+        - Area
         - Ranged
         - Weapon
       name: Arcing Shot
@@ -112,7 +112,7 @@ This massive counterweighted engine hurls a heavy projectile for a devastating a
 
 > 🔳 **Arcing Shot**
 >
-> | **- Area, Ranged, Weapon** |         **[Main action](../../rule/combat/turn.md) (Adjacent creature)** |
+> | **Area, Ranged, Weapon**   |         **[Main action](../../rule/combat/turn.md) (Adjacent creature)** |
 > |----------------------------|--------------------------------------------:|
 > | **📏 3 cube within 20**    | **🎯 Each creature and object in the area** |
 >

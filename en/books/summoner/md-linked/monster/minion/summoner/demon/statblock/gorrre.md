@@ -8,7 +8,6 @@ keywords:
     - Abyssal
     - Demon
 might: 4
-movement: —
 name: Gorrre
 organization: Minion
 presence: 0

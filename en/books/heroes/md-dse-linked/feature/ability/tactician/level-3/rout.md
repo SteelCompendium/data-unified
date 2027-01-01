@@ -11,7 +11,7 @@ effects:
 feature_type: ability
 file_basename: rout
 file_dpath: feature/ability/tactician/level-3
-flavor: The tide begins to [turn](../../../../rule/combat/turn.md).
+flavor: The tide begins to turn.
 item_id: rout
 item_name: Rout
 level: "3"
@@ -29,7 +29,7 @@ effects:
     - effect: Until the end of the encounter or until you are [dying](../../../../rule/health/dying.md), whenever you or any ally deals damage to a target marked by you who has R < AVERAGE, the target is [frightened](../../../../condition/frightened.md) of the creature who dealt the damage (save ends).
       name: Effect
 feature_type: ability
-flavor: The tide begins to [turn](../../../../rule/combat/turn.md).
+flavor: The tide begins to turn.
 metadata:
     action_type: '[Maneuver](../../../../rule/combat/turn.md)'
     class: tactician
@@ -38,7 +38,7 @@ metadata:
     effects:
         - effect: Until the end of the encounter or until you are [dying](../../../../rule/health/dying.md), whenever you or any ally deals damage to a target marked by you who has R < AVERAGE, the target is [frightened](../../../../condition/frightened.md) of the creature who dealt the damage (save ends).
           name: Effect
-    flavor: The tide begins to [turn](../../../../rule/combat/turn.md).
+    flavor: The tide begins to turn.
     level: "3"
     name: Rout
     scc: mcdm.heroes.v1/feature.ability.tactician.level-3/rout

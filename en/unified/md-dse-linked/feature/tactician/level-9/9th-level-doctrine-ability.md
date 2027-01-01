@@ -1,6 +1,20 @@
 ---
 action_type: feature
 class: tactician
+effects:
+    - effect: Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Insurgent Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Mastermind Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Vanguard Abilities
+
+        Choose one of the following abilities.
 feature_type: feature
 file_basename: 9th-level-doctrine-ability
 file_dpath: feature/tactician/level-9
@@ -15,23 +29,36 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
     - effect: |-
-        Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
-
         ##### 9th-Level Insurgent Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Mastermind Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Vanguard Abilities
 
         Choose one of the following abilities.
 feature_type: feature
 metadata:
     class: tactician
+    effects:
+        - effect: Your [tactical doctrine](../level-1/tactical-doctrine.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+        - effect: |-
+            ##### 9th-Level Insurgent Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Mastermind Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Vanguard Abilities
+
+            Choose one of the following abilities.
     level: "9"
     name: 9th-Level Doctrine Ability
     scc: mcdm.heroes.v1/feature.tactician.level-9/9th-level-doctrine-ability

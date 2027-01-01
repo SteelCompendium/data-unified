@@ -1,5 +1,19 @@
 ---
 class: fury
+effects:
+    - effect: Your [primordial aspect](../level-1/primordial-aspect.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Berserker Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Reaver Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Stormwight Abilities
+
+        Choose one of the following abilities.
 level: "6"
 name: 6th-Level Aspect Ability
 scc: mcdm.heroes.v1/feature.fury.level-6/6th-level-aspect-ability
@@ -50,10 +64,10 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-### Death Strike {data-scc="mcdm.heroes.v1/feature.ability.fury.level-6/death-strike" data-cost="9 Ferocity" data-subclass="reaver"}
+### Death Strike {data-scc="mcdm.heroes.v1/feature.ability.fury.level-6/death-strike" data-cost="9 Ferocity" data-subclass="reaver" data-subtype="triggered"}
 
 
-*Once you taste your foe's blood, you become more efficient and [turn](../../../rule/combat/turn.md) every killing blow into an opportunity.*
+*Once you taste your foe's blood, you become more efficient and turn every killing blow into an opportunity.*
 
 | **[Melee](../../../rule/combat/melee.md), [Strike](../../../rule/combat/strike.md), Weapon** | **Free [triggered](../../../rule/combat/triggered-action.md)** |
 |---------------------------|-------------------:|

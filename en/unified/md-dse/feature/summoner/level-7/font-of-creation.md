@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: When you gain essence at the start of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn) during combat, you gain 3 essence instead of 2.
 feature_source: summoner
 feature_type: feature
 file_basename: font-of-creation
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: When you gain essence at the start of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn) during combat, you gain 3 essence instead of 2.
     feature_source: summoner
     level: "7"
     name: Font of Creation

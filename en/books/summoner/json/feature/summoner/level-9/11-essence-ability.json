@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "summoner",
+    "content": "Choose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 11 essence to use.",
     "feature_source": "summoner",
     "feature_type": "feature",
     "item_id": "11-essence-ability",

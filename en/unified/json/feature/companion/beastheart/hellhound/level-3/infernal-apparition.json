@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever the hellhound makes a strike against a creature while rampaging, they can cause a target who has P \u003c AVERAGE to be [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) until the end of the target's next turn."
+      "effect": "Whenever the hellhound makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they can cause a target who has P \u003c AVERAGE to be [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) until the end of the target's next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever the hellhound makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they can cause a target who has P \u003c AVERAGE to be [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) until the end of the target's next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).",
     "feature_type": "feature",
     "item_id": "infernal-apparition",
     "item_name": "Infernal Apparition",

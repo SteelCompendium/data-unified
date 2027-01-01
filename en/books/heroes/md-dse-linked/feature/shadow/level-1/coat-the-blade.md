@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: coat-the-blade
 file_dpath: feature/shadow/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Coat the Blade
     scc: mcdm.heroes.v1/feature.shadow.level-1/coat-the-blade

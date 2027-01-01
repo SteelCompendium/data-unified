@@ -4,10 +4,10 @@ class: beastheart
 companion: boar
 distance: Melee 1
 effects:
-    - effect: The boar moves up to their speed in a straight line. When this movement ends, they can deal damage equal to 3 + their Might score to an adjacent target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their Might score.
+    - effect: The boar moves up to their [speed](../../../../../../rule/character/speed.md) in a straight line. When this movement ends, they can deal damage equal to 3 + their [Might](../../../../../../rule/character/might.md) score to an [adjacent](../../../../../../rule/combat/adjacent.md) target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their [Might](../../../../../../rule/character/might.md) score.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: The target is [bleeding](../../../../../../condition/bleeding.md) until the end of their next turn.
+      effect: The target is [bleeding](../../../../../../condition/bleeding.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).
 flavor: With an enraged snort, the boar lunges forward to rip open foes with their tusks.
 keywords:
     - Companion
@@ -27,6 +27,6 @@ type: ability
 |------------------------------|------------------------------:|
 | **📏 Melee 1**               | **🎯 One creature or object** |
 
-**Effect:** The boar moves up to their speed in a straight line. When this movement ends, they can deal damage equal to 3 + their Might score to an adjacent target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their Might score.
+**Effect:** The boar moves up to their [speed](../../../../../../rule/character/speed.md) in a straight line. When this movement ends, they can deal damage equal to 3 + their [Might](../../../../../../rule/character/might.md) score to an [adjacent](../../../../../../rule/combat/adjacent.md) target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their [Might](../../../../../../rule/character/might.md) score.
 
-**Spend 1 Ferocity:** The target is [bleeding](../../../../../../condition/bleeding.md) until the end of their next turn.
+**Spend 1 Ferocity:** The target is [bleeding](../../../../../../condition/bleeding.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).

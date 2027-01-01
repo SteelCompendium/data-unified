@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: Your ward allows you to slip away from threats. Whenever you take damage, you become invisible until the end of your next [turn](../../../rule/combat/turn.md).
 feature_type: feature
 file_basename: vanishing-ward
 file_dpath: feature/talent/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: Your ward allows you to slip away from threats. Whenever you take damage, you become invisible until the end of your next [turn](../../../rule/combat/turn.md).
     level: "1"
     name: Vanishing Ward
     scc: mcdm.heroes.v1/feature.talent.level-1/vanishing-ward

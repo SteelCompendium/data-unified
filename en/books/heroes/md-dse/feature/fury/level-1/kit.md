@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: 'You can use and gain the benefits of a kit. See Chapter 6: [Kits](scc.v1:mcdm.heroes.v1/chapter/kits) for more information. (*Quick Build:* [Panther](scc.v1:mcdm.heroes.v1/kit/panther).)'
 feature_type: feature
 file_basename: kit
 file_dpath: feature/fury/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: 'You can use and gain the benefits of a kit. See Chapter 6: [Kits](scc.v1:mcdm.heroes.v1/chapter/kits) for more information. (*Quick Build:* [Panther](scc.v1:mcdm.heroes.v1/kit/panther).)'
     level: "1"
     name: Kit
     scc: mcdm.heroes.v1/feature.fury.level-1/kit

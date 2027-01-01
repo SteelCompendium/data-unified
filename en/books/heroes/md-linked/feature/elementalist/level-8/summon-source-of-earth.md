@@ -1,5 +1,7 @@
 ---
 class: elementalist
+effects:
+    - effect: You have the following ability.
 level: "8"
 name: Summon Source of Earth
 scc: mcdm.heroes.v1/feature.elementalist.level-8/summon-source-of-earth
@@ -12,7 +14,7 @@ You have the following ability.
 ## Summon Source of Earth {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-8/summon-source-of-earth" data-subclass="earth"}
 
 
-*The ground rumbles as an elemental [bursts](../../../rule/combat/burst.md) forth, ready to serve.*
+*The ground rumbles as an elemental bursts forth, ready to serve.*
 
 | **Earth, Magic, [Ranged](../../../rule/combat/ranged.md)** | **[Main action](../../../rule/combat/turn.md)** |
 |--------------------------|----------------:|

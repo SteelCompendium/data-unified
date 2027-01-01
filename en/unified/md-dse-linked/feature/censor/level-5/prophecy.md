@@ -1,6 +1,9 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You can better sift through the constant fragmentary visions from your deity and act to make them manifest. Each time you earn 1 or more [Victories](../../../rule/resource/victories.md), you can make a number of 2d10 rolls equal to the number of [Victories](../../../rule/resource/victories.md) you earned. Record each roll in order. Then whenever you or a creature within 10 squares makes a [power roll](../../../rule/dice/power-roll.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to replace the total on the dice with your first recorded roll.
+    - effect: You discard each roll as it is used, and each time you earn [Victories](../../../rule/resource/victories.md), you add new rolls to the bottom of the list. Any unused rolls are discarded when you finish a [respite](../../../rule/resource/respite.md).
 feature_type: feature
 file_basename: prophecy
 file_dpath: feature/censor/level-5
@@ -16,13 +19,14 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: |-
-        You can better sift through the constant fragmentary visions from your deity and act to make them manifest. Each time you earn 1 or more [Victories](../../../rule/resource/victories.md), you can make a number of 2d10 rolls equal to the number of [Victories](../../../rule/resource/victories.md) you earned. Record each roll in order. Then whenever you or a creature within 10 squares makes a [power roll](../../../rule/dice/power-roll.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to replace the total on the dice with your first recorded roll.
-
-        You discard each roll as it is used, and each time you earn [Victories](../../../rule/resource/victories.md), you add new rolls to the bottom of the list. Any unused rolls are discarded when you finish a [respite](../../../rule/resource/respite.md).
+    - effect: You can better sift through the constant fragmentary visions from your deity and act to make them manifest. Each time you earn 1 or more [Victories](../../../rule/resource/victories.md), you can make a number of 2d10 rolls equal to the number of [Victories](../../../rule/resource/victories.md) you earned. Record each roll in order. Then whenever you or a creature within 10 squares makes a [power roll](../../../rule/dice/power-roll.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to replace the total on the dice with your first recorded roll.
+    - effect: You discard each roll as it is used, and each time you earn [Victories](../../../rule/resource/victories.md), you add new rolls to the bottom of the list. Any unused rolls are discarded when you finish a [respite](../../../rule/resource/respite.md).
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You can better sift through the constant fragmentary visions from your deity and act to make them manifest. Each time you earn 1 or more [Victories](../../../rule/resource/victories.md), you can make a number of 2d10 rolls equal to the number of [Victories](../../../rule/resource/victories.md) you earned. Record each roll in order. Then whenever you or a creature within 10 squares makes a [power roll](../../../rule/dice/power-roll.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to replace the total on the dice with your first recorded roll.
+        - effect: You discard each roll as it is used, and each time you earn [Victories](../../../rule/resource/victories.md), you add new rolls to the bottom of the list. Any unused rolls are discarded when you finish a [respite](../../../rule/resource/respite.md).
     level: "5"
     name: Prophecy
     scc: mcdm.heroes.v1/feature.censor.level-5/prophecy

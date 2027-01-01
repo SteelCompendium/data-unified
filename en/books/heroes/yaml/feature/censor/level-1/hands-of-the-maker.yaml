@@ -30,6 +30,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: censor
+    content: You have the following ability.
     feature_type: feature
     item_id: hands-of-the-maker
     item_name: Hands of the Maker

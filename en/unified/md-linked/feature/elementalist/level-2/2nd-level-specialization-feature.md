@@ -1,5 +1,16 @@
 ---
 class: elementalist
+effects:
+    - effect: Your [elemental specialization](../level-1/elemental-specialization.md) grants you a feature, as shown on the 2nd-Level [Elemental Specialization](../level-1/elemental-specialization.md) Features table.
+    - effect: |-
+        ###### 2nd-Level Elemental Specialization Features Table
+
+        | Specialization | Feature                   |
+        |----------------|---------------------------|
+        | Earth          | [Disciple of Earth](disciple-of-earth.md)         |
+        | Fire           | [Disciple of Fire](disciple-of-fire.md)          |
+        | Green          | [Disciple of the Green](disciple-of-the-green.md)     |
+        | Void           | [There Is No Space Between](../../ability/elementalist/level-2/there-is-no-space-between.md) |
 level: "2"
 name: 2nd-Level Specialization Feature
 scc: mcdm.heroes.v1/feature.elementalist.level-2/2nd-level-specialization-feature
@@ -29,13 +40,13 @@ At the start of a combat encounter, you gain a number of [surges](../../../rule/
 
 ## Disciple of the Green {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/disciple-of-the-green"}
 
-You can use a maneuver to shapeshift into a type of creature on the Green Animal Forms table. While in [animal form](../../../complication/animal-form.md), you can speak, and you use your [Reason](../../../rule/character/reason.md) score to make [melee](../../../rule/combat/melee.md) [free strikes](../../common/main-actions/free-strike.md). Your statistics stay the same except as noted on the table.
+You can use a maneuver to shapeshift into a type of creature on the Green Animal Forms table. While in animal form, you can speak, and you use your [Reason](../../../rule/character/reason.md) score to make [melee](../../../rule/combat/melee.md) [free strikes](../../common/main-actions/free-strike.md). Your statistics stay the same except as noted on the table.
 
 Each form has a prerequisite level that you must attain before you can adopt it. Some animal forms grant you [temporary Stamina](../../../rule/health/temporary-stamina.md). You lose this [temporary Stamina](../../../rule/health/temporary-stamina.md) when you revert back to your true form.
 
-You choose a specific animal and appearance while in [animal form](../../../complication/animal-form.md). For example, if you become a rodent, you might become a mouse, a rat, a shrew, or any other [size](../../../rule/character/size.md) 1T animal who fits the rodent type. When you take on an [animal form](../../../complication/animal-form.md), your equipment either melds into your new form or falls undamaged to the ground (your choice). When you return to your true form, any melded gear reappears on your person.
+You choose a specific animal and appearance while in animal form. For example, if you become a rodent, you might become a mouse, a rat, a shrew, or any other [size](../../../rule/character/size.md) 1T animal who fits the rodent type. When you take on an animal form, your equipment either melds into your new form or falls undamaged to the ground (your choice). When you return to your true form, any melded gear reappears on your person.
 
-You can revert back to your true form as a maneuver. You can't enter an [animal form](../../../complication/animal-form.md) unless you are in your true form. When you are [dying](../../../rule/health/dying.md), you revert to your true form and can't [turn](../../../rule/combat/turn.md) back into an animal until you are no longer [dying](../../../rule/health/dying.md).
+You can revert back to your true form as a maneuver. You can't enter an animal form unless you are in your true form. When you are [dying](../../../rule/health/dying.md), you revert to your true form and can't turn back into an animal until you are no longer [dying](../../../rule/health/dying.md).
 
 ### Green Animal Forms Table
 
@@ -75,6 +86,6 @@ You have the following ability.
 |-------------------------|---------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**        | **🎯 Special** |
 
-**Effect:** You open two [size](../../../rule/character/size.md) 1 portals in unoccupied spaces within [distance](../../../rule/combat/distance.md), which last until you move beyond [distance](../../../rule/combat/distance.md) from any portal, end the effect as a maneuver, or are [dying](../../../rule/health/dying.md). Each portal must be placed at a height of no more than 1 square above the ground. When you or any ally touch a portal, that creature can choose to be instantly [teleport](../../../movement/teleport.md)ed to an unoccupied space of their choice [adjacent](../../../rule/combat/adjacent.md) to the other portal. If an enemy is force moved into a portal, their [forced movement](../../../movement/forced-movement.md) ends and they emerge from the other portal in an unoccupied space chosen by the creature who force moved them.
+**Effect:** You open two [size](../../../rule/character/size.md) 1 portals in unoccupied spaces within [distance](../../../rule/combat/distance.md), which last until you move beyond [distance](../../../rule/combat/distance.md) from any portal, end the effect as a maneuver, or are [dying](../../../rule/health/dying.md). Each portal must be placed at a height of no more than 1 square above the ground. When you or any ally touch a portal, that creature can choose to be instantly [teleported](../../../movement/teleport.md) to an unoccupied space of their choice [adjacent](../../../rule/combat/adjacent.md) to the other portal. If an enemy is force moved into a portal, their [forced movement](../../../movement/forced-movement.md) ends and they emerge from the other portal in an unoccupied space chosen by the creature who force moved them.
 
-At the start of each of your [turns](../../../rule/combat/turn.md) while the portals are active, you can open a new portal connected to the others. If three or more portals are present, you and your allies choose which portal to emerge from when entering a portal, and a creature who [force move](../../../movement/forced-movement.md)s an enemy into a portal chooses that enemy's destination portal.
+At the start of each of your [turns](../../../rule/combat/turn.md) while the portals are active, you can open a new portal connected to the others. If three or more portals are present, you and your allies choose which portal to emerge from when entering a portal, and a creature who [force moves](../../../movement/forced-movement.md) an enemy into a portal chooses that enemy's destination portal.

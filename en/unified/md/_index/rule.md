@@ -1,6 +1,6 @@
 # Rule Index
 
-Total: 163
+Total: 164
 
 - [Ability Keywords](../rule/general/ability.md)
 - [Ability Roll](../rule/dice/ability-roll.md)
@@ -81,6 +81,7 @@ Total: 163
 - [Humanoid](../rule/keyword/humanoid.md)
 - [Imbue Armor](../rule/treasure/enhancement.md)
 - [Imbue Implement](../rule/treasure/implement.md)
+- [Imbue Weapon](../rule/treasure/imbue-weapon.md)
 - [Infernal](../rule/keyword/infernal.md)
 - [Interest](../rule/negotiation/interest.md)
 - [Intuition](../rule/character/intuition.md)

@@ -2,6 +2,8 @@
 action_type: feature
 class: beastheart
 companion: boar
+effects:
+    - effect: While the boar is [rampaging](../../../../beastheart/level-1/rampage.md), they have a +2 [bonus](../../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../../rule/character/speed.md) and a double [edge](../../../../../rule/dice/edge.md) on the [Escape Grab](../../../../common/maneuvers/escape-grab.md) maneuver.
 feature_type: feature
 file_basename: greased-pig
 file_dpath: feature/companion/beastheart/boar/level-3
@@ -16,11 +18,13 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: While the boar is rampaging, they have a +2 bonus to speed and a double edge on the Escape Grab maneuver.
+    - effect: While the boar is [rampaging](../../../../beastheart/level-1/rampage.md), they have a +2 [bonus](../../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../../rule/character/speed.md) and a double [edge](../../../../../rule/dice/edge.md) on the [Escape Grab](../../../../common/maneuvers/escape-grab.md) maneuver.
 feature_type: feature
 metadata:
     class: beastheart
     companion: boar
+    effects:
+        - effect: While the boar is [rampaging](../../../../beastheart/level-1/rampage.md), they have a +2 [bonus](../../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../../rule/character/speed.md) and a double [edge](../../../../../rule/dice/edge.md) on the [Escape Grab](../../../../common/maneuvers/escape-grab.md) maneuver.
     level: "3"
     name: Greased Pig
     scc: mcdm.beastheart.v1/feature.companion.beastheart.boar.level-3/greased-pig

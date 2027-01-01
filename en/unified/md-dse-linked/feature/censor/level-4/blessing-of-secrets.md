@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: blessing-of-secrets
 file_dpath: feature/censor/level-4
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You have the following ability.
     level: "4"
     name: Blessing of Secrets
     scc: mcdm.heroes.v1/feature.censor.level-4/blessing-of-secrets

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: You gain one skill of your choice.
 feature_source: summoner
 feature_type: feature
 file_basename: skill
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: You gain one skill of your choice.
     feature_source: summoner
     level: "7"
     name: Skill

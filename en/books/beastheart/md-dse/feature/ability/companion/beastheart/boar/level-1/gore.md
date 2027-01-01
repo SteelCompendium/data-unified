@@ -4,10 +4,10 @@ class: beastheart
 companion: boar
 distance: Melee 1
 effects:
-    - effect: The boar moves up to their speed in a straight line. When this movement ends, they can deal damage equal to 3 + their Might score to an adjacent target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their Might score.
+    - effect: The boar moves up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) in a straight line. When this movement ends, they can deal damage equal to 3 + their [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score to an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: The target is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next turn.
+      effect: The target is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 feature_type: ability
 file_basename: gore
 file_dpath: feature/ability/companion/beastheart/boar/level-1
@@ -30,10 +30,10 @@ type: ability
 ```ds-feature
 distance: Melee 1
 effects:
-    - effect: The boar moves up to their speed in a straight line. When this movement ends, they can deal damage equal to 3 + their Might score to an adjacent target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their Might score.
+    - effect: The boar moves up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) in a straight line. When this movement ends, they can deal damage equal to 3 + their [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score to an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: The target is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next turn.
+      effect: The target is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 feature_type: ability
 flavor: With an enraged snort, the boar lunges forward to rip open foes with their tusks.
 keywords:
@@ -46,10 +46,10 @@ metadata:
     companion: boar
     distance: Melee 1
     effects:
-        - effect: The boar moves up to their speed in a straight line. When this movement ends, they can deal damage equal to 3 + their Might score to an adjacent target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their Might score.
+        - effect: The boar moves up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) in a straight line. When this movement ends, they can deal damage equal to 3 + their [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score to an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: The target is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next turn.
+          effect: The target is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
     flavor: With an enraged snort, the boar lunges forward to rip open foes with their tusks.
     keywords:
         - Companion

@@ -33,9 +33,9 @@ If some players want to use the negotiation system as a means to an end by havin
 
 In the real world, negotiations rarely come with a threat of immediate violence. Ambassadors don't usually get into fistfights. But this is a heroic fantasy RPG, featuring heroes who are armed to the teeth and able to alter reality with their minds. The threat of violence is already implied. Everyone involved knows that the characters could draw steel at any moment.
 
-The Director typically assumes that the underlying potential for events to [turn](../rule/combat/turn.md) violent is already factored into every negotiation. However, if the heroes decide to bring that threat to the forefront, then they've exited the realm of negotiation and have entered into a different type of relationship—and it's probably time to draw steel.
+The Director typically assumes that the underlying potential for events to turn violent is already factored into every negotiation. However, if the heroes decide to bring that threat to the forefront, then they've exited the realm of negotiation and have entered into a different type of relationship—and it's probably time to draw steel.
 
-Negotiation is about persuading someone to help you willingly because you've convinced them that meeting your [objectives](../rule/combat/objective.md) is a good idea. Working with you is wise or logical, or might make them look good. A hero can absolutely threaten someone with violence and force them to do what they want, but this is an incredibly temporary state. A threatened [NPC](../rule/general/npc.md) isn't willingly doing what they've been asked. They're doing it on threat of violence, and will comply only while that threat is evident—after which, they'll likely go back to their previous behavior as soon as they think they can get away with it.
+Negotiation is about persuading someone to help you willingly because you've convinced them that meeting your objectives is a good idea. Working with you is wise or logical, or might make them look good. A hero can absolutely threaten someone with violence and force them to do what they want, but this is an incredibly temporary state. A threatened [NPC](../rule/general/npc.md) isn't willingly doing what they've been asked. They're doing it on threat of violence, and will comply only while that threat is evident—after which, they'll likely go back to their previous behavior as soon as they think they can get away with it.
 
 ### Negotiation Stats
 
@@ -90,7 +90,7 @@ Arguments that appeal to a [benevolence](../negotiation/benevolence.md) [motivat
 
 An [NPC](../rule/general/npc.md) with the [discovery](../negotiation/discovery.md) [motivation](../rule/negotiation/motivation.md) wants to learn new lore, explore forgotten places, break ground with new experiments, or uncover artifacts lost to time. Their curiosity and quest for knowledge might be driven by a specific goal, such as seeking the cure for a rare disease or a portal to a specific far-off world. Or they could be a naturally inquisitive person who simply wants to understand all they can about the timescape.
 
-An [NPC](../rule/general/npc.md) with the [discovery](../negotiation/discovery.md) [pitfall](../rule/negotiation/pitfall.md) has no [interest](../rule/negotiation/interest.md) in finding new places, peoples, or ideas. It might be that the unknown scares them or makes them so uncomfortable that they'd rather remain ignorant. Alternatively, a previous pursuit of discovery might have turned out poorly for them.
+An [NPC](../rule/general/npc.md) with the [discovery](../negotiation/discovery.md) [pitfall](../rule/negotiation/pitfall.md) has no interest in finding new places, peoples, or ideas. It might be that the unknown scares them or makes them so uncomfortable that they'd rather remain ignorant. Alternatively, a previous pursuit of discovery might have turned out poorly for them.
 
 Arguments that appeal to a [discovery](../negotiation/discovery.md) [motivation](../rule/negotiation/motivation.md) contend that striking a deal with the heroes will allow the [NPC](../rule/general/npc.md) to gain new knowledge or acquire unique property. Example arguments include the following:
 
@@ -114,7 +114,7 @@ An [NPC](../rule/general/npc.md) with the [greed](../negotiation/greed.md) [moti
 
 Greed-driven [NPCs](../rule/general/npc.md) might share their wealth with a select group of people they love, such as a noble lord who indulges his children's every desire. Some [NPCs](../rule/general/npc.md) might be greedy for resources other than money, such as a demon who wants to collect and devour souls, or a troll lord who hungers endlessly for the flesh of others.
 
-An [NPC](../rule/general/npc.md) with the [greed](../negotiation/greed.md) [pitfall](../rule/negotiation/pitfall.md) has no [interest](../rule/negotiation/interest.md) in accumulating wealth or other resources, and becomes offended if anyone tries to buy their partnership. They hold their ideals above material desires.
+An [NPC](../rule/general/npc.md) with the [greed](../negotiation/greed.md) [pitfall](../rule/negotiation/pitfall.md) has no interest in accumulating wealth or other resources, and becomes offended if anyone tries to buy their partnership. They hold their ideals above material desires.
 
 Arguments that appeal to a greed [motivation](../rule/negotiation/motivation.md) contend that helping the heroes will increase the [NPC](../rule/general/npc.md)'s wealth or assets. Example arguments include the following:
 
@@ -127,7 +127,7 @@ An [NPC](../rule/general/npc.md) with the [higher authority](../negotiation/high
 
 An [NPC](../rule/general/npc.md) with the [higher authority](../negotiation/higher-authority.md) [pitfall](../rule/negotiation/pitfall.md) scoffs at the idea of serving another. The [NPC](../rule/general/npc.md) might not believe that all people should be free, but they certainly believe that they personally shouldn't have to answer to anyone.
 
-Arguments that appeal to a higher authority [motivation](../rule/negotiation/motivation.md) contend that it's in the [interest](../rule/negotiation/interest.md) of the higher authority for the [NPC](../rule/general/npc.md) to strike a deal with the heroes. A hero might even tell the [NPC](../rule/general/npc.md) that if the higher authority were in the [NPC](../rule/general/npc.md)'s position, they would take the deal. Example arguments include the following:
+Arguments that appeal to a higher authority [motivation](../rule/negotiation/motivation.md) contend that it's in the interest of the higher authority for the [NPC](../rule/general/npc.md) to strike a deal with the heroes. A hero might even tell the [NPC](../rule/general/npc.md) that if the higher authority were in the [NPC](../rule/general/npc.md)'s position, they would take the deal. Example arguments include the following:
 
 - "All great creations honor your god, Malus. If you teach me to forge the Hammer of Azdul, that will be a great honor to bestow upon your god."
 - "You know what Jarith the Bold would do? He'd guide us through the vast wasteland of the desert to reach the tower. Will you be our Jarith?"
@@ -136,7 +136,7 @@ Arguments that appeal to a higher authority [motivation](../rule/negotiation/mot
 
 An [NPC](../rule/general/npc.md) with the [justice](../negotiation/justice.md) [motivation](../rule/negotiation/motivation.md) wants to see the righteous rewarded and the wicked punished, however subjective their sense of who or what is good and evil. A priest who venerates a god of nature might believe that all who protect plants and animals are righteous, and that those who harvest natural resources as miners and lumberjacks do must die. Having a justice [motivation](../rule/negotiation/motivation.md) doesn't necessarily make an [NPC](../rule/general/npc.md) kind or charitable.
 
-An [NPC](../rule/general/npc.md) with the [justice](../negotiation/justice.md) [pitfall](../rule/negotiation/pitfall.md) doesn't believe that the timescape is an inherently just place, and has no [interest](../rule/negotiation/interest.md) in making it one. The world is eternal conflict, there is no such thing as justice, and anyone who thinks otherwise is a naive fool.
+An [NPC](../rule/general/npc.md) with the [justice](../negotiation/justice.md) [pitfall](../rule/negotiation/pitfall.md) doesn't believe that the timescape is an inherently just place, and has no interest in making it one. The world is eternal conflict, there is no such thing as justice, and anyone who thinks otherwise is a naive fool.
 
 Arguments that appeal to a justice [motivation](../rule/negotiation/motivation.md) position the heroes on the good side of an [NPC](../rule/general/npc.md)'s sense of right and wrong. Example arguments include the following:
 
@@ -163,13 +163,13 @@ An [NPC](../rule/general/npc.md) with the [peace](../negotiation/peace.md) [pitf
 Arguments that appeal to a peace [motivation](../rule/negotiation/motivation.md) contend that helping the heroes will earn the [NPC](../rule/general/npc.md) some peace, at least for a little while. Example arguments include the following:
 
 - "You have a good thing going here. A little burgling of nobles, some alcohol smuggling, and some illegal gambling dens. No one's getting hurt, but Constable Cofax is closing in on you. We could redirect him toward some real danger to the community, if you can help us set a trap for the Watchmaker."
-- "I know you don't sell to outsiders, but we need that helm. I'm going to use it to [turn](../rule/combat/turn.md) back a group of hobgoblins marching this way. They're not going to be as friendly as us."
+- "I know you don't sell to outsiders, but we need that helm. I'm going to use it to turn back a group of hobgoblins marching this way. They're not going to be as friendly as us."
 
 ##### Power {data-scc="mcdm.heroes.v1/negotiation/power"}
 
 An [NPC](../rule/general/npc.md) with the [power](../negotiation/power.md) [motivation](../rule/negotiation/motivation.md) covets the authority of others. They want to increase their influence, no matter how great it already is, and maintain their domain. They might seek power through conquering others, the collection of artifacts, or through the infusion of [supernatural](../rule/general/supernatural.md) rituals—though why choose one method when all three together achieve the best results? Some such [NPCs](../rule/general/npc.md) are world-traversing tyrants, but the petty administrators of village organizations and shrines can covet power just as hungrily.
 
-An [NPC](../rule/general/npc.md) with the [power](../negotiation/power.md) [pitfall](../rule/negotiation/pitfall.md) has no [interest](../rule/negotiation/interest.md) in authority for themself. They might respect the authority of others, but they hate the thought of ruling over other people and roundly reject any suggestion of the idea.
+An [NPC](../rule/general/npc.md) with the [power](../negotiation/power.md) [pitfall](../rule/negotiation/pitfall.md) has no interest in authority for themself. They might respect the authority of others, but they hate the thought of ruling over other people and roundly reject any suggestion of the idea.
 
 Arguments that appeal to a power [motivation](../rule/negotiation/motivation.md) contend that working with the heroes will increase or protect the [NPC](../rule/general/npc.md)'s power. Example arguments include the following:
 
@@ -202,7 +202,7 @@ Arguments that appeal to the [revelry](../negotiation/revelry.md) [motivation](.
 
 ##### Vengeance {data-scc="mcdm.heroes.v1/negotiation/vengeance"}
 
-An [NPC](../rule/general/npc.md) with the [vengeance](../negotiation/vengeance.md) [motivation](../rule/negotiation/motivation.md) wants to harm another who has hurt them. Their desire for revenge could be proportional to the harm that was inflicted upon them, or they might wish to pay back their pain with [interest](../rule/negotiation/interest.md). In some cases, a desire for vengeance can be satisfied only by the death of another, but an [NPC](../rule/general/npc.md) might wish to pay back their own suffering with embarrassment, career failure, or some other less permanent pain.
+An [NPC](../rule/general/npc.md) with the [vengeance](../negotiation/vengeance.md) [motivation](../rule/negotiation/motivation.md) wants to harm another who has hurt them. Their desire for revenge could be proportional to the harm that was inflicted upon them, or they might wish to pay back their pain with interest. In some cases, a desire for vengeance can be satisfied only by the death of another, but an [NPC](../rule/general/npc.md) might wish to pay back their own suffering with embarrassment, career failure, or some other less permanent pain.
 
 An [NPC](../rule/general/npc.md) with the [vengeance](../negotiation/vengeance.md) [pitfall](../rule/negotiation/pitfall.md) believes that revenge solves nothing. They might have gained this belief firsthand, or they might simply not have the ambition to seek revenge—and they take a dim view of others who do.
 
@@ -213,13 +213,13 @@ Arguments that appeal to the [vengeance](../negotiation/vengeance.md) [motivatio
 
 > **[NPCs](../rule/general/npc.md) Change Over Time**
 >
-> Just like the heroes, [NPCs](../rule/general/npc.md) in negotiations are complex individuals who can change over time. It's possible that the heroes might have to negotiate with the same [NPC](../rule/general/npc.md) for several different favors during the course of a campaign, over which time the [NPC](../rule/general/npc.md)'s [motivations](../rule/negotiation/motivation.md) and [pitfalls](../rule/negotiation/pitfall.md) might change. If the heroes [turn](../rule/combat/turn.md) a bandit captain with the [greed](../negotiation/greed.md) and [power](../negotiation/power.md) [motivations](../rule/negotiation/motivation.md) into a temporary ally, that criminal might learn from them, changing their ways to rob only those who exploit the poor and giving those earnings to people in need. The next time the heroes negotiate with the bandit captain, they have the [benevolence](../negotiation/benevolence.md) and [protection](../negotiation/protection.md) [motivations](../rule/negotiation/motivation.md).
+> Just like the heroes, [NPCs](../rule/general/npc.md) in negotiations are complex individuals who can change over time. It's possible that the heroes might have to negotiate with the same [NPC](../rule/general/npc.md) for several different favors during the course of a campaign, over which time the [NPC](../rule/general/npc.md)'s [motivations](../rule/negotiation/motivation.md) and [pitfalls](../rule/negotiation/pitfall.md) might change. If the heroes turn a bandit captain with the [greed](../negotiation/greed.md) and [power](../negotiation/power.md) [motivations](../rule/negotiation/motivation.md) into a temporary ally, that criminal might learn from them, changing their ways to rob only those who exploit the poor and giving those earnings to people in need. The next time the heroes negotiate with the bandit captain, they have the [benevolence](../negotiation/benevolence.md) and [protection](../negotiation/protection.md) [motivations](../rule/negotiation/motivation.md).
 
 ### Opening a Negotiation {data-scc="mcdm.heroes.v1/rule.negotiation/opening"}
 
 A negotiation begins when the heroes ask something of an [NPC](../rule/general/npc.md) and the Director deems that the circumstances require a negotiation. Those circumstances always involve the heroes requiring assistance that could change the course of the adventure, and having the [NPC](../rule/general/npc.md) conflicted about working with them. Unlike combat, which can be thrust upon the heroes by violent allies or unexpected circumstances, the heroes must be the ones to willingly start a negotiation. Characters must want something from an [NPC](../rule/general/npc.md). Otherwise they have no reason to negotiate!
 
-The Director can decide that an [NPC](../rule/general/npc.md) who has something the players want could show up at their door and ask if the heroes want to negotiate. But it's always okay for the characters to say, "Not [interest](../rule/negotiation/interest.md)ed," and refuse to do so.
+The Director can decide that an [NPC](../rule/general/npc.md) who has something the players want could show up at their door and ask if the heroes want to negotiate. But it's always okay for the characters to say, "Not interested," and refuse to do so.
 
 #### Stop Combat, Start Negotiation
 
@@ -260,7 +260,7 @@ While the heroes can discover an [NPC](../rule/general/npc.md)'s [motivations](.
 
 ### Making Arguments {data-scc="mcdm.heroes.v1/rule.negotiation/argument"}
 
-As part of their initial request to an [NPC](../rule/general/npc.md) in a negotiation, a hero makes an argument as to why the [NPC](../rule/general/npc.md) should give the heroes what they want. The hero might offer to do something in exchange as part of their argument, such as clearing bandits from a forest, handing over a piece of treasure, or slaying a dragon for the [NPC](../rule/general/npc.md). Or instead of offering something, the hero could attempt to convince the [NPC](../rule/general/npc.md) that it's in their own best [interest](../rule/negotiation/interest.md) to help—or even that it's a moral imperative. For example, a hero could appeal to a knight's sense of duty, the potential wealth a mercenary could make, or the final wish of a queen's dearly departed grandmother as part of an argument. [NPCs](../rule/general/npc.md) who admire the heroes are more likely to respond to compliments and buttering up, while those who fear the heroes are more likely to respond to intimidation and awe.
+As part of their initial request to an [NPC](../rule/general/npc.md) in a negotiation, a hero makes an argument as to why the [NPC](../rule/general/npc.md) should give the heroes what they want. The hero might offer to do something in exchange as part of their argument, such as clearing bandits from a forest, handing over a piece of treasure, or slaying a dragon for the [NPC](../rule/general/npc.md). Or instead of offering something, the hero could attempt to convince the [NPC](../rule/general/npc.md) that it's in their own best interest to help—or even that it's a moral imperative. For example, a hero could appeal to a knight's sense of duty, the potential wealth a mercenary could make, or the final wish of a queen's dearly departed grandmother as part of an argument. [NPCs](../rule/general/npc.md) who admire the heroes are more likely to respond to compliments and buttering up, while those who fear the heroes are more likely to respond to intimidation and awe.
 
 Arguments need a justification as to why they're true. "Helping us defeat Lord Saxton is good for you in the long run," is half an argument, but the hero also needs to explain why this is the case. "Helping us defeat Lord Saxton is good for you in the long run, because we know he's coming for your kingdom after Bedegar falls!" If a hero makes half an argument, the [NPC](../rule/general/npc.md) might follow up with questions such as, "Why do you say that?" or "What makes you think that's true?" to get the full argument from them.
 
@@ -334,11 +334,11 @@ If a hero has enough [Renown](../rule/resource/renown.md) for their score to inf
 | 4          | Assassin, baron, locally famous entertainer                 |
 | 5          | Captain of the watch in a large city, high priest, viscount |
 | 6          | Count, warlord                                              |
-| 7          | Marquis, world-[renown](../rule/resource/renown.md)ed entertainer                         |
+| 7          | Marquis, world-renowned entertainer                         |
 | 8          | Duke, spymaster                                             |
 | 9          | Archmage, prince                                            |
 | 10         | Demon lord, monarch                                         |
-| 11         | Archdevil, archfey, [demigod](../title/demigod.md)                                 |
+| 11         | Archdevil, archfey, demigod                                 |
 | 12         | Deity, titan                                                |
 
 ##### Influencing Tests
@@ -351,7 +351,7 @@ After a hero makes an argument, an [NPC](../rule/general/npc.md) responds in one
 
 - An [NPC](../rule/general/npc.md) responds positively if the heroes increase the [NPC](../rule/general/npc.md)'s [interest](../rule/negotiation/interest.md). "That's an excellent point." "You've given me much to consider." "Fair enough." "Makes sense to me."
 - An [NPC](../rule/general/npc.md) responds negatively if the heroes decrease their [interest](../rule/negotiation/interest.md). "I don't buy that." "Poppycock!" "I hear you, but I disagree." "That's not going to sway me."
-- An [NPC](../rule/general/npc.md) responds with im[patience](../rule/negotiation/patience.md) if the heroes fail to increase or decrease their [interest](../rule/negotiation/interest.md). "I've heard that before." "Are you going to offer me anything real?" "This debate is tiresome." "BORING!"
+- An [NPC](../rule/general/npc.md) responds with impatience if the heroes fail to increase or decrease their [interest](../rule/negotiation/interest.md). "I've heard that before." "Are you going to offer me anything real?" "This debate is tiresome." "BORING!"
 
 Unless the [NPC](../rule/general/npc.md) is deceitful, it should be clear to the heroes if their argument helped convince the [NPC](../rule/general/npc.md), if they need to take a new approach, or if the argument actually did more harm than good.
 
@@ -421,7 +421,7 @@ Zola is neutral toward the heroes when the negotiation begins. She knows them on
 >
 > ###### Pitfall
 >
-> **Higher Authority:** Zola has no [interest](../rule/negotiation/interest.md) in serving anyone other than herself, and she scoffs at the suggestion of taking orders.
+> **Higher Authority:** Zola has no interest in serving anyone other than herself, and she scoffs at the suggestion of taking orders.
 >
 > **Revelry:** Zola is all business and has no time for frivolity, especially while living under Saxton's threat.
 
@@ -433,7 +433,7 @@ Zola is glad that people are finally opposing Lord Saxton, but is angry that no 
 
 Here's how the negotiation with Zola might play out.
 
-**Director (Djordi):** *The windows are boarded up, allowing no light to enter the seemingly abandoned Goat's Eye tavern. The whole place smells of charred wood, evidence of the fire that burned most of the building's interior three years ago. As the door shuts behind you, light from a hooded lantern on the opposite side of the tavern suddenly fills the room. Amid the blackened walls and pillars, you note where six burly ruffians flank your group on both sides. The [human](../ancestry/human.md) holding the lantern smiles. "Welcome. I'm Zola. Willoughby told me you were coming. Have a seat." She motions to a few crates ar[ranged](../rule/combat/ranged.md) in a circle around a wide barrel.*
+**Director (Djordi):** *The windows are boarded up, allowing no light to enter the seemingly abandoned Goat's Eye tavern. The whole place smells of charred wood, evidence of the fire that burned most of the building's interior three years ago. As the door shuts behind you, light from a hooded lantern on the opposite side of the tavern suddenly fills the room. Amid the blackened walls and pillars, you note where six burly ruffians flank your group on both sides. The [human](../ancestry/human.md) holding the lantern smiles. "Welcome. I'm Zola. Willoughby told me you were coming. Have a seat." She motions to a few crates arranged in a circle around a wide barrel.*
 
 **James (playing Korvo, a [shadow](../class/shadow.md)):** *I have a seat and say, "Korvo at your service, Ms. Honeycut. And these here are the finest companions a [polder](../ancestry/polder.md) could ask for: Linn, Jorn, and Val."*
 

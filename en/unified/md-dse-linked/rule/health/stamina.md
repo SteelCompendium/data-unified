@@ -9,7 +9,7 @@ source: mcdm.heroes.v1
 type: rule
 ---
 
-Your hero's survivability is represented by your Stamina. Think of Stamina as a combination of a creature's physical vitality and their overall energy for dodging and resisting incoming blows, spells, and other violence. It's not that every instance of [damage](../damage/damage.md) deals a [bleeding](../../condition/bleeding.md) wound to you, but that each one chips away at your ability to fight effectively. One attack might make you sweat as you leap back to avoid an arrow, while another might graze your elbow with a dagger nick, leaving a dull, distracting pain. Eventually, this draining of energy leaves you open for bigger blows that can truly harm your body—or possibly kill you.
+Your hero's survivability is represented by your Stamina. Think of Stamina as a combination of a creature's physical vitality and their overall energy for dodging and resisting incoming blows, spells, and other violence. It's not that every instance of [damage](../damage/damage.md) deals a bleeding wound to you, but that each one chips away at your ability to fight effectively. One attack might make you sweat as you leap back to avoid an arrow, while another might graze your elbow with a dagger nick, leaving a dull, distracting pain. Eventually, this draining of energy leaves you open for bigger blows that can truly harm your body—or possibly kill you.
 
 After any [damage](../damage/damage.md) you take is reduced by [damage immunity](../damage/damage-immunity.md) or other effects, your Stamina is reduced by an amount equal to the remaining [damage](../damage/damage.md). Some effects can also reduce your Stamina maximum, limiting the amount of Stamina you can regain.
 
@@ -31,4 +31,4 @@ Heroes remain unconscious for 1 hour if no one does anything to wake them. After
 
 ##### Unconscious
 
-While you are unconscious, you can't take main actions, maneuvers, [triggered actions](../combat/triggered-action.md), free [triggered actions](../combat/triggered-action.md), or [free maneuvers](../combat/free-maneuver.md); your [speed](../character/speed.md) is 0; you are unaware of your surroundings; and you [are prone](../../condition/prone.md). [Ability rolls](../dice/ability-roll.md) against you have a double [edge](../dice/edge.md). If you wake up from being unconscious, you can stand up from prone as a [free maneuver](../combat/free-maneuver.md).
+While you are unconscious, you can't take main actions, maneuvers, [triggered actions](../combat/triggered-action.md), free [triggered actions](../combat/triggered-action.md), or [free maneuvers](../combat/free-maneuver.md); your [speed](../character/speed.md) is 0; you are unaware of your surroundings; and you are [prone](../../condition/prone.md). [Ability rolls](../dice/ability-roll.md) against you have a double [edge](../dice/edge.md). If you wake up from being unconscious, you can stand up from prone as a [free maneuver](../combat/free-maneuver.md).

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: You gain one skill of your choice.
 feature_type: feature
 file_basename: skill
 file_dpath: feature/conduit/level-7
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: You gain one skill of your choice.
     level: "7"
     name: Skill
     scc: mcdm.heroes.v1/feature.conduit.level-7/skill

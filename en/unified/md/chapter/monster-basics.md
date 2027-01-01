@@ -57,12 +57,12 @@ For certain groups of players, imagining monsters beyond their game definition i
 > 
 > Discussions of monsters, guidelines for encounter design, and the monster stat blocks that fill this book refer to the core rules of the game laid down in *Draw Steel: Heroes*. You can find information in that book on specific topics as follows:
 > 
-> - [Power rolls](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), [edges](scc.v1:mcdm.heroes.v1/rule.dice/edge) and [banes](scc.v1:mcdm.heroes.v1/rule.dice/bane), [Recoveries](scc.v1:mcdm.heroes.v1/rule.health/recoveries), [respites](scc.v1:mcdm.heroes.v1/rule.resource/respite), [Victories](scc.v1:mcdm.heroes.v1/rule.resource/victories), [Orden](scc.v1:mcdm.heroes.v1/rule.world/orden), [Vasloria](scc.v1:mcdm.heroes.v1/rule.world/vasloria), the timescape: Chapter 1: The Basics
-> - Languages: Chapter 4: Background
-> - Abilities, [conditions](scc.v1:mcdm.heroes.v1/rule.combat/condition), [potencies](scc.v1:mcdm.heroes.v1/rule.character/potency), [surges](scc.v1:mcdm.heroes.v1/rule.resource/surge): Chapter 5: Classes
-> - Actions and maneuvers, creature [size](scc.v1:mcdm.heroes.v1/rule.character/size), damage and [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), dying and death, movement and [forced movement](scc.v1:mcdm.heroes.v1/movement/forced-movement), [high ground](scc.v1:mcdm.heroes.v1/movement/high-ground), [winded](scc.v1:mcdm.heroes.v1/rule.health/winded), [suffocating](scc.v1:mcdm.heroes.v1/rule.health/suffocating): Chapter 10: Combat
-> - Discovering Lore, Finding a Cure, Crafting Treasures: Chapter 12: Downtime Projects
-> - Supernatural treasures: Chapter 13: Rewards
+> - [Power rolls](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), [edges](scc.v1:mcdm.heroes.v1/rule.dice/edge) and [banes](scc.v1:mcdm.heroes.v1/rule.dice/bane), [Recoveries](scc.v1:mcdm.heroes.v1/rule.health/recoveries), [respites](scc.v1:mcdm.heroes.v1/rule.resource/respite), [Victories](scc.v1:mcdm.heroes.v1/rule.resource/victories), [Orden](scc.v1:mcdm.heroes.v1/rule.world/orden), [Vasloria](scc.v1:mcdm.heroes.v1/rule.world/vasloria), the timescape: Chapter 1: [The Basics](scc.v1:mcdm.heroes.v1/chapter/the-basics)
+> - Languages: Chapter 4: [Background](scc.v1:mcdm.heroes.v1/chapter/background)
+> - Abilities, [conditions](scc.v1:mcdm.heroes.v1/rule.combat/condition), [potencies](scc.v1:mcdm.heroes.v1/rule.character/potency), [surges](scc.v1:mcdm.heroes.v1/rule.resource/surge): Chapter 5: [Classes](scc.v1:mcdm.heroes.v1/chapter/classes)
+> - Actions and maneuvers, creature [size](scc.v1:mcdm.heroes.v1/rule.character/size), damage and [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina), dying and death, movement and [forced movement](scc.v1:mcdm.heroes.v1/movement/forced-movement), [high ground](scc.v1:mcdm.heroes.v1/movement/high-ground), [winded](scc.v1:mcdm.heroes.v1/rule.health/winded), [suffocating](scc.v1:mcdm.heroes.v1/rule.health/suffocating): Chapter 10: [Combat](scc.v1:mcdm.heroes.v1/chapter/combat)
+> - [Discovering Lore](scc.v1:mcdm.heroes.v1/project/discover-lore), [Finding a Cure](scc.v1:mcdm.heroes.v1/project/find-a-cure), [Crafting Treasures](scc.v1:mcdm.heroes.v1/project/craft-treasure): Chapter 12: [Downtime Projects](scc.v1:mcdm.heroes.v1/chapter/downtime-projects)
+> - Supernatural treasures: Chapter 13: [Rewards](scc.v1:mcdm.heroes.v1/chapter/rewards)
 
 ### Monster Basics
 
@@ -94,7 +94,7 @@ A creature's role appears after their level and organization in their stat block
 
 #### Creatures Who Defend
 
-A creature who takes the Defend main action (see Chapter 10: Combat of *Draw Steel: Heroes*) can't take additional main actions on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn). This means that if a creature has already taken a main action on their turn, they can't also take the Defend main action. This applies even if the creature is granted an additional main action on their turn, unless they are specifically granted the ability to take the Defend main action.
+A creature who takes the Defend main action (see Chapter 10: [Combat](scc.v1:mcdm.heroes.v1/chapter/combat) of *Draw Steel: Heroes*) can't take additional main actions on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn). This means that if a creature has already taken a main action on their turn, they can't also take the Defend main action. This applies even if the creature is granted an additional main action on their turn, unless they are specifically granted the ability to take the Defend main action.
 
 #### Creatures Who Grab
 
@@ -128,11 +128,11 @@ Whenever a minion squad's [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) p
 
 If a minion takes damage from any source except an [area effect](scc.v1:mcdm.heroes.v1/rule.combat/area-of-effect) (including abilities with the Area keyword) and that damage reduces a minion squad's [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) pool by an amount of damage equal to the Stamina of two or more minions, multiple minions are taken out by the damage. After dropping any minions who took the damage first, the minions nearest to those taken out suffer the same fate.
 
-Allow the player to narrate how their hero takes out additional minions killed by a single attack. For instance, if a goblin spinecleaver takes 12 damage from a fury's Brutal Slam ability, maybe the minions surround the hero, who makes a brutal weapon [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) that cuts through multiple [targets](scc.v1:mcdm.heroes.v1/rule.combat/target) with a single action. Maybe the body of the original target is hurled into an unfortunate ally. Maybe additional minions affected by a single-target strike pass out from fright! Taking out multiple minions is a chance to play up the cinematic aspect of the game.
+Allow the player to narrate how their hero takes out additional minions killed by a single attack. For instance, if a goblin spinecleaver takes 12 damage from a [fury's](scc.v1:mcdm.heroes.v1/class/fury) [Brutal Slam](scc.v1:mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam) ability, maybe the minions surround the hero, who makes a brutal weapon [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) that cuts through multiple [targets](scc.v1:mcdm.heroes.v1/rule.combat/target) with a single action. Maybe the body of the original target is hurled into an unfortunate ally. Maybe additional minions affected by a single-target strike pass out from fright! Taking out multiple minions is a chance to play up the cinematic aspect of the game.
 
 ##### Minions and Area Effects
 
-Minion squads are particularly susceptible to damage-dealing [area](scc.v1:mcdm.heroes.v1/rule.combat/area-of-effect) abilities that target multiple creatures, because the minion squad's [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) pool takes damage each time an individual minion takes damage. However, such area effects can kill only those minions who are in the area. For example, a [tier](scc.v1:mcdm.heroes.v1/rule.dice/tier-outcome) 3 outcome for the talent's Incinerate ability deals 6 fire damage to each [target](scc.v1:mcdm.heroes.v1/rule.combat/target) in its area. If three goblin spinecleavers with Stamina 5 are caught in the area, the minion pool loses 15 Stamina instead of 18, leaving the other minions in the squad unscathed.
+Minion squads are particularly susceptible to damage-dealing [area](scc.v1:mcdm.heroes.v1/rule.combat/area-of-effect) abilities that target multiple creatures, because the minion squad's [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) pool takes damage each time an individual minion takes damage. However, such area effects can kill only those minions who are in the area. For example, a [tier](scc.v1:mcdm.heroes.v1/rule.dice/tier-outcome) 3 outcome for the [talent's](scc.v1:mcdm.heroes.v1/class/talent) [Incinerate](scc.v1:mcdm.heroes.v1/feature.ability.talent.level-1/incinerate) ability deals 6 fire damage to each [target](scc.v1:mcdm.heroes.v1/rule.combat/target) in its area. If three goblin spinecleavers with Stamina 5 are caught in the area, the minion pool loses 15 Stamina instead of 18, leaving the other minions in the squad unscathed.
 
 ##### Minion Weakness and Immunity
 
@@ -484,7 +484,7 @@ You don't have to be a master artist to create a great tactical map. You can use
 
 ### Encounter Objectives
 
-Specific objectives for combat encounters let you create and run fights that are about more than characters hacking down their foes to the last point of Stamina. Chapter 10: Combat in *Draw Steel: Heroes* gives an overview of different combat objectives you can set for the heroes to achieve during an encounter, setting out what's achievable in each objective so the players know what's expected of them. This section breaks out those objectives in detail, providing examples you can use and modify for your games.
+Specific objectives for combat encounters let you create and run fights that are about more than characters hacking down their foes to the last point of Stamina. Chapter 10: [Combat](scc.v1:mcdm.heroes.v1/chapter/combat) in *Draw Steel: Heroes* gives an overview of different combat objectives you can set for the heroes to achieve during an encounter, setting out what's achievable in each objective so the players know what's expected of them. This section breaks out those objectives in detail, providing examples you can use and modify for your games.
 
 If your encounter has an objective, start with the objective first and then pick enemies who can best make that objective a fun challenge for the heroes. Each objective gives advice regarding the types of monsters who fit well into the objective, but it's just advice. The encounter map you choose and the specific heroes you're preparing for might suggest better choices.
 
@@ -493,7 +493,7 @@ The writeup for each of these objectives includes the following sections:
 - **Monster Roles and Organization** tells you which types of creatures are best used in the encounter.
 - **Map Advice** covers what to think about when selecting a map for an encounter.
 - **Difficulty Modifier** tells you how the objective can change an encounter's difficulty, typically increasing or decreasing the difficulty by one level (for instance, from standard to hard or standard to easy).
-- **Success Condition** details what the heroes must do to win the day. When a success condition is met, the heroes' enemies flee or surrender, or you can utilize the dramatic finish or event ending encounter-end options described in Chapter 10: Combat of *Draw Steel: Heroes*.
+- **Success Condition** details what the heroes must do to win the day. When a success condition is met, the heroes' enemies flee or surrender, or you can utilize the dramatic finish or event ending encounter-end options described in Chapter 10: [Combat](scc.v1:mcdm.heroes.v1/chapter/combat) of *Draw Steel: Heroes*.
 - **Victories** tells you how many Victories each hero earns for completing the encounter, based on the encounter's difficulty.
 - **Failure Condition** sets out what happens when the heroes have failed and the enemies win.
 
@@ -929,7 +929,7 @@ Monster stat blocks in *Draw Steel* are designed to be effective. Most of the ti
 
 #### Remember Default Maneuvers
 
-Non-[minion](scc.v1:mcdm.monsters.v1/rule.organization/minion) creatures can use a main action AND a maneuver on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), while minions can choose between one or the other. If a creature doesn't have a maneuver in their stat block, remember that they can always use the [Grab](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/grab), [Hide](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/hide), or [Knockback](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/knockback) maneuvers (see Chapter 10: Combat in *Draw Steel: Heroes*), just like the heroes can!
+Non-[minion](scc.v1:mcdm.monsters.v1/rule.organization/minion) creatures can use a main action AND a maneuver on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), while minions can choose between one or the other. If a creature doesn't have a maneuver in their stat block, remember that they can always use the [Grab](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/grab), [Hide](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/hide), or [Knockback](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/knockback) maneuvers (see Chapter 10: [Combat](scc.v1:mcdm.heroes.v1/chapter/combat) in *Draw Steel: Heroes*), just like the heroes can!
 
 #### Keep Creatures Moving
 
@@ -953,7 +953,7 @@ It might be tempting to keep a flying monster far out of reach of the heroes, or
 
 #### Choose Your Ending
 
-You can end combat with a dramatic finish, which lets the heroes get in on the narrative fun, or an event ending. See Chapter 10: Combat in *Draw Steel: Heroes* for more information.
+You can end combat with a dramatic finish, which lets the heroes get in on the narrative fun, or an event ending. See Chapter 10: [Combat](scc.v1:mcdm.heroes.v1/chapter/combat) in *Draw Steel: Heroes* for more information.
 
 #### Allow Heroes to Flee
 

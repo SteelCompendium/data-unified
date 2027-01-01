@@ -13,7 +13,7 @@ At a distance, a lightbender looks akin to a regular lion, but closer inspection
 
 #### Ghostly Echoes
 
-Lightbenders can also bend the sounds they make, enabling them to almost completely disappear during a hunt. Many can delay their footsteps to slip into a silent prowl, while others might throw a guttural trill across a field to lure prey out of hiding. The lightbenders' illusory mastery was said to inspire several techniques taught to shadows within the College of the Harlequin Mask.
+Lightbenders can also bend the sounds they make, enabling them to almost completely disappear during a hunt. Many can delay their footsteps to slip into a silent prowl, while others might throw a guttural trill across a field to lure prey out of hiding. The lightbenders' illusory mastery was said to inspire several techniques taught to [shadows](scc.v1:mcdm.heroes.v1/class/shadow) within the College of the Harlequin Mask.
 
 #### Protective Companions
 

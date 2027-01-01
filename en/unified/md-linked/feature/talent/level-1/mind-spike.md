@@ -1,5 +1,7 @@
 ---
 class: talent
+effects:
+    - effect: You have the following ability, which can be used as a [ranged](../../../rule/combat/ranged.md) [free strike](../../common/main-actions/free-strike.md).
 level: "1"
 name: Mind Spike
 scc: mcdm.heroes.v1/feature.talent.level-1/mind-spike

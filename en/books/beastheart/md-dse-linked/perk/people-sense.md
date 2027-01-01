@@ -11,4 +11,4 @@ source: mcdm.beastheart.v1
 type: perk
 ---
 
-Whenever you or your companion makes a test to determine a creature's motives, emotions, or body language while within 5 squares of each other, your partner can make the same test as a free triggered action. You both use the higher result.
+Whenever you or your [companion](../feature/beastheart/level-1/companion.md) makes a [test](../rule/test/test.md) to determine a creature's motives, emotions, or body language while within 5 squares of each other, your partner can make the same [test](../rule/test/test.md) as a free [triggered action](../rule/combat/triggered-action.md). You both use the higher result.

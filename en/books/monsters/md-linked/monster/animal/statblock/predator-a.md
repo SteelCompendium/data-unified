@@ -36,7 +36,7 @@ type: statblock
 >
 > - **≤11:** 7 damage
 > - **12-16:** 10 damage; M < 1 [prone](../../../condition/prone.md)
-> - **17+:** 13 damage; M < 1 [prone](../../../condition/prone.md)
+> - **17+:** 13 damage; M < 2 [prone](../../../condition/prone.md)
 
 > 👤 **Ready to Strike**
 >

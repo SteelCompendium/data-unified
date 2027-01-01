@@ -31,7 +31,7 @@ content: |-
 
     It's possible to move a creature or object of a larger [size](scc.v1:mcdm.heroes.v1/rule.character/size) into several creatures of a smaller [size](scc.v1:mcdm.heroes.v1/rule.character/size) at the same time. When this happens, the larger creature in the collision takes damage only once, not once for each smaller creature they slam into.
 
-    If a creature is killed by damage from an ability or effect that also [force move](scc.v1:mcdm.heroes.v1/movement/forced-movement)s them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
+    If a creature is killed by damage from an ability or effect that also [force moves](scc.v1:mcdm.heroes.v1/movement/forced-movement) them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
 
     You can [force move](scc.v1:mcdm.heroes.v1/movement/forced-movement) another creature into yourself with a pull or a slide.
 

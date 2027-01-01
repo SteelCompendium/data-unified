@@ -10,7 +10,7 @@
           "roll": "Power Roll + 2",
           "tier1": "7 damage",
           "tier2": "10 damage; M \u003c 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)",
-          "tier3": "13 damage; M \u003c 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)"
+          "tier3": "13 damage; M \u003c 2 [prone](scc.v1:mcdm.heroes.v1/condition/prone)"
         }
       ],
       "feature_type": "ability",

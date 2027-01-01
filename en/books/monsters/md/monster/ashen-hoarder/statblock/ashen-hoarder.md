@@ -1,5 +1,5 @@
 ---
-agility: -1
+agility: -2
 ev: "72"
 free_strike: 6
 intuition: 0
@@ -27,7 +27,7 @@ weaknesses:
 |:-----------------:|:----------------------:|:------------------:|:---------------------:|:------------------------:|
 |   **3**<br>Size   |     **8**<br>Speed     | **350**<br>Stamina |  **3**<br>Stability   |   **6**<br>Free Strike   |
 | **-**<br>Immunity | **Burrow**<br>Movement |         -          | **-**<br>With Captain |  **Holy 5**<br>Weakness  |
-|  **+4**<br>Might  |   **-1**<br>Agility    |  **-2**<br>Reason  |  **+0**<br>Intuition  |    **-5**<br>Presence    |
+|  **+4**<br>Might  |   **-2**<br>Agility    |  **-2**<br>Reason  |  **+0**<br>Intuition  |    **-5**<br>Presence    |
 
 > ☠️ **Solo Monster**
 >
@@ -47,7 +47,7 @@ weaknesses:
 > - **12-16:** 15 damage; if one target has M < 3 they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends); if the other target has A < 3 they are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
 > - **17+:** 18 damage; M < 4 [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends); A < 2 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
 >
-> **Effect:** The ashen hoarder can have up to two size 1 creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at a time.                                                                              |  |
+> **Effect:** The ashen hoarder can have up to two size 1 creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at a time.
 
 > 🔳 **Corpse Bomb**
 >

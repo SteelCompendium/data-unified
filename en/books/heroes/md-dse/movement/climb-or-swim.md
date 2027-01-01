@@ -28,7 +28,7 @@ While you climb or ride a creature, you gain an [edge](scc.v1:mcdm.heroes.v1/rul
 **[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might) or [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility):**
 
 - **≤11:** You fall off the creature into an unoccupied [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) space of your choice, taking falling damage and landing [prone](scc.v1:mcdm.heroes.v1/condition/prone) as usual (see Falling below).
-- **12-16:** You slide down the creature into an unoccupied [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) space of your choice and don't l[and prone](scc.v1:mcdm.heroes.v1/condition/prone).
+- **12-16:** You slide down the creature into an unoccupied [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) space of your choice and don't land [prone](scc.v1:mcdm.heroes.v1/condition/prone).
 - **17+:** You continue to hold on to the creature.
 
-If you are [knocked prone](scc.v1:mcdm.heroes.v1/condition/prone) while climbing or riding a creature, you fall and l[and prone](scc.v1:mcdm.heroes.v1/condition/prone) in an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) space of your choice, taking damage as usual from the fall.
+If you are [knocked prone](scc.v1:mcdm.heroes.v1/condition/prone) while climbing or riding a creature, you fall and land [prone](scc.v1:mcdm.heroes.v1/condition/prone) in an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) space of your choice, taking damage as usual from the fall.

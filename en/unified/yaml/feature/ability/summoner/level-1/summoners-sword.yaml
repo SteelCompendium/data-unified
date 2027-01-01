@@ -1,3 +1,4 @@
+cost: 5 Essence
 distance: Melee 3
 effects:
     - roll: Power Roll + Reason

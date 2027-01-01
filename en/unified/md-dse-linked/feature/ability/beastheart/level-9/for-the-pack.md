@@ -6,13 +6,13 @@ cost_amount: "11"
 cost_resource: Ferocity
 distance: Self
 effects:
-    - effect: Your companion makes a power roll, which targets each enemy in a 5 burst.
+    - effect: Your companion makes a [power roll](../../../../rule/dice/power-roll.md), which targets each enemy in a 5 [burst](../../../../rule/combat/burst.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 20 cold, fire, lightning, or sonic damage
       tier2: 25 cold, fire, lightning, or sonic damage
       tier3: 30 cold, fire, lightning, or sonic damage
-    - effect: Your companion dies. If you are dead and in the area, you are restored to life with 1 Stamina. You and each ally in the area can spend up to 2 Recoveries.
+    - effect: Your companion dies. If you are dead and in the area, you are restored to life with 1 [Stamina](../../../../rule/health/stamina.md). You and each ally in the area can spend up to 2 [Recoveries](../../../../rule/health/recoveries.md).
       name: Effect
 feature_type: ability
 file_basename: for-the-pack
@@ -26,7 +26,7 @@ keywords:
     - Magic
 level: "9"
 name: For the Pack!
-power_roll_characteristic: Intuition
+power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/for-the-pack
 source: mcdm.beastheart.v1
 subclass: spark
@@ -34,7 +34,7 @@ target: Self
 tier1: 20 cold, fire, lightning, or sonic damage
 tier2: 25 cold, fire, lightning, or sonic damage
 tier3: 30 cold, fire, lightning, or sonic damage
-trigger: After taking damage, your companion is dead or dying.
+trigger: After taking damage, your companion is dead or [dying](../../../../rule/health/dying.md).
 type: ability
 ---
 
@@ -42,13 +42,13 @@ type: ability
 cost: 11 Ferocity
 distance: Self
 effects:
-    - effect: Your companion makes a power roll, which targets each enemy in a 5 burst.
+    - effect: Your companion makes a [power roll](../../../../rule/dice/power-roll.md), which targets each enemy in a 5 [burst](../../../../rule/combat/burst.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 20 cold, fire, lightning, or sonic damage
       tier2: 25 cold, fire, lightning, or sonic damage
       tier3: 30 cold, fire, lightning, or sonic damage
-    - effect: Your companion dies. If you are dead and in the area, you are restored to life with 1 Stamina. You and each ally in the area can spend up to 2 Recoveries.
+    - effect: Your companion dies. If you are dead and in the area, you are restored to life with 1 [Stamina](../../../../rule/health/stamina.md). You and each ally in the area can spend up to 2 [Recoveries](../../../../rule/health/recoveries.md).
       name: Effect
 feature_type: ability
 flavor: They'd tell stories in hushed tones of your companion's last stand—if any of them lived to tell the tale.
@@ -62,13 +62,13 @@ metadata:
     cost: 11 Ferocity
     distance: Self
     effects:
-        - effect: Your companion makes a power roll, which targets each enemy in a 5 burst.
+        - effect: Your companion makes a [power roll](../../../../rule/dice/power-roll.md), which targets each enemy in a 5 [burst](../../../../rule/combat/burst.md).
           name: Effect
-          roll: Power Roll + Intuition
+          roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
           tier1: 20 cold, fire, lightning, or sonic damage
           tier2: 25 cold, fire, lightning, or sonic damage
           tier3: 30 cold, fire, lightning, or sonic damage
-        - effect: Your companion dies. If you are dead and in the area, you are restored to life with 1 Stamina. You and each ally in the area can spend up to 2 Recoveries.
+        - effect: Your companion dies. If you are dead and in the area, you are restored to life with 1 [Stamina](../../../../rule/health/stamina.md). You and each ally in the area can spend up to 2 [Recoveries](../../../../rule/health/recoveries.md).
           name: Effect
     flavor: They'd tell stories in hushed tones of your companion's last stand—if any of them lived to tell the tale.
     keywords:
@@ -77,18 +77,18 @@ metadata:
         - Magic
     level: "9"
     name: For the Pack!
-    power_roll_characteristic: Intuition
+    power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
     scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/for-the-pack
     subclass: spark
     target: Self
     tier1: 20 cold, fire, lightning, or sonic damage
     tier2: 25 cold, fire, lightning, or sonic damage
     tier3: 30 cold, fire, lightning, or sonic damage
-    trigger: After taking damage, your companion is dead or dying.
+    trigger: After taking damage, your companion is dead or [dying](../../../../rule/health/dying.md).
     type: ability
 name: For the Pack!
 target: Self
-trigger: After taking damage, your companion is dead or dying.
+trigger: After taking damage, your companion is dead or [dying](../../../../rule/health/dying.md).
 type: feature
 usage: Free Triggered Action
 ```

@@ -6,7 +6,7 @@ cost_amount: "5"
 cost_resource: Piety
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries), the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
+    - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries), the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
       name: Effect
 feature_type: ability
 file_basename: sacred-bond
@@ -30,7 +30,7 @@ type: ability
 cost: 5 Piety
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries), the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
+    - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries), the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
       name: Effect
 feature_type: ability
 flavor: You forge a divine connection between two creatures.
@@ -43,7 +43,7 @@ metadata:
     cost: 5 Piety
     distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
     effects:
-        - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries), the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
+        - effect: Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries), the other target can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries).
           name: Effect
     flavor: You forge a divine connection between two creatures.
     keywords:

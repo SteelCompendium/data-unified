@@ -7,7 +7,7 @@
       "distance": "Ranged 3",
       "effects": [
         {
-          "effect": "**2d10 + highest characteristic:**",
+          "roll": "2d10 + highest characteristic",
           "tier1": "5 fire damage",
           "tier2": "8 fire damage",
           "tier3": "11 fire damage"

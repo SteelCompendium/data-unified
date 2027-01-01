@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: You always have your ear to the ground, your finger on the pulse. When you start or finish a [respite](../../../rule/resource/respite.md), choose one of the following effects.
 feature_type: feature
 file_basename: zeitgeist
 file_dpath: feature/troubadour/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: You always have your ear to the ground, your finger on the pulse. When you start or finish a [respite](../../../rule/resource/respite.md), choose one of the following effects.
     level: "4"
     name: Zeitgeist
     scc: mcdm.heroes.v1/feature.troubadour.level-4/zeitgeist

@@ -1,29 +1,48 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](../../../class/conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](revitalizing-ritual.md) and the [Heal](../../../skill/exploration/heal.md) skill from the Life domain.)
+    - effect: |-
+        ###### 1st-Level Conduit Domain Features Table
+
+        | Domain     | Feature                       | Skill Group   |
+        |------------|-------------------------------|---------------|
+        | Creation   | [Hands of the Maker](../../ability/conduit/level-1/hands-of-the-maker.md)            | Crafting      |
+        | Death      | [Grave Speech](../../ability/conduit/level-1/grave-speech.md)                  | Lore          |
+        | Fate       | [Oracular Visions](oracular-visions.md)              | Lore          |
+        | Knowledge  | [Blessing of Comprehension](blessing-of-comprehension.md)     | Lore          |
+        | Life       | [Revitalizing Ritual](revitalizing-ritual.md)           | Exploration   |
+        | Love       | [Blessing of Compassion](blessing-of-compassion.md)        | Interpersonal |
+        | Nature     | [Faithful Friend](../../ability/conduit/level-1/faithful-friend.md)               | Exploration   |
+        | Protection | [Protective Circle](protective-circle.md)             | Exploration   |
+        | Storm      | [Blessing of Fortunate Weather](blessing-of-fortunate-weather.md) | Exploration   |
+        | Sun        | [Inner Light](inner-light.md)                   | Lore          |
+        | Trickery   | [Inspired Deception](inspired-deception.md)            | Intrigue      |
+        | War        | [Sanctified Weapon](sanctified-weapon.md)             | Exploration   |
 level: "1"
 name: 1st-Level Domain Feature
 scc: mcdm.heroes.v1/feature.conduit.level-1/1st-level-domain-feature
 type: feature
 ---
 
-Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](../../../class/conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](../../censor/level-1/revitalizing-ritual.md) and the [Heal](../../../skill/exploration/heal.md) skill from the Life domain.)
+Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](../../../class/conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](revitalizing-ritual.md) and the [Heal](../../../skill/exploration/heal.md) skill from the Life domain.)
 
 ### 1st-Level Conduit Domain Features Table
 
 | Domain     | Feature                       | Skill Group   |
 |------------|-------------------------------|---------------|
-| Creation   | [Hands of the Maker](../../ability/censor/level-1/hands-of-the-maker.md)            | Crafting      |
-| Death      | [Grave Speech](../../ability/censor/level-1/grave-speech.md)                  | Lore          |
-| Fate       | [Oracular Visions](../../censor/level-1/oracular-visions.md)              | Lore          |
-| Knowledge  | [Blessing of Comprehension](../../censor/level-1/blessing-of-comprehension.md)     | Lore          |
-| Life       | [Revitalizing Ritual](../../censor/level-1/revitalizing-ritual.md)           | Exploration   |
-| Love       | [Blessing of Compassion](../../censor/level-1/blessing-of-compassion.md)        | Interpersonal |
-| Nature     | [Faithful Friend](../../ability/censor/level-1/faithful-friend.md)               | Exploration   |
-| Protection | [Protective Circle](../../censor/level-1/protective-circle.md)             | Exploration   |
-| Storm      | [Blessing of Fortunate Weather](../../censor/level-1/blessing-of-fortunate-weather.md) | Exploration   |
-| Sun        | [Inner Light](../../censor/level-1/inner-light.md)                   | Lore          |
-| Trickery   | [Inspired Deception](../../censor/level-1/inspired-deception.md)            | Intrigue      |
-| War        | [Sanctified Weapon](../../censor/level-1/sanctified-weapon.md)             | Exploration   |
+| Creation   | [Hands of the Maker](../../ability/conduit/level-1/hands-of-the-maker.md)            | Crafting      |
+| Death      | [Grave Speech](../../ability/conduit/level-1/grave-speech.md)                  | Lore          |
+| Fate       | [Oracular Visions](oracular-visions.md)              | Lore          |
+| Knowledge  | [Blessing of Comprehension](blessing-of-comprehension.md)     | Lore          |
+| Life       | [Revitalizing Ritual](revitalizing-ritual.md)           | Exploration   |
+| Love       | [Blessing of Compassion](blessing-of-compassion.md)        | Interpersonal |
+| Nature     | [Faithful Friend](../../ability/conduit/level-1/faithful-friend.md)               | Exploration   |
+| Protection | [Protective Circle](protective-circle.md)             | Exploration   |
+| Storm      | [Blessing of Fortunate Weather](blessing-of-fortunate-weather.md) | Exploration   |
+| Sun        | [Inner Light](inner-light.md)                   | Lore          |
+| Trickery   | [Inspired Deception](inspired-deception.md)            | Intrigue      |
+| War        | [Sanctified Weapon](sanctified-weapon.md)             | Exploration   |
 
 ## Blessing of Compassion {data-scc="mcdm.heroes.v1/feature.conduit.level-1/blessing-of-compassion" data-subclass="love"}
 
@@ -41,7 +60,9 @@ Each time you finish a [respite](../../../rule/resource/respite.md), you can dec
 
 **Clear:** You and your allies gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) that use the Search or Navigate skills.
 
-**Foggy:** You and your allies gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) that use the Hide skill. **Overcast:** You and your allies gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) that use the [Endurance](../../../skill/exploration/endurance.md) skill.
+**Foggy:** You and your allies gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) that use the Hide skill.
+
+**Overcast:** You and your allies gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) that use the [Endurance](../../../skill/exploration/endurance.md) skill.
 
 **Precipitation:** When the ground is muddy or snowy, you and your allies gain an [edge](../../../rule/dice/edge.md) on [tests](../../../rule/test/test.md) that use the [Track](../../../skill/intrigue/track.md) skill.
 
@@ -75,7 +96,7 @@ You have the following ability.
 |----------------|-------------------------:|
 | **📏 [Melee](../../../rule/combat/melee.md) 1** | **🎯 One dead creature** |
 
-**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../../../rule/test/test.md) to influence them and convince them to speak with you. The trauma of [dying](../../../rule/health/dying.md) can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
+**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../../../rule/test/test.md) to influence them and convince them to speak with you. The trauma of dying can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
 
 ## Hands of the Maker {data-scc="mcdm.heroes.v1/feature.conduit.level-1/hands-of-the-maker" data-subclass="creation"}
 
@@ -94,7 +115,7 @@ You have the following ability.
 
 ## Inner Light {data-scc="mcdm.heroes.v1/feature.conduit.level-1/inner-light" data-subclass="sun"}
 
-Each time you finish a [respite](../../../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../../../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of [morning light](../../ability/conduit/level-2/morning-light.md) into the chosen character's soul, granting them a +1 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [saving throws](../../../rule/general/saving-throw.md) that lasts until you finish another [respite](../../../rule/resource/respite.md).
+Each time you finish a [respite](../../../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../../../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of morning light into the chosen character's soul, granting them a +1 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [saving throws](../../../rule/general/saving-throw.md) that lasts until you finish another [respite](../../../rule/resource/respite.md).
 
 ## Inspired Deception {data-scc="mcdm.heroes.v1/feature.conduit.level-1/inspired-deception" data-subclass="trickery"}
 
@@ -106,7 +127,7 @@ Your deity rewards you with hazy visions of things to come. Each time you earn 1
 
 ## Protective Circle {data-scc="mcdm.heroes.v1/feature.conduit.level-1/protective-circle" data-subclass="protection"}
 
-You can spend 10 uninterrupted minutes to create a [protective circle](../../censor/level-1/protective-circle.md) on the ground large enough to hold one [size](../../../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](../../censor/level-1/protective-circle.md), a creature can't be targeted by strikes.
+You can spend 10 uninterrupted minutes to create a [protective circle](protective-circle.md) on the ground large enough to hold one [size](../../../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](protective-circle.md), a creature can't be targeted by strikes.
 
 ## Revitalizing Ritual {data-scc="mcdm.heroes.v1/feature.conduit.level-1/revitalizing-ritual" data-subclass="life"}
 

@@ -1,5 +1,19 @@
 ---
 class: "null"
+effects:
+    - effect: Your [null tradition](../level-1/null-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Chronokinetic Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Cryokinetic Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Metakinetic Abilities
+
+        Choose one of the following abilities.
 level: "6"
 name: 6th-Level Tradition Ability
 scc: mcdm.heroes.v1/feature.null.level-6/6th-level-tradition-ability
@@ -64,7 +78,7 @@ Choose one of the following abilities.
 ### Wall of Ice {data-scc="mcdm.heroes.v1/feature.ability.null.level-6/wall-of-ice" data-cost="9 Discipline" data-subclass="cryokinetic"}
 
 
-*You create a [wall of ice](../../ability/null/level-6/wall-of-ice.md).*
+*You create a wall of ice.*
 
 | **Area, Psionic, [Ranged](../../../rule/combat/ranged.md)** | **[Main action](../../../rule/combat/turn.md)** |
 |---------------------------|----------------:|
@@ -91,7 +105,7 @@ Choose one of the following abilities.
 - **12-16:** Vertical [slide](../../../movement/forced-movement.md) 7
 - **17+:** Vertical [slide](../../../movement/forced-movement.md) 9
 
-**Effect:** This movement ignores [stability](../../../rule/character/stability.md). If you [slide](../../../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force move](../../../movement/forced-movement.md)ment had ended, but you keep moving through that creature's space.
+**Effect:** This movement ignores [stability](../../../rule/character/stability.md). If you [slide](../../../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force movement](../../../movement/forced-movement.md) had ended, but you keep moving through that creature's space.
 
 ### Iron Body {data-scc="mcdm.heroes.v1/feature.ability.null.level-6/iron-body" data-cost="9 Discipline" data-subclass="metakinetic"}
 

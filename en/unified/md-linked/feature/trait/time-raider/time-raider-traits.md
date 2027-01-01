@@ -1,5 +1,11 @@
 ---
 ancestry: time-raider
+effects:
+    - effect: '[Time raider](../../../ancestry/time-raider.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Time Raider Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beyondsight](beyondsight.md), [Psionic Gift](psionic-gift.md) with [Psionic Bolt](../../ability/time-raider/psionic-bolt.md).)
 name: Time Raider Traits
 scc: mcdm.heroes.v1/feature.trait.time-raider/time-raider-traits
 type: trait
@@ -13,7 +19,7 @@ Your mind is a formidable layer of defense. You have psychic immunity equal to y
 
 ## Purchased Time Raider Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Beyondsight, Psionic Gift with [Psionic Bolt](../../ability/time-raider/psionic-bolt.md).)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beyondsight](beyondsight.md), [Psionic Gift](psionic-gift.md) with [Psionic Bolt](../../ability/time-raider/psionic-bolt.md).)
 
 ### Beyondsight {data-scc="mcdm.heroes.v1/feature.trait.time-raider/beyondsight" data-cost="1 Point"}
 
@@ -35,7 +41,7 @@ Your multiple arms let you take on multiple tasks at the same time. Whenever you
 
 Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 
-#### Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam"}
+#### Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam" data-subtype="signature"}
 
 *You slam an invisible force down upon the target.*
 
@@ -49,7 +55,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + R, I, or P damage; [push](../../../movement/forced-movement.md) 1
 - **17+:** 7 + R, I, or P damage; [push](../../../movement/forced-movement.md) 2; M < STRONG, [prone](../../../condition/prone.md)
 
-#### Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt"}
+#### Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt" data-subtype="signature"}
 
 *You shoot forth a purple beam of psychic force that moves your target.*
 
@@ -63,9 +69,9 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + R, I, or P psychic damage; [slide](../../../movement/forced-movement.md) 2
 - **17+:** 7 + R, I, or P psychic damage; [slide](../../../movement/forced-movement.md) 3
 
-#### Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration"}
+#### Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration" data-subtype="signature"}
 
-*You fill yourself or an ally with a burst of [speed](../../../rule/character/speed.md).*
+*You fill yourself or an ally with a burst of speed.*
 
 | **Psionic, [Melee](../../../rule/combat/melee.md)** | Maneuver               |
 |-------------------|------------------------|

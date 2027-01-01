@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: fury
+    content: Your primordial [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) is cold.
     feature_type: feature
     item_id: primordial-storm-blizzard
     item_name: 'Primordial Storm: Blizzard'

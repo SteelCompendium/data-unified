@@ -4,7 +4,7 @@ file_dpath: treasure/leveled/armor
 flavor: This set of heavy chain mail is created to allow free movement in extreme environments without sacrificing protection.
 item_id: chain-of-the-sea-and-sky
 item_name: Chain of the Sea and Sky
-item_prerequisite: A set of wings from a [flying](scc.v1:mcdm.heroes.v1/movement/fly) carp, a set of chain mail rusted by seawater
+item_prerequisite: A set of wings from a flying carp, a set of chain mail rusted by seawater
 keywords:
     - Heavy Armor
     - Magic
@@ -26,7 +26,7 @@ type: treasure
 
 **Keywords:** Heavy Armor, Magic
 
-**[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** A set of wings from a [flying](scc.v1:mcdm.heroes.v1/movement/fly) carp, a set of chain mail rusted by seawater
+**[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** A set of wings from a flying carp, a set of chain mail rusted by seawater
 
 **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in Zaliac
 

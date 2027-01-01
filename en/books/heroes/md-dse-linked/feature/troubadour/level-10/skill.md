@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: You gain one skill of your choice.
 feature_type: feature
 file_basename: skill
 file_dpath: feature/troubadour/level-10
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: You gain one skill of your choice.
     level: "10"
     name: Skill
     scc: mcdm.heroes.v1/feature.troubadour.level-10/skill

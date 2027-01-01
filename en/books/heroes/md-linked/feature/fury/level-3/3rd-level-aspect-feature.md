@@ -1,5 +1,15 @@
 ---
 class: fury
+effects:
+    - effect: Your [primordial aspect](../level-1/primordial-aspect.md) grants you a feature, as shown on the 3rd-Level Aspect Features table.
+    - effect: |-
+        ###### 3rd-Level Aspect Features Table
+
+        | Aspect                    | Feature                  |
+        |---------------------------|--------------------------|
+        | Berserker                 | [Immovable Object](immovable-object.md)         |
+        | Reaver                    | [See Through Their Tricks](see-through-their-tricks.md) |
+        | Stormwight                | Nature's Knight          |
 level: "3"
 name: 3rd-Level Aspect Feature
 scc: mcdm.heroes.v1/feature.fury.level-3/3rd-level-aspect-feature
@@ -26,7 +36,7 @@ Additionally, you have a [bonus](../../../rule/dice/bonuses-and-penalties.md) to
 
 You can speak with animals and elementals. Additionally, you automatically sense the presence of animals and elementals within 10 squares of you, even if they are hidden.
 
-When you are in a negotiation with an animal or elemental, you treat your [Renown](../../../rule/resource/renown.md) as 1 higher than usual. This stacks with the increase to your effective [Renown](../../../rule/resource/renown.md) in a negotiation with an animal of your type while in [animal form](../../../complication/animal-form.md) (see [Stormwight Kits](../stormwight-kits/kit-features.md)).
+When you are in a negotiation with an animal or elemental, you treat your [Renown](../../../rule/resource/renown.md) as 1 higher than usual. This stacks with the increase to your effective [Renown](../../../rule/resource/renown.md) in a negotiation with an animal of your type while in [animal form](../stormwight-kits/aspect-benefits-and-animal-form.md) (see [Stormwight Kits](../stormwight-kits/kit-features.md)).
 
 ## See Through Their Tricks {data-scc="mcdm.heroes.v1/feature.fury.level-3/see-through-their-tricks" data-subclass="reaver"}
 

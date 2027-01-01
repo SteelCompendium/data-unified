@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: conduit
+    content: Choose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 9 piety to use.
     feature_type: feature
     item_id: 9-piety-ability
     item_name: 9-Piety Ability

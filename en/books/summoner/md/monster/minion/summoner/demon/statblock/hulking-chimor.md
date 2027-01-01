@@ -8,7 +8,6 @@ keywords:
     - Abyssal
     - Demon
 might: 3
-movement: —
 name: Hulking Chimor
 organization: Minion
 presence: 1

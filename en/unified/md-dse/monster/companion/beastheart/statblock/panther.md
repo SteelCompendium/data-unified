@@ -35,10 +35,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes damage equal to 3 + the panther's Might score, and if they have M < AVERAGE, they are knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone).
+        - effect: The target takes damage equal to 3 + the panther's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have M < AVERAGE, they are knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone).
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: The panther can jump up to a number of squares equal to their speed before using this ability. If they jump at least 1 square in this way, a target who has M < STRONG is knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone).
+          effect: The panther can [jump](scc.v1:mcdm.heroes.v1/movement/jump) up to a number of squares equal to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) before using this ability. If they jump at least 1 square in this way, a target who has M < STRONG is knocked [prone](scc.v1:mcdm.heroes.v1/condition/prone).
       feature_type: ability
       flavor: The panther bunches up, then uncoils into a deadly leap.
       keywords:
@@ -53,7 +53,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: Whenever the panther takes the Advance move action or the Charge action, they can [jump](scc.v1:mcdm.heroes.v1/movement/jump) up to a number of squares equal to their speed in any direction, including vertically, as part of this movement.
+        - effect: Whenever the panther takes the [Advance](scc.v1:mcdm.heroes.v1/feature.common.move-actions/advance) move action or the [Charge](scc.v1:mcdm.heroes.v1/feature.common.main-actions/charge) action, they can [jump](scc.v1:mcdm.heroes.v1/movement/jump) up to a number of squares equal to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) in any direction, including vertically, as part of this movement.
       feature_type: feature
       metadata:
         scc:

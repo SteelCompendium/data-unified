@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: You have the following performance abilities, which are usable with your [Routines](routines.md) feature.
 feature_type: feature
 file_basename: virtuoso-performances
 file_dpath: feature/troubadour/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: You have the following performance abilities, which are usable with your [Routines](routines.md) feature.
     level: "1"
     name: Virtuoso Performances
     scc: mcdm.heroes.v1/feature.troubadour.level-1/virtuoso-performances

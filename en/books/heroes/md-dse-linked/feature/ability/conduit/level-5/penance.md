@@ -7,9 +7,9 @@ cost_resource: Piety
 distance: 4 [cube](../../../../rule/combat/cube.md) within 10
 effects:
     - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-      tier1: 4 corruption damage; I < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier2: 7 corruption damage; I < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier3: 11 corruption damage; I < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier1: 4 corruption damage; I < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier2: 7 corruption damage; I < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier3: 11 corruption damage; I < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 feature_type: ability
 file_basename: penance
 file_dpath: feature/ability/conduit/level-5
@@ -26,9 +26,9 @@ power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)
 scc: mcdm.heroes.v1/feature.ability.conduit.level-5/penance
 source: mcdm.heroes.v1
 target: Each enemy in the area
-tier1: 4 corruption damage; I < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-tier2: 7 corruption damage; I < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-tier3: 11 corruption damage; I < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+tier1: 4 corruption damage; I < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+tier2: 7 corruption damage; I < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+tier3: 11 corruption damage; I < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 type: ability
 ---
 
@@ -37,9 +37,9 @@ cost: 9 Piety
 distance: 4 [cube](../../../../rule/combat/cube.md) within 10
 effects:
     - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-      tier1: 4 corruption damage; I < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier2: 7 corruption damage; I < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier3: 11 corruption damage; I < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier1: 4 corruption damage; I < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier2: 7 corruption damage; I < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier3: 11 corruption damage; I < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 feature_type: ability
 flavor: '"If you won''t kneel, the gods will make you."'
 keywords:
@@ -53,9 +53,9 @@ metadata:
     distance: 4 [cube](../../../../rule/combat/cube.md) within 10
     effects:
         - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-          tier1: 4 corruption damage; I < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-          tier2: 7 corruption damage; I < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-          tier3: 11 corruption damage; I < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+          tier1: 4 corruption damage; I < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+          tier2: 7 corruption damage; I < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+          tier3: 11 corruption damage; I < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
     flavor: '"If you won''t kneel, the gods will make you."'
     keywords:
         - Area
@@ -66,9 +66,9 @@ metadata:
     power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
     scc: mcdm.heroes.v1/feature.ability.conduit.level-5/penance
     target: Each enemy in the area
-    tier1: 4 corruption damage; I < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-    tier2: 7 corruption damage; I < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-    tier3: 11 corruption damage; I < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+    tier1: 4 corruption damage; I < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+    tier2: 7 corruption damage; I < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+    tier3: 11 corruption damage; I < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
     type: ability
 name: Penance
 target: Each enemy in the area

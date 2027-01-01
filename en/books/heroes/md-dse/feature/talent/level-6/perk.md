@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: You gain one interpersonal, lore, or [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) perk of your choice.
 feature_type: feature
 file_basename: perk
 file_dpath: feature/talent/level-6
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: You gain one interpersonal, lore, or [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) perk of your choice.
     level: "6"
     name: Perk
     scc: mcdm.heroes.v1/feature.talent.level-6/perk

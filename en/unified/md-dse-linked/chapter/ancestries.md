@@ -32,7 +32,7 @@ This chapter details twelve ancestries for the game:
 
 **[Human](../ancestry/human.md):** [Humans](../ancestry/human.md) are the most numerous people in [Orden](../rule/world/orden.md) and many other fantasy worlds! In *Draw Steel*, [humans](../ancestry/human.md) have all the diversity that our species displays in real life—and they can sense the presence of [supernatural](../rule/general/supernatural.md) energy!
 
-**[Memonek](../ancestry/memonek.md):** Originating on Axiom, the Plane of Uttermost Law, [memonek](../ancestry/memonek.md) are a machine people made of metal, marble, glass, and other inorganic materials. Their bodies are lightweight, making them easier to move and letting them fall at slower [speeds](../rule/character/speed.md).
+**[Memonek](../ancestry/memonek.md):** Originating on Axiom, the Plane of Uttermost Law, [memonek](../ancestry/memonek.md) are a machine people made of metal, marble, glass, and other inorganic materials. Their bodies are lightweight, making them easier to move and letting them fall at slower speeds.
 
 **[Orc](../ancestry/orc.md):** [Orcs](../ancestry/orc.md) have skin in green tones and stand slightly taller and wider than [humans](../ancestry/human.md). A [supernatural](../rule/general/supernatural.md) energy they call "the blood fire" flows through their veins, igniting colorful lines in an [orc's](../ancestry/orc.md) skin during life-or-death battles.
 

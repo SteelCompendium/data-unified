@@ -8,7 +8,9 @@ distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
     - effect: 'You can target yourself instead of one creature with this ability. Choose one of the following effects, which lasts until the end of the encounter or until you are [dying](../../../../rule/health/dying.md):'
       name: Effect
-    - effect: '- Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they can roll three dice and choose which two rolls to use. - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they must roll three dice and use the lowest two rolls.'
+    - effect: |-
+        - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they can roll three dice and choose which two rolls to use.
+        - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they must roll three dice and use the lowest two rolls.
 feature_type: ability
 file_basename: blessing-of-fate-and-destiny
 file_dpath: feature/ability/conduit/level-2
@@ -33,7 +35,9 @@ distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
     - effect: 'You can target yourself instead of one creature with this ability. Choose one of the following effects, which lasts until the end of the encounter or until you are [dying](../../../../rule/health/dying.md):'
       name: Effect
-    - effect: '- Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they can roll three dice and choose which two rolls to use. - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they must roll three dice and use the lowest two rolls.'
+    - effect: |-
+        - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they can roll three dice and choose which two rolls to use.
+        - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they must roll three dice and use the lowest two rolls.
 feature_type: ability
 flavor: Your enemies suffer their fate; your allies embrace their destiny!
 keywords:
@@ -47,7 +51,9 @@ metadata:
     effects:
         - effect: 'You can target yourself instead of one creature with this ability. Choose one of the following effects, which lasts until the end of the encounter or until you are [dying](../../../../rule/health/dying.md):'
           name: Effect
-        - effect: '- Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they can roll three dice and choose which two rolls to use. - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they must roll three dice and use the lowest two rolls.'
+        - effect: |-
+            - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they can roll three dice and choose which two rolls to use.
+            - Whenever a target makes a [power roll](../../../../rule/dice/power-roll.md), they must roll three dice and use the lowest two rolls.
     flavor: Your enemies suffer their fate; your allies embrace their destiny!
     keywords:
         - Magic

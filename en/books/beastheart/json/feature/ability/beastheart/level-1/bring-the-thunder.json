@@ -1,16 +1,16 @@
 {
   "cost": "3 Ferocity",
-  "distance": "2 burst",
+  "distance": "2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)",
   "effects": [
     {
-      "roll": "Power Roll + Intuition",
-      "tier1": "3 sonic damage; push 1; P \u003c WEAK [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)",
-      "tier2": "5 sonic damage; push 2; P \u003c AVERAGE [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)",
-      "tier3": "7 sonic damage; push 3; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
+      "roll": "Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)",
+      "tier1": "3 sonic damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1; P \u003c WEAK [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)",
+      "tier2": "5 sonic damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2; P \u003c AVERAGE [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)",
+      "tier3": "7 sonic damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
     },
     {
       "cost": "Spend 1 Ferocity",
-      "effect": "This ability also affects a 2 burst originating from you. An enemy in both areas is only affected once."
+      "effect": "This ability also affects a 2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst) originating from you. An enemy in both areas is only affected once."
     }
   ],
   "feature_type": "ability",
@@ -21,10 +21,10 @@
     "Magic"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*Your companion unleashes a shattering roar, screech, or howl that terrifies your foes—or at least gets their attention.*\n\n| **Area, Companion, Magic** |                **Main action** |\n|----------------------------|-------------------------------:|\n| **📏 2 burst**             | **🎯 Each enemy in the area** |\n\n**Power Roll + Intuition:**\n\n- **≤11:** 3 sonic damage; push 1; P \u003c WEAK [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)\n- **12-16:** 5 sonic damage; push 2; P \u003c AVERAGE [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)\n- **17+:** 7 sonic damage; push 3; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n\n**Spend 1 Ferocity:** This ability also affects a 2 burst originating from you. An enemy in both areas is only affected once.",
-    "distance": "2 burst",
+    "content": "*Your companion unleashes a shattering roar, screech, or howl that terrifies your foes—or at least gets their attention.*\n\n| **Area, Companion, Magic** |                **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|----------------------------|-------------------------------:|\n| **📏 2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)**             | **🎯 Each enemy in the area** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition):**\n\n- **≤11:** 3 sonic damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1; P \u003c WEAK [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)\n- **12-16:** 5 sonic damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2; P \u003c AVERAGE [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) (save ends)\n- **17+:** 7 sonic damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n\n**Spend 1 Ferocity:** This ability also affects a 2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst) originating from you. An enemy in both areas is only affected once.",
+    "distance": "2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)",
     "feature_type": "ability",
     "flavor": "Your companion unleashes a shattering roar, screech, or howl that terrifies your foes—or at least gets their attention.",
     "item_id": "bring-the-thunder",
@@ -44,5 +44,5 @@
   "name": "Bring the Thunder",
   "target": "Each enemy in the area",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

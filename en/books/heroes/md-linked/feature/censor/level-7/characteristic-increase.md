@@ -1,5 +1,7 @@
 ---
 class: censor
+effects:
+    - effect: Each of your [characteristic](../../../rule/character/characteristic.md) scores increases by 1, to a maximum of 4.
 level: "7"
 name: Characteristic Increase
 scc: mcdm.heroes.v1/feature.censor.level-7/characteristic-increase

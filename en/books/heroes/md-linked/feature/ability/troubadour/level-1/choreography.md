@@ -5,7 +5,7 @@ distance: 5 [aura](../../../../rule/combat/aura.md)
 effects:
     - effect: While this performance is active, each target who starts their [turn](../../../../rule/combat/turn.md) in the area gains a +2 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) until the end of their [turn](../../../../rule/combat/turn.md).
       name: Effect
-flavor: Taps, kicks, steps. It's all "[choreography](choreography.md)."
+flavor: Taps, kicks, steps. It's all "choreography."
 keywords:
     - Area
     - Magic
@@ -18,7 +18,7 @@ type: ability
 ---
 
 
-*Taps, kicks, steps. It's all "[choreography](choreography.md)."*
+*Taps, kicks, steps. It's all "choreography."*
 
 | **Area, Magic, Performance** |                         **[No action](../../../../rule/combat/turn.md)** |
 |------------------------------|--------------------------------------:|

@@ -1,6 +1,12 @@
 ---
 action_type: feature
 ancestry: dwarf
+effects:
+    - effect: '[Dwarf](../../../ancestry/dwarf.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Dwarf Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Grounded](grounded.md), [Spark Off Your Skin](spark-off-your-skin.md).)
 feature_type: trait
 file_basename: dwarf-traits
 file_dpath: feature/trait/dwarf
@@ -14,15 +20,20 @@ type: trait
 
 ```ds-feature
 effects:
+    - effect: '[Dwarf](../../../ancestry/dwarf.md) heroes have access to the following traits.'
     - effect: |-
-        [Dwarf](../../../ancestry/dwarf.md) heroes have access to the following traits.
-
         #### Purchased Dwarf Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* Grounded, Spark Off Your Skin.)
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Grounded](grounded.md), [Spark Off Your Skin](spark-off-your-skin.md).)
 feature_type: trait
 metadata:
     ancestry: dwarf
+    effects:
+        - effect: '[Dwarf](../../../ancestry/dwarf.md) heroes have access to the following traits.'
+        - effect: |-
+            #### Purchased Dwarf Traits
+
+            You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Grounded](grounded.md), [Spark Off Your Skin](spark-off-your-skin.md).)
     name: Dwarf Traits
     scc: mcdm.heroes.v1/feature.trait.dwarf/dwarf-traits
     type: trait

@@ -1,5 +1,7 @@
 ---
 class: troubadour
+effects:
+    - effect: You have the following ability.
 level: "1"
 name: Dramatic Monologue
 scc: mcdm.heroes.v1/feature.troubadour.level-1/dramatic-monologue
@@ -20,7 +22,7 @@ You have the following ability.
 
 **Effect:** Choose one of the following effects:
 
-- You orate a rousing tale of [victory](../../../rule/resource/victories.md). One ally within [distance](../../../rule/combat/distance.md) gains an [edge](../../../rule/dice/edge.md) on the next [power roll](../../../rule/dice/power-roll.md) they make before the start of your next [turn](../../../rule/combat/turn.md).
+- You orate a rousing tale of victory. One ally within [distance](../../../rule/combat/distance.md) gains an [edge](../../../rule/dice/edge.md) on the next [power roll](../../../rule/dice/power-roll.md) they make before the start of your next [turn](../../../rule/combat/turn.md).
 - You weave a tale of high-stakes heroics. One ally within [distance](../../../rule/combat/distance.md) gains 1 [surge](../../../rule/resource/surge.md).
 - You insult a foe where they're most vulnerable. One enemy within [distance](../../../rule/combat/distance.md) takes a [bane](../../../rule/dice/bane.md) on the next [power roll](../../../rule/dice/power-roll.md) they make before the end of their next [turn](../../../rule/combat/turn.md).
 

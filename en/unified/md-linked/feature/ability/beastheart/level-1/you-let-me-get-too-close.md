@@ -1,25 +1,25 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 5 Ferocity
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](../../../../rule/character/might.md)
       tier1: 8 + M damage; M < WEAK [grabbed](../../../../condition/grabbed.md)
       tier2: 12 + M damage; M < AVERAGE [grabbed](../../../../condition/grabbed.md)
       tier3: 16 + M damage; M < STRONG [grabbed](../../../../condition/grabbed.md)
-    - effect: If you grab the target while your companion is adjacent to them, your companion can make a melee free strike against the target.
+    - effect: If you grab the target while your companion is [adjacent](../../../../rule/combat/adjacent.md) to them, your companion can make a [melee](../../../../rule/combat/melee.md) [free strike](../../../common/main-actions/free-strike.md) against the target.
       name: Effect
 flavor: The wilderness has no concept of fair play.
 keywords:
     - Beastheart
     - Charge
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 level: "1"
 name: You Let Me Get Too Close
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](../../../../rule/character/might.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-1/you-let-me-get-too-close
 target: One creature
 tier1: 8 + M damage; M < WEAK [grabbed](../../../../condition/grabbed.md)
@@ -30,14 +30,14 @@ type: ability
 
 *The wilderness has no concept of fair play.*
 
-| **Beastheart, Charge, Melee, Strike, Weapon** | **Main action** |
+| **Beastheart, Charge, [Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon** | **[Main action](../../../../rule/combat/turn.md)** |
 |-----------------------------------------------|----------------:|
-| **📏 Melee 1**                                | **🎯 One creature** |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1**                                | **🎯 One creature** |
 
-**Power Roll + Might:**
+**[Power Roll](../../../../rule/dice/power-roll.md) + [Might](../../../../rule/character/might.md):**
 
 - **≤11:** 8 + M damage; M < WEAK [grabbed](../../../../condition/grabbed.md)
 - **12-16:** 12 + M damage; M < AVERAGE [grabbed](../../../../condition/grabbed.md)
 - **17+:** 16 + M damage; M < STRONG [grabbed](../../../../condition/grabbed.md)
 
-**Effect:** If you grab the target while your companion is adjacent to them, your companion can make a melee free strike against the target.
+**Effect:** If you grab the target while your companion is [adjacent](../../../../rule/combat/adjacent.md) to them, your companion can make a [melee](../../../../rule/combat/melee.md) [free strike](../../../common/main-actions/free-strike.md) against the target.

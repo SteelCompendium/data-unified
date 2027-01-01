@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "talent",
+    "content": "You gain one skill of your choice. See Skills in Chapter 9: [Tests](scc.v1:mcdm.heroes.v1/chapter/tests).",
     "feature_type": "feature",
     "item_id": "skill",
     "item_name": "Skill",

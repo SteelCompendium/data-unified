@@ -42,6 +42,6 @@ Most hags speak Anjali, Caelian, Khelt, and Yllyric, with older hags often knowi
 >
 > The following are sample treasures from a hag's hut. A hag might have two or three of these goodies on hand and know how to obtain the others. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Evilest Eye, Imp's Tongue, Float Powder, Buzz Balm
+> - **Treasures:** [Evilest Eye](../../treasure/2nd-echelon/trinket/evilest-eye.md), [Imp's Tongue](../../treasure/1st-echelon/consumable/imps-tongue.md), [Float Powder](../../treasure/2nd-echelon/consumable/float-powder.md), [Buzz Balm](../../treasure/1st-echelon/consumable/buzz-balm.md)
 > - **Components:** Rare or extinct cooking ingredients, hairpins, gecko tails, roses, werewolf blood
-> - **Project Sources:** Notes in Khelt for the Awe armor enhancement or the Displacing I implement enhancement, notes in Anjali for Stygian Liquor or a Color Cloak (any color)
+> - **[Project Sources](../../rule/downtime/project-source.md):** Notes in Khelt for the [Awe](../../rule/treasure/enhancement.md) armor [enhancement](../../project/imbue-treasure.md) or the [Displacing I](../../rule/treasure/implement.md) implement [enhancement](../../project/imbue-treasure.md), notes in Anjali for [Stygian Liquor](../../treasure/3rd-echelon/consumable/stygian-liquor.md) or a Color Cloak (any color)

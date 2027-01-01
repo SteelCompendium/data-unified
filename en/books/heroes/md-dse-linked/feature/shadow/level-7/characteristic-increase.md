@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: Each of your [characteristic](../../../rule/character/characteristic.md) scores increases by 1, to a maximum of 4.
 feature_type: feature
 file_basename: characteristic-increase
 file_dpath: feature/shadow/level-7
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: Each of your [characteristic](../../../rule/character/characteristic.md) scores increases by 1, to a maximum of 4.
     level: "7"
     name: Characteristic Increase
     scc: mcdm.heroes.v1/feature.shadow.level-7/characteristic-increase

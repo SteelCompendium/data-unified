@@ -4,6 +4,7 @@ effects:
 feature_type: trait
 metadata:
     action_type: feature
+    content: Your powerful legs make you faster. You have [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) 6.
     feature_type: trait
     item_id: beast-legs
     item_name: Beast Legs

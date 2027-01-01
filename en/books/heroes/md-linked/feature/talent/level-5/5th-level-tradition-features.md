@@ -1,5 +1,15 @@
 ---
 class: talent
+effects:
+    - effect: Your [talent tradition](../level-1/talent-tradition.md) grants you two features, as shown on the 5th-Level Tradition Features table.
+    - effect: |-
+        ###### 5th-Level Tradition Features Table
+
+        | Tradition   | Features                              |
+        |-------------|---------------------------------------|
+        | Chronopathy | [Distortion Temporal](distortion-temporal.md), [Speed of Thought](speed-of-thought.md) |
+        | Telekinesis | [Kinetic Amplifier](kinetic-amplifier.md), [Triangulate](triangulate.md)        |
+        | Telepathy   | [Compulsion](compulsion.md), [Remote Amplification](remote-amplification.md)      |
 level: "5"
 name: 5th-Level Tradition Features
 scc: mcdm.heroes.v1/feature.talent.level-5/5th-level-tradition-features
@@ -34,7 +44,7 @@ The [distance](../../../rule/combat/distance.md) of your [ranged](../../../rule/
 
 ## Speed of Thought {data-scc="mcdm.heroes.v1/feature.talent.level-5/speed-of-thought" data-subclass="chronopathy"}
 
-Once per [combat round](../../../rule/combat/combat-round.md) while you are not [dying](../../../rule/health/dying.md), you can spend 2 clarity when you use a [triggered action](../../../rule/combat/triggered-action.md) to [turn](../../../rule/combat/turn.md) it into a free [triggered action](../../../rule/combat/triggered-action.md).
+Once per [combat round](../../../rule/combat/combat-round.md) while you are not [dying](../../../rule/health/dying.md), you can spend 2 clarity when you use a [triggered action](../../../rule/combat/triggered-action.md) to turn it into a free [triggered action](../../../rule/combat/triggered-action.md).
 
 ## Triangulate {data-scc="mcdm.heroes.v1/feature.talent.level-5/triangulate" data-subclass="telekinesis"}
 

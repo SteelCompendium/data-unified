@@ -12,7 +12,7 @@ source: mcdm.heroes.v1
 type: complication
 ---
 
-You live for danger. Whether in battle or [mundane](mundane.md) peril, you can transcend your usual limits—and once you've tasted that excitement, you want more.
+You live for danger. Whether in battle or mundane peril, you can transcend your usual limits—and once you've tasted that excitement, you want more.
 
 **Benefit:** Each time your party reaches 2, 4, and 6 [Victories](../rule/resource/victories.md), you earn the party a [hero token](../rule/resource/hero-token.md).
 

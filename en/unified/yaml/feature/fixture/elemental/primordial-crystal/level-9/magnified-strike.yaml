@@ -3,6 +3,7 @@ effects:
 feature_type: feature
 metadata:
     action_type: feature
+    content: When you or an ally makes a ranged [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) that draws a line through the crystal, the user gains a [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge) which they can use on the ability.
     feature_type: feature
     item_id: magnified-strike
     item_name: Magnified Strike

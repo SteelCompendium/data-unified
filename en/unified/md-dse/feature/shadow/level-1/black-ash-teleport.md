@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: black-ash-teleport
 file_dpath: feature/shadow/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Black Ash Teleport
     scc: mcdm.heroes.v1/feature.shadow.level-1/black-ash-teleport

@@ -22,7 +22,7 @@ Each kit's equipment entry details the armor and weapons the kit provides. It's 
 
 The description of equipment in your kit is limited to broad categories, leaving you free to decide the specifics that best align with your vision of your character. For instance, the [Guisarmier](../kit/guisarmier.md) kit provides medium armor and a polearm. One player using this kit could wear heavy layers of hide and wield a longspear, while another might wear a shining breastplate and carry a halberd into battle.
 
-You can wear armor and wield weapons that aren't part of your kit, but if you do, you don't get your kit's [bonus](../rule/dice/bonuses-and-penalties.md)es.
+You can wear armor and wield weapons that aren't part of your kit, but if you do, you don't get your kit's [bonuses](../rule/dice/bonuses-and-penalties.md).
 
 > **Customizing Equipment Appearances**
 >
@@ -92,7 +92,7 @@ Whip weapons include the standard whip, spiked chains, flails, and any similarly
 
 #### Kits and Treasures
 
-When you find a [supernatural](../rule/general/supernatural.md) treasure such as a magic sword, you can use the item as long as it's in one of your kit's equipment categories. A Blade of Quintessence is a medium weapon, so you can use it with the [Ranger](../kit/ranger.md) or [Shining Armor](../kit/shining-armor.md) kits. However, you can't use it with the [Cloak and Dagger](../kit/cloak-and-dagger.md) or [Stick and Robe](../kit/stick-and-robe.md) kits because those kits don't include medium weapons, meaning you haven't done the necessary preparations to use the weapon effectively. You can still swing a Blade of Quintessence around as an improvised weapon, but you don't get any of its [bonus](../rule/dice/bonuses-and-penalties.md)es or benefits.
+When you find a [supernatural](../rule/general/supernatural.md) treasure such as a magic sword, you can use the item as long as it's in one of your kit's equipment categories. A Blade of Quintessence is a medium weapon, so you can use it with the [Ranger](../kit/ranger.md) or [Shining Armor](../kit/shining-armor.md) kits. However, you can't use it with the [Cloak and Dagger](../kit/cloak-and-dagger.md) or [Stick and Robe](../kit/stick-and-robe.md) kits because those kits don't include medium weapons, meaning you haven't done the necessary preparations to use the weapon effectively. You can still swing a Blade of Quintessence around as an improvised weapon, but you don't get any of its [bonuses](../rule/dice/bonuses-and-penalties.md) or benefits.
 
 If you find a piece of equipment you really want to use that isn't part of your kit, you can always change your kit as a [respite](../rule/resource/respite.md) activity.
 
@@ -118,7 +118,7 @@ Kits can grant you a [bonus](../rule/dice/bonuses-and-penalties.md) to damage wi
 
 ##### Bonuses Across Tiers
 
-Kit damage [bonus](../rule/dice/bonuses-and-penalties.md)es increase based on the [tier outcome](../rule/dice/tier-outcome.md) of the [power roll](../rule/dice/power-roll.md) for a weapon ability, and are presented as "+X/+Y/+Z." The X [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 1 outcome, the Y [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 2 outcome, and the Z [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 3 outcome.
+Kit damage [bonuses](../rule/dice/bonuses-and-penalties.md) increase based on the [tier outcome](../rule/dice/tier-outcome.md) of the [power roll](../rule/dice/power-roll.md) for a weapon ability, and are presented as "+X/+Y/+Z." The X [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 1 outcome, the Y [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 2 outcome, and the Z [bonus](../rule/dice/bonuses-and-penalties.md) is added to a tier 3 outcome.
 
 For example, the [Shining Armor](../kit/shining-armor.md) kit has a +2/+2/+2 [melee](../rule/combat/melee.md) damage [bonus](../rule/dice/bonuses-and-penalties.md), increasing the damage of [melee](../rule/combat/melee.md) weapon abilities across all [tier outcomes](../rule/dice/tier-outcome.md). The [Sniper](../kit/sniper.md) kit has a +0/+0/+4 [ranged](../rule/combat/ranged.md) damage [bonus](../rule/dice/bonuses-and-penalties.md), having no effect on a tier 1 or tier 2 outcome on an [ability roll](../rule/dice/ability-roll.md), but increasing the damage of tier 3 outcomes by +4 for your [ranged](../rule/combat/ranged.md) weapon abilities.
 
@@ -134,19 +134,19 @@ A kit that has a disengage [bonus](../rule/dice/bonuses-and-penalties.md) increa
 
 ### Kit Signature Ability
 
-Each kit grants a [signature ability](../rule/combat/signature-ability.md), **whose [distance](../rule/combat/distance.md) and damage already includes the kit's [bonus](../rule/dice/bonuses-and-penalties.md)es**. For instance, the [Guisarmier](../kit/guisarmier.md) kit's Forward Thrust, Backward Smash ability has a [distance](../rule/combat/distance.md) of [melee](../rule/combat/melee.md) 2 and deals 4, 7, or 9 damage depending on the [tier outcome](../rule/dice/tier-outcome.md), with that [distance](../rule/combat/distance.md) and damage including the [bonus](../rule/dice/bonuses-and-penalties.md)es from the kit.
+Each kit grants a [signature ability](../rule/combat/signature-ability.md), **whose [distance](../rule/combat/distance.md) and damage already includes the kit's [bonuses](../rule/dice/bonuses-and-penalties.md)**. For instance, the [Guisarmier](../kit/guisarmier.md) kit's Forward Thrust, Backward Smash ability has a [distance](../rule/combat/distance.md) of [melee](../rule/combat/melee.md) 2 and deals 4, 7, or 9 damage depending on the [tier outcome](../rule/dice/tier-outcome.md), with that [distance](../rule/combat/distance.md) and damage including the [bonuses](../rule/dice/bonuses-and-penalties.md) from the kit.
 
 For details on the ability format, see Abilities in Chapter 5: [Classes](classes.md).
 
 ### Kits A to Z
 
-This section details each kit, whose [bonus](../rule/dice/bonuses-and-penalties.md)es and benefits are summarized in the Kits table.
+This section details each kit, whose [bonuses](../rule/dice/bonuses-and-penalties.md) and benefits are summarized in the Kits table.
 
 > **Improvised Weapons**
 >
 > Improvised weapons include rocks, bottles, plates, furniture, and anything else you pick up that can be bashed, hurled, or stabbed into an enemy. As well, any weapons that aren't part of your kit count as improvised weapons for you. If you're not using a kit with unarmed [strikes](../rule/combat/strike.md), then your feet and fists are improvised weapons. If you're not using any kit and pick up a sword to use as part of a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md), the sword counts as an improvised weapon.
 >
-> Improvised weapons can be used with weapon abilities you gain from your class. For instance, many [melee](../rule/combat/melee.md)-focused heroes choose a kit that maximizes their [melee](../rule/combat/melee.md) capabilities, then make [ranged](../rule/combat/ranged.md) [free strikes](../feature/common/main-actions/free-strike.md) with improvised weapons. However, you can't use improvised weapons with weapon abilities gained from your kit, and you add no special [bonus](../rule/dice/bonuses-and-penalties.md)es from your kit to a weapon ability used with an improvised weapon.
+> Improvised weapons can be used with weapon abilities you gain from your class. For instance, many [melee](../rule/combat/melee.md)-focused heroes choose a kit that maximizes their [melee](../rule/combat/melee.md) capabilities, then make [ranged](../rule/combat/ranged.md) [free strikes](../feature/common/main-actions/free-strike.md) with improvised weapons. However, you can't use improvised weapons with weapon abilities gained from your kit, and you add no special [bonuses](../rule/dice/bonuses-and-penalties.md) from your kit to a weapon ability used with an improvised weapon.
 
 ### Optional Rule: Losing Equipment
 

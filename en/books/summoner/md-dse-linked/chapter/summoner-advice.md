@@ -14,7 +14,7 @@ The [summoner](../class/summoner.md) is a specialized class that presents unique
 
 ## For Players
 
-You now have a piece of the Director's power in your hands! The [summoner](../class/summoner.md)'s rules assume you're familiar with the Minions section of Draw Steel: Monsters; it's useful to understand how minions are usually deployed, even if your army of minions works a little differently.
+You now have a piece of the Director's power in your hands! The [summoner](../class/summoner.md)'s rules assume you're familiar with the [Minions](monster-basics.md) section of Draw Steel: Monsters; it's useful to understand how minions are usually deployed, even if your army of minions works a little differently.
 
 If you're familiar with and enjoy playing worker placement and real-time strategy games, you'll feel right at home with the [summoner](../class/summoner.md). Their playstyle revolves around high-level planning and multitasking both in and out of combat, and most of our advice here revolves around giving you easy goals to focus on while learning the ropes of the class.
 

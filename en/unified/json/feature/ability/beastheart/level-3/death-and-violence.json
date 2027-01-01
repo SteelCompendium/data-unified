@@ -1,11 +1,11 @@
 {
   "cost": "7 Ferocity",
-  "distance": "Ranged 10",
+  "distance": "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10",
   "effects": [
     {
-      "effect": "The target dies. You [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the target's space, [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your Might score, and can then make a melee free strike. You then make the following power roll, targeting each enemy within 5 squares of the target:",
+      "effect": "The target dies. You [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the target's space, [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and can then make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike). You then make the following [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), targeting each enemy within 5 squares of the target:",
       "name": "Effect",
-      "roll": "Power Roll + Might",
+      "roll": "Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)",
       "tier1": "P \u003c WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)",
       "tier2": "4 psychic damage; P \u003c AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)",
       "tier3": "8 psychic damage; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
@@ -16,13 +16,13 @@
   "keywords": [
     "Beastheart",
     "Magic",
-    "Ranged"
+    "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)"
   ],
   "metadata": {
     "action_type": "Triggered Action",
     "class": "beastheart",
-    "content": "*You leap from your foe's corpse.*\n\n| **Beastheart, Magic, Ranged** | **Triggered Action** |\n|-------------------------------|---------------------:|\n| **📏 Ranged 10**              | **🎯 One creature**  |\n\n**Trigger:** Your companion uses an ability that reduces the target to 0 Stamina.\n\n**Effect:** The target dies. You [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the target's space, [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your Might score, and can then make a melee free strike. You then make the following power roll, targeting each enemy within 5 squares of the target:\n\n**Power Roll + Might:**\n\n- **≤11:** P \u003c WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **12-16:** 4 psychic damage; P \u003c AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **17+:** 8 psychic damage; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)",
-    "distance": "Ranged 10",
+    "content": "*You leap from your foe's corpse.*\n\n| **Beastheart, Magic, [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)** | **[Triggered Action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)** |\n|-------------------------------|---------------------:|\n| **📏 [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10**              | **🎯 One creature**  |\n\n**Trigger:** Your companion uses an ability that reduces the target to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).\n\n**Effect:** The target dies. You [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the target's space, [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and can then make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike). You then make the following [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), targeting each enemy within 5 squares of the target:\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** P \u003c WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **12-16:** 4 psychic damage; P \u003c AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **17+:** 8 psychic damage; P \u003c STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)",
+    "distance": "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10",
     "feature_type": "ability",
     "flavor": "You leap from your foe's corpse.",
     "item_id": "death-and-violence",
@@ -30,7 +30,7 @@
     "keywords": [
       "Beastheart",
       "Magic",
-      "Ranged"
+      "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)"
     ],
     "level": 3,
     "scc": [
@@ -41,7 +41,7 @@
   },
   "name": "Death and Violence",
   "target": "One creature",
-  "trigger": "Your companion uses an ability that reduces the target to 0 Stamina.",
+  "trigger": "Your companion uses an ability that reduces the target to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).",
   "type": "feature",
   "usage": "Triggered Action"
 }

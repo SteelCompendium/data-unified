@@ -80,7 +80,6 @@
       "type": "feature"
     }
   ],
-  "flavor": "Stamina: Your maximum Stamina",
   "free_strike": 9,
   "immunities": [
     "Corruption 5"
@@ -105,6 +104,6 @@
   "size": "2",
   "speed": 5,
   "stability": 2,
-  "stamina": "SPECIAL",
+  "stamina": "Your maximum Stamina",
   "type": "statblock"
 }

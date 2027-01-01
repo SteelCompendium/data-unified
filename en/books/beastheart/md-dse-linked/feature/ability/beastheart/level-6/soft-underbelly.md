@@ -1,16 +1,16 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 9 Ferocity
 cost_amount: "9"
 cost_resource: Ferocity
-distance: Melee 2
+distance: '[Melee](../../../../rule/combat/melee.md) 2'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](../../../../rule/character/might.md)
       tier1: 10 + M damage; A < WEAK [bleeding](../../../../condition/bleeding.md) (save ends)
       tier2: 15 + M damage; A < AVERAGE [bleeding](../../../../condition/bleeding.md) (save ends)
       tier3: 20 + M damage; A < STRONG [bleeding](../../../../condition/bleeding.md) (save ends)
-    - effect: While [bleeding](../../../../condition/bleeding.md) this way, the target has damage weakness 5.
+    - effect: While [bleeding](../../../../condition/bleeding.md) this way, the target has [damage weakness](../../../../rule/damage/damage-weakness.md) 5.
       name: Effect
 feature_type: ability
 file_basename: soft-underbelly
@@ -20,12 +20,12 @@ item_id: soft-underbelly
 item_name: Soft Underbelly
 keywords:
     - Companion
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 level: "6"
 name: Soft Underbelly
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](../../../../rule/character/might.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-6/soft-underbelly
 source: mcdm.beastheart.v1
 subclass: prowler
@@ -38,42 +38,42 @@ type: ability
 
 ```ds-feature
 cost: 9 Ferocity
-distance: Melee 2
+distance: '[Melee](../../../../rule/combat/melee.md) 2'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](../../../../rule/character/might.md)
       tier1: 10 + M damage; A < WEAK [bleeding](../../../../condition/bleeding.md) (save ends)
       tier2: 15 + M damage; A < AVERAGE [bleeding](../../../../condition/bleeding.md) (save ends)
       tier3: 20 + M damage; A < STRONG [bleeding](../../../../condition/bleeding.md) (save ends)
-    - effect: While [bleeding](../../../../condition/bleeding.md) this way, the target has damage weakness 5.
+    - effect: While [bleeding](../../../../condition/bleeding.md) this way, the target has [damage weakness](../../../../rule/damage/damage-weakness.md) 5.
       name: Effect
 feature_type: ability
 flavor: Your companion ducks under your enemy's guard and rakes open their soft vitals, leaving them vulnerable.
 keywords:
     - Companion
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 metadata:
-    action_type: Main action
+    action_type: '[Main action](../../../../rule/combat/turn.md)'
     class: beastheart
     cost: 9 Ferocity
-    distance: Melee 2
+    distance: '[Melee](../../../../rule/combat/melee.md) 2'
     effects:
-        - roll: Power Roll + Might
+        - roll: Power Roll + [Might](../../../../rule/character/might.md)
           tier1: 10 + M damage; A < WEAK [bleeding](../../../../condition/bleeding.md) (save ends)
           tier2: 15 + M damage; A < AVERAGE [bleeding](../../../../condition/bleeding.md) (save ends)
           tier3: 20 + M damage; A < STRONG [bleeding](../../../../condition/bleeding.md) (save ends)
-        - effect: While [bleeding](../../../../condition/bleeding.md) this way, the target has damage weakness 5.
+        - effect: While [bleeding](../../../../condition/bleeding.md) this way, the target has [damage weakness](../../../../rule/damage/damage-weakness.md) 5.
           name: Effect
     flavor: Your companion ducks under your enemy's guard and rakes open their soft vitals, leaving them vulnerable.
     keywords:
         - Companion
-        - Melee
-        - Strike
+        - '[Melee](../../../../rule/combat/melee.md)'
+        - '[Strike](../../../../rule/combat/strike.md)'
         - Weapon
     level: "6"
     name: Soft Underbelly
-    power_roll_characteristic: Might
+    power_roll_characteristic: '[Might](../../../../rule/character/might.md)'
     scc: mcdm.beastheart.v1/feature.ability.beastheart.level-6/soft-underbelly
     subclass: prowler
     target: One creature
@@ -84,5 +84,5 @@ metadata:
 name: Soft Underbelly
 target: One creature
 type: feature
-usage: Main action
+usage: '[Main action](../../../../rule/combat/turn.md)'
 ```

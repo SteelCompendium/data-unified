@@ -1,5 +1,7 @@
 ---
 class: troubadour
+effects:
+    - effect: You have the following performance ability, which is usable with your [Routines](routines.md) feature.
 level: "1"
 name: Acrobatics
 scc: mcdm.heroes.v1/feature.troubadour.level-1/acrobatics

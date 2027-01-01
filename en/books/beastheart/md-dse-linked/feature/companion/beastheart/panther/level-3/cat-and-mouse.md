@@ -2,6 +2,8 @@
 action_type: feature
 class: beastheart
 companion: panther
+effects:
+    - effect: Whenever the panther makes a [strike](../../../../../rule/combat/strike.md) against a creature while [rampaging](../../../../beastheart/level-1/rampage.md), the panther can knock the target [prone](../../../../../condition/prone.md).
 feature_type: feature
 file_basename: cat-and-mouse
 file_dpath: feature/companion/beastheart/panther/level-3
@@ -16,11 +18,13 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: Whenever the panther makes a strike against a creature while rampaging, the panther can knock the target [prone](../../../../../condition/prone.md).
+    - effect: Whenever the panther makes a [strike](../../../../../rule/combat/strike.md) against a creature while [rampaging](../../../../beastheart/level-1/rampage.md), the panther can knock the target [prone](../../../../../condition/prone.md).
 feature_type: feature
 metadata:
     class: beastheart
     companion: panther
+    effects:
+        - effect: Whenever the panther makes a [strike](../../../../../rule/combat/strike.md) against a creature while [rampaging](../../../../beastheart/level-1/rampage.md), the panther can knock the target [prone](../../../../../condition/prone.md).
     level: "3"
     name: Cat and Mouse
     scc: mcdm.beastheart.v1/feature.companion.beastheart.panther.level-3/cat-and-mouse

@@ -8,7 +8,7 @@ After a hero makes an argument, an [NPC](../general/npc.md) responds in one of t
 
 - An [NPC](../general/npc.md) responds positively if the heroes increase the [NPC](../general/npc.md)'s [interest](interest.md). "That's an excellent point." "You've given me much to consider." "Fair enough." "Makes sense to me."
 - An [NPC](../general/npc.md) responds negatively if the heroes decrease their [interest](interest.md). "I don't buy that." "Poppycock!" "I hear you, but I disagree." "That's not going to sway me."
-- An [NPC](../general/npc.md) responds with im[patience](patience.md) if the heroes fail to increase or decrease their [interest](interest.md). "I've heard that before." "Are you going to offer me anything real?" "This debate is tiresome." "BORING!"
+- An [NPC](../general/npc.md) responds with impatience if the heroes fail to increase or decrease their [interest](interest.md). "I've heard that before." "Are you going to offer me anything real?" "This debate is tiresome." "BORING!"
 
 Unless the [NPC](../general/npc.md) is deceitful, it should be clear to the heroes if their argument helped convince the [NPC](../general/npc.md), if they need to take a new approach, or if the argument actually did more harm than good.
 

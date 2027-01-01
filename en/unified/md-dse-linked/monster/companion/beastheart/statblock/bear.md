@@ -35,10 +35,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes damage equal to 4 + the bear's Might score and is pushed up to 2 squares.
+        - effect: The target takes damage equal to 4 + the bear's [Might](../../../../rule/character/might.md) score and is [pushed](../../../../movement/forced-movement.md) up to 2 squares.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: The target is [force moved](../../../../movement/forced-movement.md) up to a number of additional squares equal to the bear's Might score.
+          effect: The target is [force moved](../../../../movement/forced-movement.md) up to a number of additional squares equal to the bear's [Might](../../../../rule/character/might.md) score.
       feature_type: ability
       flavor: The bear casually swats the pesky foe into next week.
       keywords:
@@ -53,7 +53,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: You gain a +1 bonus to your stability.
+        - effect: You gain a +1 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to your [stability](../../../../rule/character/stability.md).
       feature_type: feature
       metadata:
         scc:

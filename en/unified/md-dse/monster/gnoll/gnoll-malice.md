@@ -1,14 +1,8 @@
 ---
 features:
     - cost: 3 Malice
-      icon: "\U0001F533"
-      keywords:
-        - Area
-        - Ranged
-        - Weapon
-      name: Iron Jaws
-      usage: Maneuver
-    - effects:
+      distance: 1 cube within 3
+      effects:
         - effect: A gnoll acting this turn drops an iron-jawed snare into the area. The first time any enemy moves into the area, they make an **Agility test**. If they were unaware of the snare, the test takes a bane.
           name: Effect
           tier1: 6 damage; [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)
@@ -16,8 +10,12 @@ features:
           tier3: No effect.
         - effect: While an enemy is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, each gnoll in the encounter gains an edge on strikes made against them.
           name: Effect
-      icon: '|'
-      name: "\U0001F4CF 1 cube within 3**   | **\U0001F3AF Special"
+      icon: "\U0001F533"
+      keywords:
+        - Area
+        - Ranged
+        - Weapon
+      name: Iron Jaws
       power_roll:
         tiers:
             high: No effect.
@@ -28,6 +26,8 @@ features:
           text: A gnoll acting this turn drops an iron-jawed snare into the area. The first time any enemy moves into the area, they make an **Agility test**. If they were unaware of the snare, the test takes a bane.
         - label: Effect
           text: While an enemy is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, each gnoll in the encounter gains an edge on strikes made against them.
+      target: Special
+      usage: Maneuver
     - body: One gnoll [minion](scc.v1:mcdm.monsters.v1/rule.organization/minion) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder**, keeping their current [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).
       cost: 5 Malice
       effects:
@@ -55,14 +55,8 @@ type: featureblock
 ```ds-fb
 features:
     - cost: 3 Malice
-      icon: "\U0001F533"
-      keywords:
-        - Area
-        - Ranged
-        - Weapon
-      name: Iron Jaws
-      usage: Maneuver
-    - effects:
+      distance: 1 cube within 3
+      effects:
         - effect: A gnoll acting this turn drops an iron-jawed snare into the area. The first time any enemy moves into the area, they make an **Agility test**. If they were unaware of the snare, the test takes a bane.
           name: Effect
           tier1: 6 damage; [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)
@@ -70,8 +64,12 @@ features:
           tier3: No effect.
         - effect: While an enemy is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, each gnoll in the encounter gains an edge on strikes made against them.
           name: Effect
-      icon: '|'
-      name: "\U0001F4CF 1 cube within 3**   | **\U0001F3AF Special"
+      icon: "\U0001F533"
+      keywords:
+        - Area
+        - Ranged
+        - Weapon
+      name: Iron Jaws
       power_roll:
         tiers:
             high: No effect.
@@ -82,6 +80,8 @@ features:
           text: A gnoll acting this turn drops an iron-jawed snare into the area. The first time any enemy moves into the area, they make an **Agility test**. If they were unaware of the snare, the test takes a bane.
         - label: Effect
           text: While an enemy is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, each gnoll in the encounter gains an edge on strikes made against them.
+      target: Special
+      usage: Maneuver
     - body: One gnoll [minion](scc.v1:mcdm.monsters.v1/rule.organization/minion) suddenly explodes into a pool of blood, splattering the area within 3 squares of them. Any gnoll who starts their turn in this area deals an extra 5 damage on their next strike before the end of their turn. Once per round, an abyssal hyena who starts their turn in the area turns into a **gnoll marauder**, keeping their current [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).
       cost: 5 Malice
       effects:

@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "summoner",
+    "content": "You gain one skill of your choice.",
     "feature_source": "summoner",
     "feature_type": "feature",
     "item_id": "skill",

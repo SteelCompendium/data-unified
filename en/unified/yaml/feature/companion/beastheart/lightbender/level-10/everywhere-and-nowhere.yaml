@@ -1,9 +1,10 @@
 effects:
-    - effect: While the lightbender is rampaging, your grip on spatial reality is [weakened](scc.v1:mcdm.heroes.v1/condition/weakened), and once on each of your turns, you or the lightbender can teleport up to 3 spaces as a free maneuver. Additionally, strikes made against you and the lightbender have a double bane until the lightbender's rampage ends.
+    - effect: While the lightbender is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), your grip on spatial reality is weakened, and once on each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn), you or the lightbender can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) up to 3 spaces as a [free maneuver](scc.v1:mcdm.heroes.v1/rule.combat/free-maneuver). Additionally, [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) made against you and the lightbender have a double [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) until the lightbender's [rampage](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage) ends.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: While the lightbender is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), your grip on spatial reality is weakened, and once on each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn), you or the lightbender can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) up to 3 spaces as a [free maneuver](scc.v1:mcdm.heroes.v1/rule.combat/free-maneuver). Additionally, [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) made against you and the lightbender have a double [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) until the lightbender's [rampage](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage) ends.
     feature_type: feature
     item_id: everywhere-and-nowhere
     item_name: Everywhere and Nowhere

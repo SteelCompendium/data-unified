@@ -13,7 +13,6 @@ keywords:
     - Elemental (Rot)
     - Elemental (Water)
 might: 4
-movement: —
 name: Knight of Blood
 organization: Minion
 presence: 3

@@ -4,6 +4,8 @@ ancestry: memonek
 cost: 1 Point
 cost_amount: "1"
 cost_resource: Point
+effects:
+    - effect: Your ordered mind can't be caught off guard. You can't be made [surprised](../../../rule/combat/surprised.md).
 feature_type: trait
 file_basename: unphased
 file_dpath: feature/trait/memonek
@@ -23,6 +25,8 @@ feature_type: trait
 metadata:
     ancestry: memonek
     cost: 1 Point
+    effects:
+        - effect: Your ordered mind can't be caught off guard. You can't be made [surprised](../../../rule/combat/surprised.md).
     name: Unphased
     scc: mcdm.heroes.v1/feature.trait.memonek/unphased
     type: trait

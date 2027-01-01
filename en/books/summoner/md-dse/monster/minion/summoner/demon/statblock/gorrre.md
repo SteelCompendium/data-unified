@@ -14,7 +14,6 @@ keywords:
     - Abyssal
     - Demon
 might: 4
-movement: —
 name: Gorrre
 organization: Minion
 presence: 0
@@ -65,7 +64,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/gorrre
     source: mcdm.summoner.v1
 might: 4
-movement: —
 name: Gorrre
 organization: Minion
 presence: 0

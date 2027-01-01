@@ -11,7 +11,7 @@ effects:
 feature_type: ability
 file_basename: word-of-final-redemption
 file_dpath: feature/ability/conduit/level-9
-flavor: Your death will fuel our [victory](../../../../rule/resource/victories.md).
+flavor: Your death will fuel our victory.
 item_id: word-of-final-redemption
 item_name: Word of Final Redemption
 keywords:
@@ -35,7 +35,7 @@ effects:
     - effect: Before the target dies, you can look at their stat block and force them to use one ability that is a main action or a maneuver. If the ability costs a [Heroic Resource](../../../../rule/resource/heroic-resource.md) or Malice, the creature can use it without any cost. For the purpose of using this ability, your allies and enemies are the target's allies and enemies, and you decide who the ability targets.
       name: Effect
 feature_type: ability
-flavor: Your death will fuel our [victory](../../../../rule/resource/victories.md).
+flavor: Your death will fuel our victory.
 keywords:
     - Magic
     - '[Ranged](../../../../rule/combat/ranged.md)'
@@ -47,7 +47,7 @@ metadata:
     effects:
         - effect: Before the target dies, you can look at their stat block and force them to use one ability that is a main action or a maneuver. If the ability costs a [Heroic Resource](../../../../rule/resource/heroic-resource.md) or Malice, the creature can use it without any cost. For the purpose of using this ability, your allies and enemies are the target's allies and enemies, and you decide who the ability targets.
           name: Effect
-    flavor: Your death will fuel our [victory](../../../../rule/resource/victories.md).
+    flavor: Your death will fuel our victory.
     keywords:
         - Magic
         - '[Ranged](../../../../rule/combat/ranged.md)'

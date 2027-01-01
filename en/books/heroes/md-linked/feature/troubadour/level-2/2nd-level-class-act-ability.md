@@ -1,5 +1,19 @@
 ---
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 2nd-Level Auteur Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Duelist Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Virtuoso Ability
+
+        Choose one of the following abilities.
 level: "2"
 name: 2nd-Level Class Act Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-2/2nd-level-class-act-ability
@@ -52,7 +66,7 @@ Choose one of the following abilities.
 ### En Garde! {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-2/en-garde" data-cost="5 Drama" data-subclass="duelist"}
 
 
-*Wait, it's... Guard! [Turn](../../../rule/combat/turn.md)! Parry! Dodge! Spin! Thrust! Ha!*
+*Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!*
 
 | **[Melee](../../../rule/combat/melee.md), [Strike](../../../rule/combat/strike.md), Weapon** |     **[Main action](../../../rule/combat/turn.md)** |
 |---------------------------|--------------------:|

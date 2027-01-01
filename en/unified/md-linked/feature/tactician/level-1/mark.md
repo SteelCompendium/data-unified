@@ -1,12 +1,14 @@
 ---
 class: tactician
+effects:
+    - effect: You know how to focus the attention of your allies as you push them toward victory. You have the following ability.
 level: "1"
 name: Mark
 scc: mcdm.heroes.v1/feature.tactician.level-1/mark
 type: feature
 ---
 
-You know how to focus the attention of your allies as you push them toward [victory](../../../rule/resource/victories.md). You have the following ability.
+You know how to focus the attention of your allies as you push them toward victory. You have the following ability.
 
 ## Mark {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/mark"}
 

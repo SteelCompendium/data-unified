@@ -172,7 +172,7 @@
   ],
   "free_strike": 6,
   "immunities": [
-    "Fire 5"
+    "Fire 8"
   ],
   "intuition": 1,
   "keywords": [
@@ -188,8 +188,8 @@
   "movement": "Fly",
   "name": "Devil High Judge",
   "organization": "Leader",
-  "presence": 2,
-  "reason": 0,
+  "presence": 4,
+  "reason": 2,
   "role": "",
   "size": "1M",
   "speed": 7,

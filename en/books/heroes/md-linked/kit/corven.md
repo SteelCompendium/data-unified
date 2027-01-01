@@ -1,12 +1,17 @@
 ---
+disengage_bonus: "+1"
+equipment_text: You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md)—which become devastating natural weapons as your ferocity grows.
 flavor: With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. Corven are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 kit_type: Martial
+melee_damage_bonus: +2/+2/+2
 name: Corven
 scc: mcdm.heroes.v1/kit/corven
+speed_bonus: "+3"
+stamina_bonus: +3 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a crow, becoming stealthy and quick. [Corven](corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
+With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. [Corven](corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 
 ## Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.corven/aspect-benefits"}
 
@@ -33,7 +38,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is fire.
 
 ## Signature Ability
 
-### Wing Buffet {data-scc="mcdm.heroes.v1/feature.ability.corven/wing-buffet"}
+### Wing Buffet {data-scc="mcdm.heroes.v1/feature.ability.corven/wing-buffet" data-subtype="signature"}
 
 *Foes who try to close in around you do so at their peril.*
 
@@ -51,7 +56,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is fire.
 
 ## Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.corven/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Corven](corven.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Corven](corven.md) [Growing Ferocity](../feature/fury/corven/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ### Corven Growing Ferocity Table
 

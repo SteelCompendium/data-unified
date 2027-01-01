@@ -1,5 +1,15 @@
 ---
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](troubadour-class-act.md) grants you two features, as shown on the 1st-Level Class Act Features table.
+    - effect: |-
+        ###### 1st-Level Class Act Features Table
+
+        | Class Act  | Features                           |
+        |------------|------------------------------------|
+        | Auteur     | Blocking, [Dramatic Monologue](../../ability/troubadour/level-1/dramatic-monologue.md)       |
+        | Duelist    | [Acrobatics](../../ability/troubadour/level-1/acrobatics.md), [Star Power](../../ability/troubadour/level-1/star-power.md)             |
+        | Virtuoso   | [Power Chord](../../ability/troubadour/level-1/power-chord.md), [Virtuoso Performances](virtuoso-performances.md) |
 level: "1"
 name: 1st-Level Class Act Features
 scc: mcdm.heroes.v1/feature.troubadour.level-1/1st-level-class-act-features
@@ -44,7 +54,7 @@ You have the following performance ability, which is usable with your [Routines]
 |------------------------------|---------------------------------:|
 | **📏 2 [aura](../../../rule/combat/aura.md)**                | **🎯 Each creature in the area** |
 
-**Effect:** At the end of each of your [turns](../../../rule/combat/turn.md) while this performance is active, you can choose up to a number of targets equal to your [Presence](../../../rule/character/presence.md) score and [teleport](../../../movement/teleport.md) those targets to unoccupied spaces in the area. A target can't be [teleport](../../../movement/teleport.md)ed in a way that would harm them (such as over a cliff), leave them [dying](../../../rule/health/dying.md), or result in them suffering a [condition](../../../rule/combat/condition.md) or other negative effect.
+**Effect:** At the end of each of your [turns](../../../rule/combat/turn.md) while this performance is active, you can choose up to a number of targets equal to your [Presence](../../../rule/character/presence.md) score and [teleport](../../../movement/teleport.md) those targets to unoccupied spaces in the area. A target can't be [teleported](../../../movement/teleport.md) in a way that would harm them (such as over a cliff), leave them [dying](../../../rule/health/dying.md), or result in them suffering a [condition](../../../rule/combat/condition.md) or other negative effect.
 
 ## Dramatic Monologue {data-scc="mcdm.heroes.v1/feature.troubadour.level-1/dramatic-monologue" data-subclass="auteur"}
 
@@ -61,7 +71,7 @@ You have the following ability.
 
 **Effect:** Choose one of the following effects:
 
-- You orate a rousing tale of [victory](../../../rule/resource/victories.md). One ally within [distance](../../../rule/combat/distance.md) gains an [edge](../../../rule/dice/edge.md) on the next [power roll](../../../rule/dice/power-roll.md) they make before the start of your next [turn](../../../rule/combat/turn.md).
+- You orate a rousing tale of victory. One ally within [distance](../../../rule/combat/distance.md) gains an [edge](../../../rule/dice/edge.md) on the next [power roll](../../../rule/dice/power-roll.md) they make before the start of your next [turn](../../../rule/combat/turn.md).
 - You weave a tale of high-stakes heroics. One ally within [distance](../../../rule/combat/distance.md) gains 1 [surge](../../../rule/resource/surge.md).
 - You insult a foe where they're most vulnerable. One enemy within [distance](../../../rule/combat/distance.md) takes a [bane](../../../rule/dice/bane.md) on the next [power roll](../../../rule/dice/power-roll.md) they make before the end of their next [turn](../../../rule/combat/turn.md).
 

@@ -9,9 +9,9 @@ effects:
     - effect: A [prone target](scc.v1:mcdm.heroes.v1/condition/prone) ignores this ability.
       name: Effect
       roll: Power Roll + [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence)
-      tier1: 7 sonic damage; P < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier2: 10 sonic damage; P < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier3: 13 sonic damage; P < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier1: 7 sonic damage; P < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier2: 10 sonic damage; P < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier3: 13 sonic damage; P < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
 feature_type: ability
 file_basename: feedback
 file_dpath: feature/ability/troubadour/level-6
@@ -28,9 +28,9 @@ scc: mcdm.heroes.v1/feature.ability.troubadour.level-6/feedback
 source: mcdm.heroes.v1
 subclass: virtuoso
 target: Each enemy in the area
-tier1: 7 sonic damage; P < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-tier2: 10 sonic damage; P < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-tier3: 13 sonic damage; P < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+tier1: 7 sonic damage; P < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+tier2: 10 sonic damage; P < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+tier3: 13 sonic damage; P < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
 type: ability
 ---
 
@@ -41,9 +41,9 @@ effects:
     - effect: A [prone target](scc.v1:mcdm.heroes.v1/condition/prone) ignores this ability.
       name: Effect
       roll: Power Roll + [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence)
-      tier1: 7 sonic damage; P < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier2: 10 sonic damage; P < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier3: 13 sonic damage; P < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier1: 7 sonic damage; P < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier2: 10 sonic damage; P < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier3: 13 sonic damage; P < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
 feature_type: ability
 flavor: Your music pounds the crowd to the beat until their hearts can't stand it anymore.
 keywords:
@@ -58,9 +58,9 @@ metadata:
         - effect: A [prone target](scc.v1:mcdm.heroes.v1/condition/prone) ignores this ability.
           name: Effect
           roll: Power Roll + [Presence](scc.v1:mcdm.heroes.v1/rule.character/presence)
-          tier1: 7 sonic damage; P < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-          tier2: 10 sonic damage; P < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-          tier3: 13 sonic damage; P < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier1: 7 sonic damage; P < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier2: 10 sonic damage; P < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier3: 13 sonic damage; P < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
     flavor: Your music pounds the crowd to the beat until their hearts can't stand it anymore.
     keywords:
         - Area
@@ -71,9 +71,9 @@ metadata:
     scc: mcdm.heroes.v1/feature.ability.troubadour.level-6/feedback
     subclass: virtuoso
     target: Each enemy in the area
-    tier1: 7 sonic damage; P < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-    tier2: 10 sonic damage; P < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-    tier3: 13 sonic damage; P < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+    tier1: 7 sonic damage; P < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+    tier2: 10 sonic damage; P < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+    tier3: 13 sonic damage; P < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
     type: ability
 name: Feedback
 target: Each enemy in the area

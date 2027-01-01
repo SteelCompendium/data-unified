@@ -18,7 +18,7 @@ stamina_bonus: +6 per [echelon](scc.v1:mcdm.heroes.v1/rule.general/echelon)
 type: kit
 ---
 
-The [Ranger](scc.v1:mcdm.heroes.v1/kit/ranger) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) and [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) combat. This kit provides a good balance of [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties)es to defense and offense to create a hero who is a jack-of-all-trades.
+The [Ranger](scc.v1:mcdm.heroes.v1/kit/ranger) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) and [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) combat. This kit provides a good balance of [bonuses](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to defense and offense to create a hero who is a jack-of-all-trades.
 
 ##### Equipment
 

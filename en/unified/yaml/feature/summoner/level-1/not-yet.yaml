@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: summoner
+    content: You have the following triggered action.
     feature_source: summoner
     feature_type: feature
     item_id: not-yet

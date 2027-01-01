@@ -17,7 +17,7 @@ Ever since you were a kid, you've been obsessed with a certain topic. During you
 
 **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** None
 
-**[Project Source](../rule/downtime/project-source.md):** A significant source of information on the topic of your obsession, such as a major library or a world-[renown](../rule/resource/renown.md)ed sage 
+**[Project Source](../rule/downtime/project-source.md):** A significant source of information on the topic of your obsession, such as a major library or a world-renowned sage 
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md)
 

@@ -1,5 +1,5 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 11 Ferocity
 cost_amount: "11"
@@ -35,7 +35,7 @@ flavor: Your enemies might be stronger than you, but that's why you're not alone
 keywords:
     - Beastheart
 metadata:
-    action_type: Main action
+    action_type: '[Main action](../../../../rule/combat/turn.md)'
     class: beastheart
     cost: 11 Ferocity
     distance: Self
@@ -53,5 +53,5 @@ metadata:
 name: Ride or Die
 target: Self
 type: feature
-usage: Main action
+usage: '[Main action](../../../../rule/combat/turn.md)'
 ```

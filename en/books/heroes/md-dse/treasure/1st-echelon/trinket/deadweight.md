@@ -19,7 +19,7 @@ treasure_type: trinket
 type: treasure
 ---
 
-*Though this humanoid femur is coated in lead, it feels impossibly heavy for its [size](scc.v1:mcdm.heroes.v1/rule.character/size).*
+*Though this humanoid femur is coated in lead, it feels impossibly heavy for its size.*
 
 **Keywords:** Magic
 

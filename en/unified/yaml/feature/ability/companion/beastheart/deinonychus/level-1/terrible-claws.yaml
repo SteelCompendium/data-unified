@@ -1,7 +1,7 @@
 ability_type: Signature
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the deinonychus's Might score, and if they have M < AVERAGE, they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next turn.
+    - effect: The target takes damage equal to 3 + the deinonychus's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have M < AVERAGE, they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
       name: Effect
     - cost: Spend 1 Ferocity
       effect: A target who has M < STRONG is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends).
@@ -15,7 +15,7 @@ metadata:
     ability_type: Signature
     action_type: Maneuver
     class: beastheart
-    content: "*The deinonychus kicks their prey, then slashes them with wicked claws.*\n\n| **Companion, Melee, Weapon** |     **Maneuver** |\n|------------------------------|-----------------:|\n| **\U0001F4CF Melee 1**               | **\U0001F3AF One enemy** |\n\n**Effect:** The target takes damage equal to 3 + the deinonychus's Might score, and if they have M < AVERAGE, they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next turn.\n\n**Spend 1 Ferocity:** A target who has M < STRONG is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)."
+    content: "*The deinonychus kicks their prey, then slashes them with wicked claws.*\n\n| **Companion, Melee, Weapon** |     **Maneuver** |\n|------------------------------|-----------------:|\n| **\U0001F4CF Melee 1**               | **\U0001F3AF One enemy** |\n\n**Effect:** The target takes damage equal to 3 + the deinonychus's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have M < AVERAGE, they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).\n\n**Spend 1 Ferocity:** A target who has M < STRONG is [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)."
     distance: Melee 1
     feature_type: ability
     flavor: The deinonychus kicks their prey, then slashes them with wicked claws.

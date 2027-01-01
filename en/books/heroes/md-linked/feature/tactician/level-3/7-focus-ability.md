@@ -1,5 +1,7 @@
 ---
 class: tactician
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 focus to use.
 level: "3"
 name: 7-Focus Ability
 scc: mcdm.heroes.v1/feature.tactician.level-3/7-focus-ability
@@ -33,7 +35,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ## Rout {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-3/rout" data-cost="7 Focus"}
 
 
-*The tide begins to [turn](../../../rule/combat/turn.md).*
+*The tide begins to turn.*
 
 | **-**       | **[Maneuver](../../../rule/combat/turn.md)** |
 |-------------|-------------:|

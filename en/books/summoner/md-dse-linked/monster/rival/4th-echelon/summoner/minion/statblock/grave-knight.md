@@ -15,7 +15,6 @@ item_name: Grave Knight
 keywords:
     - Undead
 might: 5
-movement: —
 name: Grave Knight
 organization: Minion
 presence: 4
@@ -70,7 +69,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.rival.4th-echelon.summoner.minion.statblock/grave-knight
     source: mcdm.summoner.v1
 might: 5
-movement: —
 name: Grave Knight
 organization: Minion
 presence: 4

@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one of the following [triggered actions](../../../rule/combat/triggered-action.md). (*Quick Build:* [Word of Guidance](../../ability/conduit/level-1/word-of-guidance.md).)
 level: "1"
 name: Triggered Action
 scc: mcdm.heroes.v1/feature.conduit.level-1/triggered-action
@@ -8,7 +10,7 @@ type: feature
 
 Choose one of the following [triggered actions](../../../rule/combat/triggered-action.md). (*Quick Build:* [Word of Guidance](../../ability/conduit/level-1/word-of-guidance.md).)
 
-## Word of Guidance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-guidance"}
+## Word of Guidance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-guidance" data-subtype="triggered"}
 
 
 *You invigorate an attacking ally with divine energy.*
@@ -23,7 +25,7 @@ Choose one of the following [triggered actions](../../../rule/combat/triggered-a
 
 **Spend 1 Piety:** The [power roll](../../../rule/dice/power-roll.md) has a double [edge](../../../rule/dice/edge.md).
 
-## Word of Judgment {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-judgment"}
+## Word of Judgment {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-judgment" data-subtype="triggered"}
 
 
 *Your holy word saps an attacking enemy's strength.*

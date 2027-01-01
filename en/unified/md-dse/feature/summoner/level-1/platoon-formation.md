@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: Whenever one of your squads uses a damaging ability, choose one target of that ability to take additional [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) equal to your [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) score.
 feature_source: summoner
 feature_type: feature
 file_basename: platoon-formation
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: Whenever one of your squads uses a damaging ability, choose one target of that ability to take additional [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) equal to your [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) score.
     feature_source: summoner
     level: "1"
     name: Platoon Formation

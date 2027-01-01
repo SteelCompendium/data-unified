@@ -6,4 +6,4 @@ scc: mcdm.beastheart.v1/perk/trained-thief
 type: perk
 ---
 
-You have the Conceal Object or Pick Pocket skill. Your companion can make a test using that skill as a maneuver.
+You have the [Conceal Object](scc.v1:mcdm.heroes.v1/skill.intrigue/conceal-object) or [Pick Pocket](scc.v1:mcdm.heroes.v1/skill.intrigue/pick-pocket) skill. Your [companion](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/companion) can make a [test](scc.v1:mcdm.heroes.v1/rule.test/test) using that skill as a maneuver.

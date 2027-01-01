@@ -36,7 +36,7 @@ Most manticores can mimic Caelian and one language commonly spoken in the region
 >
 > The following are sample treasures from a manticore's cave, of which a manticore might have one or two. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Blade of the Luxurious Fop, Bull Shot, Stop-'n-Go Coin
+> - **Treasures:** [Blade of the Luxurious Fop](../../treasure/leveled/weapon/blade-of-the-luxurious-fop.md), [Bull Shot](../../treasure/2nd-echelon/consumable/bull-shot.md), [Stop-'n-Go Coin](../../treasure/2nd-echelon/trinket/stop-n-go-coin.md)
 > - **Components:** Adamatine spearheads, a mirror blessed by a priest, pixie wings
-> - **Project Sources:** Notes in Zaliac for the Warding II armor enhancement, notes in Khelt for the Celerity implement enhancement, notes in Variac for an Onerous Bow
-> - **Wealth:** If the heroes follow blood trails back to a nearby abandoned caravan, each hero earns 1 wealth
+> - **[Project Sources](../../rule/downtime/project-source.md):** Notes in Zaliac for the [Warding II](../../rule/treasure/implement.md) armor [enhancement](../../project/imbue-treasure.md), notes in Khelt for the [Celerity](../../rule/treasure/implement.md) implement [enhancement](../../project/imbue-treasure.md), notes in Variac for an [Onerous Bow](../../treasure/leveled/weapon/onerous-bow.md)
+> - **[Wealth](../../rule/resource/wealth.md):** If the heroes follow blood trails back to a nearby abandoned caravan, each hero earns 1 [wealth](../../rule/resource/wealth.md)

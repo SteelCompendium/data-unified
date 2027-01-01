@@ -1,5 +1,7 @@
 ---
 class: "null"
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 discipline to use.
 level: "5"
 name: 9-Discipline Ability
 scc: mcdm.heroes.v1/feature.null.level-5/9-discipline-ability
@@ -8,7 +10,7 @@ type: feature
 
 Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 discipline to use.
 
-## Anticipating Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-5/anticipating-strike" data-cost="9 Discipline"}
+## Anticipating Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-5/anticipating-strike" data-cost="9 Discipline" data-subtype="triggered"}
 
 
 *You suddenly strike an enemy, then grab them in a psionically enhanced grip.*

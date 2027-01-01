@@ -1,5 +1,23 @@
 ---
 class: censor
+effects:
+    - effect: You use a blend of martial techniques and divine magic to attack your foes and defend your allies.
+    - effect: |-
+        ##### Signature Ability
+
+        Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Your Allies Cannot Save You](../../ability/censor/level-1/your-allies-cannot-save-you.md)!)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You call upon a number of [heroic abilities](../../../rule/general/heroic-ability.md), all of them bound to your wrath.
+    - effect: |-
+        ###### 3-Wrath Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 wrath to use. (*Quick Build:* [The Gods Punish and Defend](../../ability/censor/level-1/the-gods-punish-and-defend.md).)
+    - effect: |-
+        ###### 5-Wrath Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 wrath to use. (*Quick Build:* [Purifying Fire](../../ability/censor/level-1/purifying-fire.md).)
 level: "1"
 name: Censor Abilities
 scc: mcdm.heroes.v1/feature.censor.level-1/censor-abilities
@@ -12,7 +30,7 @@ You use a blend of martial techniques and divine magic to attack your foes and d
 
 Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Your Allies Cannot Save You](../../ability/censor/level-1/your-allies-cannot-save-you.md)!)
 
-### Back Blasphemer! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/back-blasphemer"}
+### Back Blasphemer! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/back-blasphemer" data-subtype="signature"}
 
 
 *You channel power through your weapon to repel foes.*
@@ -27,7 +45,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 4 holy damage; [push](../../../movement/forced-movement.md) 2
 - **17+:** 6 holy damage; [push](../../../movement/forced-movement.md) 3
 
-### Every Step... Death! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/every-step-death"}
+### Every Step... Death! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/every-step-death" data-subtype="signature"}
 
 
 *You show your foe a glimpse of their fate after death.*
@@ -44,7 +62,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Effect:** Each time the target willingly moves before the end of your next [turn](../../../rule/combat/turn.md), they take 1 psychic damage for each square they move.
 
-### Halt Miscreant! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/halt-miscreant"}
+### Halt Miscreant! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/halt-miscreant" data-subtype="signature"}
 
 
 *You infuse your weapon with holy magic that makes it difficult for your foe to get away.*
@@ -59,10 +77,10 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + M holy damage; P < AVERAGE, [slowed](../../../condition/slowed.md) (save ends)
 - **17+:** 7 + M holy damage; P < STRONG, [slowed](../../../condition/slowed.md) (save ends)
 
-### Your Allies Cannot Save You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/your-allies-cannot-save-you"}
+### Your Allies Cannot Save You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/your-allies-cannot-save-you" data-subtype="signature"}
 
 
-*Your magic [strike](../../../rule/combat/strike.md) [turns](../../../rule/combat/turn.md) your foe's guilt into a burst of holy power.*
+*Your magic [strike](../../../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.*
 
 | **[Melee](../../../rule/combat/melee.md), [Strike](../../../rule/combat/strike.md), Weapon**  |               **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -87,7 +105,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ### Behold a Shield of Faith! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/behold-a-shield-of-faith" data-cost="3 Wrath"}
 
 
-*A mighty blow [turns](../../../rule/combat/turn.md) your foe's vitality into a holy light that envelops you and an ally, discouraging enemies who might attack you.*
+*A mighty blow turns your foe's vitality into a holy light that envelops you and an ally, discouraging enemies who might attack you.*
 
 | **[Melee](../../../rule/combat/melee.md), [Strike](../../../rule/combat/strike.md), Weapon**  |               **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -191,7 +209,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ### Censored {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/censored" data-cost="5 Wrath"}
 
 
-*Judged and [sentenced](../../ability/censor/level-2/sentenced.md).*
+*Judged and sentenced.*
 
 | **[Melee](../../../rule/combat/melee.md), [Strike](../../../rule/combat/strike.md), Weapon**  |               **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|

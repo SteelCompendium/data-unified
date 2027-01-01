@@ -4,7 +4,7 @@ scc: mcdm.heroes.v1/rule.treasure/trinket
 type: rule
 ---
 
-Trinkets are treasures that can be used at will without a reduction in their [potency](../character/potency.md). They generally provide a small benefit, such as allowing you to see farther or become a bit better at picking locks.
+Trinkets are treasures that can be used at will without a reduction in their potency. They generally provide a small benefit, such as allowing you to see farther or become a bit better at picking locks.
 
 Like [consumables](consumable.md), trinket treasures are organized by [echelon](../general/echelon.md). You can carry any number of trinkets.
 
@@ -68,7 +68,7 @@ Additionally, when you are targeted by any effect that deals lightning damage, y
 
 ### Deadweight {data-scc="mcdm.heroes.v1/treasure.1st-echelon.trinket/deadweight"}
 
-*Though this humanoid femur is coated in lead, it feels impossibly heavy for its [size](../character/size.md).*
+*Though this humanoid femur is coated in lead, it feels impossibly heavy for its size.*
 
 **Keywords:** Magic
 

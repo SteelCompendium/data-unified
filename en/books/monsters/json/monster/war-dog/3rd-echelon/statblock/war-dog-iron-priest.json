@@ -37,7 +37,7 @@
           "name": "Effect"
         },
         {
-          "effect": "- The target has damage immunity 2. - The target's strikes deal an extra 3 holy damage. - The target has a +3 bonus to speed."
+          "effect": "- The target has damage immunity 2.\n- The target's strikes deal an extra 3 holy damage.\n- The target has a +3 bonus to speed."
         }
       ],
       "feature_type": "ability",

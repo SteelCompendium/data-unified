@@ -1,6 +1,7 @@
 ---
 action_type: Main action
 class: summoner
+cost: 11 Essence
 distance: 4 burst
 effects:
     - roll: Power Roll + [Reason](../../../../rule/character/reason.md)

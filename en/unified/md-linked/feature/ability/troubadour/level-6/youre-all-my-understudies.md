@@ -4,7 +4,7 @@ class: troubadour
 cost: 9 Drama
 distance: 5 [burst](../../../../rule/combat/burst.md)
 effects:
-    - effect: Until the end of the encounter, each target gains the [speed](../../../../rule/character/speed.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), weapon [distance](../../../../rule/combat/distance.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), disengage [bonus](../../../../rule/dice/bonuses-and-penalties.md), and [stability](../../../../rule/character/stability.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonus](../../../../rule/dice/bonuses-and-penalties.md)es.
+    - effect: Until the end of the encounter, each target gains the [speed](../../../../rule/character/speed.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), weapon [distance](../../../../rule/combat/distance.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), disengage [bonus](../../../../rule/dice/bonuses-and-penalties.md), and [stability](../../../../rule/character/stability.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonuses](../../../../rule/dice/bonuses-and-penalties.md).
       name: Effect
 flavor: It's important for everyone to know each other's lines, just in case...
 keywords:
@@ -25,4 +25,4 @@ type: ability
 |-----------------|-----------------------------:|
 | **📏 5 [burst](../../../../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Until the end of the encounter, each target gains the [speed](../../../../rule/character/speed.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), weapon [distance](../../../../rule/combat/distance.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), disengage [bonus](../../../../rule/dice/bonuses-and-penalties.md), and [stability](../../../../rule/character/stability.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonus](../../../../rule/dice/bonuses-and-penalties.md)es.
+**Effect:** Until the end of the encounter, each target gains the [speed](../../../../rule/character/speed.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), weapon [distance](../../../../rule/combat/distance.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md), disengage [bonus](../../../../rule/dice/bonuses-and-penalties.md), and [stability](../../../../rule/character/stability.md) [bonus](../../../../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonuses](../../../../rule/dice/bonuses-and-penalties.md).

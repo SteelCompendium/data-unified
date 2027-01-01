@@ -24,11 +24,11 @@ type: treasure
 
 **Keywords:** Arms, Magic
 
-**Item Prerequisite:** The tail of a [size](scc.v1:mcdm.heroes.v1/rule.character/size) 3 or larger rattlesnake
+**[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** The tail of a [size](scc.v1:mcdm.heroes.v1/rule.character/size) 3 or larger rattlesnake
 
-**Project Source:** Texts or lore in Anjali
+**[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in Anjali
 
-**Project Roll Characteristic:** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
+**[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
 **Project Goal:** 150
 

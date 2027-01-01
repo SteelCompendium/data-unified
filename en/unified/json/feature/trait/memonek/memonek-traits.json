@@ -1,12 +1,16 @@
 {
   "effects": [
     {
-      "effect": "[Memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) heroes have access to the following traits.\n\n#### Purchased Memonek Traits\n\nYou have 4 ancestry points to spend on the following traits. (*Quick Build:* Lightning Nimbleness, Nonstop.)"
+      "effect": "[Memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) heroes have access to the following traits."
+    },
+    {
+      "effect": "#### Purchased Memonek Traits\n\nYou have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](scc.v1:mcdm.heroes.v1/feature.trait.memonek/lightning-nimbleness), [Nonstop](scc.v1:mcdm.heroes.v1/feature.trait.memonek/nonstop).)"
     }
   ],
   "feature_type": "trait",
   "metadata": {
     "action_type": "feature",
+    "content": "[Memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) heroes have access to the following traits.\n\n#### Purchased Memonek Traits\n\nYou have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](scc.v1:mcdm.heroes.v1/feature.trait.memonek/lightning-nimbleness), [Nonstop](scc.v1:mcdm.heroes.v1/feature.trait.memonek/nonstop).)",
     "feature_type": "trait",
     "item_id": "memonek-traits",
     "item_name": "Memonek Traits",

@@ -24,7 +24,7 @@ source: mcdm.heroes.v1
 subclass: fire
 subtype: triggered
 target: Self or one ally
-trigger: The target [force move](../../../../movement/forced-movement.md)s a creature or object.
+trigger: The target [force moves](../../../../movement/forced-movement.md) a creature or object.
 type: ability
 ---
 
@@ -61,11 +61,11 @@ metadata:
     subclass: fire
     subtype: triggered
     target: Self or one ally
-    trigger: The target [force move](../../../../movement/forced-movement.md)s a creature or object.
+    trigger: The target [force moves](../../../../movement/forced-movement.md) a creature or object.
     type: ability
 name: Explosive Assistance
 target: Self or one ally
-trigger: The target [force move](../../../../movement/forced-movement.md)s a creature or object.
+trigger: The target [force moves](../../../../movement/forced-movement.md) a creature or object.
 type: feature
 usage: '[Triggered](../../../../rule/combat/triggered-action.md)'
 ```

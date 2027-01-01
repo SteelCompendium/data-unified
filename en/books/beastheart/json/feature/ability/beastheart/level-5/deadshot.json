@@ -1,15 +1,15 @@
 {
   "cost": "9 Ferocity",
-  "distance": "Ranged 15",
+  "distance": "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 15",
   "effects": [
     {
-      "roll": "Power Roll + Intuition",
+      "roll": "Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)",
       "tier1": "12 + I damage",
       "tier2": "18 + I damage",
       "tier3": "30 + I damage"
     },
     {
-      "effect": "If you are hidden, you remain hidden after the strike.",
+      "effect": "If you are hidden, you remain hidden after the [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike).",
       "name": "Effect"
     }
   ],
@@ -17,23 +17,23 @@
   "flavor": "You channel your companion's feral senses to take the perfect shot.",
   "keywords": [
     "Beastheart",
-    "Ranged",
-    "Strike",
+    "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)",
+    "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
     "Weapon"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*You channel your companion's feral senses to take the perfect shot.*\n\n| **Beastheart, Ranged, Strike, Weapon** |               **Main action** |\n|----------------------------------------|------------------------------:|\n| **📏 Ranged 15**                       | **🎯 One creature or object** |\n\n**Power Roll + Intuition:**\n\n- **≤11:** 12 + I damage\n- **12-16:** 18 + I damage\n- **17+:** 30 + I damage\n\n**Effect:** If you are hidden, you remain hidden after the strike.",
-    "distance": "Ranged 15",
+    "content": "*You channel your companion's feral senses to take the perfect shot.*\n\n| **Beastheart, [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** |               **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|----------------------------------------|------------------------------:|\n| **📏 [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 15**                       | **🎯 One creature or object** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition):**\n\n- **≤11:** 12 + I damage\n- **12-16:** 18 + I damage\n- **17+:** 30 + I damage\n\n**Effect:** If you are hidden, you remain hidden after the [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike).",
+    "distance": "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 15",
     "feature_type": "ability",
     "flavor": "You channel your companion's feral senses to take the perfect shot.",
     "item_id": "deadshot",
     "item_name": "Deadshot",
     "keywords": [
       "Beastheart",
-      "Ranged",
-      "Strike",
+      "[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)",
+      "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
       "Weapon"
     ],
     "level": 5,
@@ -46,5 +46,5 @@
   "name": "Deadshot",
   "target": "One creature or object",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

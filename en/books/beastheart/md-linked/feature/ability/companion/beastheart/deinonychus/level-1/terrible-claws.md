@@ -4,7 +4,7 @@ class: beastheart
 companion: deinonychus
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the deinonychus's Might score, and if they have M < AVERAGE, they are [bleeding](../../../../../../condition/bleeding.md) until the end of their next turn.
+    - effect: The target takes damage equal to 3 + the deinonychus's [Might](../../../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are [bleeding](../../../../../../condition/bleeding.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).
       name: Effect
     - cost: Spend 1 Ferocity
       effect: A target who has M < STRONG is [bleeding](../../../../../../condition/bleeding.md) (save ends).
@@ -27,6 +27,6 @@ type: ability
 |------------------------------|-----------------:|
 | **📏 Melee 1**               | **🎯 One enemy** |
 
-**Effect:** The target takes damage equal to 3 + the deinonychus's Might score, and if they have M < AVERAGE, they are [bleeding](../../../../../../condition/bleeding.md) until the end of their next turn.
+**Effect:** The target takes damage equal to 3 + the deinonychus's [Might](../../../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are [bleeding](../../../../../../condition/bleeding.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).
 
 **Spend 1 Ferocity:** A target who has M < STRONG is [bleeding](../../../../../../condition/bleeding.md) (save ends).

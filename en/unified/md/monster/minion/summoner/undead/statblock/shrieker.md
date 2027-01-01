@@ -11,7 +11,6 @@ intuition: 0
 keywords:
     - Undead
 might: -2
-movement: —
 name: Shrieker
 organization: Minion
 presence: 2

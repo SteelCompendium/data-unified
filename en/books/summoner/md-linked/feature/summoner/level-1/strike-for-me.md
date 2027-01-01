@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You have the following free [triggered action](../../../rule/combat/triggered-action.md).
 feature_source: summoner
 level: "1"
 name: Strike For Me

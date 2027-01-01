@@ -9,7 +9,6 @@ keywords:
     - Abyssal
     - Demon
 might: 0
-movement: —
 name: Archer Spittlich
 organization: Minion
 presence: 0

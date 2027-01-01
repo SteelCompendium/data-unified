@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: tactician
+effects:
+    - effect: You gain one exploration, interpersonal, or intrigue perk of your choice.
 feature_type: feature
 file_basename: perk
 file_dpath: feature/tactician/level-6
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: tactician
+    effects:
+        - effect: You gain one exploration, interpersonal, or intrigue perk of your choice.
     level: "6"
     name: Perk
     scc: mcdm.heroes.v1/feature.tactician.level-6/perk

@@ -19,7 +19,7 @@ Kul, Father of Flames, Lord of the Forge, the Cleansing Fire who put fire and ma
 
 He saw his sibling gods creating their own children and placing them within the world, and so followed suit, creating the [orcs](scc.v1:mcdm.heroes.v1/ancestry/orc), the last of the original five speaking peoples.
 
-Kul's fire is the fire that destroys, but it is also the fire that creates, the fire of the forge, the fire that makes meat safe to eat, the fire that cauterizes wounds. Kul teaches that action is the defining [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) of being. Kul's heroes are not philosophers or poets, but warriors and hunters.
+Kul's fire is the fire that destroys, but it is also the fire that creates, the fire of the forge, the fire that makes meat safe to eat, the fire that cauterizes wounds. Kul teaches that action is the defining characteristic of being. Kul's heroes are not philosophers or poets, but warriors and hunters.
 
 Uniquely among the Elder Creator Gods, Kul does not desire worship finds it distasteful. [Orcs](scc.v1:mcdm.heroes.v1/ancestry/orc) still call out to Kul in desperate times as "Kul Who Once Spoke." But in those moments, they do not call out for aid—only that Kul witness them, and that they might prove worthy of his attention.
 

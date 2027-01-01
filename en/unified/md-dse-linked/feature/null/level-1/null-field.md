@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: You project a psionic field of order around your body, dampening the effects of [supernatural](../../../rule/general/supernatural.md) abilities harmful to you and your allies.
 feature_type: feature
 file_basename: null-field
 file_dpath: feature/null/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: You project a psionic field of order around your body, dampening the effects of [supernatural](../../../rule/general/supernatural.md) abilities harmful to you and your allies.
     level: "1"
     name: Null Field
     scc: mcdm.heroes.v1/feature.null.level-1/null-field

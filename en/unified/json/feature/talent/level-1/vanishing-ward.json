@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "talent",
+    "content": "Your ward allows you to slip away from threats. Whenever you take damage, you become invisible until the end of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).",
     "feature_type": "feature",
     "item_id": "vanishing-ward",
     "item_name": "Vanishing Ward",

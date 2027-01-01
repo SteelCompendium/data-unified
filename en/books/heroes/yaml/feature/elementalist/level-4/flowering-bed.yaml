@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: elementalist
+    content: At the end of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn), each ally in the area gains [temporary Stamina](scc.v1:mcdm.heroes.v1/rule.health/temporary-stamina) equal to your [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) score.
     feature_type: feature
     item_id: flowering-bed
     item_name: Flowering Bed

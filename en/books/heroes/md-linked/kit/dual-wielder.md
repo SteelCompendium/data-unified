@@ -29,7 +29,7 @@ You wear medium armor and wield a light weapon and a medium weapon.
 
 ## Signature Ability
 
-### Double Strike {data-scc="mcdm.heroes.v1/feature.ability.dual-wielder/double-strike"}
+### Double Strike {data-scc="mcdm.heroes.v1/feature.ability.dual-wielder/double-strike" data-subtype="signature"}
 
 *Why strike once when you could do it twice?*
 

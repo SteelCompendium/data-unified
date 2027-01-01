@@ -11,7 +11,7 @@ type: negotiation
 
 An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) with the [justice](scc.v1:mcdm.heroes.v1/negotiation/justice) [motivation](scc.v1:mcdm.heroes.v1/rule.negotiation/motivation) wants to see the righteous rewarded and the wicked punished, however subjective their sense of who or what is good and evil. A priest who venerates a god of nature might believe that all who protect plants and animals are righteous, and that those who harvest natural resources as miners and lumberjacks do must die. Having a justice [motivation](scc.v1:mcdm.heroes.v1/rule.negotiation/motivation) doesn't necessarily make an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) kind or charitable.
 
-An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) with the [justice](scc.v1:mcdm.heroes.v1/negotiation/justice) [pitfall](scc.v1:mcdm.heroes.v1/rule.negotiation/pitfall) doesn't believe that the timescape is an inherently just place, and has no [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest) in making it one. The world is eternal conflict, there is no such thing as justice, and anyone who thinks otherwise is a naive fool.
+An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) with the [justice](scc.v1:mcdm.heroes.v1/negotiation/justice) [pitfall](scc.v1:mcdm.heroes.v1/rule.negotiation/pitfall) doesn't believe that the timescape is an inherently just place, and has no interest in making it one. The world is eternal conflict, there is no such thing as justice, and anyone who thinks otherwise is a naive fool.
 
 Arguments that appeal to a justice [motivation](scc.v1:mcdm.heroes.v1/rule.negotiation/motivation) position the heroes on the good side of an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc)'s sense of right and wrong. Example arguments include the following:
 

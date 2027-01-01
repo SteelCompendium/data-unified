@@ -1203,7 +1203,7 @@ The Example Animals table breaks out a number of animals using this notation. Se
 >
 > - **≤11:** 7 damage
 > - **12-16:** 10 damage; M < 1 [prone](../condition/prone.md)
-> - **17+:** 13 damage; M < 1 [prone](../condition/prone.md)
+> - **17+:** 13 damage; M < 2 [prone](../condition/prone.md)
 
 > 👤 **Ready to Strike**
 >
@@ -1245,7 +1245,7 @@ The Example Animals table breaks out a number of animals using this notation. Se
 >
 > - **≤11:** 7 damage
 > - **12-16:** 11 damage; [push](../movement/forced-movement.md) 1; M < 1 [prone](../condition/prone.md)
-> - **17+:** 14 damage; [push](../movement/forced-movement.md) 2; M < 1 [prone](../condition/prone.md)
+> - **17+:** 14 damage; [push](../movement/forced-movement.md) 2; M < 2 [prone](../condition/prone.md)
 
 > ❇️ **Wild Swing**
 >
@@ -1493,7 +1493,7 @@ At the start of an ashen hoarder's turn, you can spend Malice to activate one of
 |:-----------------:|:----------------------:|:------------------:|:---------------------:|:------------------------:|
 |   **3**<br>Size   |     **8**<br>Speed     | **350**<br>Stamina |  **3**<br>Stability   |   **6**<br>Free Strike   |
 | **-**<br>Immunity | **Burrow**<br>Movement |         -          | **-**<br>With Captain |  **Holy 5**<br>Weakness  |
-|  **+4**<br>Might  |   **-1**<br>Agility    |  **-2**<br>Reason  |  **+0**<br>Intuition  |    **-5**<br>Presence    |
+|  **+4**<br>Might  |   **-2**<br>Agility    |  **-2**<br>Reason  |  **+0**<br>Intuition  |    **-5**<br>Presence    |
 
 > ☠️ **Solo Monster**
 >
@@ -1513,7 +1513,7 @@ At the start of an ashen hoarder's turn, you can spend Malice to activate one of
 > - **12-16:** 15 damage; if one target has M < 3 they are [bleeding](../condition/bleeding.md) (save ends); if the other target has A < 3 they are [grabbed](../condition/grabbed.md)
 > - **17+:** 18 damage; M < 4 [bleeding](../condition/bleeding.md) (save ends); A < 2 [grabbed](../condition/grabbed.md)
 >
-> **Effect:** The ashen hoarder can have up to two size 1 creatures [grabbed](../condition/grabbed.md) at a time.                                                                              |  |
+> **Effect:** The ashen hoarder can have up to two size 1 creatures [grabbed](../condition/grabbed.md) at a time.
 
 > 🔳 **Corpse Bomb**
 >
@@ -2594,7 +2594,7 @@ A number of lesser demons have been identified across categories 1 to 3.
 
 **Mucerons** (MIU-sur-onz) are the result of an ensnarer going through repeated demon evolutions to become a brutish creature. They are covered in multiple mouths that shoot out barbed tongues, tearing at enemies as they are dragged out of position.
 
-**Remasches** (REE-mash-iz) have physical forms blended with the nature of the wastes where they dwell. A remasch [teleports](../movement/teleport.md) around the battlefield, inflicting chaos on their enemies directly or through the [minions](../rule/organization/minion.md) they control. These demons are rumored to be the initial source of the teachings of all shadows through the College of Black Ash.
+**Remasches** (REE-mash-iz) have physical forms blended with the nature of the wastes where they dwell. A remasch [teleports](../movement/teleport.md) around the battlefield, inflicting chaos on their enemies directly or through the [minions](../rule/organization/minion.md) they control. These demons are rumored to be the initial source of the teachings of all [shadows](../class/shadow.md) through the College of Black Ash.
 
 **Ruinants** (rew-in-ANSE) are possessed of glowing eyes and tendrilringed maws, their bodies covered in inflamed scars and their breath coming as a sickening wheeze. A ruinant can inflict fresh wounds and burns on their victims in a pattern mirroring those on the demon's own body.
 
@@ -4101,13 +4101,13 @@ Most devils speak Anjal and Caelian, among other languages. The more powerful a 
 >
 > **Components:** An archdevil's wing, archdevil's blood, soul chalk, a wide selection of true names
 >
-> **Project Sources:** Notes in Anjali for the Devil's Bargain armor enhancement or a Hellcharger Helm, notes in Hyrallic for a Mediator's Charm
+> **[Project Sources](../rule/downtime/project-source.md):** Notes in Anjali for the [Devil's Bargain](../rule/treasure/enhancement.md) armor [enhancement](../project/imbue-treasure.md) or a [Hellcharger Helm](../treasure/1st-echelon/trinket/hellcharger-helm.md), notes in Hyrallic for a [Mediator's Charm](../treasure/2nd-echelon/trinket/mediators-charm.md)
 >
-> **Titles:** Diabolist, Maestro
+> **Titles:** [Diabolist](../title/diabolist.md), [Maestro](../title/maestro.md)
 >
-> **Treasures:** G'Allios Visiting Card, Thief of Joy
+> **Treasures:** [G'Allios Visiting Card](../treasure/3rd-echelon/consumable/gallios-visiting-card.md), [Thief of Joy](../treasure/leveled/other/thief-of-joy.md)
 >
-> **Wealth:** Each hero can earn 1 wealth in exchange for a small favor
+> **[Wealth](../rule/resource/wealth.md):** Each hero can earn 1 [wealth](../rule/resource/wealth.md) in exchange for a small favor
 
 ###### Devil Malice (Malice Features) {data-scc="mcdm.monsters.v1/monster.devil/devil-malice"}
 
@@ -4472,8 +4472,8 @@ At the start of any devil's turn, you can spend [Malice](../rule/monster/malice.
 |    Devil, Infernal     |          -          |      Level 6       |        Leader         |        EV 32         |
 |:----------------------:|:-------------------:|:------------------:|:---------------------:|:--------------------:|
 |     **1M**<br>Size     |   **7**<br>Speed    | **181**<br>Stamina |  **2**<br>Stability   | **6**<br>Free Strike |
-| **Fire 5**<br>Immunity | **Fly**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
-|    **+1**<br>Might     |  **+3**<br>Agility  |  **+0**<br>Reason  |  **+1**<br>Intuition  |  **+2**<br>Presence  |
+| **Fire 8**<br>Immunity | **Fly**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
+|    **+1**<br>Might     |  **+3**<br>Agility  |  **+2**<br>Reason  |  **+1**<br>Intuition  |  **+4**<br>Presence  |
 
 > 🏹 **Infernal Decree (Signature Ability)**
 >
@@ -5160,20 +5160,20 @@ Younger dragons still settling their domains have been known to scour ruins and 
 > **1st Echelon**
 >
 > - **Components:** Dragon scales, horns, or venom glands
-> - **Titles:** Dragon Blooded
-> - **Wealth:** Each hero earns 1 wealth
+> - **Titles:** [Dragon Blooded](../title/dragon-blooded.md)
+> - **[Wealth](../rule/resource/wealth.md):** Each hero earns 1 [wealth](../rule/resource/wealth.md)
 >
 > **2nd Echelon**
 >
-> - **Treasures:** Kuran'zoi Prismscale, Purified Jelly
+> - **Treasures:** [Kuran'zoi Prismscale](../treasure/leveled/armor/kuranzoi-prismscale.md), [Purified Jelly](../treasure/2nd-echelon/consumable/purified-jelly.md)
 >
 > **3rd Echelon**
 >
-> - **Project Sources:** Notes in Vastariax for the Dragon Soul armor enhancement, notes in Zaliac for a Thunderhead Bident
+> - **[Project Sources](../rule/downtime/project-source.md):** Notes in Vastariax for the [Dragon Soul](../rule/treasure/enhancement.md) armor [enhancement](../project/imbue-treasure.md), notes in Zaliac for a [Thunderhead Bident](../treasure/leveled/weapon/thunderhead-bident.md)
 >
 > **4th Echelon**
 >
-> - **Treasures:** Blade of Quintessence, Page from the Infinite Library: Solaris
+> - **Treasures:** [Blade of Quintessence](../treasure/leveled/weapon/blade-of-quintessence.md), [Page from the Infinite Library: Solaris](../treasure/4th-echelon/consumable/page-from-the-infinite-library-solaris.md)
 
 #### Draco Nobilis
 
@@ -5466,7 +5466,7 @@ Eerie myths surround the gloom dragons, for they wield languages they do not the
 > ☠️ **Absence of All Light ([Villain Action](../rule/monster/villain-action.md) 3)**
 >
 > | **-**          |          **-** |
-> |----------------|---------------:
+> |----------------|---------------:|
 > | **📏 Special** | **🎯 Special** | 
 >
 > **Effect:** The dragon disappears from the encounter map. The dragon and three hallucinatory illusions of themself then immediately reappear in unoccupied spaces on the encounter map, and the dragon and each illusion uses Breath of Brume. Each illusion is indistinguishable from the dragon except by supernatural means, has 1 [Stamina](../rule/health/stamina.md), and has the dragon's speed. An illusion acts on the dragon's turns but can take only move actions. Once per round before or after using an ability, the dragon can trade places with any duplicate.
@@ -9601,7 +9601,7 @@ At the start of any gnoll's turn, you can spend [Malice](../rule/monster/malice.
 >
 > | **Area, Ranged, Weapon** |   **[Maneuver](../rule/combat/turn.md)** |
 > |--------------------------|---------------:|
-> | **📏 1 cube within 3**   | **🎯 Special** 
+> | **📏 1 cube within 3**   | **🎯 Special** |
 >
 > **Effect:** A gnoll acting this turn drops an iron-jawed snare into the area. The first time any enemy moves into the area, they make an **Agility test**. If they were unaware of the snare, the test takes a bane.
 >
@@ -10895,9 +10895,9 @@ The hag utters terrible words that [push](../movement/forced-movement.md) each e
 >
 > The following are sample treasures from a hag's hut. A hag might have two or three of these goodies on hand and know how to obtain the others. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Evilest Eye, Imp's Tongue, Float Powder, Buzz Balm
+> - **Treasures:** [Evilest Eye](../treasure/2nd-echelon/trinket/evilest-eye.md), [Imp's Tongue](../treasure/1st-echelon/consumable/imps-tongue.md), [Float Powder](../treasure/2nd-echelon/consumable/float-powder.md), [Buzz Balm](../treasure/1st-echelon/consumable/buzz-balm.md)
 > - **Components:** Rare or extinct cooking ingredients, hairpins, gecko tails, roses, werewolf blood
-> - **Project Sources:** Notes in Khelt for the Awe armor enhancement or the Displacing I implement enhancement, notes in Anjali for Stygian Liquor or a Color Cloak (any color)
+> - **[Project Sources](../rule/downtime/project-source.md):** Notes in Khelt for the [Awe](../rule/treasure/enhancement.md) armor [enhancement](../project/imbue-treasure.md) or the [Displacing I](../rule/treasure/implement.md) implement [enhancement](../project/imbue-treasure.md), notes in Anjali for [Stygian Liquor](../treasure/3rd-echelon/consumable/stygian-liquor.md) or a Color Cloak (any color)
 
 ## Hobgoblins {data-scc="mcdm.monsters.v1/monster.group/hobgoblin"}
 
@@ -12897,7 +12897,7 @@ At a distance, a lightbender looks akin to a regular lion, but closer inspection
 
 #### Ghostly Echoes
 
-Lightbenders can also bend the sounds they make, enabling them to almost completely disappear during a hunt. Many can delay their footsteps to slip into a silent prowl, while others might throw a guttural trill across a field to lure prey out of hiding. The lightbenders' illusory mastery was said to inspire several techniques taught to shadows within the College of the Harlequin Mask.
+Lightbenders can also bend the sounds they make, enabling them to almost completely disappear during a hunt. Many can delay their footsteps to slip into a silent prowl, while others might throw a guttural trill across a field to lure prey out of hiding. The lightbenders' illusory mastery was said to inspire several techniques taught to [shadows](../class/shadow.md) within the College of the Harlequin Mask.
 
 #### Protective Companions
 
@@ -13092,7 +13092,7 @@ At the start of any lizardfolk's turn, you can spend [Malice](../rule/monster/ma
 
 > 🔳 **Net Trap (3 [Malice](../rule/monster/malice.md))**
 >
->  **Area, Ranged, Weapon** |   **Maneuver** |
+> | **Area, Ranged, Weapon** |   **Maneuver** |
 > |--------------------------|---------------:|
 > | **📏 1 cube within 3**   | **🎯 Special** |
 >
@@ -13540,10 +13540,10 @@ At the start of any manticore's turn, you can spend Malice to activate one of th
 >
 > The following are sample treasures from a manticore's cave, of which a manticore might have one or two. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Blade of the Luxurious Fop, Bull Shot, Stop-'n-Go Coin
+> - **Treasures:** [Blade of the Luxurious Fop](../treasure/leveled/weapon/blade-of-the-luxurious-fop.md), [Bull Shot](../treasure/2nd-echelon/consumable/bull-shot.md), [Stop-'n-Go Coin](../treasure/2nd-echelon/trinket/stop-n-go-coin.md)
 > - **Components:** Adamatine spearheads, a mirror blessed by a priest, pixie wings
-> - **Project Sources:** Notes in Zaliac for the Warding II armor enhancement, notes in Khelt for the Celerity implement enhancement, notes in Variac for an Onerous Bow
-> - **Wealth:** If the heroes follow blood trails back to a nearby abandoned caravan, each hero earns 1 wealth
+> - **[Project Sources](../rule/downtime/project-source.md):** Notes in Zaliac for the [Warding II](../rule/treasure/implement.md) armor [enhancement](../project/imbue-treasure.md), notes in Khelt for the [Celerity](../rule/treasure/implement.md) implement [enhancement](../project/imbue-treasure.md), notes in Variac for an [Onerous Bow](../treasure/leveled/weapon/onerous-bow.md)
+> - **[Wealth](../rule/resource/wealth.md):** If the heroes follow blood trails back to a nearby abandoned caravan, each hero earns 1 [wealth](../rule/resource/wealth.md)
 
 ## Medusa {data-scc="mcdm.monsters.v1/monster.group/medusa"}
 
@@ -13557,7 +13557,7 @@ Followers of the gods who impose this punishment spread terrifying myths about m
 
 #### Petrification
 
-Petrification can take a character out of the game permanently. If you want to give the heroes a chance to recover an ally petrified after an encounter with a medusa, you can let them use the Find a Cure downtime project in *Draw Steel: Heroes* to discover an ancient ritual that can return a petrified creature to life. Alternatively, a medusa might have the power to reverse the state of a petrified victim if left alive, or there might be a temple nearby with a priest who knows how to cure petrification... for a price.
+Petrification can take a character out of the game permanently. If you want to give the heroes a chance to recover an ally petrified after an encounter with a medusa, you can let them use the [Find a Cure](../project/find-a-cure.md) downtime project in *Draw Steel: Heroes* to discover an ancient ritual that can return a petrified creature to life. Alternatively, a medusa might have the power to reverse the state of a petrified victim if left alive, or there might be a temple nearby with a priest who knows how to cure petrification... for a price.
 
 #### Serpentine Reflexes
 
@@ -13726,12 +13726,6 @@ At the start of a medusa's turn, you can spend Malice to activate one of the fol
 > | **Area, Magic** |          **-** |
 > |-----------------|---------------:|
 > | **📏 10 burst** | **🎯 Special** |
->
-> **Power Roll + 4:**
->
-> - **≤11:** 8 acid damage; P < 3 [weakened](../condition/weakened.md) (save ends)
-> - **12-16:** 13 acid damage; P < 4 [weakened](../condition/weakened.md) (save ends)
-> - **17+:** 17 acid damage; P < 5 [weakened](../condition/weakened.md) (save ends)
 >
 > **Effect:** As a free triggered action, each stone statue and creature [restrained](../condition/restrained.md) or [slowed](../condition/slowed.md) by Petrify within distance moves up to their speed and uses a [signature ability](../rule/combat/signature-ability.md) that gains an edge, targeting an enemy of the medusa's choice. A stone statue without its own statistics has speed 5 and uses the medusa's [free strike](../feature/common/main-actions/free-strike.md).
 
@@ -14163,9 +14157,9 @@ At the start of any ogre's turn, you can spend Malice to activate one of the fol
 >
 > The following are sample treasures from an ogre's lair, of which an ogre might have one or two. These items can be found in Draw Steel: Heroes.
 >
-> - **Treasures:** Giant's-Blood Flame, Growth Potion, Icemaker Maul
+> - **Treasures:** [Giant's-Blood Flame](../treasure/1st-echelon/consumable/giants-blood-flame.md), [Growth Potion](../treasure/1st-echelon/consumable/growth-potion.md), [Icemaker Maul](../treasure/leveled/weapon/icemaker-maul.md)
 > - **Components:** A lead slingstone that killed a giant, a slaughter demon's horn (used as a drinking horn)
-> - **Project Sources:** Notes in Low Kuric for the Thundering I weapon enhancement, notes in High Kuric for a Bastion Belt or the Devastating weapon enhancement
+> - **[Project Sources](../rule/downtime/project-source.md):** Notes in Low Kuric for the [Thundering I](../rule/treasure/imbue-weapon.md) weapon [enhancement](../project/imbue-treasure.md), notes in High Kuric for a [Bastion Belt](../treasure/2nd-echelon/trinket/bastion-belt.md) or the [Devastating](../rule/treasure/imbue-weapon.md) weapon [enhancement](../project/imbue-treasure.md)
 
 ###### Cyclops {data-scc="mcdm.monsters.v1/monster.ogre.statblock/cyclops"}
 
@@ -15529,7 +15523,7 @@ At the start of any radenwight's turn, you can spend [Malice](../rule/monster/ma
 
 They take the jobs you were eyeing on the local town's job board. They sit at your favorite table in the tavern with the best drinks, food, and entertainment. You know their names, and they know yours. They're rivals—heroes just like you. Maybe even better.
 
-Rivals are NPCs built around the mechanics of seven of the classes in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*-the conduit, elementalist, fury, null, shadow, tactician, and talent (see Chapter 5: Classes in that book). Their stat blocks are streamlined and modular, meant to be easy to adjust on the fly with ancestral traits or signature abilities. Examples of each type of rival are presented at every tier, capturing their foray into renown as they inevitably cross, clash with, and impede the player characters' own heroic journey.
+Rivals are NPCs built around the mechanics of seven of the classes in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*-the [conduit](../class/conduit.md), [elementalist](../class/elementalist.md), [fury](../class/fury.md), [null](../class/null.md), [shadow](../class/shadow.md), [tactician](../class/tactician.md), and [talent](../class/talent.md) (see Chapter 5: [Classes](classes.md) in that book). Their stat blocks are streamlined and modular, meant to be easy to adjust on the fly with ancestral traits or signature abilities. Examples of each type of rival are presented at every tier, capturing their foray into renown as they inevitably cross, clash with, and impede the player characters' own heroic journey.
 
 | Echelon | Name               | Level | Organization | Role       | EV |
 |---------|--------------------|-------|--------------|------------|----|
@@ -15574,7 +15568,7 @@ You can adjust any rival stat block to more closely model a player character of 
 
 #### Rival Abilities
 
-Any rival can replace their signature ability with a signature ability a hero has access to. The fury, shadow, and tactician can select a signature ability from any kit (see Chapter 6: Kits in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*), and other rivals can select a signature ability from their respective class. If you replace a rival's signature ability, the replacement ability deals extra damage equal to the rival's level and targets two creatures or objects if the original ability targets only one.
+Any rival can replace their signature ability with a signature ability a hero has access to. The [fury](../class/fury.md), [shadow](../class/shadow.md), and [tactician](../class/tactician.md) can select a signature ability from any kit (see Chapter 6: [Kits](kits.md) in *[Draw Steel: Heroes](https://mcdm.gg/DS-Heroes)*), and other rivals can select a signature ability from their respective class. If you replace a rival's signature ability, the replacement ability deals extra damage equal to the rival's level and targets two creatures or objects if the original ability targets only one.
 
 #### Rival Languages
 
@@ -15840,19 +15834,19 @@ It's possible that these rivals gained a head start on their adventures and will
 
 > **Customizing Rivals**
 >
-> Rival stat blocks fill out a typical party in terms of roles, but you can easily change them to represent a class that isn't presented here. For example, you can make a troubadour by using the elementalist as a starting point and making the following changes:
+> Rival stat blocks fill out a typical party in terms of roles, but you can easily change them to represent a class that isn't presented here. For example, you can make a [troubadour](../class/troubadour.md) by using the elementalist as a starting point and making the following changes:
 >
 > - Make Presence their highest characteristic.
-> - Replace their signature ability with the troubadour's Cutting Sarcasm ability (adjusting it to target two creatures and deal extra damage equal to the troubadour's level).
-> - Replace their second main action with Quick Rewrite.
-> - Replace their triggered action with Turnabout Is Fair Play.
+> - Replace their signature ability with the [troubadour's](../class/troubadour.md) [Cutting Sarcasm](../feature/ability/troubadour/level-1/cutting-sarcasm.md) ability (adjusting it to target two creatures and deal extra damage equal to the [troubadour's](../class/troubadour.md) level).
+> - Replace their second main action with [Quick Rewrite](../feature/ability/troubadour/level-1/quick-rewrite.md).
+> - Replace their triggered action with [Turnabout Is Fair Play](../feature/ability/troubadour/level-1/turnabout-is-fair-play.md).
 >
-> You can also use the fury as a starting point for a censor by making the following changes:
+> You can also use the fury as a starting point for a [censor](../class/censor.md) by making the following changes:
 >
 > - Reverse their Might and Agility scores.
-> - Replace their signature ability with the censor's Your Allies Cannot Save You ability (adjusting it to target two creatures and deal extra damage equal to the censor's level).
-> - Replace their second main action with Behold a Shield of Faith.
-> - Replace their trait with Lead By Example.
+> - Replace their signature ability with the [censor's](../class/censor.md) [Your Allies Cannot Save You](../feature/ability/censor/level-1/your-allies-cannot-save-you.md) ability (adjusting it to target two creatures and deal extra damage equal to the [censor's](../class/censor.md) level).
+> - Replace their second main action with [Behold a Shield of Faith](../feature/ability/censor/level-1/behold-a-shield-of-faith.md).
+> - Replace their trait with [Lead By Example](../feature/censor/level-2/lead-by-example.md).
 
 ###### Rival Tactician {data-scc="mcdm.monsters.v1/monster.rival.1st-echelon.statblock/rival-tactician"}
 
@@ -16918,17 +16912,17 @@ It is believed these magical origins are what give shambling mounds their abilit
 
 > **Alchemical Ingredients**
 >
-> After a shambling mound dies, a creature can make a Reason test to extract toxins from the remains.
+> After a shambling mound dies, a creature can make a [Reason](../rule/character/reason.md) [test](../rule/test/test.md) to extract toxins from the remains.
 >
 > - **≤11:** The creature extracts no toxins.
 > - **12-16:** The creature extracts enough toxins to craft one vial of poison.
 > - **17+:** The creature extracts enough toxins to craft three vials of poison.
 >
-> Creating poison from the extracted toxins requires the completion of a special crafting project (see Chapter 12: Downtime Projects of *Draw Steel: Heroes*).
+> Creating poison from the extracted toxins requires the completion of a special crafting project (see Chapter 12: [Downtime Projects](downtime-projects.md) of *Draw Steel: Heroes*).
 >
-> - **Item Prerequisite:** Shambling mound toxins
-> - **Project Source:** Texts or lore in Caelian
-> - **Project Roll Characteristic:** Reason or Intuition
+> - **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Shambling mound toxins
+> - **[Project Source](../rule/downtime/project-source.md):** Texts or lore in Caelian
+> - **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 > - **Project Goal:** 45
 >
 > As a maneuver, one vial of poison can be applied to a weapon. For 1 minute after the poison is applied, damage dealing abilities using that weapon deal an extra 4 + 1d6 poison damage.
@@ -18218,7 +18212,7 @@ At the start of any undead's turn, you can spend [Malice](../rule/monster/malice
 > - **12-16:** 6 damage
 > - **17+:** 7 damage; [grabbed](../condition/grabbed.md)
 >
-> **Effect:** A target who starts their turn [grabbed](../condition/grabbed.md) by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the Find a Cure downtime project in Draw Steel: Heroes to end this effect.
+> **Effect:** A target who starts their turn [grabbed](../condition/grabbed.md) by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the [Find a Cure](../project/find-a-cure.md) downtime project in Draw Steel: Heroes to end this effect.
 
 > ❇️ **Zombie Dust (3 [Malice](../rule/monster/malice.md))**
 >
@@ -23019,7 +23013,7 @@ At the start of a werewolf's turn, you can spend [Malice](../rule/monster/malice
 > - **12-16:** 13 damage; the target gains 4 rage
 > - **17+:** 16 damage; the target gains 5 rage
 >
-> **2 Malice:** If the target has P < 0, they are afflicted with lycanthropy. Each time the target is unaffected by the [potency](../rule/character/potency.md) effect, the [potency](../rule/character/potency.md) increases by 1 the next time the werewolf uses the ability against the same target. A creature afflicted with lycanthropy gains 2 rage at the end of each of their turns whenever they're in combat. Their rage doesn't disappear after finishing a respite and they must complete the Find a Cure downtime project in "Draw Steel: Heroes" to end this effect.
+> **2 Malice:** If the target has P < 0, they are afflicted with lycanthropy. Each time the target is unaffected by the [potency](../rule/character/potency.md) effect, the [potency](../rule/character/potency.md) increases by 1 the next time the werewolf uses the ability against the same target. A creature afflicted with lycanthropy gains 2 rage at the end of each of their turns whenever they're in combat. Their rage doesn't disappear after finishing a respite and they must complete the [Find a Cure](../project/find-a-cure.md) downtime project in "Draw Steel: Heroes" to end this effect.
 
 > 🗡 **Ripping Claws**
 >

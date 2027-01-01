@@ -18,7 +18,7 @@ stamina_bonus: +6 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-The [Ranger](ranger.md) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](../rule/combat/melee.md) and [ranged](../rule/combat/ranged.md) combat. This kit provides a good balance of [bonus](../rule/dice/bonuses-and-penalties.md)es to defense and offense to create a hero who is a jack-of-all-trades.
+The [Ranger](ranger.md) kit outfits you with medium armor and weapons for every challenge, letting you easily switch between [melee](../rule/combat/melee.md) and [ranged](../rule/combat/ranged.md) combat. This kit provides a good balance of [bonuses](../rule/dice/bonuses-and-penalties.md) to defense and offense to create a hero who is a jack-of-all-trades.
 
 ##### Equipment
 

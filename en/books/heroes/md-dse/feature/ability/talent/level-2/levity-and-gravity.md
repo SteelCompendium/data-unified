@@ -7,9 +7,9 @@ cost_resource: Clarity
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
     - roll: Power Roll + [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)
-      tier1: 6 + R damage; M < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier2: 10 + R damage; M < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier3: 14 + R damage; M < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) can't stand (save ends)
+      tier1: 6 + R damage; M < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier2: 10 + R damage; M < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier3: 14 + R damage; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
     - effect: You take half the damage the target takes.
       name: Strained
 feature_type: ability
@@ -30,9 +30,9 @@ scc: mcdm.heroes.v1/feature.ability.talent.level-2/levity-and-gravity
 source: mcdm.heroes.v1
 subclass: telekinesis
 target: One creature or object
-tier1: 6 + R damage; M < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-tier2: 10 + R damage; M < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-tier3: 14 + R damage; M < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) can't stand (save ends)
+tier1: 6 + R damage; M < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+tier2: 10 + R damage; M < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+tier3: 14 + R damage; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
 type: ability
 ---
 
@@ -41,9 +41,9 @@ cost: 5 Clarity
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
     - roll: Power Roll + [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)
-      tier1: 6 + R damage; M < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier2: 10 + R damage; M < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-      tier3: 14 + R damage; M < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) can't stand (save ends)
+      tier1: 6 + R damage; M < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier2: 10 + R damage; M < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier3: 14 + R damage; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
     - effect: You take half the damage the target takes.
       name: Strained
 feature_type: ability
@@ -60,9 +60,9 @@ metadata:
     distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
     effects:
         - roll: Power Roll + [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)
-          tier1: 6 + R damage; M < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-          tier2: 10 + R damage; M < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-          tier3: 14 + R damage; M < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) can't stand (save ends)
+          tier1: 6 + R damage; M < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier2: 10 + R damage; M < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier3: 14 + R damage; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
         - effect: You take half the damage the target takes.
           name: Strained
     flavor: You raise the target slightly into the air, then smother them against the ground.
@@ -77,9 +77,9 @@ metadata:
     scc: mcdm.heroes.v1/feature.ability.talent.level-2/levity-and-gravity
     subclass: telekinesis
     target: One creature or object
-    tier1: 6 + R damage; M < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-    tier2: 10 + R damage; M < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
-    tier3: 14 + R damage; M < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) can't stand (save ends)
+    tier1: 6 + R damage; M < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+    tier2: 10 + R damage; M < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+    tier3: 14 + R damage; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
     type: ability
 name: Levity and Gravity
 target: One creature or object

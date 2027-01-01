@@ -1,12 +1,12 @@
 ---
-action_type: Triggered Action
+action_type: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
 class: beastheart
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
     - effect: The target takes half the damage.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value.
+      effect: You spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md), and the target regains [Stamina](../../../../rule/health/stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md).
 flavor: You siphon away the pain and endure it yourself.
 keywords:
     - Magic
@@ -21,12 +21,12 @@ type: ability
 
 *You siphon away the pain and endure it yourself.*
 
-| **Magic**      | **Triggered Action** |
+| **Magic**      | **[Triggered Action](../../../../rule/combat/triggered-action.md)** |
 |----------------|---------------------:|
-| **📏 Melee 1** |      **🎯 One ally** |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1** |      **🎯 One ally** |
 
 **Trigger:** The target takes damage.
 
 **Effect:** The target takes half the damage.
 
-**Spend 1 Ferocity:** You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value.
+**Spend 1 Ferocity:** You spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md), and the target regains [Stamina](../../../../rule/health/stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md).

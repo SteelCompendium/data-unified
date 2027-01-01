@@ -166,7 +166,7 @@ Though you can't gain essence outside of combat, you can use your [heroic abilit
 <!-- @type: callout | @owner: loose -->
 > **More Wielders of Quintessence**
 >
-> Essence is the "stuff of creation." Just as the elementalist uses essence to conjure fire, lightning, or warp space and time, the summoner uses essence to manifest skeletons, conjure pixies, and call forth demons from the Abyssal Waste.
+> Essence is the "stuff of creation." Just as the [elementalist](elementalist.md) uses essence to conjure fire, lightning, or warp space and time, the summoner uses essence to manifest skeletons, conjure pixies, and call forth demons from the Abyssal Waste.
 >
 > There may be more magicians in the future that also rely on essence for their magic.
 
@@ -218,7 +218,7 @@ By normal Draw Steel rules, everyone gets access to [free strikes](../feature/co
 
 You have the following ability.
 
-### Call Forth (1+ Essence) {data-scc="mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth"}
+### Call Forth {data-scc="mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth" data-cost="1+ Essence"}
 
 *My power is yours, and yours, mine. I summon thee.*
 
@@ -1075,7 +1075,7 @@ As a 2nd-level [summoner](summoner.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.summoner.v1/feature.summoner.level-2/perk"}
 
-You gain an [intrigue](../skill/group/intrigue.md), [lore](../skill/group/lore.md), or supernatural [perk](../feature/summoner/level-2/perk.md) of your choice. See Perks in Draw Steel: Heroes for more information.
+You gain an [intrigue](../skill/group/intrigue.md), [lore](../skill/group/lore.md), or supernatural [perk](../feature/summoner/level-2/perk.md) of your choice. See [Perks](../chapter/perks.md) in Draw Steel: Heroes for more information.
 
 ### Summoner's Dominion {data-scc="mcdm.summoner.v1/feature.summoner.level-2/summoners-dominion"}
 
@@ -1659,7 +1659,7 @@ The chain lasts until the start of your next [turn](../rule/combat/turn.md) or u
 
 ### Perk {data-scc="mcdm.summoner.v1/feature.summoner.level-4/perk"}
 
-You gain any one [perk](../feature/summoner/level-4/perk.md) of your choice. See Perks in Draw Steel: Heroes for more information.
+You gain any one [perk](../feature/summoner/level-4/perk.md) of your choice. See [Perks](../chapter/perks.md) in Draw Steel: Heroes for more information.
 
 ### Skill {data-scc="mcdm.summoner.v1/feature.summoner.level-4/skill"}
 
@@ -2043,7 +2043,7 @@ As a 6th-level [summoner](summoner.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.summoner.v1/feature.summoner.level-6/perk"}
 
-You gain an [interpersonal](../skill/group/interpersonal.md), [lore](../skill/group/lore.md), or supernatural perk of your choice. See Perks in Draw Steel: Heroes for more information.
+You gain an [interpersonal](../skill/group/interpersonal.md), [lore](../skill/group/lore.md), or supernatural perk of your choice. See [Perks](../chapter/perks.md) in Draw Steel: Heroes for more information.
 
 ### Return to the Source {data-scc="mcdm.summoner.v1/feature.summoner.level-6/return-to-the-source"}
 
@@ -2066,7 +2066,7 @@ At the end of the [respite](../rule/resource/respite.md), you and everyone you b
 
 Your maximum number of [followers](../rule/general/follower.md) increases by 2.
 
-You can summon and recruit an artisan [follower](../rule/general/follower.md) and a sage [follower](../rule/general/follower.md) that share a keyword with a minion you can summon. These followers can be creatures from your portfolio or preexisting denizens of your circle's source manifold. See Follower Types under Attract Followers in Draw Steel: Heroes for information on constructing your followers' stats.
+You can summon and recruit an artisan [follower](../rule/general/follower.md) and a sage [follower](../rule/general/follower.md) that share a keyword with a minion you can summon. These followers can be creatures from your portfolio or preexisting denizens of your circle's source manifold. See [Follower Types](../rule/general/follower-types.md) under [Attract Followers](../rule/general/follower.md) in Draw Steel: Heroes for information on constructing your followers' stats.
 
 ### Kit Improvement {data-scc="mcdm.summoner.v1/feature.summoner.level-6/kit-improvement"}
 
@@ -2185,7 +2185,7 @@ As an 8th-level [summoner](summoner.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.summoner.v1/feature.summoner.level-8/perk"}
 
-You gain any one perk of your choice. See Perks in Draw Steel: Heroes for more information.
+You gain any one perk of your choice. See [Perks](../chapter/perks.md) in Draw Steel: Heroes for more information.
 
 ### 8th-Level Circle Feature {data-scc="mcdm.summoner.v1/feature.summoner.level-8/8th-level-circle-feature"}
 
@@ -2629,7 +2629,7 @@ As a [respite](../rule/resource/respite.md) activity, you summon a willing and n
 
 ### Perk {data-scc="mcdm.summoner.v1/feature.summoner.level-10/perk"}
 
-You gain an [intrigue](../skill/group/intrigue.md), [interpersonal](../skill/group/interpersonal.md), or supernatural perk of your choice. See Perks in Draw Steel: Heroes for more information.
+You gain an [intrigue](../skill/group/intrigue.md), [interpersonal](../skill/group/interpersonal.md), or supernatural perk of your choice. See [Perks](../chapter/perks.md) in Draw Steel: Heroes for more information.
 
 ### Skill {data-scc="mcdm.summoner.v1/feature.summoner.level-10/skill"}
 

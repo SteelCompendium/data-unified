@@ -1,9 +1,10 @@
 effects:
-    - effect: Each stormwight kit grants a set of benefits for your [Growing Ferocity](scc.v1:mcdm.heroes.v1/feature.fury.boren/growing-ferocity) feature.
+    - effect: Each stormwight kit grants a set of benefits for your [Growing Ferocity](scc.v1:mcdm.heroes.v1/feature.fury.level-1/growing-ferocity) feature.
 feature_type: feature
 metadata:
     action_type: feature
     class: fury
+    content: Each stormwight kit grants a set of benefits for your [Growing Ferocity](scc.v1:mcdm.heroes.v1/feature.fury.level-1/growing-ferocity) feature.
     feature_type: feature
     item_id: growing-ferocity
     item_name: Growing Ferocity

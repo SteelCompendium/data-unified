@@ -10,7 +10,7 @@ effects:
       tier3: 20 damage
     - effect: Unless you score a [critical hit](../../../../rule/combat/critical-hit.md), this ability can't reduce a non-minion target below 1 [Stamina](../../../../rule/health/stamina.md).
       name: Effect
-flavor: You wield your weapon at blistering [speed](../../../../rule/character/speed.md), leaving everyone around you fighting for their lives.
+flavor: You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.
 keywords:
     - Area
     - '[Melee](../../../../rule/combat/melee.md)'
@@ -27,7 +27,7 @@ type: ability
 ---
 
 
-*You wield your weapon at blistering [speed](../../../../rule/character/speed.md), leaving everyone around you fighting for their lives.*
+*You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.*
 
 | **Area, [Melee](../../../../rule/combat/melee.md), Weapon** |               **[Main action](../../../../rule/combat/turn.md)** |
 |-------------------------|------------------------------:|

@@ -10,7 +10,7 @@ At the start of character creation, your Renown is 0. Some careers can increase 
 
 ## Increasing Renown
 
-Some perks (see Chapter 7), downtime projects (Chapter 12: [Downtime Projects](../../chapter/downtime-projects.md)), and titles and treasures (part of Chapter 13: [Rewards](../../chapter/rewards.md)) can increase your [renown](renown.md). But for the most part, you earn [Renown](renown.md) at the end of an exciting adventure, often after the acknowledgement of a powerful [NPC](../general/npc.md) that you helped save them, their family, their home, their organization—or even their nation or world. That [NPC](../general/npc.md) and anyone else who witnessed your heroics can tell the tale, and from there, your legend grows.
+Some perks (see Chapter 7), downtime projects (Chapter 12: [Downtime Projects](../../chapter/downtime-projects.md)), and titles and treasures (part of Chapter 13: [Rewards](../../chapter/heroes/rewards.md)) can increase your [renown](renown.md). But for the most part, you earn [Renown](renown.md) at the end of an exciting adventure, often after the acknowledgement of a powerful [NPC](../general/npc.md) that you helped save them, their family, their home, their organization—or even their nation or world. That [NPC](../general/npc.md) and anyone else who witnessed your heroics can tell the tale, and from there, your legend grows.
 
 In most campaigns, the Director sets the characters up to earn 1 [Renown](renown.md) per level, but some campaigns will feature heroes who are more or less famous (or infamous) than that.
 

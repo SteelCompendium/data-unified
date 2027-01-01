@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: Your body is strengthened by your mind's connection to the element of permanence. You have a +6 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [Stamina](../../../rule/health/stamina.md), and you gain an additional +3 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [Stamina](../../../rule/health/stamina.md) whenever you gain a level past 2nd.
 feature_type: feature
 file_basename: disciple-of-earth
 file_dpath: feature/elementalist/level-2
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: Your body is strengthened by your mind's connection to the element of permanence. You have a +6 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [Stamina](../../../rule/health/stamina.md), and you gain an additional +3 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [Stamina](../../../rule/health/stamina.md) whenever you gain a level past 2nd.
     level: "2"
     name: Disciple of Earth
     scc: mcdm.heroes.v1/feature.elementalist.level-2/disciple-of-earth

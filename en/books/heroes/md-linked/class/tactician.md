@@ -16,7 +16,7 @@ type: class
 weak_potency: '[Reason](../rule/character/reason.md) − 2'
 ---
 
-Strategist. Defender. Leader. With weapon in hand, you lead allies into the maw of battle, barking out commands that inspire your fellow heroes to move faster and strike more precisely. All the while, you stand between your compatriots and death, taunting the [followers](../rule/general/follower.md) of evil to best you if they can.
+Strategist. Defender. Leader. With weapon in hand, you lead allies into the maw of battle, barking out commands that inspire your fellow heroes to move faster and strike more precisely. All the while, you stand between your compatriots and death, taunting the followers of evil to best you if they can.
 
 **As a [tactician](tactician.md), you have abilities that heal your allies and grant them increased damage, movement, and attacks, even as you leave your enemies struggling to respond.**
 
@@ -67,11 +67,11 @@ As a 1st-level [tactician](tactician.md), you gain the following features.
 
 ### Tactical Doctrine {data-scc="mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine"}
 
-Warfare is as old as civilization—and perhaps even older. As battle became ever more complex, military leaders invented [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md), outlining how combatants should be structured, used, and deployed. Doctrine can be learned at war colleges passing on ancient martial traditions, or directly through blood and sweat on the battlefield. Whatever path brought you to your mastery of historically proven tactics, you choose a [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) from the following options, each of which grants you a skill. (*Quick Build:* Vanguard and the [Intimidate](../skill/interpersonal/intimidate.md) skill.)
+Warfare is as old as civilization—and perhaps even older. As battle became ever more complex, military leaders invented tactical doctrine, outlining how combatants should be structured, used, and deployed. Doctrine can be learned at war colleges passing on ancient martial traditions, or directly through blood and sweat on the battlefield. Whatever path brought you to your mastery of historically proven tactics, you choose a [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) from the following options, each of which grants you a skill. (*Quick Build:* Vanguard and the [Intimidate](../skill/interpersonal/intimidate.md) skill.)
 
 - **Insurgent:** Doing your duty, playing fair, and dying honorably in battle is your opponent's job. You'll do whatever it takes to keep your allies alive. You gain a skill from the [intrigue skill group](../skill/group/intrigue.md).
-- **Mastermind:** You have an encyclopedic knowledge of warfare, viewing the battlefield as a game board and seeking [victory](../rule/resource/victories.md) by thinking steps ahead of your opponents. You gain a skill from the [lore skill group](../skill/group/lore.md).
-- **Vanguard:** You have learned the stratagems of ancient heroes, letting you lead from the front lines and seek [victory](../rule/resource/victories.md) through sheer force of will and personality. You gain a skill from the [interpersonal skill group](../skill/group/interpersonal.md).
+- **Mastermind:** You have an encyclopedic knowledge of warfare, viewing the battlefield as a game board and seeking victory by thinking steps ahead of your opponents. You gain a skill from the [lore skill group](../skill/group/lore.md).
+- **Vanguard:** You have learned the stratagems of ancient heroes, letting you lead from the front lines and seek victory through sheer force of will and personality. You gain a skill from the [interpersonal skill group](../skill/group/interpersonal.md).
 
 Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) is your [subclass](../rule/general/subclass.md), and your choice of doctrine determines many of the features you'll gain as you gain new levels.
 
@@ -149,7 +149,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 | Mastermind | [Overwatch](../feature/ability/tactician/level-1/overwatch.md)        |
 | Vanguard   | [Parry](../feature/ability/tactician/level-1/parry.md)            |
 
-##### Advanced Tactics {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/advanced-tactics" data-subclass="insurgent"}
+##### Advanced Tactics {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/advanced-tactics" data-subclass="insurgent" data-subtype="triggered"}
 
 
 *Your leadership aids an ally.*
@@ -164,7 +164,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 **Spend 1 Focus:** If the damage has any [potency](../rule/character/potency.md) effect associated with it, the [potency](../rule/character/potency.md) is increased by 1.
 
-##### Overwatch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/overwatch" data-subclass="mastermind"}
+##### Overwatch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/overwatch" data-subclass="mastermind" data-subtype="triggered"}
 
 
 *Under your direction, an ally waits for just the right moment to strike.*
@@ -179,7 +179,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 **Spend 1 Focus:** If the target has R < AVERAGE, they are [slowed](../condition/slowed.md) ([EoT](../rule/combat/end-of-turn.md)).
 
-##### Parry {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/parry" data-subclass="vanguard"}
+##### Parry {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/parry" data-subclass="vanguard" data-subtype="triggered"}
 
 
 *Your quick reflexes cost an enemy the precision they seek.*
@@ -198,7 +198,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 You have drilled with a broad array of arms and armor, and have developed techniques to optimize their use. You can use and gain the benefits of two kits, including both their [signature abilities](../rule/combat/signature-ability.md). Whenever you would choose or change one kit, you can choose or change your second kit as well. See Chapter 6: [Kits](../chapter/kits.md) for more information. (*Quick Build:* [Shining Armor](../kit/shining-armor.md), Sniper.)
 
-If both kits grant you the same benefit, you take one or the other and can't change your choice until you finish a [respite](../rule/resource/respite.md). (This usually means taking the higher of two [bonus](../rule/dice/bonuses-and-penalties.md)es.)
+If both kits grant you the same benefit, you take one or the other and can't change your choice until you finish a [respite](../rule/resource/respite.md). (This usually means taking the higher of two [bonuses](../rule/dice/bonuses-and-penalties.md).)
 
 For example, if you take the [Shining Armor](../kit/shining-armor.md) and [Sniper](../kit/sniper.md) kits, you gain the following benefits overall:
 
@@ -211,11 +211,11 @@ For example, if you take the [Shining Armor](../kit/shining-armor.md) and [Snipe
 - Disengage [Bonus](../rule/dice/bonuses-and-penalties.md): +1
 - You can use the [Patient Shot](../feature/ability/sniper/patient-shot.md) and [Protective Attack](../feature/ability/shining-armor/protective-attack.md) [signature abilities](../rule/combat/signature-ability.md).
 
-Kit [signature abilities](../rule/combat/signature-ability.md) have their kit's [bonus](../rule/dice/bonuses-and-penalties.md)es already applied, which might require you to adjust the [bonus](../rule/dice/bonuses-and-penalties.md)es of the [signature abilities](../rule/combat/signature-ability.md) you gain from a kit. For example, you might take the [Martial Artist](../kit/martial-artist.md) kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +2/+2/+2, and the Mountain kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +0/+0/+4. If you choose to use the Mountain kit's damage [bonus](../rule/dice/bonuses-and-penalties.md), then the [Battle Grace](../feature/ability/martial-artist/battle-grace.md) [signature ability](../rule/combat/signature-ability.md) from the [Martial Artist](../kit/martial-artist.md) kit loses the +2/+2/+2 [bonus](../rule/dice/bonuses-and-penalties.md) from that kit, reducing its usual 5/8/11 damage for its tier 1, tier 2, and tier 3 outcomes to 3/6/9. It then gains the +0/+0/+4 of the Mountain kit to deal 3/6/13 damage.
+Kit [signature abilities](../rule/combat/signature-ability.md) have their kit's [bonuses](../rule/dice/bonuses-and-penalties.md) already applied, which might require you to adjust the [bonuses](../rule/dice/bonuses-and-penalties.md) of the [signature abilities](../rule/combat/signature-ability.md) you gain from a kit. For example, you might take the [Martial Artist](../kit/martial-artist.md) kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +2/+2/+2, and the Mountain kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +0/+0/+4. If you choose to use the Mountain kit's damage [bonus](../rule/dice/bonuses-and-penalties.md), then the [Battle Grace](../feature/ability/martial-artist/battle-grace.md) [signature ability](../rule/combat/signature-ability.md) from the [Martial Artist](../kit/martial-artist.md) kit loses the +2/+2/+2 [bonus](../rule/dice/bonuses-and-penalties.md) from that kit, reducing its usual 5/8/11 damage for its tier 1, tier 2, and tier 3 outcomes to 3/6/9. It then gains the +0/+0/+4 of the Mountain kit to deal 3/6/13 damage.
 
 ### Mark {data-scc="mcdm.heroes.v1/feature.tactician.level-1/mark"}
 
-You know how to focus the attention of your allies as you push them toward [victory](../rule/resource/victories.md). You have the following ability.
+You know how to focus the attention of your allies as you push them toward victory. You have the following ability.
 
 #### Mark {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/mark"}
 
@@ -448,7 +448,7 @@ Choose one of the following abilities.
 ##### Try Me Instead {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/try-me-instead" data-cost="5 Focus" data-subclass="insurgent"}
 
 
-*"Try picking on someone my [size](../rule/character/size.md)."*
+*"Try picking on someone my size."*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon** | **[Main action](../rule/combat/turn.md)** |
 |---------------------------|----------------:|
@@ -500,7 +500,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-##### No Dying on My Watch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/no-dying-on-my-watch" data-cost="5 Focus" data-subclass="vanguard"}
+##### No Dying on My Watch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/no-dying-on-my-watch" data-cost="5 Focus" data-subclass="vanguard" data-subtype="triggered"}
 
 
 *You prioritize saving an ally over your own safety.*
@@ -567,7 +567,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 #### Rout {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-3/rout" data-cost="7 Focus"}
 
 
-*The tide begins to [turn](../rule/combat/turn.md).*
+*The tide begins to turn.*
 
 | **-**       | **[Maneuver](../rule/combat/turn.md)** |
 |-------------|-------------:|
@@ -691,7 +691,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |----------------|--------------------------------------:|
 | **📏 3 [burst](../rule/combat/burst.md)** | **🎯 Self and each ally in the area** |
 
-**Effect:** Each target gains 2 [surges](../rule/resource/surge.md). Additionally, they can spend a [Recovery](../rule/health/recoveries.md), remove any [conditions](../rule/combat/condition.md) or effects on them, and stand up if they [are prone](../condition/prone.md).
+**Effect:** Each target gains 2 [surges](../rule/resource/surge.md). Additionally, they can spend a [Recovery](../rule/health/recoveries.md), remove any [conditions](../rule/combat/condition.md) or effects on them, and stand up if they are [prone](../condition/prone.md).
 
 #### You've Still Got Something Left {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-5/youve-still-got-something-left" data-cost="9 Focus"}
 
@@ -724,7 +724,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 Choose one of the following abilities.
 
-##### Coordinated Execution {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/coordinated-execution" data-cost="9 Focus" data-subclass="insurgent"}
+##### Coordinated Execution {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/coordinated-execution" data-cost="9 Focus" data-subclass="insurgent" data-subtype="triggered"}
 
 
 *You direct your ally to make a killing blow.*
@@ -786,10 +786,10 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-##### Instant Retaliation {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/instant-retaliation" data-cost="9 Focus" data-subclass="vanguard"}
+##### Instant Retaliation {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/instant-retaliation" data-cost="9 Focus" data-subclass="vanguard" data-subtype="triggered"}
 
 
-*You [parry](../feature/ability/tactician/level-1/parry.md) with almost [supernatural](../rule/general/supernatural.md) [speed](../rule/character/speed.md).*
+*You parry with almost [supernatural](../rule/general/supernatural.md) speed.*
 
 | **[Melee](../rule/combat/melee.md), Weapon** | **Free [triggered](../rule/combat/triggered-action.md)** |
 | ------------------------------------|-------------------:|
@@ -919,7 +919,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **Effect:** The target gains 2 [surges](../rule/resource/surge.md) and can use a signature or [heroic ability](../rule/general/heroic-ability.md) as a free [triggered action](../rule/combat/triggered-action.md). The ability has a double [edge](../rule/dice/edge.md) on the [power roll](../rule/dice/power-roll.md), ignores [damage immunity](../rule/damage/damage-immunity.md), and increases the [potency](../rule/character/potency.md) of any [potency](../rule/character/potency.md) effects by 1.
 
-#### Finish Them! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-8/finish-them" data-cost="11 Focus"}
+#### Finish Them! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-8/finish-them" data-cost="11 Focus" data-subtype="triggered"}
 
 
 *You point out an opening to your ally so they can land a killing blow.*
@@ -979,7 +979,7 @@ Choose one of the following abilities.
 ##### Squad! Hit and Run! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-9/squad-hit-and-run" data-cost="11 Focus" data-subclass="insurgent"}
 
 
-*I had to pry this secret from the [shadow college](../feature/shadow/level-1/shadow-college.md)s.*
+*I had to pry this secret from the [shadow colleges](../feature/shadow/level-1/shadow-college.md).*
 
 | **[Ranged](../rule/combat/ranged.md)**       |            **[Main action](../rule/combat/turn.md)** |
 |------------------|---------------------------:|

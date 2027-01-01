@@ -1,5 +1,8 @@
 ---
 class: shadow
+effects:
+    - effect: Your sense for stealth shows those around you how to evade notice. While you are hidden, enemies take a [bane](../../../rule/dice/bane.md) on [tests](../../../rule/test/test.md) made to search for you or other hidden creatures within 10 squares of you.
+    - effect: Additionally, you have the following ability.
 level: "4"
 name: Night Watch
 scc: mcdm.heroes.v1/feature.shadow.level-4/night-watch
@@ -10,7 +13,7 @@ Your sense for stealth shows those around you how to evade notice. While you are
 
 Additionally, you have the following ability.
 
-## Night Watch {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-4/night-watch"}
+## Night Watch {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-4/night-watch" data-subtype="triggered"}
 
 
 *A steely dagger from out of the blue knocks another weapon off course.*

@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "troubadour",
+    "content": "You have a specific manner that helps define your presence on the battlefield. Choose one of the following features.",
     "feature_type": "feature",
     "item_id": "invocation",
     "item_name": "Invocation",

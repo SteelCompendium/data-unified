@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: You have fire immunity equal to the hellhound's fire immunity.
     feature_type: feature
     item_id: hellish-pact
     item_name: Hellish Pact

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: beastheart
+effects:
+    - effect: You gain one perk of your choice.
 feature_type: feature
 file_basename: perk
 file_dpath: feature/beastheart/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: beastheart
+    effects:
+        - effect: You gain one perk of your choice.
     level: "4"
     name: Perk
     scc: mcdm.beastheart.v1/feature.beastheart.level-4/perk

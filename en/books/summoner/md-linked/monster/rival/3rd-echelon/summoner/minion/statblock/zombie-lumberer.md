@@ -9,7 +9,6 @@ intuition: 2
 keywords:
     - Undead
 might: 4
-movement: —
 name: Zombie Lumberer
 organization: Minion
 presence: 3

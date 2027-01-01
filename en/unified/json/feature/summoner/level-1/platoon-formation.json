@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "summoner",
+    "content": "Whenever one of your squads uses a damaging ability, choose one target of that ability to take additional [damage](scc.v1:mcdm.heroes.v1/rule.damage/damage) equal to your [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) score.",
     "feature_source": "summoner",
     "feature_type": "feature",
     "item_id": "platoon-formation",

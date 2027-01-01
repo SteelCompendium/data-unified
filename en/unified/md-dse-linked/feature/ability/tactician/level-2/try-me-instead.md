@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: try-me-instead
 file_dpath: feature/ability/tactician/level-2
-flavor: '"Try picking on someone my [size](../../../../rule/character/size.md)."'
+flavor: '"Try picking on someone my size."'
 item_id: try-me-instead
 item_name: Try Me Instead
 keywords:
@@ -46,7 +46,7 @@ effects:
       tier2: 3 + R damage; R < AVERAGE, [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 4 + R damage; R < STRONG, [frightened](../../../../condition/frightened.md) (save ends)
 feature_type: ability
-flavor: '"Try picking on someone my [size](../../../../rule/character/size.md)."'
+flavor: '"Try picking on someone my size."'
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -63,7 +63,7 @@ metadata:
           tier1: 2 + R damage; R < WEAK, [frightened](../../../../condition/frightened.md) (save ends)
           tier2: 3 + R damage; R < AVERAGE, [frightened](../../../../condition/frightened.md) (save ends)
           tier3: 4 + R damage; R < STRONG, [frightened](../../../../condition/frightened.md) (save ends)
-    flavor: '"Try picking on someone my [size](../../../../rule/character/size.md)."'
+    flavor: '"Try picking on someone my size."'
     keywords:
         - '[Melee](../../../../rule/combat/melee.md)'
         - '[Strike](../../../../rule/combat/strike.md)'

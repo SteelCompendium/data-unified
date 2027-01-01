@@ -57,12 +57,12 @@ For certain groups of players, imagining monsters beyond their game definition i
 > 
 > Discussions of monsters, guidelines for encounter design, and the monster stat blocks that fill this book refer to the core rules of the game laid down in *Draw Steel: Heroes*. You can find information in that book on specific topics as follows:
 > 
-> - [Power rolls](../rule/dice/power-roll.md), [edges](../rule/dice/edge.md) and [banes](../rule/dice/bane.md), [Recoveries](../rule/health/recoveries.md), [respites](../rule/resource/respite.md), [Victories](../rule/resource/victories.md), [Orden](../rule/world/orden.md), [Vasloria](../rule/world/vasloria.md), the timescape: Chapter 1: The Basics
-> - Languages: Chapter 4: Background
-> - Abilities, [conditions](../rule/combat/condition.md), [potencies](../rule/character/potency.md), [surges](../rule/resource/surge.md): Chapter 5: Classes
-> - Actions and maneuvers, creature [size](../rule/character/size.md), damage and [Stamina](../rule/health/stamina.md), dying and death, movement and [forced movement](../movement/forced-movement.md), [high ground](../movement/high-ground.md), [winded](../rule/health/winded.md), [suffocating](../rule/health/suffocating.md): Chapter 10: Combat
-> - Discovering Lore, Finding a Cure, Crafting Treasures: Chapter 12: Downtime Projects
-> - Supernatural treasures: Chapter 13: Rewards
+> - [Power rolls](../rule/dice/power-roll.md), [edges](../rule/dice/edge.md) and [banes](../rule/dice/bane.md), [Recoveries](../rule/health/recoveries.md), [respites](../rule/resource/respite.md), [Victories](../rule/resource/victories.md), [Orden](../rule/world/orden.md), [Vasloria](../rule/world/vasloria.md), the timescape: Chapter 1: [The Basics](the-basics.md)
+> - Languages: Chapter 4: [Background](background.md)
+> - Abilities, [conditions](../rule/combat/condition.md), [potencies](../rule/character/potency.md), [surges](../rule/resource/surge.md): Chapter 5: [Classes](classes.md)
+> - Actions and maneuvers, creature [size](../rule/character/size.md), damage and [Stamina](../rule/health/stamina.md), dying and death, movement and [forced movement](../movement/forced-movement.md), [high ground](../movement/high-ground.md), [winded](../rule/health/winded.md), [suffocating](../rule/health/suffocating.md): Chapter 10: [Combat](combat.md)
+> - [Discovering Lore](../project/discover-lore.md), [Finding a Cure](../project/find-a-cure.md), [Crafting Treasures](../project/craft-treasure.md): Chapter 12: [Downtime Projects](downtime-projects.md)
+> - Supernatural treasures: Chapter 13: [Rewards](heroes/rewards.md)
 
 ### Monster Basics
 
@@ -158,7 +158,7 @@ Each Director-controlled creature has an [encounter value](../rule/monster/encou
 
 #### Creature Free Strikes {data-scc="mcdm.monsters.v1/rule.monster/creature-free-strike"}
 
-When a Director-controlled creature makes a [free strike](../feature/common/main-actions/free-strike.md) (see Chapter 10: Combat in *Draw Steel: Heroes*), they don't roll. Instead, their stat block notes a Free Strike value representing the amount of damage they deal with either of the following:
+When a Director-controlled creature makes a [free strike](../feature/common/main-actions/free-strike.md) (see Chapter 10: [Combat](combat.md) in *Draw Steel: Heroes*), they don't roll. Instead, their stat block notes a Free Strike value representing the amount of damage they deal with either of the following:
 
 - A melee free strike with a distance of melee 1 or the melee distance of the creature's [signature ability](../rule/combat/signature-ability.md) (see below), whichever is higher.
 - A ranged free strike with a distance of 5 or the ranged distance of the creature's [signature ability](../rule/combat/signature-ability.md), whichever is higher.
@@ -173,7 +173,7 @@ Even though a Director-controlled creature doesn't have to roll when they make a
 
 > **Stat Block Self-Reference**
 > 
-> Whenever a creature's stat block talks about enemies or allies, it refers to enemies or allies of that creature by default. (Chapter 5: Classes of *Draw Steel: Heroes* talks about enemies and allies.) Likewise, if a stat block refers to a [target](../rule/combat/target.md) "within x squares," that always means "within x squares of this creature" unless additional text says otherwise.
+> Whenever a creature's stat block talks about enemies or allies, it refers to enemies or allies of that creature by default. (Chapter 5: [Classes](classes.md) of *Draw Steel: Heroes* talks about enemies and allies.) Likewise, if a stat block refers to a [target](../rule/combat/target.md) "within x squares," that always means "within x squares of this creature" unless additional text says otherwise.
 
 #### Signature Ability
 
@@ -181,7 +181,7 @@ Every creature has a [signature ability](../rule/combat/signature-ability.md). T
 
 #### Traits {data-scc="mcdm.monsters.v1/rule.monster/monster-trait"}
 
-Many creatures have [traits](../rule/monster/monster-trait.md), which are features that don't require a main action, a maneuver, or a [triggered action](../rule/combat/triggered-action.md) to activate, such as the Crafty trait possessed by many goblins. (Chapter 10: Combat in *Draw Steel: Heroes* talks about action types.)
+Many creatures have [traits](../rule/monster/monster-trait.md), which are features that don't require a main action, a maneuver, or a [triggered action](../rule/combat/triggered-action.md) to activate, such as the Crafty trait possessed by many goblins. (Chapter 10: [Combat](combat.md) in *Draw Steel: Heroes* talks about action types.)
 
 #### Malice
 
@@ -283,7 +283,7 @@ Support creatures specialize in aiding their allies by providing buffs, healing,
 
 #### Creatures Who Defend
 
-A creature who takes the Defend main action (see Chapter 10: Combat of *Draw Steel: Heroes*) can't take additional main actions on their [turn](../rule/combat/turn.md). This means that if a creature has already taken a main action on their turn, they can't also take the Defend main action. This applies even if the creature is granted an additional main action on their turn, unless they are specifically granted the ability to take the Defend main action.
+A creature who takes the Defend main action (see Chapter 10: [Combat](combat.md) of *Draw Steel: Heroes*) can't take additional main actions on their [turn](../rule/combat/turn.md). This means that if a creature has already taken a main action on their turn, they can't also take the Defend main action. This applies even if the creature is granted an additional main action on their turn, unless they are specifically granted the ability to take the Defend main action.
 
 #### Creatures Who Grab
 
@@ -377,11 +377,11 @@ Whenever a minion squad's [Stamina](../rule/health/stamina.md) pool is reduced b
 
 If a minion takes damage from any source except an [area effect](../rule/combat/area-of-effect.md) (including abilities with the Area keyword) and that damage reduces a minion squad's [Stamina](../rule/health/stamina.md) pool by an amount of damage equal to the Stamina of two or more minions, multiple minions are taken out by the damage. After dropping any minions who took the damage first, the minions nearest to those taken out suffer the same fate.
 
-Allow the player to narrate how their hero takes out additional minions killed by a single attack. For instance, if a goblin spinecleaver takes 12 damage from a fury's Brutal Slam ability, maybe the minions surround the hero, who makes a brutal weapon [strike](../rule/combat/strike.md) that cuts through multiple [targets](../rule/combat/target.md) with a single action. Maybe the body of the original target is hurled into an unfortunate ally. Maybe additional minions affected by a single-target strike pass out from fright! Taking out multiple minions is a chance to play up the cinematic aspect of the game.
+Allow the player to narrate how their hero takes out additional minions killed by a single attack. For instance, if a goblin spinecleaver takes 12 damage from a [fury's](../class/fury.md) [Brutal Slam](../feature/ability/fury/level-1/brutal-slam.md) ability, maybe the minions surround the hero, who makes a brutal weapon [strike](../rule/combat/strike.md) that cuts through multiple [targets](../rule/combat/target.md) with a single action. Maybe the body of the original target is hurled into an unfortunate ally. Maybe additional minions affected by a single-target strike pass out from fright! Taking out multiple minions is a chance to play up the cinematic aspect of the game.
 
 ##### Minions and Area Effects
 
-Minion squads are particularly susceptible to damage-dealing [area](../rule/combat/area-of-effect.md) abilities that target multiple creatures, because the minion squad's [Stamina](../rule/health/stamina.md) pool takes damage each time an individual minion takes damage. However, such area effects can kill only those minions who are in the area. For example, a [tier](../rule/dice/tier-outcome.md) 3 outcome for the talent's Incinerate ability deals 6 fire damage to each [target](../rule/combat/target.md) in its area. If three goblin spinecleavers with Stamina 5 are caught in the area, the minion pool loses 15 Stamina instead of 18, leaving the other minions in the squad unscathed.
+Minion squads are particularly susceptible to damage-dealing [area](../rule/combat/area-of-effect.md) abilities that target multiple creatures, because the minion squad's [Stamina](../rule/health/stamina.md) pool takes damage each time an individual minion takes damage. However, such area effects can kill only those minions who are in the area. For example, a [tier](../rule/dice/tier-outcome.md) 3 outcome for the [talent's](../class/talent.md) [Incinerate](../feature/ability/talent/level-1/incinerate.md) ability deals 6 fire damage to each [target](../rule/combat/target.md) in its area. If three goblin spinecleavers with Stamina 5 are caught in the area, the minion pool loses 15 Stamina instead of 18, leaving the other minions in the squad unscathed.
 
 ##### Minion Weakness and Immunity
 
@@ -768,7 +768,7 @@ You don't have to be a master artist to create a great tactical map. You can use
 
 ### Encounter Objectives
 
-Specific objectives for combat encounters let you create and run fights that are about more than characters hacking down their foes to the last point of Stamina. Chapter 10: Combat in *Draw Steel: Heroes* gives an overview of different combat objectives you can set for the heroes to achieve during an encounter, setting out what's achievable in each objective so the players know what's expected of them. This section breaks out those objectives in detail, providing examples you can use and modify for your games.
+Specific objectives for combat encounters let you create and run fights that are about more than characters hacking down their foes to the last point of Stamina. Chapter 10: [Combat](combat.md) in *Draw Steel: Heroes* gives an overview of different combat objectives you can set for the heroes to achieve during an encounter, setting out what's achievable in each objective so the players know what's expected of them. This section breaks out those objectives in detail, providing examples you can use and modify for your games.
 
 If your encounter has an objective, start with the objective first and then pick enemies who can best make that objective a fun challenge for the heroes. Each objective gives advice regarding the types of monsters who fit well into the objective, but it's just advice. The encounter map you choose and the specific heroes you're preparing for might suggest better choices.
 
@@ -777,7 +777,7 @@ The writeup for each of these objectives includes the following sections:
 - **Monster Roles and Organization** tells you which types of creatures are best used in the encounter.
 - **Map Advice** covers what to think about when selecting a map for an encounter.
 - **Difficulty Modifier** tells you how the objective can change an encounter's difficulty, typically increasing or decreasing the difficulty by one level (for instance, from standard to hard or standard to easy).
-- **Success Condition** details what the heroes must do to win the day. When a success condition is met, the heroes' enemies flee or surrender, or you can utilize the dramatic finish or event ending encounter-end options described in Chapter 10: Combat of *Draw Steel: Heroes*.
+- **Success Condition** details what the heroes must do to win the day. When a success condition is met, the heroes' enemies flee or surrender, or you can utilize the dramatic finish or event ending encounter-end options described in Chapter 10: [Combat](combat.md) of *Draw Steel: Heroes*.
 - **Victories** tells you how many Victories each hero earns for completing the encounter, based on the encounter's difficulty.
 - **Failure Condition** sets out what happens when the heroes have failed and the enemies win.
 
@@ -1213,7 +1213,7 @@ Monster stat blocks in *Draw Steel* are designed to be effective. Most of the ti
 
 #### Remember Default Maneuvers
 
-Non-[minion](../rule/organization/minion.md) creatures can use a main action AND a maneuver on their [turn](../rule/combat/turn.md), while minions can choose between one or the other. If a creature doesn't have a maneuver in their stat block, remember that they can always use the [Grab](../feature/common/maneuvers/grab.md), [Hide](../feature/common/maneuvers/hide.md), or [Knockback](../feature/common/maneuvers/knockback.md) maneuvers (see Chapter 10: Combat in *Draw Steel: Heroes*), just like the heroes can!
+Non-[minion](../rule/organization/minion.md) creatures can use a main action AND a maneuver on their [turn](../rule/combat/turn.md), while minions can choose between one or the other. If a creature doesn't have a maneuver in their stat block, remember that they can always use the [Grab](../feature/common/maneuvers/grab.md), [Hide](../feature/common/maneuvers/hide.md), or [Knockback](../feature/common/maneuvers/knockback.md) maneuvers (see Chapter 10: [Combat](combat.md) in *Draw Steel: Heroes*), just like the heroes can!
 
 #### Keep Creatures Moving
 
@@ -1237,7 +1237,7 @@ It might be tempting to keep a flying monster far out of reach of the heroes, or
 
 #### Choose Your Ending
 
-You can end combat with a dramatic finish, which lets the heroes get in on the narrative fun, or an event ending. See Chapter 10: Combat in *Draw Steel: Heroes* for more information.
+You can end combat with a dramatic finish, which lets the heroes get in on the narrative fun, or an event ending. See Chapter 10: [Combat](combat.md) in *Draw Steel: Heroes* for more information.
 
 #### Allow Heroes to Flee
 

@@ -129,7 +129,7 @@ You start off with the [Choreography](../feature/ability/troubadour/level-1/chor
 #### Choreography {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/choreography"}
 
 
-*Taps, kicks, steps. It's all "[choreography](../feature/ability/troubadour/level-1/choreography.md)."*
+*Taps, kicks, steps. It's all "choreography."*
 
 | **Area, Magic, Performance** |                         **[No action](../rule/combat/turn.md)** |
 |------------------------------|--------------------------------------:|
@@ -188,7 +188,7 @@ You have the following performance ability, which is usable with your [Routines]
 |------------------------------|---------------------------------:|
 | **📏 2 [aura](../rule/combat/aura.md)**                | **🎯 Each creature in the area** |
 
-**Effect:** At the end of each of your [turns](../rule/combat/turn.md) while this performance is active, you can choose up to a number of targets equal to your [Presence](../rule/character/presence.md) score and [teleport](../movement/teleport.md) those targets to unoccupied spaces in the area. A target can't be [teleport](../movement/teleport.md)ed in a way that would harm them (such as over a cliff), leave them [dying](../rule/health/dying.md), or result in them suffering a [condition](../rule/combat/condition.md) or other negative effect.
+**Effect:** At the end of each of your [turns](../rule/combat/turn.md) while this performance is active, you can choose up to a number of targets equal to your [Presence](../rule/character/presence.md) score and [teleport](../movement/teleport.md) those targets to unoccupied spaces in the area. A target can't be [teleported](../movement/teleport.md) in a way that would harm them (such as over a cliff), leave them [dying](../rule/health/dying.md), or result in them suffering a [condition](../rule/combat/condition.md) or other negative effect.
 
 #### Dramatic Monologue {data-scc="mcdm.heroes.v1/feature.troubadour.level-1/dramatic-monologue" data-subclass="auteur"}
 
@@ -205,7 +205,7 @@ You have the following ability.
 
 **Effect:** Choose one of the following effects:
 
-- You orate a rousing tale of [victory](../rule/resource/victories.md). One ally within [distance](../rule/combat/distance.md) gains an [edge](../rule/dice/edge.md) on the next [power roll](../rule/dice/power-roll.md) they make before the start of your next [turn](../rule/combat/turn.md).
+- You orate a rousing tale of victory. One ally within [distance](../rule/combat/distance.md) gains an [edge](../rule/dice/edge.md) on the next [power roll](../rule/dice/power-roll.md) they make before the start of your next [turn](../rule/combat/turn.md).
 - You weave a tale of high-stakes heroics. One ally within [distance](../rule/combat/distance.md) gains 1 [surge](../rule/resource/surge.md).
 - You insult a foe where they're most vulnerable. One enemy within [distance](../rule/combat/distance.md) takes a [bane](../rule/dice/bane.md) on the next [power roll](../rule/dice/power-roll.md) they make before the end of their next [turn](../rule/combat/turn.md).
 
@@ -291,7 +291,7 @@ Your [troubadour class act](../feature/troubadour/level-1/troubadour-class-act.m
 | Duelist   | [Riposte](../feature/ability/troubadour/level-1/riposte.md)                |
 | Virtuoso  | [Harmonize](../feature/ability/troubadour/level-1/harmonize.md)              |
 
-##### Harmonize {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/harmonize" data-cost="3 Drama" data-subclass="virtuoso"}
+##### Harmonize {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/harmonize" data-cost="3 Drama" data-subclass="virtuoso" data-subtype="triggered"}
 
 
 *Give the chorus a little punch.*
@@ -306,7 +306,7 @@ Your [troubadour class act](../feature/troubadour/level-1/troubadour-class-act.m
 
 **Spend 1+ Drama:** You can trigger this ability when a target uses an ability that has a [Heroic Resource](../rule/resource/heroic-resource.md) cost of 3 + each additional drama spent.
 
-##### Riposte {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/riposte" data-subclass="duelist"}
+##### Riposte {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/riposte" data-subclass="duelist" data-subtype="triggered"}
 
 
 *"I'd have brought treats had I known I'd be fighting a dog."*
@@ -319,7 +319,7 @@ Your [troubadour class act](../feature/troubadour/level-1/troubadour-class-act.m
 
 **Effect:** The target makes a [free strike](../feature/common/main-actions/free-strike.md) against the creature who made the triggering strike.
 
-##### Turnabout Is Fair Play {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/turnabout-is-fair-play" data-subclass="auteur"}
+##### Turnabout Is Fair Play {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/turnabout-is-fair-play" data-subclass="auteur" data-subtype="triggered"}
 
 
 *All's fair in love and whatever.*
@@ -342,7 +342,7 @@ Your performance centers around maneuvering through the scene of battle, maintai
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Witty Banter](../feature/ability/troubadour/level-1/witty-banter.md).)
 
-#### Artful Flourish {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/artful-flourish"}
+#### Artful Flourish {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/artful-flourish" data-subtype="signature"}
 
 
 *And they said practicing fencing was a waste!*
@@ -361,7 +361,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Spend 2+ Drama:** You can target one additional creature or object for every 2 drama spent.
 
-#### Cutting Sarcasm {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/cutting-sarcasm"}
+#### Cutting Sarcasm {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/cutting-sarcasm" data-subtype="signature"}
 
 
 *There you are, radiating your usual charisma.*
@@ -376,7 +376,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + P psychic damage; P < AVERAGE, [bleeding](../condition/bleeding.md) (save ends)
 - **17+:** 7 + P psychic damage; P < STRONG, [bleeding](../condition/bleeding.md) (save ends)
 
-#### Instigator {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/instigator"}
+#### Instigator {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/instigator" data-subtype="signature"}
 
 
 *I didn't do it! What?*
@@ -393,7 +393,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** The target is [taunted](../condition/taunted.md) by you or a willing ally [adjacent](../rule/combat/adjacent.md) to you until the end of the target's next [turn](../rule/combat/turn.md).
 
-#### Witty Banter {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/witty-banter"}
+#### Witty Banter {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/witty-banter" data-subtype="signature"}
 
 
 *A lyrical (and physical) jab insults an enemy and inspires an ally.*
@@ -484,9 +484,9 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **[Power Roll](../rule/dice/power-roll.md) + [Agility](../rule/character/agility.md) or [Presence](../rule/character/presence.md):**
 
-- **≤11:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < WEAK[, prone](../condition/prone.md)
-- **12-16:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < STRONG, [prone and](../condition/prone.md) can't stand ([EoT](../rule/combat/end-of-turn.md))
+- **≤11:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < WEAK, [prone](../condition/prone.md)
+- **12-16:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < STRONG, [prone](../condition/prone.md) and can't stand ([EoT](../rule/combat/end-of-turn.md))
 
 ##### 5-Drama Ability
 
@@ -516,7 +516,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** You [turn](../rule/combat/turn.md) invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/character/speed.md) and you ignore [difficult terrain](../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
+**Effect:** You turn invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/character/speed.md) and you ignore [difficult terrain](../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
 
 ##### Flip the Script {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/flip-the-script" data-cost="5 Drama"}
 
@@ -527,7 +527,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-----------------|--------------------------------------:|
 | **📏 3 [burst](../rule/combat/burst.md)**  | **🎯 Self and each ally in the area** |
 
-**Effect:** Each target can [teleport](../movement/teleport.md) up to 5 squares. Any [teleport](../movement/teleport.md)ed target who was [slowed](../condition/slowed.md) is no longer [slowed](../condition/slowed.md).
+**Effect:** Each target can [teleport](../movement/teleport.md) up to 5 squares. Any [teleported](../movement/teleport.md) target who was [slowed](../condition/slowed.md) is no longer [slowed](../condition/slowed.md).
 
 ##### Method Acting {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/method-acting" data-cost="5 Drama"}
 
@@ -632,7 +632,7 @@ Choose one of the following abilities.
 ##### En Garde! {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-2/en-garde" data-cost="5 Drama" data-subclass="duelist"}
 
 
-*Wait, it's... Guard! [Turn](../rule/combat/turn.md)! Parry! Dodge! Spin! Thrust! Ha!*
+*Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon** |     **[Main action](../rule/combat/turn.md)** |
 |---------------------------|--------------------:|
@@ -837,8 +837,8 @@ You can ask the Director for two clues regarding an upcoming encounter or negoti
 By bragging, intimidating, leading, or lying, you attempt to spread one piece of information into the local area. Make a [Presence](../rule/character/presence.md) [test](../rule/test/test.md):
 
 - **≤11:** Your information reaches no one.
-- **12-16:** Your information reaches the nearest populated area of town [size](../rule/character/size.md) or larger. You and each ally present when you make the [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) in that area until one of you spends a [Recovery](../rule/health/recoveries.md).
-- **17+:** Your information reaches the nearest populated area of town [size](../rule/character/size.md) or larger, plus the next closest such population. You and allies present for your [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) made in those areas until you start your next [respite](../rule/resource/respite.md).
+- **12-16:** Your information reaches the nearest populated area of town size or larger. You and each ally present when you make the [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) in that area until one of you spends a [Recovery](../rule/health/recoveries.md).
+- **17+:** Your information reaches the nearest populated area of town size or larger, plus the next closest such population. You and allies present for your [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) made in those areas until you start your next [respite](../rule/resource/respite.md).
 
 #### Latest Goss {data-scc="mcdm.heroes.v1/feature.troubadour.level-4/latest-goss"}
 
@@ -858,7 +858,7 @@ Choose one of the following features.
 
 ##### Fix It in Post {data-scc="mcdm.heroes.v1/feature.troubadour.level-5/fix-it-in-post" data-subclass="auteur"}
 
-Once on each of your [turns](../rule/combat/turn.md), you can use a [free maneuver](../rule/combat/free-maneuver.md) to change one [condition](../rule/combat/condition.md) affecting a creature within [distance](../rule/combat/distance.md) of your [Dramatic Monologue](../feature/ability/troubadour/level-1/dramatic-monologue.md) ability. Choose one of the following [conditions](../rule/combat/condition.md) on the target: [bleeding](../condition/bleeding.md), [frightened](../condition/frightened.md)[, prone](../condition/prone.md), [slowed](../condition/slowed.md), or [taunted](../condition/taunted.md). You change that [condition](../rule/combat/condition.md) to another of those [conditions](../rule/combat/condition.md), maintaining the duration and origin of the original [condition](../rule/combat/condition.md). A target who is no longer prone can stand up.
+Once on each of your [turns](../rule/combat/turn.md), you can use a [free maneuver](../rule/combat/free-maneuver.md) to change one [condition](../rule/combat/condition.md) affecting a creature within [distance](../rule/combat/distance.md) of your [Dramatic Monologue](../feature/ability/troubadour/level-1/dramatic-monologue.md) ability. Choose one of the following [conditions](../rule/combat/condition.md) on the target: [bleeding](../condition/bleeding.md), [frightened](../condition/frightened.md), [prone](../condition/prone.md), [slowed](../condition/slowed.md), or [taunted](../condition/taunted.md). You change that [condition](../rule/combat/condition.md) to another of those [conditions](../rule/combat/condition.md), maintaining the duration and origin of the original [condition](../rule/combat/condition.md). A target who is no longer prone can stand up.
 
 ##### Take Two!
 
@@ -917,7 +917,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 #### Action Hero {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-5/action-hero" data-cost="9 Drama"}
 
 
-*You wield your weapon at blistering [speed](../rule/character/speed.md), leaving everyone around you fighting for their lives.*
+*You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.*
 
 | **Area, [Melee](../rule/combat/melee.md), Weapon** |               **[Main action](../rule/combat/turn.md)** |
 |-------------------------|------------------------------:|
@@ -1023,7 +1023,7 @@ Choose one of the following abilities.
 |-----------------|-----------------------------:|
 | **📏 5 [burst](../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Until the end of the encounter, each target gains the [speed](../rule/character/speed.md) [bonus](../rule/dice/bonuses-and-penalties.md), weapon [distance](../rule/combat/distance.md) [bonus](../rule/dice/bonuses-and-penalties.md), disengage [bonus](../rule/dice/bonuses-and-penalties.md), and [stability](../rule/character/stability.md) [bonus](../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonus](../rule/dice/bonuses-and-penalties.md)es.
+**Effect:** Until the end of the encounter, each target gains the [speed](../rule/character/speed.md) [bonus](../rule/dice/bonuses-and-penalties.md), weapon [distance](../rule/combat/distance.md) [bonus](../rule/dice/bonuses-and-penalties.md), disengage [bonus](../rule/dice/bonuses-and-penalties.md), and [stability](../rule/character/stability.md) [bonus](../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonuses](../rule/dice/bonuses-and-penalties.md).
 
 #### 6th-Level Duelist Abilities
 
@@ -1072,9 +1072,9 @@ Choose one of the following abilities.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Presence](../rule/character/presence.md):**
 
-- **≤11:** 7 sonic damage; P < WEAK[, prone](../condition/prone.md)
-- **12-16:** 10 sonic damage; P < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 13 sonic damage; P < STRONG[, prone](../condition/prone.md)
+- **≤11:** 7 sonic damage; P < WEAK, [prone](../condition/prone.md)
+- **12-16:** 10 sonic damage; P < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 13 sonic damage; P < STRONG, [prone](../condition/prone.md)
 
 ##### Legendary Drum Fill {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-6/legendary-drum-fill" data-cost="9 Drama" data-subclass="virtuoso"}
 
@@ -1178,7 +1178,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** Until the end of the encounter, whenever you reduce a creature to 0 [Stamina](../rule/health/stamina.md) using an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) an ally within [distance](../rule/combat/distance.md) of that ability into the creature's space in a plume of rose petals. You or the [teleport](../movement/teleport.md)ed ally can then make a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md).
+**Effect:** Until the end of the encounter, whenever you reduce a creature to 0 [Stamina](../rule/health/stamina.md) using an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) an ally within [distance](../rule/combat/distance.md) of that ability into the creature's space in a plume of rose petals. You or the [teleported](../movement/teleport.md) ally can then make a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md).
 
 #### Power Ballad {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-8/power-ballad" data-cost="11 Drama"}
 
@@ -1230,7 +1230,7 @@ As a 9th-level [troubadour](troubadour.md), you gain the following features.
 
 ### Roar of the Crowd {data-scc="mcdm.heroes.v1/feature.troubadour.level-9/roar-of-the-crowd"}
 
-You are empowered by your audience, near and far. You can't be made [frightened](../condition/frightened.md), and if you [are prone](../condition/prone.md), you can stand up as a [free maneuver](../rule/combat/free-maneuver.md).
+You are empowered by your audience, near and far. You can't be made [frightened](../condition/frightened.md), and if you are [prone](../condition/prone.md), you can stand up as a [free maneuver](../rule/combat/free-maneuver.md).
 
 Additionally, whenever you spend a [Recovery](../rule/health/recoveries.md), you can forgo regaining [Stamina](../rule/health/stamina.md) to invoke the roar of an invisible applauding audience. You and each ally within 3 squares of you gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to 10 + the number of active bonds from your [Scene Partner](../feature/troubadour/level-1/scene-partner.md) feature + either your [Victories](../rule/resource/victories.md) or the number of players in your game (whichever is higher).
 
@@ -1262,7 +1262,7 @@ Choose one of the following abilities.
 ##### Rising Tension {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-9/rising-tension" data-cost="11 Drama" data-subclass="auteur"}
 
 
-*You narrate the tension of the scene and put all hope into your protagonist to [turn](../rule/combat/turn.md) things around.*
+*You narrate the tension of the scene and put all hope into your protagonist to turn things around.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md)** |    **[Maneuver](../rule/combat/turn.md)** |
 |-------------------|----------------:|
@@ -1315,7 +1315,7 @@ Choose one of the following abilities.
 ##### Jam Session {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-9/jam-session" data-cost="11 Drama" data-subclass="virtuoso"}
 
 
-*Your [jam session](../feature/ability/troubadour/level-9/jam-session.md) creates new genres that compel everyone to get up and move.*
+*Your jam session creates new genres that compel everyone to get up and move.*
 
 | **Area, Magic** |               **[Main action](../rule/combat/turn.md)** |
 |-----------------|------------------------------:|

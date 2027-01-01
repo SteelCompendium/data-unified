@@ -1,6 +1,8 @@
 ---
 ancestry: time-raider
 cost: 2 Points
+effects:
+    - effect: Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 name: Psionic Gift
 scc: mcdm.heroes.v1/feature.trait.time-raider/psionic-gift
 type: trait
@@ -8,7 +10,7 @@ type: trait
 
 Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 
-## Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam"}
+## Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam" data-subtype="signature"}
 
 *You slam an invisible force down upon the target.*
 
@@ -22,7 +24,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + R, I, or P damage; [push](../../../movement/forced-movement.md) 1
 - **17+:** 7 + R, I, or P damage; [push](../../../movement/forced-movement.md) 2; M < STRONG, [prone](../../../condition/prone.md)
 
-## Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt"}
+## Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt" data-subtype="signature"}
 
 *You shoot forth a purple beam of psychic force that moves your target.*
 
@@ -36,9 +38,9 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + R, I, or P psychic damage; [slide](../../../movement/forced-movement.md) 2
 - **17+:** 7 + R, I, or P psychic damage; [slide](../../../movement/forced-movement.md) 3
 
-## Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration"}
+## Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration" data-subtype="signature"}
 
-*You fill yourself or an ally with a burst of [speed](../../../rule/character/speed.md).*
+*You fill yourself or an ally with a burst of speed.*
 
 | **Psionic, [Melee](../../../rule/combat/melee.md)** | Maneuver               |
 |-------------------|------------------------|

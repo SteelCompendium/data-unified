@@ -34,7 +34,7 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes damage equal to 3 + the wolf's Might score, and if they have M < AVERAGE, they are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the wolf.
+        - effect: The target takes damage equal to 3 + the wolf's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have M < AVERAGE, they are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the wolf.
           name: Effect
         - cost: Spend 1 Ferocity
           effect: If the target has M < STRONG, they are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the wolf.
@@ -52,7 +52,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: The wolf can move at full speed while they have a creature [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), no matter the [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) creature's size.
+        - effect: The wolf can move at full [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) while they have a creature [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed), no matter the [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) creature's [size](scc.v1:mcdm.heroes.v1/rule.character/size).
       feature_type: feature
       metadata:
         scc:

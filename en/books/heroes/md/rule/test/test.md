@@ -20,7 +20,7 @@ Though the Director can decide to call for [tests](scc.v1:mcdm.heroes.v1/rule.te
 
 ##### Might Tests
 
-You make a [Might](scc.v1:mcdm.heroes.v1/rule.character/might) [test](scc.v1:mcdm.heroes.v1/rule.test/test) whenever a risky task calls for the use of physical strength. [Might](scc.v1:mcdm.heroes.v1/rule.character/might) [tests](scc.v1:mcdm.heroes.v1/rule.test/test) are most often used for breaking down doors and other structures, hurling heavy objects, [pulling](scc.v1:mcdm.heroes.v1/movement/forced-movement) your body up a sheer wall, swimming against a mighty current, and other feats of physical power.
+You make a [Might](scc.v1:mcdm.heroes.v1/rule.character/might) [test](scc.v1:mcdm.heroes.v1/rule.test/test) whenever a risky task calls for the use of physical strength. [Might](scc.v1:mcdm.heroes.v1/rule.character/might) [tests](scc.v1:mcdm.heroes.v1/rule.test/test) are most often used for breaking down doors and other structures, hurling heavy objects, pulling your body up a sheer wall, swimming against a mighty current, and other feats of physical power.
 
 ##### Agility Tests
 
@@ -73,7 +73,7 @@ In lieu of other consequences, the Director also has the option to gain 2 additi
 
 If you fail a [test](scc.v1:mcdm.heroes.v1/rule.test/test) without incurring a consequence, you simply don't do what you set out to do. A hero attempting to climb a wall finds no purchase. A hero trying to recall lore can't remember the desired facts. If a hero attempts to bribe a guard, they don't take the bait.
 
-On a failed [test](scc.v1:mcdm.heroes.v1/rule.test/test), the Director can decide that there might still be a small [penalty](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) for failure, depending on the circumstances of the [test](scc.v1:mcdm.heroes.v1/rule.test/test). This [penalty](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) shouldn't be as harsh as rolling a failure with a consequence, though. For instance, a hero who gets this outcome on an [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) [test](scc.v1:mcdm.heroes.v1/rule.test/test) made to sneak by a group of cultists might draw the attention of one cultist with their failure. Now that cultist is coming to investigate, but they haven't raised the alarm... yet.
+On a failed [test](scc.v1:mcdm.heroes.v1/rule.test/test), the Director can decide that there might still be a small penalty for failure, depending on the circumstances of the [test](scc.v1:mcdm.heroes.v1/rule.test/test). This penalty shouldn't be as harsh as rolling a failure with a consequence, though. For instance, a hero who gets this outcome on an [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) [test](scc.v1:mcdm.heroes.v1/rule.test/test) made to sneak by a group of cultists might draw the attention of one cultist with their failure. Now that cultist is coming to investigate, but they haven't raised the alarm... yet.
 
 When a hero rolls a failure without a consequence, the Director can offer to let them succeed with a consequence instead. For instance, when a hero rolls a 10 on a medium [Might](scc.v1:mcdm.heroes.v1/rule.character/might) [test](scc.v1:mcdm.heroes.v1/rule.test/test) to break down a locked door, that's a failure and the door stays closed. But the Director could suggest to the player that instead of not breaking down the door, they can break down the door and lose 1d6 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) from being injured in the effort.
 

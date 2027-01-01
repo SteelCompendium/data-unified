@@ -10,7 +10,7 @@ effects:
       tier3: 21 + I damage; A < STRONG, [restrained](../../../../condition/restrained.md) (save ends)
     - effect: While [restrained](../../../../condition/restrained.md) this way, the target takes 10 damage at the start of each of your [turns](../../../../rule/combat/turn.md).
       name: Effect
-flavor: Vines [burst](../../../../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.
+flavor: Vines burst forth from the ground and bind your foe, slowly closing around them.
 keywords:
     - Magic
     - '[Ranged](../../../../rule/combat/ranged.md)'
@@ -28,7 +28,7 @@ type: ability
 ---
 
 
-*Vines [burst](../../../../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.*
+*Vines burst forth from the ground and bind your foe, slowly closing around them.*
 
 | **Magic, [Ranged](../../../../rule/combat/ranged.md), [Strike](../../../../rule/combat/strike.md)**  |     **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------------|--------------------:|

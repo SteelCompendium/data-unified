@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: thorn-cage
 file_dpath: feature/ability/conduit/level-9
-flavor: Vines [burst](../../../../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.
+flavor: Vines burst forth from the ground and bind your foe, slowly closing around them.
 item_id: thorn-cage
 item_name: Thorn Cage
 keywords:
@@ -46,7 +46,7 @@ effects:
     - effect: While [restrained](../../../../condition/restrained.md) this way, the target takes 10 damage at the start of each of your [turns](../../../../rule/combat/turn.md).
       name: Effect
 feature_type: ability
-flavor: Vines [burst](../../../../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.
+flavor: Vines burst forth from the ground and bind your foe, slowly closing around them.
 keywords:
     - Magic
     - '[Ranged](../../../../rule/combat/ranged.md)'
@@ -63,7 +63,7 @@ metadata:
           tier3: 21 + I damage; A < STRONG, [restrained](../../../../condition/restrained.md) (save ends)
         - effect: While [restrained](../../../../condition/restrained.md) this way, the target takes 10 damage at the start of each of your [turns](../../../../rule/combat/turn.md).
           name: Effect
-    flavor: Vines [burst](../../../../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.
+    flavor: Vines burst forth from the ground and bind your foe, slowly closing around them.
     keywords:
         - Magic
         - '[Ranged](../../../../rule/combat/ranged.md)'

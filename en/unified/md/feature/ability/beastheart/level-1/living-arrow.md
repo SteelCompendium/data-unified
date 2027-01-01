@@ -1,17 +1,17 @@
 ---
-action_type: Maneuver
+action_type: '[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
-distance: Ranged 10
+distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: If your companion is within range and can fit into the target space, they [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the space. They can then make a melee free strike.
+    - effect: If your companion is within range and can fit into the target space, they [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the space. They can then make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike).
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: The distance increases to ranged 15.
+      effect: The [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance) increases to [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 15.
 flavor: You point, and your companion appears.
 keywords:
     - Beastheart
     - Magic
-    - Ranged
+    - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
 level: "1"
 name: Living Arrow
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-1/living-arrow
@@ -22,10 +22,10 @@ type: ability
 
 *You point, and your companion appears.*
 
-| **Beastheart, Magic, Ranged** |                **Maneuver** |
+| **Beastheart, Magic, [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)** |                **[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |-------------------------------|----------------------------:|
-| **📏 Ranged 10**              | **🎯 One unoccupied space** |
+| **📏 [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10**              | **🎯 One unoccupied space** |
 
-**Effect:** If your companion is within range and can fit into the target space, they [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the space. They can then make a melee free strike.
+**Effect:** If your companion is within range and can fit into the target space, they [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) to the space. They can then make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike).
 
-**Spend 1 Ferocity:** The distance increases to ranged 15.
+**Spend 1 Ferocity:** The [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance) increases to [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 15.

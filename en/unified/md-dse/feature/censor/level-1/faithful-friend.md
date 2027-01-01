@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: faithful-friend
 file_dpath: feature/censor/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Faithful Friend
     scc: mcdm.heroes.v1/feature.censor.level-1/faithful-friend

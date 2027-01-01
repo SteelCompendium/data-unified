@@ -1,11 +1,11 @@
 cost: 5 Ferocity
-distance: 2 burst
+distance: 2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)
 effects:
-    - effect: This ability targets only enemies with line of effect to your companion.
+    - effect: This ability targets only enemies with [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to your companion.
       name: Special
-    - effect: Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to their Intuition score. During this movement, they are invisible. They then make a power roll.
+    - effect: Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score. During this movement, they are invisible. They then make a [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
       tier1: 4 damage; P < WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)
       tier2: 6 damage; P < AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)
       tier3: 10 damage; P < STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)
@@ -16,10 +16,10 @@ keywords:
     - Companion
     - Magic
 metadata:
-    action_type: Main action
+    action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: beastheart
-    content: "*Surprised to see me?*\n\n| **Area, Companion, Magic** | **Main action** |\n|----------------------------|----------------:|\n| **\U0001F4CF 2 burst**             | **\U0001F3AF Each enemy in the area** |\n\n**Special:** This ability targets only enemies with line of effect to your companion.\n\n**Effect:** Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to their Intuition score. During this movement, they are invisible. They then make a power roll.\n\n**Power Roll + Intuition:**\n\n- **≤11:** 4 damage; P < WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **12-16:** 6 damage; P < AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **17+:** 10 damage; P < STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
-    distance: 2 burst
+    content: "*Surprised to see me?*\n\n| **Area, Companion, Magic** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|----------------------------|----------------:|\n| **\U0001F4CF 2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)**             | **\U0001F3AF Each enemy in the area** |\n\n**Special:** This ability targets only enemies with [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to your companion.\n\n**Effect:** Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score. During this movement, they are invisible. They then make a [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll).\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition):**\n\n- **≤11:** 4 damage; P < WEAK [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **12-16:** 6 damage; P < AVERAGE [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)\n- **17+:** 10 damage; P < STRONG [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) (save ends)"
+    distance: 2 [burst](scc.v1:mcdm.heroes.v1/rule.combat/burst)
     feature_type: ability
     flavor: Surprised to see me?
     item_id: jump-scare
@@ -37,4 +37,4 @@ metadata:
 name: Jump Scare
 target: Each enemy in the area
 type: feature
-usage: Main action
+usage: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'

@@ -1,9 +1,10 @@
 effects:
-    - effect: You and your companion can't be surprised.
+    - effect: You and your companion can't be [surprised](scc.v1:mcdm.heroes.v1/rule.combat/surprised).
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: You and your companion can't be [surprised](scc.v1:mcdm.heroes.v1/rule.combat/surprised).
     feature_type: feature
     item_id: watchdog
     item_name: Watchdog

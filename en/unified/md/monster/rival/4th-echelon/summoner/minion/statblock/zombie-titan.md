@@ -9,7 +9,6 @@ intuition: 4
 keywords:
     - Undead
 might: 5
-movement: —
 name: Zombie Titan
 organization: Minion
 presence: 5

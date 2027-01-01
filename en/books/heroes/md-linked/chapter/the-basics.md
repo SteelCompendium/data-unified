@@ -177,7 +177,7 @@ Though it might sound as if the math with bonuses and penalties can get confusin
 
 #### Automatic Tier Outcomes
 
-Effects in the game sometimes allow a creature to obtain an automatic tier 1, 2, or 3 outcome on a power roll. Such effects supersede any [edges](../rule/dice/edge.md), [banes](../rule/dice/bane.md), [bonus](../rule/dice/bonuses-and-penalties.md)es, or [penalties](../rule/dice/bonuses-and-penalties.md) that might affect the roll. If you obtain an automatic [tier outcome](../rule/dice/tier-outcome.md) and the power roll would have an additional effect if you get a specific roll, such as scoring a [critical hit](../rule/combat/critical-hit.md) in combat, you can still make the roll to determine if you obtain the additional effect in addition to the automatic outcome.
+Effects in the game sometimes allow a creature to obtain an automatic tier 1, 2, or 3 outcome on a power roll. Such effects supersede any [edges](../rule/dice/edge.md), [banes](../rule/dice/bane.md), [bonuses](../rule/dice/bonuses-and-penalties.md), or [penalties](../rule/dice/bonuses-and-penalties.md) that might affect the roll. If you obtain an automatic [tier outcome](../rule/dice/tier-outcome.md) and the power roll would have an additional effect if you get a specific roll, such as scoring a [critical hit](../rule/combat/critical-hit.md) in combat, you can still make the roll to determine if you obtain the additional effect in addition to the automatic outcome.
 
 If you are under multiple effects that each grant you a different automatic outcome, those effects cancel each other out and all automatic outcomes are ignored. If multiple effects grant you the same automatic outcome, you obtain that outcome.
 
@@ -356,11 +356,11 @@ Western [Vasloria](../rule/world/vasloria.md), including most of Aendrim and Cor
 
 Under Omund's rule, order thrived. Roads were safe. People could even walk into the woods unafraid of meeting anything more threatening than a nymph or conversational manticore.
 
-Omund died 15 years ago and so died the rule of law. Now the forest claims the towns and roads once held safe. The woods are dangerous. Their only law... [tooth and claw](../feature/fury/level-2/tooth-and-claw.md).
+Omund died 15 years ago and so died the rule of law. Now the forest claims the towns and roads once held safe. The woods are dangerous. Their only law... tooth and claw.
 
-Omund was betrayed and his castle fell to Ajax the Invincible, now called the Iron [Saint](../rule/world/saint.md). His wizard Mortum unlocked the secret of the ancient sky elf flying cities, and raised the Chrysopolis, Ajax's city-fortress in the sky.
+Omund was betrayed and his castle fell to Ajax the Invincible, now called the Iron Saint. His wizard Mortum unlocked the secret of the ancient sky elf flying cities, and raised the Chrysopolis, Ajax's city-fortress in the sky.
 
-It was Mortum who used the secrets of the synliroi body banks, granting immortality to those nobles who voluntarily submit to Ajax. Those same body banks produce Ajax's war dogs, his brutal, patchwork—soldiers who owe their new lives to the Iron [Saint](../rule/world/saint.md) and fight for him fanatically.
+It was Mortum who used the secrets of the synliroi body banks, granting immortality to those nobles who voluntarily submit to Ajax. Those same body banks produce Ajax's war dogs, his brutal, patchwork—soldiers who owe their new lives to the Iron Saint and fight for him fanatically.
 
 Ajax abolished all faiths and temples. He executed the dukes who organized and united the barons, leaving the far-flung baronies to try and hold [human](../ancestry/human.md) civilization together. Once, these people were loose allies. There was trade between [humans](../ancestry/human.md), elves, [dwarves](../ancestry/dwarf.md) and [orcs](../ancestry/orc.md).
 
@@ -428,7 +428,7 @@ Traveling downward from Quintessence one arrives on [Orden](../rule/world/orden.
 
 Almost coterminal with [Orden](../rule/world/orden.md) is its sister-manifold, the World Below, the Dark Under All, a plane of exiles ruled by A Lie Cloaked In Star's Silver, the Queen of Night, first of the Three Sisters Below. The World Below is a land of vast caves, and sunless seas. There are no stars here, no sky, only endless caverns and warrens, some vast enough to hold entire cities, like Or-Mazaar City of the Black Star from which the Queen of Night rules.
 
-The power of the World Below wanes, while the power of Equinox waxes. A smaller, parasitic manifold home to the twilight celestials and their servants the shadow elves, Equinox is ruled by Every Strike of Lightning a Lover Betrayed, the Queen of [Shadows](../class/shadow.md), third of the Three Sisters Below who plots to bridge the sea between worlds and colonize [Orden](../rule/world/orden.md) making a new home for her people before their old world dies. A fierce, fairy-tale, weird magic, jungle world of permanent twilight also known as Dusk.
+The power of the World Below wanes, while the power of Equinox waxes. A smaller, parasitic manifold home to the twilight celestials and their servants the shadow elves, Equinox is ruled by Every Strike of Lightning a Lover Betrayed, the Queen of Shadows, third of the Three Sisters Below who plots to bridge the sea between worlds and colonize [Orden](../rule/world/orden.md) making a new home for her people before their old world dies. A fierce, fairy-tale, weird magic, jungle world of permanent twilight also known as Dusk.
 
 The last plane of law, the Seven Cities of Hell is among the lowest of the lower planes. A land of [devils](../ancestry/devil.md) proud of their civilization, each of the seven cities is ruled by an archduke who schemes to ascend to the Throne of Hell. A world of bureaucratic law, the [devil](../ancestry/devil.md) denizens of Hell have little interest in the other planes. Life is so much more *interesting* down here.
 
@@ -452,7 +452,7 @@ Ultimately, while there are 10th-level characters out there, these are exceeding
 
 Finally, most information about [Orden](../rule/world/orden.md) and the timescape is presented from the point of view of someone living in [Orden](../rule/world/orden.md). They can tell you what they think they know, but even learned historians do not agree, and new information constantly comes to light challenging the accepted academic wisdom. Just like... you get it.
 
-This lack of [objective](../rule/combat/objective.md) certainty not only makes it more fun for us to work on [Orden](../rule/world/orden.md), it makes it easier for you to make [Orden](../rule/world/orden.md) yours. This comes at the price of certainty. (Are the Dragon Phalanx *really* "incorruptible?" Well, a lot of people still say that! In spite of concrete evidence to the contrary!) But we think it helps relieve some of the anxiety Directors have when they want to run a game in [Orden](../rule/world/orden.md) but are afraid they don't know "enough" or "everything." Not to worry. No one knows everything!
+This lack of objective certainty not only makes it more fun for us to work on [Orden](../rule/world/orden.md), it makes it easier for you to make [Orden](../rule/world/orden.md) yours. This comes at the price of certainty. (Are the Dragon Phalanx *really* "incorruptible?" Well, a lot of people still say that! In spite of concrete evidence to the contrary!) But we think it helps relieve some of the anxiety Directors have when they want to run a game in [Orden](../rule/world/orden.md) but are afraid they don't know "enough" or "everything." Not to worry. No one knows everything!
 
 P.S. We use the phrase "[Orden](../rule/world/orden.md) and the timescape" because [Orden](../rule/world/orden.md) is, as it were, the star of the show. But [Orden](../rule/world/orden.md) is very clearly only one world *in* the timescape. It's like those astronomy maps hanging on the wall in your grade school science class that said, "Earth and the solar system." Like that map, any map of the timescape will be an artist's interpretation, not drawn to scale, and never wholly accurate depending on what information you're looking for.
 

@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: Choose one of the following features.
     feature_type: feature
     item_id: virtuoso-features
     item_name: Virtuoso Features

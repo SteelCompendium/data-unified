@@ -51,6 +51,7 @@
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
+    "content": "A creature seeking to keep a foe close and locked down can attempt to grab a creature using the following ability.",
     "feature_type": "feature",
     "item_id": "grab",
     "item_name": "Grab",

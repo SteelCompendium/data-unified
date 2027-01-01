@@ -23,11 +23,11 @@ type: treasure
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A king's cape and a solid gold flagpole
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A king's cape and a solid gold flagpole
 
-**Project Source:** Texts or lore in Caelian
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Caelian
 
-**Project Roll Characteristic:** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
 
 **Project Goal:** 450
 

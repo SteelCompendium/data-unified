@@ -20,9 +20,9 @@ Unless a project has an event table of its own, the Director uses the Crafting a
 
 When you start this project, you hire a crew of carpenters, mages, and shipwrights who work in the area where the project is undertaken, with these artisans building the ship for you. You can make a [project roll](project-roll.md) whenever you are overseeing the project, which you might be able to do remotely through the use of magic or psionics.
 
-When the project is completed, you have an airship. You and any creatures you designate can operate the ship by touching the ship's wheel. During combat, a creature touching the wheel can use a maneuver to make the ship move up to 10 squares. The ship can be moved only once per round. Out of combat, the ship has a [speed](../character/speed.md) of 130 miles per day.
+When the project is completed, you have an airship. You and any creatures you designate can operate the ship by touching the ship's wheel. During combat, a creature touching the wheel can use a maneuver to make the ship move up to 10 squares. The ship can be moved only once per round. Out of combat, the ship has a speed of 130 miles per day.
 
-An airship is an object (giving it [damage immunity](../damage/damage-immunity.md) all to poison and psychic damage) and can take 200 damage before it is destroyed. If the damage the ship takes is not too severe (as the Director determines), as long as you have access to materials that can repair the ship, you can restore it back to its original [condition](../combat/condition.md) as a [respite](../resource/respite.md) activity.
+An airship is an object (giving it [damage immunity](../damage/damage-immunity.md) all to poison and psychic damage) and can take 200 damage before it is destroyed. If the damage the ship takes is not too severe (as the Director determines), as long as you have access to materials that can repair the ship, you can restore it back to its original condition as a [respite](../resource/respite.md) activity.
 
 ## Build or Repair Road {data-scc="mcdm.heroes.v1/project/build-or-repair-road"}
 
@@ -75,13 +75,13 @@ Time spent traveling between locations on the road is cut in half. Access to res
 
 **Project Goal:** 1,500
 
-When you complete this project, you end up with a 3-square-by-3 square [teleport](../../movement/teleport.md)ation platform activated by a [supernatural](../general/supernatural.md) password. The platform is permanently affixed to the ground in the location where you create it. Any creature with the password can use the [teleport](../../movement/teleport.md)ation platform to instantly [teleport](../../movement/teleport.md) any creatures or objects on the platform to a location they know, including another [teleport](../../movement/teleport.md)ation platform whose [supernatural](../general/supernatural.md) password they know. You and any creature you designate upon completion of the activity can change the password as a [respite](../resource/respite.md) activity.
+When you complete this project, you end up with a 3-square-by-3 square [teleportation](../../movement/teleport.md) platform activated by a [supernatural](../general/supernatural.md) password. The platform is permanently affixed to the ground in the location where you create it. Any creature with the password can use the [teleportation](../../movement/teleport.md) platform to instantly [teleport](../../movement/teleport.md) any creatures or objects on the platform to a location they know, including another [teleportation](../../movement/teleport.md) platform whose [supernatural](../general/supernatural.md) password they know. You and any creature you designate upon completion of the activity can change the password as a [respite](../resource/respite.md) activity.
 
-Each time the [teleport](../../movement/teleport.md)ation platform is used, the chance of it malfunctioning and [teleporting](../../movement/teleport.md) creatures or objects on it to a random platform increases by 1 percent (to a maximum of 50 percent). You can restore the platform back to its original [condition](../combat/condition.md) and reset this chance of malfunction as a [respite](../resource/respite.md) activity.
+Each time the [teleportation](../../movement/teleport.md) platform is used, the chance of it malfunctioning and [teleporting](../../movement/teleport.md) creatures or objects on it to a random platform increases by 1 percent (to a maximum of 50 percent). You can restore the platform back to its original condition and reset this chance of malfunction as a [respite](../resource/respite.md) activity.
 
 ## Craft Treasure {data-scc="mcdm.heroes.v1/project/craft-treasure"}
 
-You can craft the items found in Treasures in Chapter 13: [Rewards](../../chapter/rewards.md). Each treasure notes its [item prerequisite](item-prerequisite.md), [project source](project-source.md), [project roll](project-roll.md) [characteristic](../character/characteristic.md), and project goal.
+You can craft the items found in Treasures in Chapter 13: [Rewards](../../chapter/heroes/rewards.md). Each treasure notes its [item prerequisite](item-prerequisite.md), [project source](project-source.md), [project roll](project-roll.md) [characteristic](../character/characteristic.md), and project goal.
 
 ## Find a Cure {data-scc="mcdm.heroes.v1/project/find-a-cure"}
 
@@ -103,17 +103,17 @@ When you complete this project, you craft one dose of an alchemical cure for the
 
 You can create [leveled treasures](../treasure/leveled-treasure.md) by imbuing items with magic or psionic power. You must have a mundane version of the item you plan to imbue, such as a sword or shield, when you start this project.
 
-You can imbue any item three times. The first time you imbue it, you pick a 1st-level [enhancement](../treasure/enhancement.md). The second time you imbue it, you pick a 5th-level [enhancement](../treasure/enhancement.md). The third time you imbue it, you pick a 9th-level [enhancement](../treasure/enhancement.md). A hero using armor or a weapon can't benefit from an [enhancement](../treasure/enhancement.md) unless they are using a kit that includes the armor or weapon type, and their level matches the [enhancement](../treasure/enhancement.md)'s level.
+You can imbue any item three times. The first time you imbue it, you pick a 1st-level enhancement. The second time you imbue it, you pick a 5th-level enhancement. The third time you imbue it, you pick a 9th-level enhancement. A hero using armor or a weapon can't benefit from an enhancement unless they are using a kit that includes the armor or weapon type, and their level matches the enhancement's level.
 
-If an [enhancement](../treasure/enhancement.md) has a Roman numeral greater than I after it, such as the Phasing III [enhancement](../treasure/enhancement.md), that [enhancement](../treasure/enhancement.md) can't be applied unless the item has all previous versions of the [enhancement](../treasure/enhancement.md). This means you can't imbue armor with the Phasing III [enhancement](../treasure/enhancement.md) unless it has the Phasing I and Phasing II [enhancements](../treasure/enhancement.md) first. The effects of numbered [enhancements](../treasure/enhancement.md) are cumulative unless otherwise noted.
+If an enhancement has a Roman numeral greater than I after it, such as the Phasing III enhancement, that enhancement can't be applied unless the item has all previous versions of the enhancement. This means you can't imbue armor with the Phasing III enhancement unless it has the Phasing I and Phasing II enhancements first. The effects of numbered enhancements are cumulative unless otherwise noted.
 
-[Enhancements](../treasure/enhancement.md) are broken out by item type (armor, [implement](../treasure/implement.md), or weapon) and level. Each item type and level features a table showing the name, [item prerequisite](item-prerequisite.md), and [project source](project-source.md) language of each [enhancement](../treasure/enhancement.md). Imbued items take the Magic or Psionic keyword (your choice) and are part of any kit categories appropriate to the type of item (light armor, medium weapon, and so forth).
+Enhancements are broken out by item type (armor, [implement](../treasure/implement.md), or weapon) and level. Each item type and level features a table showing the name, [item prerequisite](item-prerequisite.md), and [project source](project-source.md) language of each enhancement. Imbued items take the Magic or Psionic keyword (your choice) and are part of any kit categories appropriate to the type of item (light armor, medium weapon, and so forth).
 
 Imbuing treasure with [supernatural](../general/supernatural.md) power as a downtime project typically means you undertake that project to make use of the treasure yourself. As such, all the features of imbuing refer to "you" as the user of the item. However, imbued items can be created for other creatures, or created by other creatures and found as treasure.
 
 ### Imbue Armor {data-scc="mcdm.heroes.v1/rule.treasure/enhancement"}
 
-Armor imbued with an enhancement grants you special benefits while it is worn. Additionally, when your armor receives its 1st-level enhancement, it also grants a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md). A 5th-level enhancement increases the [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) to +12, and a 9th-level enhancement increases it to +21.
+Armor imbued with an [enhancement](../../project/imbue-treasure.md) grants you special benefits while it is worn. Additionally, when your armor receives its 1st-level [enhancement](../../project/imbue-treasure.md), it also grants a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md). A 5th-level [enhancement](../../project/imbue-treasure.md) increases the [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) to +12, and a 9th-level [enhancement](../../project/imbue-treasure.md) increases it to +21.
 
 > **Clothing as Armor Treasures**
 >
@@ -123,7 +123,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 **[Item Prerequisite](item-prerequisite.md):** Varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -135,7 +135,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 **Disguise:** You can use a maneuver to cause this armor to take the form of any type of clothing that you have been in the presence of—a noble's dress, a guard's uniform, a cultist's robes, and so forth. The armor loses none of its protective qualities while transformed into other clothing.
 
-**Iridescent:** When you are the sole target of an ability, you can use a free [triggered action](../combat/triggered-action.md) to reveal that the ability was targeting an afterimage of you in the same space as you. The [power roll](../dice/power-roll.md) for the ability is treated as an 11. You can't use this [enhancement](../treasure/enhancement.md) again until you earn 1 or more [Victories](../resource/victories.md).
+**Iridescent:** When you are the sole target of an ability, you can use a free [triggered action](../combat/triggered-action.md) to reveal that the ability was targeting an afterimage of you in the same space as you. The [power roll](../dice/power-roll.md) for the ability is treated as an 11. You can't use this [enhancement](../../project/imbue-treasure.md) again until you earn 1 or more [Victories](../resource/victories.md).
 
 **Magic Resistance I:** Your [characteristic](../character/characteristic.md) scores are treated as 1 higher (to a maximum of 2) for the purpose of resisting the [potencies](../character/potency.md) of magic abilities.
 
@@ -151,7 +151,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 #### 1st-Level Armor Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)          | [Item Prerequisite](item-prerequisite.md)                                                                                | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)          | [Item Prerequisite](item-prerequisite.md)                                                                                | [Project Source](project-source.md) Language |
 |----------------------|--------------------------------------------------------------------------------------------------|-------------------------|
 | Awe                  | A lock of hair from a fey, taken in amicable bargain for Charming or in violence for Threatening | Khelt                   |
 | [Damage Immunity](../damage/damage-immunity.md) I    | Elemental sand left behind when an elemental enters [Orden](../world/orden.md) from Quintessence                      | Zaliac                  |
@@ -166,9 +166,9 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 #### 5th-Level Armor Enhancement
 
-**[Item Prerequisite](item-prerequisite.md):** Armor with a 1st-level [enhancement](../treasure/enhancement.md); varies
+**[Item Prerequisite](item-prerequisite.md):** Armor with a 1st-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -192,7 +192,7 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 **Magic Resistance II:** Your [characteristic](../character/characteristic.md) scores are treated as 2 higher (to a maximum of 3) for the purpose of resisting the [potencies](../character/potency.md) of magic abilities. This benefit replaces Magic Resistance I.
 
-**Phasing II:** When you use the armor's Phasing I [enhancement](../treasure/enhancement.md), you can move through 3 squares of solid matter per [turn](../combat/turn.md).
+**Phasing II:** When you use the armor's Phasing I [enhancement](../../project/imbue-treasure.md), you can move through 3 squares of solid matter per [turn](../combat/turn.md).
 
 **Psionic Resistance II:** Your [characteristic](../character/characteristic.md) scores are treated as 2 higher (to a maximum of 3) for the purpose of resisting the [potencies](../character/potency.md) of psionic abilities. This benefit replaces Psionic Resistance I.
 
@@ -202,11 +202,11 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 **Shattering:** Whenever an enemy scores a [critical hit](../combat/critical-hit.md) against you, they take 10 sonic damage.
 
-**Tempest II:** When you use the armor's Tempest I [enhancement](../treasure/enhancement.md), the affected creature takes 8 lightning damage and you [push](../../movement/forced-movement.md) them up to 3 squares.
+**Tempest II:** When you use the armor's Tempest I [enhancement](../../project/imbue-treasure.md), the affected creature takes 8 lightning damage and you [push](../../movement/forced-movement.md) them up to 3 squares.
 
 #### 5th-Level Armor Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)           | [Item Prerequisite](item-prerequisite.md)                                                                 | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)           | [Item Prerequisite](item-prerequisite.md)                                                                 | [Project Source](project-source.md) Language |
 |-----------------------|-----------------------------------------------------------------------------------|-------------------------|
 | Absorption            | A mirror blessed by a priest of a god of magic                                    | The First Language      |
 | [Damage Immunity](../damage/damage-immunity.md) II    | The essence of an elemental who is still alive                                    | Zaliac                  |
@@ -222,9 +222,9 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 #### 9th-Level Armor Enhancement
 
-**[Item Prerequisite](item-prerequisite.md):** Armor with a 5th-level [enhancement](../treasure/enhancement.md); varies
+**[Item Prerequisite](item-prerequisite.md):** Armor with a 5th-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -238,17 +238,17 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 **Life:** Whenever you would die, you can spend a [Recovery](../health/recoveries.md) to regain [Stamina](../health/stamina.md) instead. If you have no [Recoveries](../health/recoveries.md) to spend, you die.
 
-**Magic Resistance III:** The benefit of the armor's Magic Resistance II [enhancement](../treasure/enhancement.md) extends to each ally within 3 squares of you.
+**Magic Resistance III:** The benefit of the armor's Magic Resistance II [enhancement](../../project/imbue-treasure.md) extends to each ally within 3 squares of you.
 
 **Phasing III:** Your movement doesn't provoke [opportunity attacks](../combat/opportunity-attack.md), and you can move through the space of any enemy as if they were an ally. You can't end your [turn](../combat/turn.md) in an enemy's space.
 
-**Psionic Resistance III:** The benefit of the armor's Psionic Resistance II [enhancement](../treasure/enhancement.md) extends to each ally within 3 squares of you.
+**Psionic Resistance III:** The benefit of the armor's Psionic Resistance II [enhancement](../../project/imbue-treasure.md) extends to each ally within 3 squares of you.
 
 **Temporal Flux:** Whenever you move out of a square, you can choose to leave an imprint behind that lasts until the end of the encounter, until your imprint takes 20 or more damage, or until you create a new imprint. The square is occupied by your imprint, and you can share that space with it.
 
 On your [turn](../combat/turn.md), you can [teleport](../../movement/teleport.md) to the imprint's space as a [free maneuver](../combat/free-maneuver.md). When you are targeted by an ability, you can use a free [triggered action](../combat/triggered-action.md) to [teleport](../../movement/teleport.md) to your imprint, and the [power roll](../dice/power-roll.md) for the ability is an automatic tier 1 result.
 
-**Unbending:** You can't be subjected to [forced movement](../../movement/forced-movement.md) unless you choose to be. Effects that ignore [Stability](../character/stability.md) also ignore this [enhancement](../treasure/enhancement.md).
+**Unbending:** You can't be subjected to [forced movement](../../movement/forced-movement.md) unless you choose to be. Effects that ignore [Stability](../character/stability.md) also ignore this [enhancement](../../project/imbue-treasure.md).
 
 **Dragon Soul II:** While you are [winded](../health/winded.md), your head transforms into a dragon's head and you have the following ability.
 
@@ -268,7 +268,7 @@ On your [turn](../combat/turn.md), you can [teleport](../../movement/teleport.md
 
 #### 9th-Level Armor Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)            | [Item Prerequisite](item-prerequisite.md)                                                                                    | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)            | [Item Prerequisite](item-prerequisite.md)                                                                                    | [Project Source](project-source.md) Language |
 |------------------------|------------------------------------------------------------------------------------------------------|-------------------------|
 | Devil's Bargain        | The wing of an archdevil                                                                             | Anjali                  |
 | Dragon Soul II         | An offering of gems, coins, and art stolen from a dragon's hoard, sacrificed in ritual fire          | Vastariax               |
@@ -285,13 +285,13 @@ On your [turn](../combat/turn.md), you can [teleport](../../movement/teleport.md
 
 Implements are jewelry, spectacles, orbs, staffs, tomes, wands, weapons, and other objects used by those who channel magic and psionic power to focus that power. You decide what object to imbue when you create an implement treasure, but it must be an object you can carry or wear. You must have a mundane version of the item you plan to imbue when you start this project.
 
-An implement imbued with an [enhancement](../treasure/enhancement.md) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](../treasure/enhancement.md), it grants your magic or psionic abilities that deal [rolled damage](../damage/rolled-damage.md) a +1 damage [bonus](../dice/bonuses-and-penalties.md). A 5th-level [enhancement](../treasure/enhancement.md) increases the [bonus](../dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../treasure/enhancement.md) increases it to +3. [Censors](../../class/censor.md), [conduits](../../class/conduit.md), [elementalists](../../class/elementalist.md), [nulls](../../class/null.md), [talents](../../class/talent.md), and [troubadours](../../class/troubadour.md) benefit from using implements more than the other classes in this book.
+An implement imbued with an [enhancement](../../project/imbue-treasure.md) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](../../project/imbue-treasure.md), it grants your magic or psionic abilities that deal [rolled damage](../damage/rolled-damage.md) a +1 damage [bonus](../dice/bonuses-and-penalties.md). A 5th-level [enhancement](../../project/imbue-treasure.md) increases the [bonus](../dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../../project/imbue-treasure.md) increases it to +3. [Censors](../../class/censor.md), [conduits](../../class/conduit.md), [elementalists](../../class/elementalist.md), [nulls](../../class/null.md), [talents](../../class/talent.md), and [troubadours](../../class/troubadour.md) benefit from using implements more than the other classes in this book.
 
 #### 1st-Level Implement Enhancement
 
 **[Item Prerequisite](item-prerequisite.md):** Varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Agility](../character/agility.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -317,7 +317,7 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 
 #### 1st-Level Implement Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)     | [Item Prerequisite](item-prerequisite.md)                               | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)     | [Item Prerequisite](item-prerequisite.md)                               | [Project Source](project-source.md) Language |
 |-----------------|-------------------------------------------------|-------------------------|
 | Berserking      | The tusk of a feral boar                        | Kalliak                 |
 | Displacing I    | Slime from an ooze                              | Khelt                   |
@@ -331,9 +331,9 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 
 #### 5th-Level Implement Enhancement
 
-**[Item Prerequisite](item-prerequisite.md):** An [implement](../treasure/implement.md) with a 1st-level [enhancement](../treasure/enhancement.md); varies
+**[Item Prerequisite](item-prerequisite.md):** An [implement](../treasure/implement.md) with a 1st-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Agility](../character/agility.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -343,23 +343,23 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 
 **Celestine:** As a main action, you conjure up to three stars, which [hover](../../movement/hover.md) in unoccupied squares of your choice within 5 squares of you. The stars remain in place, and disappear if you create more stars. When an enemy enters any star's space, the star detonates and is destroyed, and the enemy takes 10 fire damage. If you have [line of effect](../combat/line-of-effect.md) to the enemy, you can also [slide](../../movement/forced-movement.md) them 1 square. Otherwise, the enemy [slides](../../movement/forced-movement.md) 1 square in a random direction.
 
-**Displacing II:** When you use the [implement](../treasure/implement.md)'s Displacing I [enhancement](../treasure/enhancement.md), you can [teleport](../../movement/teleport.md) the creature up to 4 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
+**Displacing II:** When you use the [implement](../treasure/implement.md)'s Displacing I [enhancement](../../project/imbue-treasure.md), you can [teleport](../../movement/teleport.md) the creature up to 4 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
 
 **Erupting I:** Whenever you damage a creature using a magic or psionic ability that targets only a single creature and obtain a tier 3 outcome, each enemy within 2 squares of the creature takes 3 fire damage after the ability's effects resolve.
 
 **Forceful II:** Whenever you use a magic or psionic ability to [push](../../movement/forced-movement.md) or [pull](../../movement/forced-movement.md) a creature, you can move that creature an additional 3 squares. This replaces the benefit of Forceful I.
 
-**Hallucinatory:** As a maneuver, you create an area of sensory in[stability](../character/stability.md) in a 2 [aura](../combat/aura.md) centered on yourself. The area is [difficult terrain](../../movement/difficult-terrain.md) for your enemies until the end of the encounter.
+**Hallucinatory:** As a maneuver, you create an area of sensory instability in a 2 [aura](../combat/aura.md) centered on yourself. The area is [difficult terrain](../../movement/difficult-terrain.md) for your enemies until the end of the encounter.
 
 **Lingering I:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature takes 8 damage at the start of your next [turn](../combat/turn.md).
 
 **Rejuvenating II:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](../resource/heroic-resource.md), roll a d10. On an 8 or higher, you gain 1 [Heroic Resource](../resource/heroic-resource.md) and you can spend a [Recovery](../health/recoveries.md). This replaces the benefit of Rejuvenating I.
 
-**Warding II:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](../treasure/enhancement.md) becomes +12. Additionally, your [characteristic](../character/characteristic.md) scores are treated as 1 higher for the purpose of resisting [potencies](../character/potency.md).
+**Warding II:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](../../project/imbue-treasure.md) becomes +12. Additionally, your [characteristic](../character/characteristic.md) scores are treated as 1 higher for the purpose of resisting [potencies](../character/potency.md).
 
 #### 5th-Level Implement Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)     | [Item Prerequisite](item-prerequisite.md)                                 | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)     | [Item Prerequisite](item-prerequisite.md)                                 | [Project Source](project-source.md) Language |
 |-----------------|---------------------------------------------------|-------------------------|
 | Celerity        | A dire falcon's beak                              | Khelt                   |
 | Celestine       | A still-warm piece of a meteorite                 | Ullorvic                |
@@ -373,9 +373,9 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 
 #### 9th-Level Implement Enhancement
 
-**[Item Prerequisite](item-prerequisite.md):** An [implement](../treasure/implement.md) with a 5th-level [enhancement](../treasure/enhancement.md); varies
+**[Item Prerequisite](item-prerequisite.md):** An [implement](../treasure/implement.md) with a 5th-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Agility](../character/agility.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -383,9 +383,9 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 
 **Anathema:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature is also [weakened](../../condition/weakened.md) (save ends). If the creature is within 10 squares when this [weakened](../../condition/weakened.md) effect ends, you can use a free [triggered action](../combat/triggered-action.md) to make a [free strike](../../feature/common/main-actions/free-strike.md) against them.
 
-**Displacing III:** When you use the [implement](../treasure/implement.md)'s Displacing I [enhancement](../treasure/enhancement.md), you can [teleport](../../movement/teleport.md) the creature up to 5 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
+**Displacing III:** When you use the [implement](../treasure/implement.md)'s Displacing I [enhancement](../../project/imbue-treasure.md), you can [teleport](../../movement/teleport.md) the creature up to 5 squares. Additionally, the creature takes a [bane](../dice/bane.md) on their next [power roll](../dice/power-roll.md) made before the end of their next [turn](../combat/turn.md).
 
-**Erupting II:** The fire damage dealt by the [implement](../treasure/implement.md)'s Erupting I [enhancement](../treasure/enhancement.md) increases to 6.
+**Erupting II:** The fire damage dealt by the [implement](../treasure/implement.md)'s Erupting I [enhancement](../../project/imbue-treasure.md) increases to 6.
 
 **Forceful III:** Whenever you use a magic or psionic ability to [push](../../movement/forced-movement.md) or [pull](../../movement/forced-movement.md) a creature, you can move that creature an additional 3 squares and that movement can be vertical. This replaces the benefit of Forceful II.
 
@@ -397,11 +397,11 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 
 **Rejuvenating III:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](../resource/heroic-resource.md), roll a d10. On a 7 or higher, you gain 1 [Heroic Resource](../resource/heroic-resource.md), and you or a creature of your choice within 3 squares can spend a [Recovery](../health/recoveries.md). This replaces the benefit of Rejuvenating II.
 
-**Warding III:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](../treasure/enhancement.md) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](../character/characteristic.md) scores treated as 1 higher for the purpose of resisting [potencies](../character/potency.md). This replaces the benefit of Warding II.
+**Warding III:** The [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) for the Warding I [enhancement](../../project/imbue-treasure.md) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](../character/characteristic.md) scores treated as 1 higher for the purpose of resisting [potencies](../character/potency.md). This replaces the benefit of Warding II.
 
 #### 9th-Level Implement Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)      | [Item Prerequisite](item-prerequisite.md)                                         | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)      | [Item Prerequisite](item-prerequisite.md)                                         | [Project Source](project-source.md) Language |
 |------------------|-----------------------------------------------------------|-------------------------|
 | Anathema         | An olothec tentacle                                       | Variac                  |
 | Displacing III   | The keystone from a gate used for crossing between worlds | Voll                    |
@@ -413,9 +413,9 @@ An implement imbued with an [enhancement](../treasure/enhancement.md) grants you
 | Rejuvenating III | A live flower that blooms only once a decade              | The First Language      |
 | Warding III      | Heartwood from a two-century-old tree                     | Zaliac                  |
 
-### Imbue Weapon
+### Imbue Weapon {data-scc="mcdm.heroes.v1/rule.treasure/imbue-weapon"}
 
-A weapon imbued with an [enhancement](../treasure/enhancement.md) grants you special benefits while it is wielded. Additionally, when a weapon receives its 1st-level [enhancement](../treasure/enhancement.md), it grants your weapon abilities that deal [rolled damage](../damage/rolled-damage.md) a +1 damage [bonus](../dice/bonuses-and-penalties.md). A 5th-level [enhancement](../treasure/enhancement.md) increases the damage [bonus](../dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../treasure/enhancement.md) increases it to +3.
+A weapon imbued with an [enhancement](../../project/imbue-treasure.md) grants you special benefits while it is wielded. Additionally, when a weapon receives its 1st-level [enhancement](../../project/imbue-treasure.md), it grants your weapon abilities that deal [rolled damage](../damage/rolled-damage.md) a +1 damage [bonus](../dice/bonuses-and-penalties.md). A 5th-level [enhancement](../../project/imbue-treasure.md) increases the damage [bonus](../dice/bonuses-and-penalties.md) to +2, and a 9th-level [enhancement](../../project/imbue-treasure.md) increases it to +3.
 
 #### Unarmed Strike Treasures
 
@@ -425,7 +425,7 @@ A hero who has a kit that uses unarmed [strikes](../combat/strike.md), such as t
 
 **[Item Prerequisite](item-prerequisite.md):** Varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -451,7 +451,7 @@ A hero who has a kit that uses unarmed [strikes](../combat/strike.md), such as t
 
 #### 1st-Level Weapon Enhancements Table
 
-| [Enhancement](../treasure/enhancement.md)   | [Item Prerequisite](item-prerequisite.md)                                                    | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)   | [Item Prerequisite](item-prerequisite.md)                                                    | [Project Source](project-source.md) Language |
 |---------------|----------------------------------------------------------------------|-------------------------|
 | Blood Bargain | The blood of a [devil](../../ancestry/devil.md)                                                 | Anjali                  |
 | Chilling I    | A piece of ice from Quintessence that never melts                    | Yllyric                 |
@@ -465,9 +465,9 @@ A hero who has a kit that uses unarmed [strikes](../combat/strike.md), such as t
 
 #### 5th-Level Weapon Enhancement
 
-**[Item Prerequisite](item-prerequisite.md):** A weapon with a 1st-level [enhancement](../treasure/enhancement.md); varies
+**[Item Prerequisite](item-prerequisite.md):** A weapon with a 1st-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -523,9 +523,9 @@ A hero who has a kit that uses unarmed [strikes](../combat/strike.md), such as t
 
 #### 9th-Level Weapon Enhancement
 
-**[Item Prerequisite](item-prerequisite.md):** A weapon with a 5th-level [enhancement](../treasure/enhancement.md); varies
+**[Item Prerequisite](item-prerequisite.md):** A weapon with a 5th-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../treasure/enhancement.md)
+**[Project Source](project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -565,7 +565,7 @@ A hero who has a kit that uses unarmed [strikes](../combat/strike.md), such as t
 
 #### 9th-Level Weapon Enhancements
 
-| [Enhancement](../treasure/enhancement.md)    | [Item Prerequisite](item-prerequisite.md)                                                                                                                     | [Project Source](project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)    | [Item Prerequisite](item-prerequisite.md)                                                                                                                     | [Project Source](project-source.md) Language |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
 | Chilling III   | The weapon must be dipped in the Glacial Forge in the coldest depths of Hell                                                          | Yllyric                 |
 | Disrupting III | Wrappings from a mummy buried at least a century ago                                                                                  | Anjali                  |

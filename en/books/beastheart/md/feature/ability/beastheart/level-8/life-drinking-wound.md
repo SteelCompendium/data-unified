@@ -1,26 +1,26 @@
 ---
-action_type: Main action
+action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
 cost: 11 Ferocity
-distance: Melee 1 or ranged 5
+distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
       tier1: 12 + M damage
       tier2: 18 + M damage
       tier3: 24 + M damage
-    - effect: Up to three creatures within 2 squares of the target gain temporary Stamina equal to half the damage dealt.
+    - effect: Up to three creatures within 2 squares of the target gain [temporary Stamina](scc.v1:mcdm.heroes.v1/rule.health/temporary-stamina) equal to half the damage dealt.
       name: Effect
 flavor: As your attack strikes home, your enemy's escaping life force drifts to your allies in crimson threads.
 keywords:
     - Beastheart
     - Magic
-    - Melee
-    - Ranged
-    - Strike
+    - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+    - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
+    - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
     - Weapon
 level: "8"
 name: Life-Drinking Wound
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-8/life-drinking-wound
 target: One creature
 tier1: 12 + M damage
@@ -31,14 +31,14 @@ type: ability
 
 *As your attack strikes home, your enemy's escaping life force drifts to your allies in crimson threads.*
 
-| **Beastheart, Magic, Melee, Ranged, Strike, Weapon** | **Main action** |
+| **Beastheart, Magic, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |------------------------------------------------------|----------------:|
-| **📏 Melee 1 or ranged 5**                           | **🎯 One creature** |
+| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5**                           | **🎯 One creature** |
 
-**Power Roll + Might:**
+**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**
 
 - **≤11:** 12 + M damage
 - **12-16:** 18 + M damage
 - **17+:** 24 + M damage
 
-**Effect:** Up to three creatures within 2 squares of the target gain temporary Stamina equal to half the damage dealt.
+**Effect:** Up to three creatures within 2 squares of the target gain [temporary Stamina](scc.v1:mcdm.heroes.v1/rule.health/temporary-stamina) equal to half the damage dealt.

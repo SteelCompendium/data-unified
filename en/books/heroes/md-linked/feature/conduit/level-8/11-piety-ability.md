@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 piety to use.
 level: "8"
 name: 11-Piety Ability
 scc: mcdm.heroes.v1/feature.conduit.level-8/11-piety-ability
@@ -17,7 +19,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |--------------------|------------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**   | **🎯 Self or one ally** |
 
-**Effect:** The target can spend any number of [Recoveries](../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../rule/combat/turn.md), and can stand up if they [are prone](../../../condition/prone.md). Additionally, at the start of each of their [turns](../../../rule/combat/turn.md) until the end of the encounter or until they are [dying](../../../rule/health/dying.md), the target gains 3 [surges](../../../rule/resource/surge.md).
+**Effect:** The target can spend any number of [Recoveries](../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../rule/combat/turn.md), and can stand up if they are [prone](../../../condition/prone.md). Additionally, at the start of each of their [turns](../../../rule/combat/turn.md) until the end of the encounter or until they are [dying](../../../rule/health/dying.md), the target gains 3 [surges](../../../rule/resource/surge.md).
 
 ## Blessing of Steel {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-8/blessing-of-steel" data-cost="11 Piety"}
 

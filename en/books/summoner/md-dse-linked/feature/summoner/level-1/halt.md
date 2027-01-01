@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: You have the following triggered action.
 feature_source: summoner
 feature_type: feature
 file_basename: halt
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: You have the following triggered action.
     feature_source: summoner
     level: "1"
     name: Halt!

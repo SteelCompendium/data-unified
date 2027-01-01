@@ -1,10 +1,10 @@
 ---
-action_type: Maneuver
+action_type: '[Maneuver](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 5 Ferocity
-distance: Ranged 5
+distance: '[Ranged](../../../../rule/combat/ranged.md) 5'
 effects:
-    - effect: Your companion and the target can each gain 2 surges, spend up to 2 Recoveries, and end one condition or effect on them that is ended by a saving throw or that ends at the end of their turn.
+    - effect: Your companion and the target can each gain 2 [surges](../../../../rule/resource/surge.md), spend up to 2 [Recoveries](../../../../rule/health/recoveries.md), and end one [condition](../../../../rule/combat/condition.md) or effect on them that is ended by a [saving throw](../../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../../rule/combat/turn.md).
       name: Effect
 flavor: Your companion builds up courage with a roar, growl, or aggressive display.
 keywords:
@@ -19,8 +19,8 @@ type: ability
 
 *Your companion builds up courage with a roar, growl, or aggressive display.*
 
-| **Companion** |     **Maneuver** |
+| **Companion** |     **[Maneuver](../../../../rule/combat/turn.md)** |
 |---------------|-----------------:|
-| **📏 Ranged 5** | **🎯 One ally** |
+| **📏 [Ranged](../../../../rule/combat/ranged.md) 5** | **🎯 One ally** |
 
-**Effect:** Your companion and the target can each gain 2 surges, spend up to 2 Recoveries, and end one condition or effect on them that is ended by a saving throw or that ends at the end of their turn.
+**Effect:** Your companion and the target can each gain 2 [surges](../../../../rule/resource/surge.md), spend up to 2 [Recoveries](../../../../rule/health/recoveries.md), and end one [condition](../../../../rule/combat/condition.md) or effect on them that is ended by a [saving throw](../../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../../rule/combat/turn.md).

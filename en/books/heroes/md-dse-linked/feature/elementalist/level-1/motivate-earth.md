@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: motivate-earth
 file_dpath: feature/elementalist/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Motivate Earth
     scc: mcdm.heroes.v1/feature.elementalist.level-1/motivate-earth

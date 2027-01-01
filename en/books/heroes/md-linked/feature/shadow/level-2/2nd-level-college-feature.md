@@ -1,5 +1,15 @@
 ---
 class: shadow
+effects:
+    - effect: Your [shadow college](../level-1/shadow-college.md) grants you a feature, as shown on the 2nd-Level College Features table.
+    - effect: |-
+        ###### 2nd-Level College Features Table
+
+        | College                    | Feature          |
+        |----------------------------|------------------|
+        | Black Ash                  | [Burning Ash](burning-ash.md)      |
+        | Caustic Alchemy            | [Trained Assassin](trained-assassin.md) |
+        | Harlequin Mask             | Friend!          |
 level: "2"
 name: 2nd-Level College Feature
 scc: mcdm.heroes.v1/feature.shadow.level-2/2nd-level-college-feature

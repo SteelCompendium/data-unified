@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: Your [troubadour class act](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/troubadour-class-act) grants your choice of one of two features.
     feature_type: feature
     item_id: 5th-level-class-act-feature
     item_name: 5th-Level Class Act Feature

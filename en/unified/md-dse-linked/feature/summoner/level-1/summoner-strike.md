@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: You have the following ability, which replaces both your melee and ranged [free strikes](../../common/main-actions/free-strike.md).
 feature_source: summoner
 feature_type: feature
 file_basename: summoner-strike
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: You have the following ability, which replaces both your melee and ranged [free strikes](../../common/main-actions/free-strike.md).
     feature_source: summoner
     level: "1"
     name: Summoner Strike

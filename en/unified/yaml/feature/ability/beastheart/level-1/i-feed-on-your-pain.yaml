@@ -1,34 +1,34 @@
 cost: 5 Ferocity
-distance: Melee 1 or ranged 5
+distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
       tier1: 8 + M damage
       tier2: 12 + M damage
       tier3: 16 + M damage; M < STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)
-    - effect: If the target is killed by this damage, or is winded or [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) after taking this damage, you gain 2 surges.
+    - effect: If the target is killed by this damage, or is [winded](scc.v1:mcdm.heroes.v1/rule.health/winded) or [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) after taking this damage, you gain 2 [surges](scc.v1:mcdm.heroes.v1/rule.resource/surge).
       name: Effect
 feature_type: ability
 flavor: Invigorated by the smell of blood, you strike a savage blow.
 keywords:
     - Beastheart
-    - Melee
-    - Ranged
-    - Strike
+    - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+    - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
+    - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
     - Weapon
 metadata:
-    action_type: Main action
+    action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: beastheart
-    content: "*Invigorated by the smell of blood, you strike a savage blow.*\n\n| **Beastheart, Melee, Ranged, Strike, Weapon** | **Main action** |\n|-----------------------------------------------|----------------:|\n| **\U0001F4CF Melee 1 or ranged 5**                    | **\U0001F3AF One creature** |\n\n**Power Roll + Might:**\n\n- **≤11:** 8 + M damage\n- **12-16:** 12 + M damage\n- **17+:** 16 + M damage; M < STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n\n**Effect:** If the target is killed by this damage, or is winded or [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) after taking this damage, you gain 2 surges."
-    distance: Melee 1 or ranged 5
+    content: "*Invigorated by the smell of blood, you strike a savage blow.*\n\n| **Beastheart, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|-----------------------------------------------|----------------:|\n| **\U0001F4CF [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5**                    | **\U0001F3AF One creature** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 8 + M damage\n- **12-16:** 12 + M damage\n- **17+:** 16 + M damage; M < STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n\n**Effect:** If the target is killed by this damage, or is [winded](scc.v1:mcdm.heroes.v1/rule.health/winded) or [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) after taking this damage, you gain 2 [surges](scc.v1:mcdm.heroes.v1/rule.resource/surge)."
+    distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
     feature_type: ability
     flavor: Invigorated by the smell of blood, you strike a savage blow.
     item_id: i-feed-on-your-pain
     item_name: I Feed On Your Pain!
     keywords:
         - Beastheart
-        - Melee
-        - Ranged
-        - Strike
+        - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+        - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
+        - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
         - Weapon
     level: 1
     scc:
@@ -38,4 +38,4 @@ metadata:
 name: I Feed On Your Pain!
 target: One creature
 type: feature
-usage: Main action
+usage: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'

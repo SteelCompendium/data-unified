@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You have a special command you can issue to your minions. Choose one of the following quick commands. You can change your quick command along with your formation (see [Formation](formation.md)) by performing intense study as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Shield!](../../ability/summoner/level-1/shield.md))
 feature_source: summoner
 level: "1"
 name: Quick Command

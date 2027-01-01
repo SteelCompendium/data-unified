@@ -21,11 +21,11 @@ type: treasure
 
 **Keywords:** Implement, Magic
 
-**Item Prerequisite:** A tree branch and fealty from three hundred or more sworn followers
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A tree branch and fealty from three hundred or more sworn followers
 
-**Project Source:** Texts or lore in Zaliac
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Zaliac
 
-**Project Roll Characteristic:** [Might](../../../rule/character/might.md), [Reason](../../../rule/character/reason.md), or [Presence](../../../rule/character/presence.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Might](../../../rule/character/might.md), [Reason](../../../rule/character/reason.md), or [Presence](../../../rule/character/presence.md)
 
 **Project Goal:** 450
 

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: 'You gain one crafting, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../../../chapter/perks.md).'
 feature_type: feature
 file_basename: perk
 file_dpath: feature/conduit/level-2
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: 'You gain one crafting, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../../../chapter/perks.md).'
     level: "2"
     name: Perk
     scc: mcdm.heroes.v1/feature.conduit.level-2/perk

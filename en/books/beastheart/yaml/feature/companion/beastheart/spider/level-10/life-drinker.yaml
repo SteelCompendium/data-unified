@@ -1,9 +1,10 @@
 effects:
-    - effect: Whenever you or the spider deals damage with a maneuver while the spider is rampaging, the attacker regains Stamina equal to the damage dealt.
+    - effect: Whenever you or the spider deals damage with a maneuver while the spider is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the attacker regains [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) equal to the damage dealt.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: Whenever you or the spider deals damage with a maneuver while the spider is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the attacker regains [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) equal to the damage dealt.
     feature_type: feature
     item_id: life-drinker
     item_name: Life Drinker

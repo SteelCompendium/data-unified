@@ -33,6 +33,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: You have the following performance ability, which is usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature.
     feature_type: feature
     item_id: spotlight
     item_name: Spotlight

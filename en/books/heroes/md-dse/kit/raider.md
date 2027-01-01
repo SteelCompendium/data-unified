@@ -34,7 +34,7 @@ effects:
     - effect: The target takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
       name: Effect
 feature_type: ability
-flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "[Shock and Awe](scc.v1:mcdm.heroes.v1/feature.tactician.level-7/shock-and-awe)")
+flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")
 keywords:
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
     - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
@@ -50,7 +50,7 @@ metadata:
           tier3: 8 + M or A damage
         - effect: The target takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
           name: Effect
-    flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "[Shock and Awe](scc.v1:mcdm.heroes.v1/feature.tactician.level-7/shock-and-awe)")
+    flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")
     keywords:
         - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
         - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'

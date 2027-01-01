@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: 'You''ve practiced a specific formation for your minions. Choose one of the following formations: horde, platoon, elite, or leader. You can change your formation along with your quick command (see [Quick Command](quick-command.md)) by performing intense study as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Platoon Formation](platoon-formation.md).)'
 feature_source: summoner
 level: "1"
 name: Formation

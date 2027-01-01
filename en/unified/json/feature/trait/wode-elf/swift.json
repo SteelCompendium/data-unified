@@ -8,6 +8,7 @@
   "feature_type": "trait",
   "metadata": {
     "action_type": "feature",
+    "content": "You have [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) 6.",
     "feature_type": "trait",
     "item_id": "swift",
     "item_name": "Swift",

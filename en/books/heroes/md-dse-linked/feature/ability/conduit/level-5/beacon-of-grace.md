@@ -10,7 +10,7 @@ effects:
       tier1: 8 + I holy damage
       tier2: 13 + I holy damage
       tier3: 17 + I holy damage
-    - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to move this effect to another creature within [distance](../../../../rule/combat/distance.md).
+    - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../../rule/combat/triggered-action.md) to move this effect to another creature within [distance](../../../../rule/combat/distance.md).
       name: Effect
 feature_type: ability
 file_basename: beacon-of-grace
@@ -42,7 +42,7 @@ effects:
       tier1: 8 + I holy damage
       tier2: 13 + I holy damage
       tier3: 17 + I holy damage
-    - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to move this effect to another creature within [distance](../../../../rule/combat/distance.md).
+    - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../../rule/combat/triggered-action.md) to move this effect to another creature within [distance](../../../../rule/combat/distance.md).
       name: Effect
 feature_type: ability
 flavor: You ignite a foe with holy radiance, rewarding allies who attack them.
@@ -60,7 +60,7 @@ metadata:
           tier1: 8 + I holy damage
           tier2: 13 + I holy damage
           tier3: 17 + I holy damage
-        - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../conduit/level-1/triggered-action.md) to move this effect to another creature within [distance](../../../../rule/combat/distance.md).
+        - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../../rule/combat/triggered-action.md) to move this effect to another creature within [distance](../../../../rule/combat/distance.md).
           name: Effect
     flavor: You ignite a foe with holy radiance, rewarding allies who attack them.
     keywords:

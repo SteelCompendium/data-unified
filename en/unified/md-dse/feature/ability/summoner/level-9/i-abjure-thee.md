@@ -1,6 +1,9 @@
 ---
 action_type: Main action
 class: summoner
+cost: 11 Essence
+cost_amount: "11"
+cost_resource: Essence
 distance: 3 burst
 effects:
     - effect: Each enemy minion in the area is permanently removed from the encounter map. Up to three non-leader or non-solo enemies in the area are removed from the encounter for 1 [round](scc.v1:mcdm.heroes.v1/rule.combat/combat-round).
@@ -25,6 +28,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 11 Essence
 distance: 3 burst
 effects:
     - effect: Each enemy minion in the area is permanently removed from the encounter map. Up to three non-leader or non-solo enemies in the area are removed from the encounter for 1 [round](scc.v1:mcdm.heroes.v1/rule.combat/combat-round).
@@ -38,6 +42,7 @@ keywords:
 metadata:
     action_type: Main action
     class: summoner
+    cost: 11 Essence
     distance: 3 burst
     effects:
         - effect: Each enemy minion in the area is permanently removed from the encounter map. Up to three non-leader or non-solo enemies in the area are removed from the encounter for 1 [round](scc.v1:mcdm.heroes.v1/rule.combat/combat-round).

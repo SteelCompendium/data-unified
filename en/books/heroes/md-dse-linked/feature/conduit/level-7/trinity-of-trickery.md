@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: trinity-of-trickery
 file_dpath: feature/conduit/level-7
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: You have the following ability.
     level: "7"
     name: Trinity of Trickery
     scc: mcdm.heroes.v1/feature.conduit.level-7/trinity-of-trickery

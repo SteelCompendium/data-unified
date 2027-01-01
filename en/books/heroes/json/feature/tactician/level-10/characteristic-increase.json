@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "tactician",
+    "content": "Your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) and [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) scores each increase to 5.",
     "feature_type": "feature",
     "item_id": "characteristic-increase",
     "item_name": "Characteristic Increase",

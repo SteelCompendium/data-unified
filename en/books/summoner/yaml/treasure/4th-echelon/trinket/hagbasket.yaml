@@ -3,11 +3,11 @@ content: |-
 
     **Keywords:** Magic
 
-    **Item Prerequisite:** A mundane broom, a hag's hut, and a hag's kiss
+    **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** A mundane broom, a hag's hut, and a hag's kiss
 
-    **Project Source:** Texts or lore in Khelt
+    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in Khelt
 
-    **Project Roll Characteristic:** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
+    **[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
     **Project Goal:** 600
 

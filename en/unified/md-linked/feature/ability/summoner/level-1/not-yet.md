@@ -1,6 +1,7 @@
 ---
 action_type: Triggered
 class: summoner
+cost: 3 Essence
 distance: Summoner's Range
 effects:
     - effect: If the target is a minion, they must be the only minion remaining in their squad.

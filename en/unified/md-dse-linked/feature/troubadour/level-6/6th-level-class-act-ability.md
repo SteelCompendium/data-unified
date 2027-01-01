@@ -1,6 +1,20 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Auteur Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Duelist Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Virtuoso Abilities
+
+        Choose one of the following abilities.
 feature_type: feature
 file_basename: 6th-level-class-act-ability
 file_dpath: feature/troubadour/level-6
@@ -15,23 +29,36 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
     - effect: |-
-        Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
-
         ##### 6th-Level Auteur Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 6th-Level Duelist Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 6th-Level Virtuoso Abilities
 
         Choose one of the following abilities.
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+        - effect: |-
+            ##### 6th-Level Auteur Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 6th-Level Duelist Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 6th-Level Virtuoso Abilities
+
+            Choose one of the following abilities.
     level: "6"
     name: 6th-Level Class Act Ability
     scc: mcdm.heroes.v1/feature.troubadour.level-6/6th-level-class-act-ability

@@ -12,7 +12,7 @@ effects:
 feature_type: ability
 file_basename: your-allies-cannot-save-you
 file_dpath: feature/ability/censor/level-1
-flavor: Your magic [strike](../../../../rule/combat/strike.md) [turns](../../../../rule/combat/turn.md) your foe's guilt into a burst of holy power.
+flavor: Your magic [strike](../../../../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.
 item_id: your-allies-cannot-save-you
 item_name: Your Allies Cannot Save You!
 keywords:
@@ -42,7 +42,7 @@ effects:
     - effect: Each enemy [adjacent](../../../../rule/combat/adjacent.md) to the target is [pushed](../../../../movement/forced-movement.md) away from the target up to a number of squares equal to your [Presence](../../../../rule/character/presence.md) score.
       name: Effect
 feature_type: ability
-flavor: Your magic [strike](../../../../rule/combat/strike.md) [turns](../../../../rule/combat/turn.md) your foe's guilt into a burst of holy power.
+flavor: Your magic [strike](../../../../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -58,7 +58,7 @@ metadata:
           tier3: 8 + M holy damage
         - effect: Each enemy [adjacent](../../../../rule/combat/adjacent.md) to the target is [pushed](../../../../movement/forced-movement.md) away from the target up to a number of squares equal to your [Presence](../../../../rule/character/presence.md) score.
           name: Effect
-    flavor: Your magic [strike](../../../../rule/combat/strike.md) [turns](../../../../rule/combat/turn.md) your foe's guilt into a burst of holy power.
+    flavor: Your magic [strike](../../../../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.
     keywords:
         - '[Melee](../../../../rule/combat/melee.md)'
         - '[Strike](../../../../rule/combat/strike.md)'

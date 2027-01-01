@@ -29,7 +29,7 @@ You wear no armor and wield a bow.
 
 ## Signature Ability
 
-### Exploding Arrow {data-scc="mcdm.heroes.v1/feature.ability.arcane-archer/exploding-arrow"}
+### Exploding Arrow {data-scc="mcdm.heroes.v1/feature.ability.arcane-archer/exploding-arrow" data-subtype="signature"}
 
 *Your ammunition explodes with magical energy.*
 

@@ -1,6 +1,24 @@
 ---
 action_type: feature
 class: beastheart
+effects:
+    - effect: Your [wild nature](../level-1/wild-nature.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Guardian Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Prowler Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Punisher Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Spark Abilities
+
+        Choose one of the following abilities.
 feature_type: feature
 file_basename: 9th-level-wild-nature-ability
 file_dpath: feature/beastheart/level-9
@@ -15,27 +33,44 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [wild nature](../level-1/wild-nature.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
     - effect: |-
-        Your wild nature grants your choice of one of two heroic abilities.
-
         ##### 9th-Level Guardian Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Prowler Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Punisher Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Spark Abilities
 
         Choose one of the following abilities.
 feature_type: feature
 metadata:
     class: beastheart
+    effects:
+        - effect: Your [wild nature](../level-1/wild-nature.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+        - effect: |-
+            ##### 9th-Level Guardian Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Prowler Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Punisher Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Spark Abilities
+
+            Choose one of the following abilities.
     level: "9"
     name: 9th-Level Wild Nature Ability
     scc: mcdm.beastheart.v1/feature.beastheart.level-9/9th-level-wild-nature-ability

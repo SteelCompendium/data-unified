@@ -4,7 +4,7 @@ class: beastheart
 companion: wolf
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the wolf's Might score, and if they have M < AVERAGE, they are [grabbed](../../../../../../condition/grabbed.md) by the wolf.
+    - effect: The target takes damage equal to 3 + the wolf's [Might](../../../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are [grabbed](../../../../../../condition/grabbed.md) by the wolf.
       name: Effect
     - cost: Spend 1 Ferocity
       effect: If the target has M < STRONG, they are [grabbed](../../../../../../condition/grabbed.md) by the wolf.
@@ -27,6 +27,6 @@ type: ability
 |------------------------------|-----------------:|
 | **📏 Melee 1**               | **🎯 One enemy** |
 
-**Effect:** The target takes damage equal to 3 + the wolf's Might score, and if they have M < AVERAGE, they are [grabbed](../../../../../../condition/grabbed.md) by the wolf.
+**Effect:** The target takes damage equal to 3 + the wolf's [Might](../../../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are [grabbed](../../../../../../condition/grabbed.md) by the wolf.
 
 **Spend 1 Ferocity:** If the target has M < STRONG, they are [grabbed](../../../../../../condition/grabbed.md) by the wolf.

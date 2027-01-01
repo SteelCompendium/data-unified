@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "troubadour",
+    "content": "Choose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 11 drama to use.",
     "feature_type": "feature",
     "item_id": "11-drama-ability",
     "item_name": "11-Drama Ability",

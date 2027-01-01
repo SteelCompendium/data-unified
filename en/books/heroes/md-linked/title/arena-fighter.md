@@ -14,7 +14,7 @@ type: title
 
 **Effect:** Choose one of the following benefits:
 
-- *Dirty Fighting:* While you are standing, your [melee](../rule/combat/melee.md) [strikes](../rule/combat/strike.md) gain a +3 damage [bonus](../rule/dice/bonuses-and-penalties.md) against [prone creature](../condition/prone.md)s. Additionally, being prone doesn't impose a [bane](../rule/dice/bane.md) on your [strikes](../rule/combat/strike.md).
+- *Dirty Fighting:* While you are standing, your [melee](../rule/combat/melee.md) [strikes](../rule/combat/strike.md) gain a +3 damage [bonus](../rule/dice/bonuses-and-penalties.md) against [prone creatures](../condition/prone.md). Additionally, being prone doesn't impose a [bane](../rule/dice/bane.md) on your [strikes](../rule/combat/strike.md).
 - *Foes as Weapons:* Whenever you have a creature of your [size](../rule/character/size.md) or smaller [grabbed](../condition/grabbed.md), you can use them as a weapon when you make a [melee](../rule/combat/melee.md) weapon free strike. Both the target and the [grabbed](../condition/grabbed.md) enemy take the [strike](../rule/combat/strike.md)'s damage.
 - *Instant Celebrity:* You earn 1 [Renown](../rule/resource/renown.md).
 - *Showstopper:* You have the following ability, which can be paid for using the [Heroic Resource](../rule/resource/heroic-resource.md) of your class.

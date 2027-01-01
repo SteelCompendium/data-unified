@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: Your circle allows you to select new [minions](../level-1/minions.md) to add to your [portfolio](../level-1/portfolio.md).
 feature_source: circle
 level: "2"
 name: New Portfolio Minion

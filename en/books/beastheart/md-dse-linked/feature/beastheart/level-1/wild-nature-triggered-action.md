@@ -1,6 +1,15 @@
 ---
 action_type: feature
 class: beastheart
+effects:
+    - effect: Your [wild nature](wild-nature.md) grants you a [triggered action](../../../rule/combat/triggered-action.md), as shown on the Wild Nature [Triggered Actions](../../../rule/combat/triggered-action.md) table. Each [triggered action](../../../rule/combat/triggered-action.md) can be used by either you or your companion.
+    - effect: |-
+        | Wild Nature | [Triggered Action](../../../rule/combat/triggered-action.md)                                                                                   |
+        |-------------|----------------------------------------------------------------------------------------------------|
+        | Guardian    | [The Pack Defends](../../ability/beastheart/level-1/the-pack-defends.md)     |
+        | Prowler     | [Shadow in the Mist](../../ability/beastheart/level-1/shadow-in-the-mist.md) |
+        | Punisher    | [Thunderclap](../../ability/beastheart/level-1/thunderclap.md)               |
+        | Spark       | [Pyre](../../ability/beastheart/level-1/pyre.md)                             |
 feature_type: feature
 file_basename: wild-nature-triggered-action
 file_dpath: feature/beastheart/level-1
@@ -15,10 +24,9 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [wild nature](wild-nature.md) grants you a [triggered action](../../../rule/combat/triggered-action.md), as shown on the Wild Nature [Triggered Actions](../../../rule/combat/triggered-action.md) table. Each [triggered action](../../../rule/combat/triggered-action.md) can be used by either you or your companion.
     - effect: |-
-        Your wild nature grants you a triggered action, as shown on the Wild Nature Triggered Actions table. Each triggered action can be used by either you or your companion.
-
-        | Wild Nature | Triggered Action                                                                                   |
+        | Wild Nature | [Triggered Action](../../../rule/combat/triggered-action.md)                                                                                   |
         |-------------|----------------------------------------------------------------------------------------------------|
         | Guardian    | [The Pack Defends](../../ability/beastheart/level-1/the-pack-defends.md)     |
         | Prowler     | [Shadow in the Mist](../../ability/beastheart/level-1/shadow-in-the-mist.md) |
@@ -27,6 +35,15 @@ effects:
 feature_type: feature
 metadata:
     class: beastheart
+    effects:
+        - effect: Your [wild nature](wild-nature.md) grants you a [triggered action](../../../rule/combat/triggered-action.md), as shown on the Wild Nature [Triggered Actions](../../../rule/combat/triggered-action.md) table. Each [triggered action](../../../rule/combat/triggered-action.md) can be used by either you or your companion.
+        - effect: |-
+            | Wild Nature | [Triggered Action](../../../rule/combat/triggered-action.md)                                                                                   |
+            |-------------|----------------------------------------------------------------------------------------------------|
+            | Guardian    | [The Pack Defends](../../ability/beastheart/level-1/the-pack-defends.md)     |
+            | Prowler     | [Shadow in the Mist](../../ability/beastheart/level-1/shadow-in-the-mist.md) |
+            | Punisher    | [Thunderclap](../../ability/beastheart/level-1/thunderclap.md)               |
+            | Spark       | [Pyre](../../ability/beastheart/level-1/pyre.md)                             |
     level: "1"
     name: Wild Nature Triggered Action
     scc: mcdm.beastheart.v1/feature.beastheart.level-1/wild-nature-triggered-action

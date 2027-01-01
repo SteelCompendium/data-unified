@@ -10,7 +10,7 @@ effects:
       tier3: 13 lightning damage; [push](../../../../movement/forced-movement.md) 3
     - effect: The targets are [force moved](../../../../movement/forced-movement.md) one at a time, starting with the target nearest to you, and can be [pushed](../../../../movement/forced-movement.md) into other targets in the same line.
       name: Effect
-flavor: Lightning [bursts](../../../../rule/combat/burst.md) forth from your body in several directions.
+flavor: Lightning bursts forth from your body in several directions.
 keywords:
     - Area
     - Magic
@@ -27,7 +27,7 @@ type: ability
 ---
 
 
-*Lightning [bursts](../../../../rule/combat/burst.md) forth from your body in several directions.*
+*Lightning bursts forth from your body in several directions.*
 
 | **Area, Magic**                    |               **[Main action](../../../../rule/combat/turn.md)** |
 |------------------------------------|------------------------------:|

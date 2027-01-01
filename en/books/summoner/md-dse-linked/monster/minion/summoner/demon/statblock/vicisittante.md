@@ -15,7 +15,6 @@ keywords:
     - Abyssal
     - Demon
 might: 3
-movement: —
 name: Vicisittante
 organization: Minion
 presence: -1
@@ -73,7 +72,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/vicisittante
     source: mcdm.summoner.v1
 might: 3
-movement: —
 name: Vicisittante
 organization: Minion
 presence: -1

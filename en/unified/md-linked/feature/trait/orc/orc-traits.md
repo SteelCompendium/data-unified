@@ -1,5 +1,11 @@
 ---
 ancestry: orc
+effects:
+    - effect: '[Orc](../../../ancestry/orc.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Orc Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Glowing Recovery](glowing-recovery.md), [Grounded](grounded.md).)
 name: Orc Traits
 scc: mcdm.heroes.v1/feature.trait.orc/orc-traits
 type: trait
@@ -13,7 +19,7 @@ Whenever a creature deals damage to you that leaves you [dying](../../../rule/he
 
 ## Purchased Orc Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Glowing [Recovery](../../../rule/health/recoveries.md), Grounded.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Glowing Recovery](glowing-recovery.md), [Grounded](grounded.md).)
 
 ### Bloodfire Rush {data-scc="mcdm.heroes.v1/feature.trait.orc/bloodfire-rush" data-cost="1 Point"}
 

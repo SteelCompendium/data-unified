@@ -10,7 +10,7 @@ effects:
       tier1: 2 + R damage; R < WEAK, [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 3 + R damage; R < AVERAGE, [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 4 + R damage; R < STRONG, [frightened](../../../../condition/frightened.md) (save ends)
-flavor: '"Try picking on someone my [size](../../../../rule/character/size.md)."'
+flavor: '"Try picking on someone my size."'
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -28,7 +28,7 @@ type: ability
 ---
 
 
-*"Try picking on someone my [size](../../../../rule/character/size.md)."*
+*"Try picking on someone my size."*
 
 | **[Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon** | **[Main action](../../../../rule/combat/turn.md)** |
 |---------------------------|----------------:|

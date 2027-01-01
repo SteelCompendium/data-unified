@@ -31,6 +31,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: tactician
+    content: You have the following ability.
     feature_type: feature
     item_id: strike-now
     item_name: Strike Now

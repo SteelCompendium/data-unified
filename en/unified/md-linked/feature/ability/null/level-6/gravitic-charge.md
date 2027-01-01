@@ -8,7 +8,7 @@ effects:
       tier1: Vertical [slide](../../../../movement/forced-movement.md) 5
       tier2: Vertical [slide](../../../../movement/forced-movement.md) 7
       tier3: Vertical [slide](../../../../movement/forced-movement.md) 9
-    - effect: This movement ignores [stability](../../../../rule/character/stability.md). If you [slide](../../../../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force move](../../../../movement/forced-movement.md)ment had ended, but you keep moving through that creature's space.
+    - effect: This movement ignores [stability](../../../../rule/character/stability.md). If you [slide](../../../../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force movement](../../../../movement/forced-movement.md) had ended, but you keep moving through that creature's space.
       name: Effect
 flavor: You channel your discipline into momentum that defies gravity.
 keywords:
@@ -38,4 +38,4 @@ type: ability
 - **12-16:** Vertical [slide](../../../../movement/forced-movement.md) 7
 - **17+:** Vertical [slide](../../../../movement/forced-movement.md) 9
 
-**Effect:** This movement ignores [stability](../../../../rule/character/stability.md). If you [slide](../../../../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force move](../../../../movement/forced-movement.md)ment had ended, but you keep moving through that creature's space.
+**Effect:** This movement ignores [stability](../../../../rule/character/stability.md). If you [slide](../../../../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force movement](../../../../movement/forced-movement.md) had ended, but you keep moving through that creature's space.

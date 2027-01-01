@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: Your [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score increases to 3. Additionally, you can increase one of your [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores by 1, to a maximum of 3.
 feature_type: feature
 file_basename: characteristic-increase
 file_dpath: feature/conduit/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: Your [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score increases to 3. Additionally, you can increase one of your [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores by 1, to a maximum of 3.
     level: "4"
     name: Characteristic Increase
     scc: mcdm.heroes.v1/feature.conduit.level-4/characteristic-increase

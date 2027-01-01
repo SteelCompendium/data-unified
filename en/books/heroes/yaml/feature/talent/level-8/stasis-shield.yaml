@@ -3,7 +3,7 @@ ability:
     cost: 3 Clarity
     distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
     effects:
-        - effect: The target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+        - effect: The target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
           name: Effect
         - effect: You can't target yourself, and you take the damage and any additional effects instead of the target.
           name: Strained
@@ -15,7 +15,7 @@ ability:
     metadata:
         ability_type: Triggered
         action_type: '[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)'
-        content: "\n*You freeze time just long enough to bring the victim to safety!*\n\n| **Psionic, [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)** |                          **[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)** |\n|---------------------|---------------------------------------:|\n| **\U0001F4CF [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10**    | **\U0001F3AF Self, or one creature or object** |\n\n**Trigger:** The target takes damage.\n\n**Effect:** The target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.\n\n**Strained:** You can't target yourself, and you take the damage and any additional effects instead of the target."
+        content: "\n*You freeze time just long enough to bring the victim to safety!*\n\n| **Psionic, [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)** |                          **[Triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)** |\n|---------------------|---------------------------------------:|\n| **\U0001F4CF [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10**    | **\U0001F3AF Self, or one creature or object** |\n\n**Trigger:** The target takes damage.\n\n**Effect:** The target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.\n\n**Strained:** You can't target yourself, and you take the damage and any additional effects instead of the target."
         distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
         feature_type: ability
         flavor: You freeze time just long enough to bring the victim to safety!
@@ -38,6 +38,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: talent
+    content: You have the following ability.
     feature_type: feature
     item_id: stasis-shield
     item_name: Stasis Shield

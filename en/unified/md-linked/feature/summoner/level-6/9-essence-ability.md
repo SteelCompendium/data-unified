@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You can summon the assistance of your future champion (see [Portfolio Champion](../level-8/portfolio-champion.md)) and allow them to show off a brief display of their power. Select one of the following [heroic abilities](../../../rule/general/heroic-ability.md), each of which costs 9 essence to use.
 feature_source: summoner
 level: "6"
 name: 9-Essence Ability

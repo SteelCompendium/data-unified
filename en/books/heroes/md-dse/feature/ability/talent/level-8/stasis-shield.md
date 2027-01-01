@@ -6,7 +6,7 @@ cost_amount: "3"
 cost_resource: Clarity
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: The target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+    - effect: The target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
       name: Effect
     - effect: You can't target yourself, and you take the damage and any additional effects instead of the target.
       name: Strained
@@ -34,7 +34,7 @@ type: ability
 cost: 3 Clarity
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
 effects:
-    - effect: The target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+    - effect: The target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
       name: Effect
     - effect: You can't target yourself, and you take the damage and any additional effects instead of the target.
       name: Strained
@@ -49,7 +49,7 @@ metadata:
     cost: 3 Clarity
     distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10'
     effects:
-        - effect: The target is [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ed to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+        - effect: The target is [teleported](scc.v1:mcdm.heroes.v1/movement/teleport) to an unoccupied space [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
           name: Effect
         - effect: You can't target yourself, and you take the damage and any additional effects instead of the target.
           name: Strained

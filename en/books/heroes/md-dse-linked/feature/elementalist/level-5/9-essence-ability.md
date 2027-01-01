@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 essence to use.
 feature_type: feature
 file_basename: 9-essence-ability
 file_dpath: feature/elementalist/level-5
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 essence to use.
     level: "5"
     name: 9-Essence Ability
     scc: mcdm.heroes.v1/feature.elementalist.level-5/9-essence-ability

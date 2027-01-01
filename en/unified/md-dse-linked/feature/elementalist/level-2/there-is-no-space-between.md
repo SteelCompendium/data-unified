@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: there-is-no-space-between
 file_dpath: feature/elementalist/level-2
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: You have the following ability.
     level: "2"
     name: There Is No Space Between
     scc: mcdm.heroes.v1/feature.elementalist.level-2/there-is-no-space-between

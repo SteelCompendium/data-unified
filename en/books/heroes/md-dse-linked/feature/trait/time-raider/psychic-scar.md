@@ -1,6 +1,8 @@
 ---
 action_type: feature
 ancestry: time-raider
+effects:
+    - effect: Your mind is a formidable layer of defense. You have psychic immunity equal to your level.
 feature_type: trait
 file_basename: psychic-scar
 file_dpath: feature/trait/time-raider
@@ -18,6 +20,8 @@ effects:
 feature_type: trait
 metadata:
     ancestry: time-raider
+    effects:
+        - effect: Your mind is a formidable layer of defense. You have psychic immunity equal to your level.
     name: 'Signature Trait: Psychic Scar'
     scc: mcdm.heroes.v1/feature.trait.time-raider/psychic-scar
     type: trait

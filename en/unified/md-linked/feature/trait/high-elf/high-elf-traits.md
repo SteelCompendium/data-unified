@@ -1,5 +1,11 @@
 ---
 ancestry: high-elf
+effects:
+    - effect: '[High elf](../../../ancestry/high-elf.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased High Elf Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](high-senses.md), [Otherworldly Grace](otherworldly-grace.md).)
 name: High Elf Traits
 scc: mcdm.heroes.v1/feature.trait.high-elf/high-elf-traits
 type: trait
@@ -13,7 +19,7 @@ A magic glamor makes others perceive you as interesting and engaging, granting y
 
 ## Purchased High Elf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* High Senses, Otherworldly Grace.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](high-senses.md), [Otherworldly Grace](otherworldly-grace.md).)
 
 ### Glamor of Terror {data-scc="mcdm.heroes.v1/feature.trait.high-elf/glamor-of-terror" data-cost="2 Points"}
 

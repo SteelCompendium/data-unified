@@ -4,7 +4,7 @@ scc: mcdm.heroes.v1/rule.negotiation/argument
 type: rule
 ---
 
-As part of their initial request to an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) in a negotiation, a hero makes an argument as to why the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) should give the heroes what they want. The hero might offer to do something in exchange as part of their argument, such as clearing bandits from a forest, handing over a piece of treasure, or slaying a dragon for the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc). Or instead of offering something, the hero could attempt to convince the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) that it's in their own best [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest) to help—or even that it's a moral imperative. For example, a hero could appeal to a knight's sense of duty, the potential wealth a mercenary could make, or the final wish of a queen's dearly departed grandmother as part of an argument. [NPCs](scc.v1:mcdm.heroes.v1/rule.general/npc) who admire the heroes are more likely to respond to compliments and buttering up, while those who fear the heroes are more likely to respond to intimidation and awe.
+As part of their initial request to an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) in a negotiation, a hero makes an argument as to why the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) should give the heroes what they want. The hero might offer to do something in exchange as part of their argument, such as clearing bandits from a forest, handing over a piece of treasure, or slaying a dragon for the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc). Or instead of offering something, the hero could attempt to convince the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) that it's in their own best interest to help—or even that it's a moral imperative. For example, a hero could appeal to a knight's sense of duty, the potential wealth a mercenary could make, or the final wish of a queen's dearly departed grandmother as part of an argument. [NPCs](scc.v1:mcdm.heroes.v1/rule.general/npc) who admire the heroes are more likely to respond to compliments and buttering up, while those who fear the heroes are more likely to respond to intimidation and awe.
 
 Arguments need a justification as to why they're true. "Helping us defeat Lord Saxton is good for you in the long run," is half an argument, but the hero also needs to explain why this is the case. "Helping us defeat Lord Saxton is good for you in the long run, because we know he's coming for your kingdom after Bedegar falls!" If a hero makes half an argument, the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) might follow up with questions such as, "Why do you say that?" or "What makes you think that's true?" to get the full argument from them.
 
@@ -78,11 +78,11 @@ If a hero has enough [Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown) for th
 | 4          | Assassin, baron, locally famous entertainer                 |
 | 5          | Captain of the watch in a large city, high priest, viscount |
 | 6          | Count, warlord                                              |
-| 7          | Marquis, world-[renown](scc.v1:mcdm.heroes.v1/rule.resource/renown)ed entertainer                         |
+| 7          | Marquis, world-renowned entertainer                         |
 | 8          | Duke, spymaster                                             |
 | 9          | Archmage, prince                                            |
 | 10         | Demon lord, monarch                                         |
-| 11         | Archdevil, archfey, [demigod](scc.v1:mcdm.heroes.v1/title/demigod)                                 |
+| 11         | Archdevil, archfey, demigod                                 |
 | 12         | Deity, titan                                                |
 
 ##### Influencing Tests

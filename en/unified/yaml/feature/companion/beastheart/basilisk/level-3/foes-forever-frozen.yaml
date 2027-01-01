@@ -1,9 +1,10 @@
 effects:
-    - effect: Whenever the basilisk makes a strike against a creature while rampaging, the target is stoned (save ends).
+    - effect: Whenever the basilisk makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the target is [stoned](scc.v1:mcdm.beastheart.v1/feature.companion.beastheart.basilisk.level-1/stoned) (save ends).
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: Whenever the basilisk makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the target is [stoned](scc.v1:mcdm.beastheart.v1/feature.companion.beastheart.basilisk.level-1/stoned) (save ends).
     feature_type: feature
     item_id: foes-forever-frozen
     item_name: Foes Forever Frozen

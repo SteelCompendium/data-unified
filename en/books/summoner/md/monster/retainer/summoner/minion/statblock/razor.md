@@ -6,7 +6,6 @@ keywords:
     - Abyssal
     - Demon
 might: 0
-movement: —
 name: Razor
 organization: Minion
 presence: -1

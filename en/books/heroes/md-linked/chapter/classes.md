@@ -11,7 +11,7 @@ Your class provides you with many of your features, most of your abilities—you
 
 **[Censor](../class/censor.md):** A [censor](../class/censor.md) is a trained warrior devoted to a [saint](../rule/world/saint.md) or god. They hunt down the forces of evil using [melee](../rule/combat/melee.md) weapons and magic granted to them by their divine patron, specializing in confronting the wicked and locking down single enemies during combat.
 
-**[Conduit](../class/conduit.md):** A [conduit](../class/conduit.md) is the devoted priest of a [saint](../rule/world/saint.md) or god. They wield divine magic that smites enemies with holy energy and supports their allies, and are [renown](../rule/resource/renown.md)ed for their healing abilities.
+**[Conduit](../class/conduit.md):** A [conduit](../class/conduit.md) is the devoted priest of a [saint](../rule/world/saint.md) or god. They wield divine magic that smites enemies with holy energy and supports their allies, and are renowned for their healing abilities.
 
 **[Elementalist](../class/elementalist.md):** An [elementalist](../class/elementalist.md) studies the elemental forces of the timescape and controls earth, fire, the void, and more with magic. Many of their abilities cover wide areas of the battlefield, and they have a versatile array of tricks that allow them to both control combat and manipulate the environment around them when the fight is done.
 
@@ -91,7 +91,7 @@ Abilities with the Magic keyword are used by characters who can cast spells, hav
 
 ##### Melee {data-scc="mcdm.heroes.v1/rule.combat/melee"}
 
-Abilities with the Melee keyword can be used only over very short distances, typically within a character's reach, because they require a character to make contact with a creature or object with their body, a weapon, or an [implement](../rule/treasure/implement.md). (An [implement](../rule/treasure/implement.md) is a special object used by characters channeling magic or psionic power, described in Imbue Treasure in Chapter 12: [Downtime Projects](downtime-projects.md).)
+Abilities with the Melee keyword can be used only over very short distances, typically within a character's reach, because they require a character to make contact with a creature or object with their body, a weapon, or an [implement](../rule/treasure/implement.md). (An [implement](../rule/treasure/implement.md) is a special object used by characters channeling magic or psionic power, described in [Imbue Treasure](../project/imbue-treasure.md) in Chapter 12: [Downtime Projects](downtime-projects.md).)
 
 ##### Psionic
 
@@ -322,7 +322,7 @@ During a game session, the [conduit](../class/conduit.md) uses Judgment's Hammer
 
 [Potencies](../rule/character/potency.md) are presented in an abbreviated style in abilities so they don't take up too much space, and so you can read them by saying: "If the target's [characteristic] is less than [potency value], they [suffer effect]." If our 1st-level [conduit](../class/conduit.md) obtained a tier 2 outcome when using Judgment's Hammer, the player would say, "I deal 8 holy damage, and if the bandit's [Agility](../rule/character/agility.md) is less than 1, they fall [prone](../condition/prone.md)."
 
-Reading the ability this way prevents a lot of back and forth. You don't need to ask, "What's the target's [Agility](../rule/character/agility.md) score?", wait for a response, and then give the outcome. You can simply say, "If they don't have an [Agility](../rule/character/agility.md) of 1 or higher, they [fall prone](../condition/prone.md)." Players can let the Director figure out whether the target [is prone](../condition/prone.md) and keep the game moving, with the Director doing the same in reverse when monsters and other foes use abilities with [potencies](../rule/character/potency.md) against the heroes.
+Reading the ability this way prevents a lot of back and forth. You don't need to ask, "What's the target's [Agility](../rule/character/agility.md) score?", wait for a response, and then give the outcome. You can simply say, "If they don't have an [Agility](../rule/character/agility.md) of 1 or higher, they [fall prone](../condition/prone.md)." Players can let the Director figure out whether the target is [prone](../condition/prone.md) and keep the game moving, with the Director doing the same in reverse when monsters and other foes use abilities with [potencies](../rule/character/potency.md) against the heroes.
 
 ##### Adjusting Potencies
 
@@ -562,7 +562,7 @@ After choosing your deity, pick one domain from their portfolio. Your choice of 
 
 #### Wrath {data-scc="mcdm.heroes.v1/feature.censor.level-1/wrath"}
 
-The power you serve grants you a [Heroic Resource](../rule/resource/heroic-resource.md) called wrath, fueling your abilities as you [censor](../class/censor.md) those your church deems to be heretics.
+The power you serve grants you a [Heroic Resource](../rule/resource/heroic-resource.md) called wrath, fueling your abilities as you censor those your church deems to be heretics.
 
 ##### Wrath in Combat
 
@@ -580,7 +580,7 @@ When you use an ability outside of combat that lets you spend unlimited wrath on
 
 #### Judgment {data-scc="mcdm.heroes.v1/feature.censor.level-1/judgment"}
 
-You pick out the enemies most worthy of your wrath and place a divine [judgment](../feature/ability/censor/level-1/judgment.md) upon them, censoring them with the power of your god. You have the following ability.
+You pick out the enemies most worthy of your wrath and place a divine judgment upon them, censoring them with the power of your god. You have the following ability.
 
 ##### Judgment {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/judgment"}
 
@@ -622,7 +622,7 @@ You can use and gain the benefits of a kit. See Chapter 6: [Kits](kits.md) for m
 
 You channel your will to mend your wounds or the wounds of your allies. You have the following ability.
 
-##### My Life for Yours {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/my-life-for-yours"}
+##### My Life for Yours {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/my-life-for-yours" data-subtype="triggered"}
 
 
 *You channel some of your vitality into more resilience for you or an ally.*
@@ -710,7 +710,7 @@ You have the following ability.
 |----------------|-------------------------:|
 | **📏 [Melee](../rule/combat/melee.md) 1** | **🎯 One dead creature** |
 
-**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of [dying](../rule/health/dying.md) can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
+**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of dying can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
 
 ##### Hands of the Maker {data-scc="mcdm.heroes.v1/feature.censor.level-1/hands-of-the-maker" data-subclass="creation"}
 
@@ -729,7 +729,7 @@ You have the following ability.
 
 ##### Inner Light {data-scc="mcdm.heroes.v1/feature.censor.level-1/inner-light" data-subclass="sun"}
 
-Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of [morning light](../feature/ability/conduit/level-2/morning-light.md) into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
+Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of morning light into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
 
 ##### Inspired Deception {data-scc="mcdm.heroes.v1/feature.censor.level-1/inspired-deception" data-subclass="trickery"}
 
@@ -759,7 +759,7 @@ You use a blend of martial techniques and divine magic to attack your foes and d
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Your Allies Cannot Save You](../feature/ability/censor/level-1/your-allies-cannot-save-you.md)!)
 
-###### Back Blasphemer! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/back-blasphemer"}
+###### Back Blasphemer! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/back-blasphemer" data-subtype="signature"}
 
 
 *You channel power through your weapon to repel foes.*
@@ -774,7 +774,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 4 holy damage; [push](../movement/forced-movement.md) 2
 - **17+:** 6 holy damage; [push](../movement/forced-movement.md) 3
 
-###### Every Step... Death! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/every-step-death"}
+###### Every Step... Death! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/every-step-death" data-subtype="signature"}
 
 
 *You show your foe a glimpse of their fate after death.*
@@ -791,7 +791,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** Each time the target willingly moves before the end of your next [turn](../rule/combat/turn.md), they take 1 psychic damage for each square they move.
 
-###### Halt Miscreant! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/halt-miscreant"}
+###### Halt Miscreant! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/halt-miscreant" data-subtype="signature"}
 
 
 *You infuse your weapon with holy magic that makes it difficult for your foe to get away.*
@@ -806,10 +806,10 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + M holy damage; P < AVERAGE, [slowed](../condition/slowed.md) (save ends)
 - **17+:** 7 + M holy damage; P < STRONG, [slowed](../condition/slowed.md) (save ends)
 
-###### Your Allies Cannot Save You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/your-allies-cannot-save-you"}
+###### Your Allies Cannot Save You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/your-allies-cannot-save-you" data-subtype="signature"}
 
 
-*Your magic [strike](../rule/combat/strike.md) [turns](../rule/combat/turn.md) your foe's guilt into a burst of holy power.*
+*Your magic [strike](../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -834,7 +834,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ###### Behold a Shield of Faith! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/behold-a-shield-of-faith" data-cost="3 Wrath"}
 
 
-*A mighty blow [turns](../rule/combat/turn.md) your foe's vitality into a holy light that envelops you and an ally, discouraging enemies who might attack you.*
+*A mighty blow turns your foe's vitality into a holy light that envelops you and an ally, discouraging enemies who might attack you.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -938,7 +938,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ###### Censored {data-scc="mcdm.heroes.v1/feature.ability.censor.level-1/censored" data-cost="5 Wrath"}
 
 
-*Judged and [sentenced](../feature/ability/censor/level-2/sentenced.md).*
+*Judged and sentenced.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -985,7 +985,7 @@ Your [censor order](../feature/censor/level-1/censor-order.md) grants you two fe
 
 | Order                    | Features                             |
 |--------------------------|--------------------------------------|
-| Exorcist                 | [Saint](../rule/world/saint.md)'s Vigilance, [A Sense for Truth](../feature/censor/level-2/a-sense-for-truth.md) |
+| Exorcist                 | [Saint's Vigilance](../feature/censor/level-2/saints-vigilance.md), [A Sense for Truth](../feature/censor/level-2/a-sense-for-truth.md) |
 | Oracle                   | [It Was Foretold](../feature/censor/level-2/it-was-foretold.md), [Judge of Character](../feature/censor/level-2/judge-of-character.md)  |
 | Paragon                  | [Lead by Example](../feature/censor/level-2/lead-by-example.md), [Stalwart Icon](../feature/censor/level-2/stalwart-icon.md)       |
 
@@ -1053,7 +1053,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-###### Prescient Grace {data-scc="mcdm.heroes.v1/feature.ability.censor.level-2/prescient-grace" data-cost="5 Wrath" data-subclass="oracle"}
+###### Prescient Grace {data-scc="mcdm.heroes.v1/feature.ability.censor.level-2/prescient-grace" data-cost="5 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *Gifted by a prescient vision, you warn an ally of an impending attack.*
@@ -1115,7 +1115,7 @@ As a 3rd-level [censor](../class/censor.md), you gain the following features.
 
 #### Look On My Work and Despair {data-scc="mcdm.heroes.v1/feature.censor.level-3/look-on-my-work-and-despair"}
 
-Your [judgment](../feature/ability/censor/level-1/judgment.md) has grown in [divine power](../feature/conduit/level-10/divine-power.md), instilling fear in those you condemn. Whenever you use your [Judgment](../feature/ability/censor/level-1/judgment.md) ability, you can spend 1 wrath, and if the target has P < AVERAGE, they are [frightened](../condition/frightened.md) of you (save ends). Additionally, whenever a creature judged by you is reduced to 0 [Stamina](../rule/health/stamina.md) and you use [Judgment](../feature/ability/censor/level-1/judgment.md) as a free [triggered action](../rule/combat/triggered-action.md), if the new target has P < STRONG, they are [frightened](../condition/frightened.md) of you (save ends). If the target is already [frightened](../condition/frightened.md) of you, they instead take holy damage equal to twice your [Presence](../rule/character/presence.md) score.
+Your [judgment](../feature/ability/censor/level-1/judgment.md) has grown in divine power, instilling fear in those you condemn. Whenever you use your [Judgment](../feature/ability/censor/level-1/judgment.md) ability, you can spend 1 wrath, and if the target has P < AVERAGE, they are [frightened](../condition/frightened.md) of you (save ends). Additionally, whenever a creature judged by you is reduced to 0 [Stamina](../rule/health/stamina.md) and you use [Judgment](../feature/ability/censor/level-1/judgment.md) as a free [triggered action](../rule/combat/triggered-action.md), if the new target has P < STRONG, they are [frightened](../condition/frightened.md) of you (save ends). If the target is already [frightened](../condition/frightened.md) of you, they instead take holy damage equal to twice your [Presence](../rule/character/presence.md) score.
 
 #### 7-Wrath Ability {data-scc="mcdm.heroes.v1/feature.censor.level-3/7-wrath-ability"}
 
@@ -1196,7 +1196,7 @@ You gain a domain feature from your domain, as shown on the 4th-Level [Censor](.
 | Creation                         | [Improved Hands of the Maker](../feature/censor/level-4/improved-hands-of-the-maker.md) |
 | Death                            | [Seance](../feature/censor/level-4/seance.md)                      |
 | Fate                             | [Oracular Warning](../feature/censor/level-4/oracular-warning.md)            |
-| Knowledge                        | [Saint](../rule/world/saint.md)'s Epiphany            |
+| Knowledge                        | [Saint's Epiphany](../feature/censor/level-4/saints-epiphany.md)            |
 | Life                             | [Blessing of Life](../feature/censor/level-4/blessing-of-life.md)            |
 | Love                             | [Invocation of the Heart](../feature/censor/level-4/invocation-of-the-heart.md)     |
 | Nature                           | [Wode Road](../feature/censor/level-4/wode-road.md)                   |
@@ -1241,7 +1241,7 @@ The weapon improved by your [Sanctified Weapon](../feature/censor/level-1/sancti
 
 ##### Invocation of the Heart {data-scc="mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart" data-subclass="love"}
 
-As a main action, you forge a bond of love and friendship with one willing creature you touch. While this bond is active, you can telepathically speak with the creature over any [distance](../rule/combat/distance.md), including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
+As a main action, you forge a bond of love and friendship with one willing creature you touch. While this bond is active, you can telepathically speak with the creature over any distance, including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
 
 ##### Light of Revelation {data-scc="mcdm.heroes.v1/feature.censor.level-4/light-of-revelation" data-subclass="sun"}
 
@@ -1367,7 +1367,7 @@ As a 6th-level [censor](../class/censor.md), you gain the following features.
 
 #### Implement of Wrath {data-scc="mcdm.heroes.v1/feature.censor.level-6/implement-of-wrath"}
 
-Each time you finish a [respite](../rule/resource/respite.md), you can choose one hero's weapon, including your own, to channel [supernatural](../rule/general/supernatural.md) power as an [implement](../rule/treasure/implement.md) of your god's wrath. The weapon becomes magic and gains the following benefits until your next [respite](../rule/resource/respite.md):
+Each time you finish a [respite](../rule/resource/respite.md), you can choose one hero's weapon, including your own, to channel [supernatural](../rule/general/supernatural.md) power as an implement of your god's wrath. The weapon becomes magic and gains the following benefits until your next [respite](../rule/resource/respite.md):
 
 - Strikes with the weapon deal extra holy damage equal to the wielder's highest [characteristic](../rule/character/characteristic.md) score.
 - Any creature struck by the weapon who has holy weakness and has P < STRONG is [frightened](../condition/frightened.md) and [weakened](../condition/weakened.md) (save ends).
@@ -1401,7 +1401,7 @@ Choose one of the following abilities.
 - **12-16:** 6 psychic damage; [slide](../movement/forced-movement.md) 5
 - **17+:** 8 psychic damage; [slide](../movement/forced-movement.md) 7
 
-###### Pain of Your Own Making {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/pain-of-your-own-making" data-cost="9 Wrath" data-subclass="exorcist"}
+###### Pain of Your Own Making {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/pain-of-your-own-making" data-cost="9 Wrath" data-subclass="exorcist" data-subtype="triggered"}
 
 
 *You reverse the effects from an evildoer.*
@@ -1465,7 +1465,7 @@ Choose one of the following abilities.
 
 **Effect:** Each ally can [shift](../movement/shifting.md) up to 2 squares and gains 2 [surges](../rule/resource/surge.md) before making the [strike](../rule/combat/strike.md).
 
-###### Intercede {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/intercede" data-cost="9 Wrath" data-subclass="paragon"}
+###### Intercede {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/intercede" data-cost="9 Wrath" data-subclass="paragon" data-subtype="triggered"}
 
 
 *You take your ally's place.*
@@ -1497,10 +1497,10 @@ You gain a domain feature from your domain, as shown on the 7th-Level [Censor](.
 | Creation   | [Divine Quartermaster](../feature/censor/level-7/divine-quartermaster.md)         |
 | Death      | [Word of Death Deferred](../feature/censor/level-7/word-of-death-deferred.md)       |
 | Fate       | [Word of Fate Denied](../feature/censor/level-7/word-of-fate-denied.md)          |
-| Knowledge  | Gods' Library                |
+| Knowledge  | [Gods' Library](../feature/censor/level-7/gods-library.md)                |
 | Life       | [Font of Grace](../feature/censor/level-7/font-of-grace.md)                |
 | Love       | [Covenant of the Heart](../feature/censor/level-7/covenant-of-the-heart.md)        |
-| Nature     | Nature's Bounty              |
+| Nature     | [Nature's Bounty](../feature/censor/level-7/natures-bounty.md)              |
 | Protection | [Blessing of Iron](../feature/censor/level-7/blessing-of-iron.md)             |
 | Storm      | [Ride the Lightning](../feature/censor/level-7/ride-the-lightning.md)           |
 | Sun        | [Light of the Burning Sun](../feature/censor/level-7/light-of-the-burning-sun.md)     |
@@ -1524,7 +1524,7 @@ You can maintain bonds with up to three willing creatures using your [Invocation
 |-------------------|--------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**  | **🎯 Self and each ally** |
 
-**Effect:** Each target is [teleport](../movement/teleport.md)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../feature/censor/level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
+**Effect:** Each target is [teleported](../movement/teleport.md) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../feature/censor/level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
 
 ##### Divine Quartermaster {data-scc="mcdm.heroes.v1/feature.censor.level-7/divine-quartermaster" data-subclass="creation"}
 
@@ -1685,7 +1685,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Your Allies Turn on You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-8/your-allies-turn-on-you" data-cost="11 Wrath"}
 
 
-*You [turn](../rule/combat/turn.md) your enemies' ire to the target.*
+*You turn your enemies' ire to the target.*
 
 | **[Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md), Weapon** |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -1757,7 +1757,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-###### Blessing and a Curse {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/blessing-and-a-curse" data-cost="11 Wrath" data-subclass="oracle"}
+###### Blessing and a Curse {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/blessing-and-a-curse" data-cost="11 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *The gods bless and damn in equal measure.*
@@ -1770,7 +1770,7 @@ Choose one of the following abilities.
 
 **Effect:** The target obtains a tier 1 or tier 3 outcome on their [power roll](../rule/dice/power-roll.md) (your choice). You can then choose another target within [distance](../rule/combat/distance.md), who obtains the opposite outcome on their next [power roll](../rule/dice/power-roll.md).
 
-###### Fulfill Your Destiny {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/fulfill-your-destiny" data-cost="11 Wrath" data-subclass="oracle"}
+###### Fulfill Your Destiny {data-scc="mcdm.heroes.v1/feature.ability.censor.level-9/fulfill-your-destiny" data-cost="11 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *You have looked at various futures, and only this one works.*
@@ -1853,7 +1853,7 @@ When you gain wrath at the start of each of your [turns](../rule/combat/turn.md)
 
 ## Conduit {data-scc="mcdm.heroes.v1/class/conduit"}
 
-The power of the gods flows through you! As a vessel for [divine power](../feature/conduit/level-10/divine-power.md), you don't just keep your allies in the fight. You make those allies more effective, even as you rain divine energy down upon your foes. Though the deity or [saint](../rule/world/saint.md) you serve might have other faithful and clergy, you are special among worshippers, receiving your abilities from the highest source.
+The power of the gods flows through you! As a vessel for divine power, you don't just keep your allies in the fight. You make those allies more effective, even as you rain divine energy down upon your foes. Though the deity or [saint](../rule/world/saint.md) you serve might have other faithful and clergy, you are special among worshippers, receiving your abilities from the highest source.
 
 **As a [conduit](../class/conduit.md), you heal and buff your allies, and debuff your foes while smiting them with divine magic. The spark of divinity within you shines, filling your enemies with awe and making you more worldly and aware.**
 
@@ -1960,7 +1960,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 ###### Life Domain Piety and Effect
 
 - **Piety:** You gain 2 piety the first time in an encounter that a creature within 10 squares regains [Stamina](../rule/health/stamina.md).
-- **Prayer Effect:** Choose yourself or one ally within 10 squares. That character can spend a [Recovery](../rule/health/recoveries.md), can end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or can stand up if they [are prone](../condition/prone.md). Alternatively, you or one ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to two times your [Intuition](../rule/character/intuition.md) score.
+- **Prayer Effect:** Choose yourself or one ally within 10 squares. That character can spend a [Recovery](../rule/health/recoveries.md), can end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or can stand up if they are [prone](../condition/prone.md). Alternatively, you or one ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to two times your [Intuition](../rule/character/intuition.md) score.
 
 ###### Love Domain Piety and Effect
 
@@ -1974,7 +1974,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 
 ###### Protection Domain Piety and Effect
 
-- **Piety:** You gain 2 piety the first time in an encounter that you or any ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md), or uses a [triggered action](../feature/conduit/level-1/triggered-action.md) to reduce incoming damage or to impose a [bane](../rule/dice/bane.md) or double [bane](../rule/dice/bane.md) on an enemy's [power roll](../rule/dice/power-roll.md).
+- **Piety:** You gain 2 piety the first time in an encounter that you or any ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md), or uses a [triggered action](../rule/combat/triggered-action.md) to reduce incoming damage or to impose a [bane](../rule/dice/bane.md) or double [bane](../rule/dice/bane.md) on an enemy's [power roll](../rule/dice/power-roll.md).
 - **Prayer Effect:** One ally within 10 squares gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to four times your [Intuition](../rule/character/intuition.md) score.
 
 ###### Storm Domain Piety and Effect
@@ -1989,7 +1989,7 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 
 ###### Trickery Domain Piety and Effect
 
-- **Piety:** You gain 2 piety the first time in an encounter that you or a creature within 10 squares takes the [Aid Attack](../feature/common/maneuvers/aid-attack.md) or [Hide](../skill/intrigue/hide.md) maneuver.
+- **Piety:** You gain 2 piety the first time in an encounter that you or a creature within 10 squares takes the [Aid Attack](../feature/common/maneuvers/aid-attack.md) or [Hide](../feature/common/maneuvers/hide.md) maneuver.
 - **Prayer Effect:** You [slide](../movement/forced-movement.md) one creature within 10 squares of you up to a number of squares equal to 5 + your [conduit](../class/conduit.md) level.
 
 ###### War Domain Piety and Effect
@@ -1999,24 +1999,24 @@ Additionally, whenever you activate a domain effect by praying for piety, you ca
 
 #### 1st-Level Domain Feature {data-scc="mcdm.heroes.v1/feature.conduit.level-1/1st-level-domain-feature"}
 
-Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](../class/conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](../feature/censor/level-1/revitalizing-ritual.md) and the [Heal](../skill/exploration/heal.md) skill from the Life domain.)
+Choose one of your domains. You gain a domain feature for that domain, as shown on the 1st-Level [Conduit](../class/conduit.md) Domain Features table. Additionally, you gain a skill from the chosen domain, selected from the skill group indicated on the table. (*Quick Build:* [Revitalizing Ritual](../feature/conduit/level-1/revitalizing-ritual.md) and the [Heal](../skill/exploration/heal.md) skill from the Life domain.)
 
 ###### 1st-Level Conduit Domain Features Table
 
 | Domain     | Feature                       | Skill Group   |
 |------------|-------------------------------|---------------|
-| Creation   | [Hands of the Maker](../feature/ability/censor/level-1/hands-of-the-maker.md)            | Crafting      |
-| Death      | [Grave Speech](../feature/ability/censor/level-1/grave-speech.md)                  | Lore          |
-| Fate       | [Oracular Visions](../feature/censor/level-1/oracular-visions.md)              | Lore          |
-| Knowledge  | [Blessing of Comprehension](../feature/censor/level-1/blessing-of-comprehension.md)     | Lore          |
-| Life       | [Revitalizing Ritual](../feature/censor/level-1/revitalizing-ritual.md)           | Exploration   |
-| Love       | [Blessing of Compassion](../feature/censor/level-1/blessing-of-compassion.md)        | Interpersonal |
-| Nature     | [Faithful Friend](../feature/ability/censor/level-1/faithful-friend.md)               | Exploration   |
-| Protection | [Protective Circle](../feature/censor/level-1/protective-circle.md)             | Exploration   |
-| Storm      | [Blessing of Fortunate Weather](../feature/censor/level-1/blessing-of-fortunate-weather.md) | Exploration   |
-| Sun        | [Inner Light](../feature/censor/level-1/inner-light.md)                   | Lore          |
-| Trickery   | [Inspired Deception](../feature/censor/level-1/inspired-deception.md)            | Intrigue      |
-| War        | [Sanctified Weapon](../feature/censor/level-1/sanctified-weapon.md)             | Exploration   |
+| Creation   | [Hands of the Maker](../feature/ability/conduit/level-1/hands-of-the-maker.md)            | Crafting      |
+| Death      | [Grave Speech](../feature/ability/conduit/level-1/grave-speech.md)                  | Lore          |
+| Fate       | [Oracular Visions](../feature/conduit/level-1/oracular-visions.md)              | Lore          |
+| Knowledge  | [Blessing of Comprehension](../feature/conduit/level-1/blessing-of-comprehension.md)     | Lore          |
+| Life       | [Revitalizing Ritual](../feature/conduit/level-1/revitalizing-ritual.md)           | Exploration   |
+| Love       | [Blessing of Compassion](../feature/conduit/level-1/blessing-of-compassion.md)        | Interpersonal |
+| Nature     | [Faithful Friend](../feature/ability/conduit/level-1/faithful-friend.md)               | Exploration   |
+| Protection | [Protective Circle](../feature/conduit/level-1/protective-circle.md)             | Exploration   |
+| Storm      | [Blessing of Fortunate Weather](../feature/conduit/level-1/blessing-of-fortunate-weather.md) | Exploration   |
+| Sun        | [Inner Light](../feature/conduit/level-1/inner-light.md)                   | Lore          |
+| Trickery   | [Inspired Deception](../feature/conduit/level-1/inspired-deception.md)            | Intrigue      |
+| War        | [Sanctified Weapon](../feature/conduit/level-1/sanctified-weapon.md)             | Exploration   |
 
 ##### Blessing of Compassion {data-scc="mcdm.heroes.v1/feature.conduit.level-1/blessing-of-compassion" data-subclass="love"}
 
@@ -2034,7 +2034,9 @@ Each time you finish a [respite](../rule/resource/respite.md), you can decide th
 
 **Clear:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Search or Navigate skills.
 
-**Foggy:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Hide skill. **Overcast:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the [Endurance](../skill/exploration/endurance.md) skill.
+**Foggy:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Hide skill.
+
+**Overcast:** You and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the [Endurance](../skill/exploration/endurance.md) skill.
 
 **Precipitation:** When the ground is muddy or snowy, you and your allies gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the [Track](../skill/intrigue/track.md) skill.
 
@@ -2068,7 +2070,7 @@ You have the following ability.
 |----------------|-------------------------:|
 | **📏 [Melee](../rule/combat/melee.md) 1** | **🎯 One dead creature** |
 
-**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of [dying](../rule/health/dying.md) can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
+**Effect:** You can speak to the target if they are a creature who has died within the last 24 hours and who can speak a language you know, even if they are just a head. The target regards you as they would have in life, and you might need to make [tests](../rule/test/test.md) to influence them and convince them to speak with you. The trauma of dying can make a creature's memory of that event hazy, but the target otherwise knows all they knew in life. After 1 minute, the effect ends. You can't use this ability on the same creature twice.
 
 ##### Hands of the Maker {data-scc="mcdm.heroes.v1/feature.conduit.level-1/hands-of-the-maker" data-subclass="creation"}
 
@@ -2087,7 +2089,7 @@ You have the following ability.
 
 ##### Inner Light {data-scc="mcdm.heroes.v1/feature.conduit.level-1/inner-light" data-subclass="sun"}
 
-Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of [morning light](../feature/ability/conduit/level-2/morning-light.md) into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
+Each time you finish a [respite](../rule/resource/respite.md), you can choose yourself or one ally who is also finishing a [respite](../rule/resource/respite.md) to gain the benefit of a divine ritual. You place a ray of morning light into the chosen character's soul, granting them a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [saving throws](../rule/general/saving-throw.md) that lasts until you finish another [respite](../rule/resource/respite.md).
 
 ##### Inspired Deception {data-scc="mcdm.heroes.v1/feature.conduit.level-1/inspired-deception" data-subclass="trickery"}
 
@@ -2099,7 +2101,7 @@ Your deity rewards you with hazy visions of things to come. Each time you earn 1
 
 ##### Protective Circle {data-scc="mcdm.heroes.v1/feature.conduit.level-1/protective-circle" data-subclass="protection"}
 
-You can spend 10 uninterrupted minutes to create a [protective circle](../feature/censor/level-1/protective-circle.md) on the ground large enough to hold one [size](../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](../feature/censor/level-1/protective-circle.md), a creature can't be targeted by strikes.
+You can spend 10 uninterrupted minutes to create a [protective circle](../feature/conduit/level-1/protective-circle.md) on the ground large enough to hold one [size](../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](../feature/conduit/level-1/protective-circle.md), a creature can't be targeted by strikes.
 
 ##### Revitalizing Ritual {data-scc="mcdm.heroes.v1/feature.conduit.level-1/revitalizing-ritual" data-subclass="life"}
 
@@ -2124,7 +2126,7 @@ You have the following ability, which you can use once on your [turn](../rule/co
 
 **Effect:** The target can spend a [Recovery](../rule/health/recoveries.md).
 
-**Spend 1+ Piety:** For each piety spent, choose one of the following [enhancements](../rule/treasure/enhancement.md):
+**Spend 1+ Piety:** For each piety spent, choose one of the following enhancements:
 
 - You can target one additional ally within [distance](../rule/combat/distance.md).
 - You can end one effect on a target that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md).
@@ -2156,7 +2158,7 @@ You have the following ability, which can be used as a [ranged](../rule/combat/r
 
 Choose one of the following [triggered actions](../rule/combat/triggered-action.md). (*Quick Build:* [Word of Guidance](../feature/ability/conduit/level-1/word-of-guidance.md).)
 
-##### Word of Guidance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-guidance"}
+##### Word of Guidance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-guidance" data-subtype="triggered"}
 
 
 *You invigorate an attacking ally with divine energy.*
@@ -2171,7 +2173,7 @@ Choose one of the following [triggered actions](../rule/combat/triggered-action.
 
 **Spend 1 Piety:** The [power roll](../rule/dice/power-roll.md) has a double [edge](../rule/dice/edge.md).
 
-##### Word of Judgment {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-judgment"}
+##### Word of Judgment {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/word-of-judgment" data-subtype="triggered"}
 
 
 *Your holy word saps an attacking enemy's strength.*
@@ -2188,7 +2190,7 @@ Choose one of the following [triggered actions](../rule/combat/triggered-action.
 
 #### Prayer {data-scc="mcdm.heroes.v1/feature.conduit.level-1/prayer"}
 
-Your god answers a prayer with [enhancements](../rule/treasure/enhancement.md) to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](../feature/conduit/level-1/conduit-ward.md) below) by praying to your god as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](../feature/conduit/level-1/prayer-of-distance.md).)
+Your god answers a prayer with enhancements to your body and mind. Choose one of the following prayers. You can change your prayer along with your ward (see [Conduit Ward](../feature/conduit/level-1/conduit-ward.md) below) by praying to your god as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Prayer of Distance](../feature/conduit/level-1/prayer-of-distance.md).)
 
 ##### Prayer of Destruction {data-scc="mcdm.heroes.v1/feature.conduit.level-1/prayer-of-destruction"}
 
@@ -2240,7 +2242,7 @@ Your training and faith let you specialize in magic that buffs your allies, debu
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Blessed Light](../feature/ability/conduit/level-1/blessed-light.md), [Staggering Curse](../feature/ability/conduit/level-1/staggering-curse.md).)
 
-###### Blessed Light {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/blessed-light"}
+###### Blessed Light {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/blessed-light" data-subtype="signature"}
 
 
 *Burning radiance falls upon your foe, transferring some of their energy to a nearby ally.*
@@ -2257,7 +2259,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** One ally within [distance](../rule/combat/distance.md) gains a number of [surges](../rule/resource/surge.md) equal to the [tier outcome](../rule/dice/tier-outcome.md) of your [power roll](../rule/dice/power-roll.md).
 
-###### Drain {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/drain"}
+###### Drain {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/drain" data-subtype="signature"}
 
 
 *You drain the energy from your target to revitalize yourself or an ally.*
@@ -2274,7 +2276,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You or one ally within [distance](../rule/combat/distance.md) can spend a [Recovery](../rule/health/recoveries.md).
 
-###### Holy Lash {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/holy-lash"}
+###### Holy Lash {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/holy-lash" data-subtype="signature"}
 
 
 *A tendril of divine energy shoots forth to draw in your foe.*
@@ -2289,7 +2291,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + I holy damage; vertical [pull](../movement/forced-movement.md) 3
 - **17+:** 8 + I holy damage; vertical [pull](../movement/forced-movement.md) 4
 
-###### Lightfall {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/lightfall"}
+###### Lightfall {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/lightfall" data-subtype="signature"}
 
 
 *A rain of holy light scours your enemies and repositions your allies.*
@@ -2306,7 +2308,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [teleport](../movement/teleport.md) yourself and each ally in the area to unoccupied spaces in the area.
 
-###### Sacrificial Offer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/sacrificial-offer"}
+###### Sacrificial Offer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/sacrificial-offer" data-subtype="signature"}
 
 
 *Divine magic tears at your foe and defends a nearby friend.*
@@ -2323,7 +2325,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** Choose yourself or one ally within [distance](../rule/combat/distance.md). That character can impose a [bane](../rule/dice/bane.md) on one [power roll](../rule/dice/power-roll.md) made against them before the end of their next [turn](../rule/combat/turn.md).
 
-###### Staggering Curse {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/staggering-curse"}
+###### Staggering Curse {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/staggering-curse" data-subtype="signature"}
 
 
 *A blast of judgment disorients your foe.*
@@ -2338,7 +2340,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + I holy damage; [slide](../movement/forced-movement.md) 2
 - **17+:** 8 + I holy damage; [slide](../movement/forced-movement.md) 3
 
-###### Warrior's Prayer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/warriors-prayer"}
+###### Warrior's Prayer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/warriors-prayer" data-subtype="signature"}
 
 
 *Your quickly uttered prayer lends aggressive divine energy to a friend engaged in [melee](../rule/combat/melee.md).*
@@ -2355,7 +2357,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You or one ally within [distance](../rule/combat/distance.md) gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to your [Intuition](../rule/character/intuition.md) score.
 
-###### Wither {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/wither"}
+###### Wither {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/wither" data-subtype="signature"}
 
 
 *A bolt of holy energy saps the life from a foe.*
@@ -2409,7 +2411,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ###### Judgment's Hammer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/judgments-hammer" data-cost="3 Piety"}
 
 
-*Your divine [fury](../class/fury.md) is a hammer that crashes down upon the unrighteous.*
+*Your divine fury is a hammer that crashes down upon the unrighteous.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md)**  |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -2417,9 +2419,9 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 3 + I holy damage; A < WEAK[, prone](../condition/prone.md)
-- **12-16:** 6 + I holy damage; A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 9 + I holy damage; A < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 3 + I holy damage; A < WEAK, [prone](../condition/prone.md)
+- **12-16:** 6 + I holy damage; A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 9 + I holy damage; A < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ###### Violence Will Not Aid Thee {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/violence-will-not-aid-thee" data-cost="3 Piety"}
 
@@ -2498,7 +2500,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-----------------|-----------------------------:|
 | **📏 4 [burst](../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Each target can spend a [Recovery](../rule/health/recoveries.md). Additionally, each target can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or to stand up if [prone](../condition/prone.md).
+**Effect:** Each target can spend a [Recovery](../rule/health/recoveries.md). Additionally, each target can use a free [triggered action](../rule/combat/triggered-action.md) to end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md), or to stand up if [prone](../condition/prone.md).
 
 ### 2nd-Level Features
 
@@ -2532,7 +2534,7 @@ Choose one of your domains. You gain a [heroic ability](../rule/general/heroic-a
 | Love       | [Our Hearts Your Strength](../feature/ability/conduit/level-2/our-hearts-your-strength.md)     |
 | Nature     | [Nature Judges Thee](../feature/ability/conduit/level-2/nature-judges-thee.md)           |
 | Protection | [Sacred Bond](../feature/ability/conduit/level-2/sacred-bond.md)                  |
-| Storm      | [Saint](../rule/world/saint.md)'s Tempest              |
+| Storm      | [Saint's Tempest](../feature/ability/conduit/level-2/saints-tempest.md)              |
 | Sun        | [Morning Light](../feature/ability/conduit/level-2/morning-light.md)                |
 | Trickery   | [Divine Comedy](../feature/ability/conduit/level-2/divine-comedy.md)                |
 | War        | [Blessing of Insight](../feature/ability/conduit/level-2/blessing-of-insight.md)          |
@@ -2651,7 +2653,7 @@ Choose one of your domains. You gain a [heroic ability](../rule/general/heroic-a
 |--------------------|-------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self and one ally** |
 
-**Effect:** Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../rule/health/recoveries.md), the other target can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to spend a [Recovery](../rule/health/recoveries.md).
+**Effect:** Until the end of the encounter, whenever one target takes damage, the other target can use a free [triggered action](../rule/combat/triggered-action.md) to take the damage instead. The original target suffers any effects associated with the damage. Additionally, whenever one target spends a [Recovery](../rule/health/recoveries.md), the other target can use a free [triggered action](../rule/combat/triggered-action.md) to spend a [Recovery](../rule/health/recoveries.md).
 
 ###### Saint's Tempest {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-2/saints-tempest" data-cost="5 Piety" data-subclass="storm"}
 
@@ -2794,24 +2796,24 @@ Choose one of your domains. You gain a domain feature for that domain, as shown 
 
 | Domain     | Feature                     |
 |------------|-----------------------------|
-| Creation   | Improved [Hands of the Maker](../feature/ability/conduit/level-1/hands-of-the-maker.md) |
-| Death      | Seance                      |
-| Fate       | [Oracular Warning](../feature/censor/level-4/oracular-warning.md)            |
-| Knowledge  | [Saint](../rule/world/saint.md)'s Epiphany            |
-| Life       | [Blessing of Life](../feature/censor/level-4/blessing-of-life.md)            |
-| Love       | Invocation of the Heart     |
-| Nature     | [Wode Road](../feature/censor/level-4/wode-road.md)                   |
-| Protection | [Impervious Touch](../feature/censor/level-4/impervious-touch.md)            |
-| Storm      | Windwalk                    |
-| Sun        | [Light of Revelation](../feature/censor/level-4/light-of-revelation.md)         |
+| Creation   | [Improved Hands of the Maker](../feature/conduit/level-4/improved-hands-of-the-maker.md) |
+| Death      | [Seance](../feature/conduit/level-4/seance.md)                      |
+| Fate       | [Oracular Warning](../feature/conduit/level-4/oracular-warning.md)            |
+| Knowledge  | [Saint's Epiphany](../feature/conduit/level-4/saints-epiphany.md)            |
+| Life       | [Blessing of Life](../feature/conduit/level-4/blessing-of-life.md)            |
+| Love       | [Invocation of the Heart](../feature/conduit/level-4/invocation-of-the-heart.md)     |
+| Nature     | [Wode Road](../feature/conduit/level-4/wode-road.md)                   |
+| Protection | [Impervious Touch](../feature/conduit/level-4/impervious-touch.md)            |
+| Storm      | [Windwalk](../feature/conduit/level-4/windwalk.md)                    |
+| Sun        | [Light of Revelation](../feature/conduit/level-4/light-of-revelation.md)         |
 | Trickery   | [Blessing of Secrets](../feature/ability/conduit/level-4/blessing-of-secrets.md)         |
-| War        | [Improved Sanctified Weapon](../feature/censor/level-4/improved-sanctified-weapon.md)  |
+| War        | [Improved Sanctified Weapon](../feature/conduit/level-4/improved-sanctified-weapon.md)  |
 
-###### Blessing of Life
+##### Blessing of Life {data-scc="mcdm.heroes.v1/feature.conduit.level-4/blessing-of-life" data-subclass="life"}
 
 Your divine presence causes those you deem worthy to recover quickly from a fight. Whenever an ally within [distance](../rule/combat/distance.md) of your [Healing Grace](../feature/ability/conduit/level-1/healing-grace.md) ability regains [Stamina](../rule/health/stamina.md), they regain additional [Stamina](../rule/health/stamina.md) equal to your [Intuition](../rule/character/intuition.md) score.
 
-###### Blessing of Secrets
+##### Blessing of Secrets {data-scc="mcdm.heroes.v1/feature.conduit.level-4/blessing-of-secrets" data-subclass="trickery"}
 
 You have the following ability.
 
@@ -2826,45 +2828,45 @@ You have the following ability.
 
 **Effect:** Each creature in the area has a double [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to [hide](../skill/intrigue/hide.md) or [sneak](../skill/intrigue/sneak.md). The [aura](../rule/combat/aura.md) lasts until you end it (no action required) or until a target harms or deals damage to a creature or object.
 
-###### Impervious Touch
+##### Impervious Touch {data-scc="mcdm.heroes.v1/feature.conduit.level-4/impervious-touch" data-subclass="protection"}
 
 As a maneuver, you can touch an object with a [size](../rule/character/size.md) equal to your [Intuition](../rule/character/intuition.md) score or smaller and place a protective spell on it. The object has immunity all to untyped damage. You can maintain this spell on a number of objects equal to your [Intuition](../rule/character/intuition.md) score, and you can end the spell on any object at any time (no action required).
 
 Additionally, you can place this spell on a building or vehicle (or a similar structure with the Director's approval) that is of a [size](../rule/character/size.md) larger than your [Intuition](../rule/character/intuition.md) score. You can place the spell on only one such target at a time, and you can maintain the spell on a larger target and a number of objects equal to your [Intuition](../rule/character/intuition.md) score simultaneously.
 
-###### Improved Hands of the Maker
+##### Improved Hands of the Maker {data-scc="mcdm.heroes.v1/feature.conduit.level-4/improved-hands-of-the-maker" data-subclass="creation"}
 
-When you use your [Hands of the Maker](../feature/ability/censor/level-1/hands-of-the-maker.md) ability, you can create a mundane object that is [size](../rule/character/size.md) 2 or smaller.
+When you use your [Hands of the Maker](../feature/ability/conduit/level-1/hands-of-the-maker.md) ability, you can create a mundane object that is [size](../rule/character/size.md) 2 or smaller.
 
-###### Improved Sanctified Weapon
+##### Improved Sanctified Weapon {data-scc="mcdm.heroes.v1/feature.conduit.level-4/improved-sanctified-weapon" data-subclass="war"}
 
-The weapon improved by your [Sanctified Weapon](../feature/censor/level-1/sanctified-weapon.md) feature grants a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [rolled damage](../rule/damage/rolled-damage.md) instead of +1.
+The weapon improved by your [Sanctified Weapon](../feature/conduit/level-1/sanctified-weapon.md) feature grants a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [rolled damage](../rule/damage/rolled-damage.md) instead of +1.
 
-###### Invocation of the Heart
+##### Invocation of the Heart {data-scc="mcdm.heroes.v1/feature.conduit.level-4/invocation-of-the-heart" data-subclass="love"}
 
-As a main action, you forge a bond of love and friendship with a willing creature you touch. While this bond is active, you can telepathically speak with the creature over any [distance](../rule/combat/distance.md), including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
+As a main action, you forge a bond of love and friendship with a willing creature you touch. While this bond is active, you can telepathically speak with the creature over any distance, including across different worlds. Additionally, while this bond is active, you can attempt to assist the creature with any [test](../rule/test/test.md) they make regardless of their proximity to you. You can maintain only one bond at a time, and you can end a bond at any time (no action required).
 
-###### Light of Revelation
+##### Light of Revelation {data-scc="mcdm.heroes.v1/feature.conduit.level-4/light-of-revelation" data-subclass="sun"}
 
 As a maneuver, you make your body shine brightly, illuminating your space and each square within 5 squares. This light shines through any darkness. Hidden creatures in the area are automatically revealed, and creatures in the light, including you, can't hide. While this feature is active, you gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to notice hidden objects and entrances and to detect [supernatural](../rule/general/supernatural.md) illusions.
 
-###### Oracular Warning
+##### Oracular Warning {data-scc="mcdm.heroes.v1/feature.conduit.level-4/oracular-warning" data-subclass="fate"}
 
 Each time you finish a [respite](../rule/resource/respite.md), you can share the vague dreams of the future granted to you by the gods with allies who finished the [respite](../rule/resource/respite.md) with you. These premonitions help you and your allies stay alive, granting each of you [temporary Stamina](../rule/health/temporary-stamina.md) equal to 10 + your level that lasts until you finish a [respite](../rule/resource/respite.md).
 
-###### Seance
+##### Seance {data-scc="mcdm.heroes.v1/feature.conduit.level-4/seance" data-subclass="death"}
 
 You can commune with a network of spirits. As a [respite](../rule/resource/respite.md) activity, you speak the name of a creature who died and isn't undead. If the creature's spirit is free and willing to speak with you, they appear and you can have a conversation with them. During this time, the creature responds to you as they would have in life. If the creature isn't free or willing to appear, you can speak another name or choose another [respite](../rule/resource/respite.md) activity.
 
-###### Saint's Epiphany
+##### Saint's Epiphany {data-scc="mcdm.heroes.v1/feature.conduit.level-4/saints-epiphany" data-subclass="knowledge"}
 
 At the start of a [respite](../rule/resource/respite.md), you can inspire yourself or another creature taking the same [respite](../rule/resource/respite.md) with divine knowledge. If the target makes a [project roll](../rule/downtime/project-roll.md) during this [respite](../rule/resource/respite.md), they can add 1d10 plus your [Intuition](../rule/character/intuition.md) score to the roll.
 
-###### Windwalk
+##### Windwalk {data-scc="mcdm.heroes.v1/feature.conduit.level-4/windwalk" data-subclass="storm"}
 
 While you have 5 or more [Victories](../rule/resource/victories.md), you can [fly](../movement/fly.md). If you can already [fly](../movement/fly.md), you have a +2 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/character/speed.md) while [flying](../movement/fly.md) instead.
 
-###### Wode Road
+##### Wode Road {data-scc="mcdm.heroes.v1/feature.conduit.level-4/wode-road" data-subclass="nature"}
 
 As a main action, you touch a living tree and make it part of a divine transportation network. You can maintain a number of trees in your network equal to your [Intuition](../rule/character/intuition.md) score. Whenever you touch any tree in your network, you can use a main action to [teleport](../movement/teleport.md) yourself and any willing creatures within 10 squares of you to a tree in your network on the same world. If a tree in your network dies, it is no longer part of the network. You can remove a tree from your network no matter your [distance](../rule/combat/distance.md) from it, including across different worlds (no action required).
 
@@ -2895,7 +2897,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** 13 + I holy damage
 - **17+:** 17 + I holy damage
 
-**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to move this effect to another creature within [distance](../rule/combat/distance.md).
+**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../rule/combat/triggered-action.md) to move this effect to another creature within [distance](../rule/combat/distance.md).
 
 ##### Penance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-5/penance" data-cost="9 Piety"}
 
@@ -2908,9 +2910,9 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 4 corruption damage; I < WEAK, [prone and](../condition/prone.md) can't stand (save ends)
-- **12-16:** 7 corruption damage; I < AVERAGE, [prone and](../condition/prone.md) can't stand (save ends)
-- **17+:** 11 corruption damage; I < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 4 corruption damage; I < WEAK, [prone](../condition/prone.md) and can't stand (save ends)
+- **12-16:** 7 corruption damage; I < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 corruption damage; I < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ##### Sanctuary {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-5/sanctuary" data-cost="9 Piety"}
 
@@ -2994,9 +2996,9 @@ Choose one of your domains. You gain a [heroic ability](../rule/general/heroic-a
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 8 + I damage; A < WEAK, [prone and](../condition/prone.md) [restrained](../condition/restrained.md) (save ends)
-- **12-16:** 12 + I damage; A < AVERAGE, [prone and](../condition/prone.md) [restrained](../condition/restrained.md) (save ends)
-- **17+:** 16 + I damage; A < STRONG, [prone and](../condition/prone.md) [restrained](../condition/restrained.md) (save ends)
+- **≤11:** 8 + I damage; A < WEAK, [prone](../condition/prone.md) and [restrained](../condition/restrained.md) (save ends)
+- **12-16:** 12 + I damage; A < AVERAGE, [prone](../condition/prone.md) and [restrained](../condition/restrained.md) (save ends)
+- **17+:** 16 + I damage; A < STRONG, [prone](../condition/prone.md) and [restrained](../condition/restrained.md) (save ends)
 
 ###### Blessing of the Midday Sun {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/blessing-of-the-midday-sun" data-cost="9 Piety" data-subclass="sun"}
 
@@ -3081,7 +3083,7 @@ Once on each subsequent [turn](../rule/combat/turn.md), you can use a [free mane
 ###### Lightning Lord {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/lightning-lord" data-cost="9 Piety" data-subclass="storm"}
 
 
-*Lightning [bursts](../rule/combat/burst.md) forth from your body in several directions.*
+*Lightning bursts forth from your body in several directions.*
 
 | **Area, Magic**                    |               **[Main action](../rule/combat/turn.md)** |
 |------------------------------------|------------------------------:|
@@ -3117,9 +3119,9 @@ Once on each subsequent [turn](../rule/combat/turn.md), you can use a [free mane
 
 **[Power Roll](../rule/dice/power-roll.md) + [Intuition](../rule/character/intuition.md):**
 
-- **≤11:** 5 damage; M < WEAK, [prone and](../condition/prone.md) can't stand (save ends)
-- **12-16:** 8 damage; M < AVERAGE, [prone and](../condition/prone.md) can't stand (save ends)
-- **17+:** 11 damage; M < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 5 damage; M < WEAK, [prone](../condition/prone.md) and can't stand (save ends)
+- **12-16:** 8 damage; M < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ###### Your Story Ends Here {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-6/your-story-ends-here" data-cost="9 Piety" data-subclass="fate"}
 
@@ -3162,18 +3164,18 @@ Choose one of your domains. You gain a domain feature for that domain, as shown 
 
 | Domain     | Feature                      |
 |------------|------------------------------|
-| Creation   | [Divine Quartermaster](../feature/censor/level-7/divine-quartermaster.md)         |
-| Death      | [Word of Death Deferred](../feature/censor/level-7/word-of-death-deferred.md)       |
-| Fate       | [Word of Fate Denied](../feature/censor/level-7/word-of-fate-denied.md)          |
-| Knowledge  | Gods' Library                |
-| Life       | [Font of Grace](../feature/censor/level-7/font-of-grace.md)                |
-| Love       | [Covenant of the Heart](../feature/censor/level-7/covenant-of-the-heart.md)        |
-| Nature     | Nature's Bounty              |
-| Protection | [Blessing of Iron](../feature/censor/level-7/blessing-of-iron.md)             |
+| Creation   | [Divine Quartermaster](../feature/conduit/level-7/divine-quartermaster.md)         |
+| Death      | [Word of Death Deferred](../feature/conduit/level-7/word-of-death-deferred.md)       |
+| Fate       | [Word of Fate Denied](../feature/conduit/level-7/word-of-fate-denied.md)          |
+| Knowledge  | [Gods' Library](../feature/conduit/level-7/gods-library.md)                |
+| Life       | [Font of Grace](../feature/conduit/level-7/font-of-grace.md)                |
+| Love       | [Covenant of the Heart](../feature/conduit/level-7/covenant-of-the-heart.md)        |
+| Nature     | [Nature's Bounty](../feature/conduit/level-7/natures-bounty.md)              |
+| Protection | [Blessing of Iron](../feature/conduit/level-7/blessing-of-iron.md)             |
 | Storm      | [Thunderstruck](../feature/conduit/level-7/thunderstruck.md)                |
-| Sun        | [Light of the Burning Sun](../feature/censor/level-7/light-of-the-burning-sun.md)     |
-| Trickery   | [Trinity of Trickery](../feature/ability/censor/level-7/trinity-of-trickery.md)          |
-| War        | [Your Triumphs Are Remembered](../feature/censor/level-7/your-triumphs-are-remembered.md) |
+| Sun        | [Light of the Burning Sun](../feature/conduit/level-7/light-of-the-burning-sun.md)     |
+| Trickery   | [Trinity of Trickery](../feature/ability/conduit/level-7/trinity-of-trickery.md)          |
+| War        | [Your Triumphs Are Remembered](../feature/conduit/level-7/your-triumphs-are-remembered.md) |
 
 ##### Blessing of Iron {data-scc="mcdm.heroes.v1/feature.conduit.level-7/blessing-of-iron" data-subclass="protection"}
 
@@ -3181,7 +3183,7 @@ The gods send divine favor to you and your allies. While you are not [dying](../
 
 ##### Covenant of the Heart {data-scc="mcdm.heroes.v1/feature.conduit.level-7/covenant-of-the-heart" data-subclass="love"}
 
-You can maintain bonds with up to three willing creatures using your Invocation of the Heart feature. Additionally, you have the following ability.
+You can maintain bonds with up to three willing creatures using your [Invocation of the Heart](../feature/conduit/level-4/invocation-of-the-heart.md) feature. Additionally, you have the following ability.
 
 ###### Guided to Your Side {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-7/guided-to-your-side" data-subclass="love"}
 
@@ -3192,7 +3194,7 @@ You can maintain bonds with up to three willing creatures using your Invocation 
 |--------------------|--------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self and each ally** |
 
-**Effect:** Each target is [teleport](../movement/teleport.md)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your Invocation of the Heart feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
+**Effect:** Each target is [teleported](../movement/teleport.md) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../feature/conduit/level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
 
 ##### Divine Quartermaster {data-scc="mcdm.heroes.v1/feature.conduit.level-7/divine-quartermaster" data-subclass="creation"}
 
@@ -3239,17 +3241,17 @@ You have the following ability.
 |--------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self or one ally** |
 
-**Effect:** You create two illusory duplicates of the target, which appear anywhere within [distance](../rule/combat/distance.md). These duplicates last until the end of the encounter. On each of their [turns](../rule/combat/turn.md), the target can move each duplicate up to their [speed](../rule/character/speed.md). If the target is targeted by an ability, they can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to switch places with a duplicate within their [line of effect](../rule/combat/line-of-effect.md), making the duplicate the target of the ability instead. When either duplicate takes damage, it is destroyed.
+**Effect:** You create two illusory duplicates of the target, which appear anywhere within [distance](../rule/combat/distance.md). These duplicates last until the end of the encounter. On each of their [turns](../rule/combat/turn.md), the target can move each duplicate up to their [speed](../rule/character/speed.md). If the target is targeted by an ability, they can use a free [triggered action](../rule/combat/triggered-action.md) to switch places with a duplicate within their [line of effect](../rule/combat/line-of-effect.md), making the duplicate the target of the ability instead. When either duplicate takes damage, it is destroyed.
 
 ##### Word of Death Deferred {data-scc="mcdm.heroes.v1/feature.conduit.level-7/word-of-death-deferred" data-subclass="death"}
 
-You can stop death from taking your allies. When an ally within [distance](../rule/combat/distance.md) of your [Healing Grace](../feature/ability/conduit/level-1/healing-grace.md) ability dies and you are not [dying](../rule/health/dying.md), you can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to instead have that ally fall unconscious until they regain [Stamina](../rule/health/stamina.md).
+You can stop death from taking your allies. When an ally within [distance](../rule/combat/distance.md) of your [Healing Grace](../feature/ability/conduit/level-1/healing-grace.md) ability dies and you are not [dying](../rule/health/dying.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to instead have that ally fall unconscious until they regain [Stamina](../rule/health/stamina.md).
 
 Additionally, your abilities deal an extra 5 damage to [winded](../rule/health/winded.md) creatures.
 
 ##### Word of Fate Denied {data-scc="mcdm.heroes.v1/feature.conduit.level-7/word-of-fate-denied" data-subclass="fate"}
 
-When an ally within 10 squares takes damage that would leave them [dying](../rule/health/dying.md), you can use a free [triggered action](../feature/conduit/level-1/triggered-action.md) to make yourself or another willing creature within 10 squares of you the target of the triggering damage instead. The creature you choose takes the damage and suffers any effects associated with it, and that damage can't be reduced in any way.
+When an ally within 10 squares takes damage that would leave them [dying](../rule/health/dying.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to make yourself or another willing creature within 10 squares of you the target of the triggering damage instead. The creature you choose takes the damage and suffers any effects associated with it, and that damage can't be reduced in any way.
 
 ##### Your Triumphs Are Remembered {data-scc="mcdm.heroes.v1/feature.conduit.level-7/your-triumphs-are-remembered" data-subclass="war"}
 
@@ -3280,7 +3282,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |--------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Self or one ally** |
 
-**Effect:** The target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they [are prone](../condition/prone.md). Additionally, at the start of each of their [turns](../rule/combat/turn.md) until the end of the encounter or until they are [dying](../rule/health/dying.md), the target gains 3 [surges](../rule/resource/surge.md).
+**Effect:** The target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they are [prone](../condition/prone.md). Additionally, at the start of each of their [turns](../rule/combat/turn.md) until the end of the encounter or until they are [dying](../rule/health/dying.md), the target gains 3 [surges](../rule/resource/surge.md).
 
 ##### Blessing of Steel {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-8/blessing-of-steel" data-cost="11 Piety"}
 
@@ -3451,7 +3453,7 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../r
 |--------------------|-------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**   | **🎯 Four allies** |
 
-**Effect:** You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they [are prone](../condition/prone.md).
+**Effect:** You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../rule/general/saving-throw.md) or that end at the end of their [turn](../rule/combat/turn.md), and can stand up if they are [prone](../condition/prone.md).
 
 ###### Righteous Phalanx {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/righteous-phalanx" data-cost="11 Piety" data-subclass="war"}
 
@@ -3482,7 +3484,7 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../r
 ###### Thorn Cage {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/thorn-cage" data-cost="11 Piety" data-subclass="nature"}
 
 
-*Vines [burst](../rule/combat/burst.md) forth from the ground and bind your foe, slowly closing around them.*
+*Vines burst forth from the ground and bind your foe, slowly closing around them.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md)**  |     **[Main action](../rule/combat/turn.md)** |
 |----------------------------|--------------------:|
@@ -3496,10 +3498,10 @@ Additionally, you can use a maneuver to move the dragon up to their [speed](../r
 
 **Effect:** While [restrained](../condition/restrained.md) this way, the target takes 10 damage at the start of each of your [turns](../rule/combat/turn.md).
 
-###### Word of Final Redemption {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/word-of-final-redemption" data-cost="11 Piety" data-subclass="death"}
+###### Word of Final Redemption {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-9/word-of-final-redemption" data-cost="11 Piety" data-subclass="death" data-subtype="triggered"}
 
 
-*Your death will fuel our [victory](../rule/resource/victories.md).*
+*Your death will fuel our victory.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md)**  |  **Free [triggered](../rule/combat/triggered-action.md)** |
 |--------------------|--------------------:|
@@ -3532,7 +3534,7 @@ As a 10th-level [conduit](../class/conduit.md), you gain the following features.
 
 #### Avatar {data-scc="mcdm.heroes.v1/feature.conduit.level-10/avatar"}
 
-You are now an [avatar](../feature/conduit/level-10/avatar.md) of your god! When you use your Prayer feature, you can be affected by up to three prayers at once, and you can change all those prayers and your ward as a [respite](../rule/resource/respite.md) activity. You can also use a maneuver to activate one of your domain effects (see [Domain Piety and Effects](../feature/conduit/level-1/domain-piety-and-effects.md)) without needing to pray.
+You are now an avatar of your god! When you use your Prayer feature, you can be affected by up to three prayers at once, and you can change all those prayers and your ward as a [respite](../rule/resource/respite.md) activity. You can also use a maneuver to activate one of your domain effects (see [Domain Piety and Effects](../feature/conduit/level-1/domain-piety-and-effects.md)) without needing to pray.
 
 Additionally, whenever you take a [respite](../rule/resource/respite.md), you can open a portal to rest in the presence of your deity and bring along any allies. When you do, you can ask your deity three questions, which the Director must answer honestly if your deity knows the answers (though they might answer cryptically or incompletely). When you finish your [respite](../rule/resource/respite.md), you and your allies can appear at any location in the timescape where someone worships your deity.
 
@@ -3564,7 +3566,7 @@ You gain one skill of your choice.
 
 Air for movement. Earth for permanence. Fire for destruction. Water for change. Green for growth. Rot for death. Void for the mystery that which cannot be known. Years of study and practice and poring over tomes brought you the revelations that allow you to manipulate these building blocks of reality. Now you use your mastery of the seven elements to destroy, create, and warp the world with magic.
 
-**As an [elementalist](../class/elementalist.md), you can unleash your wrath across a field of foes, debilitate enemies, ward yourself and allies, manipulate terrain, warp space, and more. Your [elemental specialization](../feature/elementalist/level-1/elemental-specialization.md) determines which of these [talents](../class/talent.md) you excel at.**
+**As an [elementalist](../class/elementalist.md), you can unleash your wrath across a field of foes, debilitate enemies, ward yourself and allies, manipulate terrain, warp space, and more. Your [elemental specialization](../feature/elementalist/level-1/elemental-specialization.md) determines which of these talents you excel at.**
 
 > "Understanding the mystery, requires ignorance of the mystery."
 >
@@ -3616,7 +3618,7 @@ As a 1st-level [elementalist](../class/elementalist.md), you gain the following 
 
 Through your studies, you know and can manipulate the seven primal elements of the timescape:
 
-- **Air** is the element of movement. Air abilities allow you to manipulate [speed](../rule/character/speed.md), quickness, flight, and breath.
+- **Air** is the element of movement. Air abilities allow you to manipulate speed, quickness, flight, and breath.
 - **Earth** is the element of permanence. Earth abilities bolster your body and grant the power to permanently create and shape physical terrain.
 - **Fire** is the element of destruction. Fire abilities devastate enemies and melt objects to slag.
 - **Green** is the element of creation and growth. Green abilities make and manipulate plants, fungi, and other forms of life to hamper foes and nourish your allies.
@@ -3793,7 +3795,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 | Green           | [Breath of Dawn Remembered](../feature/ability/elementalist/level-1/breath-of-dawn-remembered.md) |
 | Void            | [Subtle Relocation](../feature/ability/elementalist/level-1/subtle-relocation.md)         |
 
-###### Breath of Dawn Remembered {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/breath-of-dawn-remembered" data-subclass="green"}
+###### Breath of Dawn Remembered {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/breath-of-dawn-remembered" data-subclass="green" data-subtype="triggered"}
 
 
 *The power you channel grants the ability to get back in the fight.*
@@ -3808,7 +3810,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 
 **Spend 1+ Essence:** The target can spend an additional [Recovery](../rule/health/recoveries.md) for each essence spent.
 
-###### Explosive Assistance {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/explosive-assistance" data-subclass="fire"}
+###### Explosive Assistance {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/explosive-assistance" data-subclass="fire" data-subtype="triggered"}
 
 
 *You add a little magic to an ally's aggression at just the right time.*
@@ -3817,13 +3819,13 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 |--------------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**         | **🎯 Self or one ally** |
 
-**Trigger:** The target [force move](../movement/forced-movement.md)s a creature or object. 
+**Trigger:** The target [force moves](../movement/forced-movement.md) a creature or object. 
 
 **Effect:** The [forced movement](../movement/forced-movement.md) [distance](../rule/combat/distance.md) gains a [bonus](../rule/dice/bonuses-and-penalties.md) equal to your [Reason](../rule/character/reason.md) score.
 
 **Spend 1 Essence:** The [forced movement](../movement/forced-movement.md) [distance](../rule/combat/distance.md) gains a [bonus](../rule/dice/bonuses-and-penalties.md) equal to twice your [Reason](../rule/character/reason.md) score instead.
 
-###### Skin Like Castle Walls {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/skin-like-castle-walls" data-subclass="earth"}
+###### Skin Like Castle Walls {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/skin-like-castle-walls" data-subclass="earth" data-subtype="triggered"}
 
 
 *You cover yourself or an ally in protective stone.*
@@ -3838,7 +3840,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 
 **Spend 1 Essence:** If the damage has any [potency](../rule/character/potency.md) effects associated with it, the [potency](../rule/character/potency.md) is reduced by 1 for the target.
 
-###### Subtle Relocation {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/subtle-relocation" data-subclass="void"}
+###### Subtle Relocation {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/subtle-relocation" data-subclass="void" data-subtype="triggered"}
 
 
 *You call on the void to swallow and spit out an ally.*
@@ -3907,7 +3909,7 @@ Your understanding of elemental magic grants you unique abilities, letting you d
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Bifurcated Incineration](../feature/ability/elementalist/level-1/bifurcated-incineration.md), [Viscous Fire](../feature/ability/elementalist/level-1/viscous-fire.md).)
 
-###### Afflict a Bountiful Decay {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/afflict-a-bountiful-decay"}
+###### Afflict a Bountiful Decay {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/afflict-a-bountiful-decay" data-subtype="signature"}
 
 
 *Your curse causes your foe's flesh to rot off as spores that aid your allies.*
@@ -3924,7 +3926,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** Choose yourself or one ally within [distance](../rule/combat/distance.md). That character can end one effect on them that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of their [turn](../rule/combat/turn.md).
 
-###### Bifurcated Incineration {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/bifurcated-incineration"}
+###### Bifurcated Incineration {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/bifurcated-incineration" data-subtype="signature"}
 
 
 *Two jets of flame lance out at your command.*
@@ -3939,7 +3941,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 4 fire damage
 - **17+:** 6 fire damage
 
-###### Grasp of Beyond {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/grasp-of-beyond"}
+###### Grasp of Beyond {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/grasp-of-beyond" data-subtype="signature"}
 
 
 *You absorb the life energy of another creature and use it to [teleport](../movement/teleport.md).*
@@ -3956,7 +3958,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [teleport](../movement/teleport.md) up to a number of squares equal to your [Reason](../rule/character/reason.md) score.
 
-###### The Green Within, the Green Without {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/the-green-within-the-green-without"}
+###### The Green Within, the Green Without {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/the-green-within-the-green-without" data-subtype="signature"}
 
 
 *Whipping vines erupt from a foe's body to grasp at another close by.*
@@ -3973,7 +3975,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You [slide](../movement/forced-movement.md) one creature within 10 squares of the target up to 2 squares.
 
-###### Meteoric Introduction {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/meteoric-introduction"}
+###### Meteoric Introduction {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/meteoric-introduction" data-subtype="signature"}
 
 
 *You give your enemy a gentle tap-like an asteroid impact.*
@@ -3988,7 +3990,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + R damage; [push](../movement/forced-movement.md) 3
 - **17+:** 8 + R damage; [push](../movement/forced-movement.md) 4
 
-###### Ray of Agonizing Self-Reflection {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/ray-of-agonizing-self-reflection"}
+###### Ray of Agonizing Self-Reflection {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/ray-of-agonizing-self-reflection" data-subtype="signature"}
 
 
 *You inflict pain and doubt in equal measure.*
@@ -4003,7 +4005,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 4 + R corruption damage; R < AVERAGE, [slowed](../condition/slowed.md) (save ends)
 - **17+:** 6 + R corruption damage; R < STRONG, [slowed](../condition/slowed.md) (save ends)
 
-###### Unquiet Ground {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/unquiet-ground"}
+###### Unquiet Ground {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/unquiet-ground" data-subtype="signature"}
 
 
 *A sudden storm of detritus assaults your foes and leaves them struggling to move.*
@@ -4020,7 +4022,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** The ground beneath the area is [difficult terrain](../movement/difficult-terrain.md) for enemies.
 
-###### Viscous Fire {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/viscous-fire"}
+###### Viscous Fire {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/viscous-fire" data-subtype="signature"}
 
 
 *A jet of heavy fire erupts where you strike.*
@@ -4107,7 +4109,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 - **≤11:** 3 damage
 - **12-16:** 5 damage
-- **17+:** 8 damage; M < STRONG[, prone](../condition/prone.md)
+- **17+:** 8 damage; M < STRONG, [prone](../condition/prone.md)
 
 **Effect:** You must be touching the ground to use this ability. Additionally, you can choose a square of ground in the area that is unoccupied or is occupied by you or any ally. A pillar of earth rises out of the ground in that square, with a height in squares up to your [Reason](../rule/character/reason.md) score. The pillar can't collide with any creatures or objects, nor can it force creatures raised by it to collide with other creatures or objects.
 
@@ -4214,13 +4216,13 @@ At the start of a combat encounter, you gain a number of [surges](../rule/resour
 
 ##### Disciple of the Green {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/disciple-of-the-green"}
 
-You can use a maneuver to shapeshift into a type of creature on the Green Animal Forms table. While in [animal form](../complication/animal-form.md), you can speak, and you use your [Reason](../rule/character/reason.md) score to make [melee](../rule/combat/melee.md) [free strikes](../feature/common/main-actions/free-strike.md). Your statistics stay the same except as noted on the table.
+You can use a maneuver to shapeshift into a type of creature on the Green Animal Forms table. While in animal form, you can speak, and you use your [Reason](../rule/character/reason.md) score to make [melee](../rule/combat/melee.md) [free strikes](../feature/common/main-actions/free-strike.md). Your statistics stay the same except as noted on the table.
 
 Each form has a prerequisite level that you must attain before you can adopt it. Some animal forms grant you [temporary Stamina](../rule/health/temporary-stamina.md). You lose this [temporary Stamina](../rule/health/temporary-stamina.md) when you revert back to your true form.
 
-You choose a specific animal and appearance while in [animal form](../complication/animal-form.md). For example, if you become a rodent, you might become a mouse, a rat, a shrew, or any other [size](../rule/character/size.md) 1T animal who fits the rodent type. When you take on an [animal form](../complication/animal-form.md), your equipment either melds into your new form or falls undamaged to the ground (your choice). When you return to your true form, any melded gear reappears on your person.
+You choose a specific animal and appearance while in animal form. For example, if you become a rodent, you might become a mouse, a rat, a shrew, or any other [size](../rule/character/size.md) 1T animal who fits the rodent type. When you take on an animal form, your equipment either melds into your new form or falls undamaged to the ground (your choice). When you return to your true form, any melded gear reappears on your person.
 
-You can revert back to your true form as a maneuver. You can't enter an [animal form](../complication/animal-form.md) unless you are in your true form. When you are [dying](../rule/health/dying.md), you revert to your true form and can't [turn](../rule/combat/turn.md) back into an animal until you are no longer [dying](../rule/health/dying.md).
+You can revert back to your true form as a maneuver. You can't enter an animal form unless you are in your true form. When you are [dying](../rule/health/dying.md), you revert to your true form and can't turn back into an animal until you are no longer [dying](../rule/health/dying.md).
 
 ###### Green Animal Forms Table
 
@@ -4260,9 +4262,9 @@ You have the following ability.
 |-------------------------|---------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**        | **🎯 Special** |
 
-**Effect:** You open two [size](../rule/character/size.md) 1 portals in unoccupied spaces within [distance](../rule/combat/distance.md), which last until you move beyond [distance](../rule/combat/distance.md) from any portal, end the effect as a maneuver, or are [dying](../rule/health/dying.md). Each portal must be placed at a height of no more than 1 square above the ground. When you or any ally touch a portal, that creature can choose to be instantly [teleport](../movement/teleport.md)ed to an unoccupied space of their choice [adjacent](../rule/combat/adjacent.md) to the other portal. If an enemy is force moved into a portal, their [forced movement](../movement/forced-movement.md) ends and they emerge from the other portal in an unoccupied space chosen by the creature who force moved them.
+**Effect:** You open two [size](../rule/character/size.md) 1 portals in unoccupied spaces within [distance](../rule/combat/distance.md), which last until you move beyond [distance](../rule/combat/distance.md) from any portal, end the effect as a maneuver, or are [dying](../rule/health/dying.md). Each portal must be placed at a height of no more than 1 square above the ground. When you or any ally touch a portal, that creature can choose to be instantly [teleported](../movement/teleport.md) to an unoccupied space of their choice [adjacent](../rule/combat/adjacent.md) to the other portal. If an enemy is force moved into a portal, their [forced movement](../movement/forced-movement.md) ends and they emerge from the other portal in an unoccupied space chosen by the creature who force moved them.
 
-At the start of each of your [turns](../rule/combat/turn.md) while the portals are active, you can open a new portal connected to the others. If three or more portals are present, you and your allies choose which portal to emerge from when entering a portal, and a creature who [force move](../movement/forced-movement.md)s an enemy into a portal chooses that enemy's destination portal.
+At the start of each of your [turns](../rule/combat/turn.md) while the portals are active, you can open a new portal connected to the others. If three or more portals are present, you and your allies choose which portal to emerge from when entering a portal, and a creature who [force moves](../movement/forced-movement.md) an enemy into a portal chooses that enemy's destination portal.
 
 #### New 5-Essence Ability {data-scc="mcdm.heroes.v1/feature.elementalist.level-2/new-5-essence-ability"}
 
@@ -4311,7 +4313,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-------------------------------|------------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**              | **🎯 Self or one ally** |
 
-**Effect:** The target is [teleport](../movement/teleport.md)ed to another space within [distance](../rule/combat/distance.md). Make a [power roll](../rule/dice/power-roll.md) that affects each enemy [adjacent](../rule/combat/adjacent.md) to the target's new space.
+**Effect:** The target is [teleported](../movement/teleport.md) to another space within [distance](../rule/combat/distance.md). Make a [power roll](../rule/dice/power-roll.md) that affects each enemy [adjacent](../rule/combat/adjacent.md) to the target's new space.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
@@ -4529,7 +4531,7 @@ Your [elemental specialization](../feature/elementalist/level-1/elemental-specia
 
 ##### Hide of Tenfold Shields {data-scc="mcdm.heroes.v1/feature.elementalist.level-5/hide-of-tenfold-shields" data-subclass="green"}
 
-Your animal forms become hardier. You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your level when you enter an [animal form](../complication/animal-form.md) in combat, which is added to any [temporary Stamina](../rule/health/temporary-stamina.md) provided by the [animal form](../complication/animal-form.md).
+Your animal forms become hardier. You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your level when you enter an [animal form](../feature/elementalist/level-2/disciple-of-the-green.md) in combat, which is added to any [temporary Stamina](../rule/health/temporary-stamina.md) provided by the [animal form](../feature/elementalist/level-2/disciple-of-the-green.md).
 
 Additionally, an [adjacent](../rule/combat/adjacent.md) ally can use a maneuver to pet you. If they do so, you can lose [temporary Stamina](../rule/health/temporary-stamina.md) down to a minimum of 0. The ally gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to the amount you lost.
 
@@ -4695,7 +4697,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** You [teleport](../movement/teleport.md) the target up to 6 squares.
 - **17+:** You [teleport](../movement/teleport.md) the target up to 8 squares.
 
-**Effect:** If the target is [teleport](../movement/teleport.md)ed to a space where they would fall, they immediately do so, treating the fall as if their [Agility](../rule/character/agility.md) score were 0. The target takes fire damage from the fall, and each enemy within 3 squares of where they land takes the same amount of fire damage. The ground within 3 squares of where the target lands is [difficult terrain](../movement/difficult-terrain.md).
+**Effect:** If the target is [teleported](../movement/teleport.md) to a space where they would fall, they immediately do so, treating the fall as if their [Agility](../rule/character/agility.md) score were 0. The target takes fire damage from the fall, and each enemy within 3 squares of where they land takes the same amount of fire damage. The ground within 3 squares of where the target lands is [difficult terrain](../movement/difficult-terrain.md).
 
 ##### The Wode Remembers and Returns {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-6/the-wode-remembers-and-returns" data-cost="9 Essence"}
 
@@ -4761,9 +4763,9 @@ Additionally, your [Mantle of Essence](../feature/elementalist/level-4/mantle-of
 
 ##### Chimeric Manifestation {data-scc="mcdm.heroes.v1/feature.elementalist.level-8/chimeric-manifestation" data-subclass="green"}
 
-Nature isn't static and unchanging, and neither are you. You can enter or exit your [animal form](../complication/animal-form.md) as a [free maneuver](../rule/combat/free-maneuver.md) the first time you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature on your [turn](../rule/combat/turn.md).
+Nature isn't static and unchanging, and neither are you. You can enter or exit your [animal form](../feature/elementalist/level-2/disciple-of-the-green.md) as a [free maneuver](../rule/combat/free-maneuver.md) the first time you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature on your [turn](../rule/combat/turn.md).
 
-Additionally, whenever you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature, you can select an additional [animal form](../complication/animal-form.md) and gain the positive benefits from both forms. You can choose the size of either animal, and if both animal forms grant you the same benefit, you can choose whichever you prefer. You gain the highest [speed](../rule/character/speed.md) between the two animal forms and have all types of movement from both forms.
+Additionally, whenever you use your [Disciple of the Green](../feature/elementalist/level-2/disciple-of-the-green.md) feature, you can select an additional [animal form](../feature/elementalist/level-2/disciple-of-the-green.md) and gain the positive benefits from both forms. You can choose the size of either animal, and if both animal forms grant you the same benefit, you can choose whichever you prefer. You gain the highest [speed](../rule/character/speed.md) between the two animal forms and have all types of movement from both forms.
 
 You can only combine animal forms whose levels add up to 12 or less. For example, you can combine a shark (8th level) with a horse (4th level), but you can't combine a shark with a bear (5th level).
 
@@ -4780,7 +4782,7 @@ You have the following ability.
 ###### Summon Source of Earth {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-8/summon-source-of-earth" data-subclass="earth"}
 
 
-*The ground rumbles as an elemental [bursts](../rule/combat/burst.md) forth, ready to serve.*
+*The ground rumbles as an elemental bursts forth, ready to serve.*
 
 | **Earth, Magic, [Ranged](../rule/combat/ranged.md)** | **[Main action](../rule/combat/turn.md)** |
 |--------------------------|----------------:|
@@ -4837,7 +4839,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |--------------------------|----------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10**         |  **🎯 Special** |
 
-**Effect:** A [size](../rule/character/size.md) 5 tree appears in an unoccupied space within [distance](../rule/combat/distance.md). The tree has 100 [Stamina](../rule/health/stamina.md) and can't be [force moved](../movement/forced-movement.md). You and any ally can touch the tree to use the [Catch Breath](../feature/common/maneuvers/catch-breath.md) maneuver as a [free maneuver](../rule/combat/free-maneuver.md). Additionally, when you start your [turn](../rule/combat/turn.md) with [line of effect](../rule/combat/line-of-effect.md) to the tree, you can end one effect on yourself that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of your [turn](../rule/combat/turn.md), or you can stand up if you [are prone](../condition/prone.md). Each ally within [distance](../rule/combat/distance.md) also gains this benefit.
+**Effect:** A [size](../rule/character/size.md) 5 tree appears in an unoccupied space within [distance](../rule/combat/distance.md). The tree has 100 [Stamina](../rule/health/stamina.md) and can't be [force moved](../movement/forced-movement.md). You and any ally can touch the tree to use the [Catch Breath](../feature/common/maneuvers/catch-breath.md) maneuver as a [free maneuver](../rule/combat/free-maneuver.md). Additionally, when you start your [turn](../rule/combat/turn.md) with [line of effect](../rule/combat/line-of-effect.md) to the tree, you can end one effect on yourself that is ended by a [saving throw](../rule/general/saving-throw.md) or that ends at the end of your [turn](../rule/combat/turn.md), or you can stand up if you are [prone](../condition/prone.md). Each ally within [distance](../rule/combat/distance.md) also gains this benefit.
 
 Each enemy who ends their [turn](../rule/combat/turn.md) within 3 squares of the tree is [restrained](../condition/restrained.md) until the end of their next [turn](../rule/combat/turn.md). A creature [restrained](../condition/restrained.md) this way can use a main action to end the effect early.
 
@@ -4880,11 +4882,11 @@ Each enemy who ends their [turn](../rule/combat/turn.md) within 3 squares of the
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
-- **≤11:** M < WEAK[, prone](../condition/prone.md)
-- **12-16:** M < AVERAGE[, prone](../condition/prone.md)
-- **17+:** M < STRONG[, prone](../condition/prone.md)
+- **≤11:** M < WEAK, [prone](../condition/prone.md)
+- **12-16:** M < AVERAGE, [prone](../condition/prone.md)
+- **17+:** M < STRONG, [prone](../condition/prone.md)
 
-**Effect:** You create a fissure in the ground [adjacent](../rule/combat/adjacent.md) to you that is a 10 x 2 line and 6 squares deep. Each creature in the area who [is prone](../condition/prone.md) and [size](../rule/character/size.md) 2 or smaller falls in. Other creatures can enter the fissure or can [shift](../movement/shifting.md) to the nearest unoccupied space of their choice outside it.
+**Effect:** You create a fissure in the ground [adjacent](../rule/combat/adjacent.md) to you that is a 10 x 2 line and 6 squares deep. Each creature in the area who is [prone](../condition/prone.md) and [size](../rule/character/size.md) 2 or smaller falls in. Other creatures can enter the fissure or can [shift](../movement/shifting.md) to the nearest unoccupied space of their choice outside it.
 
 ### 9th-Level Features
 
@@ -5025,7 +5027,7 @@ You gain one skill of your choice.
 
 ## Fury {data-scc="mcdm.heroes.v1/class/fury"}
 
-You do not temper the heat of battle within you. You unleash it! Your experience in the wild taught you the secrets of predators, and now, like the raptor, the [panther](../kit/panther.md), the wolf, you channel [unfettered](../feature/fury/level-5/unfettered.md) anger into martial prowess. Primordial Chaos is your ally. Let others use finesse to clean up the wreckage left in your wake.
+You do not temper the heat of battle within you. You unleash it! Your experience in the wild taught you the secrets of predators, and now, like the raptor, the panther, the wolf, you channel unfettered anger into martial prowess. Primordial Chaos is your ally. Let others use finesse to clean up the wreckage left in your wake.
 
 **As a [fury](../class/fury.md), you devastate foes with overwhelming might, hurl yourself and enemies around the battlefield, and grow stronger as your ferocity increases. Nature has no concept of fairness—and neither do you.**
 
@@ -5059,7 +5061,7 @@ You do not temper the heat of battle within you. You unleash it! Your experience
 
 | Level | Features                                                                                                                        | Abilities                 | Aspect Abilities |
 |-------|---------------------------------------------------------------------------------------------------------------------------------|---------------------------|------------------|
-| 1st   | [Primordial Aspect](../feature/fury/level-1/primordial-aspect.md), [Ferocity](../feature/fury/level-1/ferocity.md), [Growing Ferocity](../feature/fury/boren/growing-ferocity.md), [Aspect Features](../feature/fury/level-1/1st-level-aspect-features.md), [Aspect Triggered Action](../feature/fury/level-1/aspect-triggered-action.md), [Mighty Leaps](../feature/fury/level-1/mighty-leaps.md), [Fury Abilities](../feature/fury/level-1/fury-abilities.md)           | Signature, 3, 5           | -                |
+| 1st   | [Primordial Aspect](../feature/fury/level-1/primordial-aspect.md), [Ferocity](../feature/fury/level-1/ferocity.md), [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md), [Aspect Features](../feature/fury/level-1/1st-level-aspect-features.md), [Aspect Triggered Action](../feature/fury/level-1/aspect-triggered-action.md), [Mighty Leaps](../feature/fury/level-1/mighty-leaps.md), [Fury Abilities](../feature/fury/level-1/fury-abilities.md)           | Signature, 3, 5           | -                |
 | 2nd   | [Perk](../feature/fury/level-2/perk.md), [Aspect Feature](../feature/fury/level-2/2nd-level-aspect-feature.md), [Aspect Ability](../feature/fury/level-2/2nd-level-aspect-ability.md)                                                                                            | Signature, 3, 5           | 5                |
 | 3rd   | [Aspect Feature](../feature/fury/level-3/3rd-level-aspect-feature.md), [7-Ferocity Ability](../feature/fury/level-3/7-ferocity-ability.md)                                                                                              | Signature, 3, 5, 7        | 5                |
 | 4th   | [Characteristic Increase](../feature/fury/level-4/characteristic-increase.md), [Damaging Ferocity](../feature/fury/level-4/damaging-ferocity.md), [Growing Ferocity Improvement](../feature/fury/level-4/growing-ferocity-improvement.md), [Perk](../feature/fury/level-4/perk.md), [Primordial Attunement](../feature/fury/level-4/primordial-attunement.md), [Primordial Strike](../feature/fury/level-4/primordial-strike.md), [Skill](../feature/fury/level-4/skill.md) | Signature, 3, 5, 7        | 5                |
@@ -5110,7 +5112,7 @@ When you use an ability outside of combat that lets you spend unlimited ferocity
 
 You gain certain benefits in combat based on the amount of ferocity you have (see 1st-Level Aspect Features for details). These benefits last until the end of your [turn](../rule/combat/turn.md), even if a benefit would become unavailable to you because of the amount of ferocity you spend during your [turn](../rule/combat/turn.md).
 
-Some [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) benefits can be applied only if you are a specific level or higher, with the level of those benefits noted in the various [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) tables in this section.
+Some [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) benefits can be applied only if you are a specific level or higher, with the level of those benefits noted in the various [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) tables in this section.
 
 ###### Berserker Growing Ferocity Table
 
@@ -5148,7 +5150,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 ##### Beast Shape {data-scc="mcdm.heroes.v1/feature.fury.level-1/beast-shape" data-subclass="stormwight"}
 
-You can use and gain the benefits of a stormwight kit (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)). Your stormwight kit grants you a number of benefits, including benefits tied to your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature.
+You can use and gain the benefits of a stormwight kit (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)). Your stormwight kit grants you a number of benefits, including benefits tied to your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature.
 
 ##### Kit {data-scc="mcdm.heroes.v1/feature.fury.level-1/kit"}
 
@@ -5158,13 +5160,13 @@ You can use and gain the benefits of a kit. See Chapter 6: [Kits](kits.md) for m
 
 You are never [surprised](../rule/combat/surprised.md). Additionally, whenever you would [push](../movement/forced-movement.md) a target with [forced movement](../movement/forced-movement.md), you can [slide](../movement/forced-movement.md) them instead.
 
-As your ferocity grows, you gain benefits as noted on the Reaver [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the Reaver [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ##### Primordial Strength {data-scc="mcdm.heroes.v1/feature.fury.level-1/primordial-strength" data-subclass="berserker"}
 
 Whenever you damage an object with a weapon [strike](../rule/combat/strike.md), the [strike](../rule/combat/strike.md) deals extra damage equal to your [Might](../rule/character/might.md) score. Additionally, whenever you [push](../movement/forced-movement.md) another creature into an object, the creature takes extra damage equal to your [Might](../rule/character/might.md) score.
 
-As your ferocity grows, you gain benefits as noted on the Berserker [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the Berserker [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ##### Relentless Hunter {data-scc="mcdm.heroes.v1/feature.fury.level-1/relentless-hunter" data-subclass="stormwight"}
 
@@ -5182,7 +5184,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 | Reaver                   | [Unearthly Reflexes](../feature/ability/fury/level-1/unearthly-reflexes.md) |
 | Stormwight               | [Furious Change](../feature/ability/fury/level-1/furious-change.md)     |
 
-###### Furious Change {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/furious-change" data-subclass="stormwight"}
+###### Furious Change {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/furious-change" data-subclass="stormwight" data-subtype="triggered"}
 
 
 *In your anger, you revert to a more bestial form.*
@@ -5193,11 +5195,11 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 **Trigger:** You lose [Stamina](../rule/health/stamina.md) and are not [dying](../rule/health/dying.md).
 
-**Effect:** You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your [Might](../rule/character/might.md) score and can enter your [animal form](../complication/animal-form.md) or hybrid form.
+**Effect:** You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your [Might](../rule/character/might.md) score and can enter your [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form.
 
 **Spend 1 Ferocity:** If you are not [dying](../rule/health/dying.md), you can spend a [Recovery](../rule/health/recoveries.md).
 
-###### Lines of Force {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/lines-of-force" data-subclass="berserker"}
+###### Lines of Force {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/lines-of-force" data-subclass="berserker" data-subtype="triggered"}
 
 
 *You redirect the energy of motion.*
@@ -5212,7 +5214,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 **Spend 1 Ferocity:** The [forced movement](../movement/forced-movement.md) [distance](../rule/combat/distance.md) gains a [bonus](../rule/dice/bonuses-and-penalties.md) equal to twice your [Might](../rule/character/might.md) score instead.
 
-###### Unearthly Reflexes {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes" data-subclass="reaver"}
+###### Unearthly Reflexes {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes" data-subclass="reaver" data-subtype="triggered"}
 
 
 *You are as elusive as a hummingbird.*
@@ -5239,7 +5241,7 @@ You specialize in dealing massive damage on the battlefield, and have mastered u
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [To the Death](../feature/ability/fury/level-1/to-the-death.md)!)
 
-###### Brutal Slam {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam"}
+###### Brutal Slam {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam" data-subtype="signature"}
 
 
 *The heavy impact of your weapon attacks drives your foes ever back.*
@@ -5254,7 +5256,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 6 + M damage; [push](../movement/forced-movement.md) 2
 - **17+:** 9 + M damage; [push](../movement/forced-movement.md) 4
 
-###### Hit and Run {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/hit-and-run"}
+###### Hit and Run {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/hit-and-run" data-subtype="signature"}
 
 
 *Staying in constant motion helps you slip out of reach after a brutal assault.*
@@ -5271,7 +5273,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** You can [shift](../movement/shifting.md) 1 square.
 
-###### Impaled! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/impaled"}
+###### Impaled! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/impaled" data-subtype="signature"}
 
 
 *You skewer your enemy like a boar upon a spit.*
@@ -5286,7 +5288,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + M damage; M < AVERAGE, [grabbed](../condition/grabbed.md)
 - **17+:** 7 + M damage; M < STRONG, [grabbed](../condition/grabbed.md)
 
-###### To the Death! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/to-the-death"}
+###### To the Death! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/to-the-death" data-subtype="signature"}
 
 
 *Your reckless assault leaves you tactically vulnerable.*
@@ -5615,7 +5617,7 @@ Additionally, you have a [bonus](../rule/dice/bonuses-and-penalties.md) to [stab
 
 You can speak with animals and elementals. Additionally, you automatically sense the presence of animals and elementals within 10 squares of you, even if they are hidden.
 
-When you are in a negotiation with an animal or elemental, you treat your [Renown](../rule/resource/renown.md) as 1 higher than usual. This stacks with the increase to your effective [Renown](../rule/resource/renown.md) in a negotiation with an animal of your type while in [animal form](../complication/animal-form.md) (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)).
+When you are in a negotiation with an animal or elemental, you treat your [Renown](../rule/resource/renown.md) as 1 higher than usual. This stacks with the increase to your effective [Renown](../rule/resource/renown.md) in a negotiation with an animal of your type while in [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md) (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)).
 
 ##### See Through Their Tricks {data-scc="mcdm.heroes.v1/feature.fury.level-3/see-through-their-tricks" data-subclass="reaver"}
 
@@ -5683,7 +5685,7 @@ The first time you take damage each [combat round](../rule/combat/combat-round.m
 
 #### Growing Ferocity Improvement {data-scc="mcdm.heroes.v1/feature.fury.level-4/growing-ferocity-improvement"}
 
-Your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature provides additional benefits when you have 8 or more ferocity.
+Your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature provides additional benefits when you have 8 or more ferocity.
 
 #### Perk {data-scc="mcdm.heroes.v1/feature.fury.level-4/perk"}
 
@@ -5719,7 +5721,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 ##### Bounder {data-scc="mcdm.heroes.v1/feature.fury.level-5/bounder" data-subclass="berserker"}
 
-Your jump [distance](../rule/combat/distance.md) and height double (see Movement Types in Chapter 10: [Combat](combat.md)). Additionally, when you fall, you reduce the effective height of your fall by a number of squares equal to your jump [distance](../rule/combat/distance.md) for the purpose of determining damage and whether you [land prone](../condition/prone.md) (see Falling in Chapter 10). You [are not prone](../condition/prone.md) after falling and landing on another creature.
+Your jump [distance](../rule/combat/distance.md) and height double (see Movement Types in Chapter 10: [Combat](combat.md)). Additionally, when you fall, you reduce the effective height of your fall by a number of squares equal to your jump [distance](../rule/combat/distance.md) for the purpose of determining damage and whether you [land prone](../condition/prone.md) (see Falling in Chapter 10). You are not [prone](../condition/prone.md) after falling and landing on another creature.
 
 ##### Stormborn {data-scc="mcdm.heroes.v1/feature.fury.level-5/stormborn" data-subclass="stormwight"}
 
@@ -5750,7 +5752,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **Effect:** While [slowed](../condition/slowed.md) this way, the target takes 1 damage for every square they move, including from [forced movement](../movement/forced-movement.md).
 
-##### My Turn! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-5/my-turn" data-cost="9 Ferocity"}
+##### My Turn! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-5/my-turn" data-cost="9 Ferocity" data-subtype="triggered"}
 
 
 *You quickly strike back at a foe.*
@@ -5869,10 +5871,10 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-###### Death Strike {data-scc="mcdm.heroes.v1/feature.ability.fury.level-6/death-strike" data-cost="9 Ferocity" data-subclass="reaver"}
+###### Death Strike {data-scc="mcdm.heroes.v1/feature.ability.fury.level-6/death-strike" data-cost="9 Ferocity" data-subclass="reaver" data-subtype="triggered"}
 
 
-*Once you taste your foe's blood, you become more efficient and [turn](../rule/combat/turn.md) every killing blow into an opportunity.*
+*Once you taste your foe's blood, you become more efficient and turn every killing blow into an opportunity.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon** | **Free [triggered](../rule/combat/triggered-action.md)** |
 |---------------------------|-------------------:|
@@ -5955,7 +5957,7 @@ When you gain ferocity at the start of each of your [turns](../rule/combat/turn.
 
 #### Growing Ferocity Improvement {data-scc="mcdm.heroes.v1/feature.fury.level-7/growing-ferocity-improvement"}
 
-Your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature provides additional benefits when you have 10 or more ferocity.
+Your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature provides additional benefits when you have 10 or more ferocity.
 
 #### Skill {data-scc="mcdm.heroes.v1/feature.fury.level-7/skill"}
 
@@ -6028,7 +6030,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Primordial Rage {data-scc="mcdm.heroes.v1/feature.ability.fury.level-8/primordial-rage" data-cost="11 Ferocity"}
 
 
-*Your ferocity manifests into [primordial power](../feature/fury/level-10/primordial-power.md).*
+*Your ferocity manifests into primordial power.*
 
 | **Magic**   | **[Maneuver](../rule/combat/turn.md)** |
 |-------------|-------------:|
@@ -6195,7 +6197,7 @@ Your [Might](../rule/character/might.md) and [Agility](../rule/character/agility
 
 #### Growing Ferocity Improvement {data-scc="mcdm.heroes.v1/feature.fury.level-10/growing-ferocity-improvement"}
 
-Your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature provides additional benefits when you have 12 or more ferocity.
+Your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature provides additional benefits when you have 12 or more ferocity.
 
 #### Perk {data-scc="mcdm.heroes.v1/feature.fury.level-10/perk"}
 
@@ -6244,9 +6246,9 @@ You have the following ability.
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** You can shapeshift into the animal defined by your stormwight kit, into a hybrid form, or back into your true form. While in [animal form](../complication/animal-form.md) or hybrid form, you can speak as you usually do, and you can also speak to animals who share your form. If you are in a negotiation with an animal while in [animal form](../complication/animal-form.md), you treat your [Renown](../rule/resource/renown.md) as 2 higher than usual.
+**Effect:** You can shapeshift into the animal defined by your stormwight kit, into a hybrid form, or back into your true form. While in [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form, you can speak as you usually do, and you can also speak to animals who share your form. If you are in a negotiation with an animal while in [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md), you treat your [Renown](../rule/resource/renown.md) as 2 higher than usual.
 
-**Spend 1 Ferocity:** As a [free maneuver](../rule/combat/free-maneuver.md), you can shapeshift a second time, either into another [animal form](../complication/animal-form.md), into your hybrid form, or back into your true form.
+**Spend 1 Ferocity:** As a [free maneuver](../rule/combat/free-maneuver.md), you can shapeshift a second time, either into another [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md), into your hybrid form, or back into your true form.
 
 ##### Primordial Storm {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/primordial-storm"}
 
@@ -6258,7 +6260,7 @@ You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md
 
 ##### Kit Bonuses {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/kit-bonuses"}
 
-These [bonus](../rule/dice/bonuses-and-penalties.md)es apply in your true form, your [animal form](../complication/animal-form.md), and your hybrid form. See Chapter 6: [Kits](kits.md) for information on [kit bonuses](../feature/fury/boren/kit-bonuses.md).
+These [bonuses](../rule/dice/bonuses-and-penalties.md) apply in your true form, your [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md), and your hybrid form. See Chapter 6: [Kits](kits.md) for information on kit bonuses.
 
 ##### Signature Ability
 
@@ -6266,11 +6268,11 @@ You gain a new [signature ability](../rule/combat/signature-ability.md) from you
 
 ##### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/growing-ferocity"}
 
-Each stormwight kit grants a set of benefits for your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature.
+Each stormwight kit grants a set of benefits for your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature.
 
 #### Boren {data-scc="mcdm.heroes.v1/kit/boren"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a bear, becoming large, durable, and imposing. [Boren](../kit/boren.md) are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
+With this stormwight kit, you channel your primordial ferocity into the form of a bear, becoming large, durable, and imposing. [Boren](../kit/boren.md) are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
 
 ##### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.boren/aspect-benefits"}
 
@@ -6296,7 +6298,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is cold.
 
 ##### Signature Ability
 
-###### Bear Claws {data-scc="mcdm.heroes.v1/feature.ability.boren/bear-claws"}
+###### Bear Claws {data-scc="mcdm.heroes.v1/feature.ability.boren/bear-claws" data-subtype="signature"}
 
 *Attacks with your sharp and deadly claws grab the weak.*
 
@@ -6327,7 +6329,7 @@ As your ferocity grows, you gain benefits as noted on the [Boren](../kit/boren.m
 
 #### Corven {data-scc="mcdm.heroes.v1/kit/corven"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a crow, becoming stealthy and quick. [Corven](../kit/corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
+With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. [Corven](../kit/corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 
 ##### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.corven/aspect-benefits"}
 
@@ -6354,7 +6356,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is fire.
 
 ##### Signature Ability
 
-###### Wing Buffet {data-scc="mcdm.heroes.v1/feature.ability.corven/wing-buffet"}
+###### Wing Buffet {data-scc="mcdm.heroes.v1/feature.ability.corven/wing-buffet" data-subtype="signature"}
 
 *Foes who try to close in around you do so at their peril.*
 
@@ -6372,7 +6374,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is fire.
 
 ##### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.corven/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Corven](../kit/corven.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Corven](../kit/corven.md) [Growing Ferocity](../feature/fury/corven/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ###### Corven Growing Ferocity Table
 
@@ -6387,7 +6389,7 @@ As your ferocity grows, you gain benefits as noted on the [Corven](../kit/corven
 
 #### Raden {data-scc="mcdm.heroes.v1/kit/raden"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a rat, becoming mobile and elusive. [Raden](../kit/raden.md) are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
+With this stormwight kit, you channel your primordial ferocity into the form of a rat, becoming mobile and elusive. [Raden](../kit/raden.md) are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
 
 ##### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.raden/aspect-benefits"}
 
@@ -6414,7 +6416,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is corruption.
 
 ##### Signature Ability
 
-###### Driving Pounce {data-scc="mcdm.heroes.v1/feature.ability.raden/driving-pounce"}
+###### Driving Pounce {data-scc="mcdm.heroes.v1/feature.ability.raden/driving-pounce" data-subtype="signature"}
 
 *Your enemies try in vain to fall back from your pouncing attack.*
 
@@ -6432,7 +6434,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is corruption.
 
 ##### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.raden/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Raden](../kit/raden.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Raden](../kit/raden.md) [Growing Ferocity](../feature/fury/raden/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ###### Raden Growing Ferocity Table
 
@@ -6447,7 +6449,7 @@ As your ferocity grows, you gain benefits as noted on the [Raden](../kit/raden.m
 
 #### Vuken {data-scc="mcdm.heroes.v1/kit/vuken"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a wolf, becoming a fleet-footed hunter. [Vuken](../kit/vuken.md) are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
+With this stormwight kit, you channel your primordial ferocity into the form of a wolf, becoming a fleet-footed hunter. [Vuken](../kit/vuken.md) are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
 
 ##### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.vuken/aspect-benefits"}
 
@@ -6474,7 +6476,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is lightning.
 
 ##### Signature Ability
 
-###### Unbalancing Attack {data-scc="mcdm.heroes.v1/feature.ability.vuken/unbalancing-attack"}
+###### Unbalancing Attack {data-scc="mcdm.heroes.v1/feature.ability.vuken/unbalancing-attack" data-subtype="signature"}
 
 *A wild assault forces your foe onto their back.*
 
@@ -6484,13 +6486,13 @@ Your primordial [damage type](../rule/damage/damage-type.md) is lightning.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md):**
 
-- **≤11:** 4 + M damage; A < WEAK[, prone](../condition/prone.md)
-- **12-16:** 7 + M damage; A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 9 + M damage; A < STRONG[, prone](../condition/prone.md)
+- **≤11:** 4 + M damage; A < WEAK, [prone](../condition/prone.md)
+- **12-16:** 7 + M damage; A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 9 + M damage; A < STRONG, [prone](../condition/prone.md)
 
 ##### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.vuken/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Vuken](../kit/vuken.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Vuken](../kit/vuken.md) [Growing Ferocity](../feature/fury/vuken/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ###### Vuken Growing Ferocity Table
 
@@ -6609,7 +6611,7 @@ This ability remains active even after an encounter ends. It ends only if you ar
 
 Your instincts for danger let you predict attacks before they happen.
 
-##### Inertial Shield {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-shield"}
+##### Inertial Shield {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-shield" data-subtype="triggered"}
 
 
 *You intuit the course of an incoming attack, reducing its effects.*
@@ -6713,7 +6715,7 @@ You rely on a unique blend of martial techniques and psionic prowess to take dow
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Faster Than the Eye](../feature/ability/null/level-1/faster-than-the-eye.md), [Inertial Step](../feature/ability/null/level-1/inertial-step.md).)
 
-###### Dance of Blows {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/dance-of-blows"}
+###### Dance of Blows {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/dance-of-blows" data-subtype="signature"}
 
 
 *You strike everywhere at once, tricking an enemy into moving out of position.*
@@ -6730,7 +6732,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [slide](../movement/forced-movement.md) one [adjacent](../rule/combat/adjacent.md) enemy up to a number of squares equal to your [Intuition](../rule/character/intuition.md) score.
 
-###### Faster Than the Eye {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/faster-than-the-eye"}
+###### Faster Than the Eye {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/faster-than-the-eye" data-subtype="signature"}
 
 
 *You strike so quickly that your hands become a blur.*
@@ -6747,7 +6749,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can deal damage equal to your [Agility](../rule/character/agility.md) score to one creature or object [adjacent](../rule/combat/adjacent.md) to you.
 
-###### Inertial Step {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-step"}
+###### Inertial Step {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-step" data-subtype="signature"}
 
 
 *You flit about the battlefield and take an opportunistic strike.*
@@ -6764,7 +6766,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Effect:** You can [shift](../movement/shifting.md) up to half your [speed](../rule/character/speed.md) before or after you make this [strike](../rule/combat/strike.md).
 
-###### Joint Lock {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/joint-lock"}
+###### Joint Lock {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/joint-lock" data-subtype="signature"}
 
 
 *You contort your enemy's body into a stance they struggle to escape from.*
@@ -6779,7 +6781,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 7 + A damage; A < AVERAGE, [grabbed](../condition/grabbed.md)
 - **17+:** 9 + A damage; A < STRONG, [grabbed](../condition/grabbed.md)
 
-###### Kinetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/kinetic-strike"}
+###### Kinetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/kinetic-strike" data-subtype="signature"}
 
 
 *Your opponent staggers. They cannot ignore you.*
@@ -6794,7 +6796,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 5 + A damage; [taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)), [slide](../movement/forced-movement.md) 1
 - **17+:** 6 + A damage; [taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)), [slide](../movement/forced-movement.md) 2
 
-###### Magnetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/magnetic-strike"}
+###### Magnetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/magnetic-strike" data-subtype="signature"}
 
 
 *The force of your blow extends past the limits of your body, pulling your enemy closer.*
@@ -6809,7 +6811,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 8 + A psychic damage; vertical [pull](../movement/forced-movement.md) 2
 - **17+:** 11 + A psychic damage; vertical [pull](../movement/forced-movement.md) 3
 
-###### Phase Inversion Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/phase-inversion-strike"}
+###### Phase Inversion Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/phase-inversion-strike" data-subtype="signature"}
 
 
 *You step momentarily out of phase as you pull an enemy through you.*
@@ -6824,9 +6826,9 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 - **12-16:** 6 + A damage; [push](../movement/forced-movement.md) 4
 - **17+:** 8 + A damage; [push](../movement/forced-movement.md) 6
 
-**Effect:** Before the [push](../movement/forced-movement.md) is resolved, you [teleport](../movement/teleport.md) the target to a square [adjacent](../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleport](../movement/teleport.md)ed this way, you can't [push](../movement/forced-movement.md) them.
+**Effect:** Before the [push](../movement/forced-movement.md) is resolved, you [teleport](../movement/teleport.md) the target to a square [adjacent](../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleported](../movement/teleport.md) this way, you can't [push](../movement/forced-movement.md) them.
 
-###### Pressure Points {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/pressure-points"}
+###### Pressure Points {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/pressure-points" data-subtype="signature"}
 
 
 *You strike at key nerve clusters to leave your foe staggered.*
@@ -7235,7 +7237,7 @@ If you're not [surprised](../rule/combat/surprised.md) at the start of your firs
 
 Choose one [heroic ability](../rule/general/heroic-ability.md) from the following options, each of which costs 9 discipline to use.
 
-##### Anticipating Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-5/anticipating-strike" data-cost="9 Discipline"}
+##### Anticipating Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-5/anticipating-strike" data-cost="9 Discipline" data-subtype="triggered"}
 
 
 *You suddenly strike an enemy, then grab them in a psionically enhanced grip.*
@@ -7369,7 +7371,7 @@ Choose one of the following abilities.
 ###### Wall of Ice {data-scc="mcdm.heroes.v1/feature.ability.null.level-6/wall-of-ice" data-cost="9 Discipline" data-subclass="cryokinetic"}
 
 
-*You create a [wall of ice](../feature/ability/null/level-6/wall-of-ice.md).*
+*You create a wall of ice.*
 
 | **Area, Psionic, [Ranged](../rule/combat/ranged.md)** | **[Main action](../rule/combat/turn.md)** |
 |---------------------------|----------------:|
@@ -7396,7 +7398,7 @@ Choose one of the following abilities.
 - **12-16:** Vertical [slide](../movement/forced-movement.md) 7
 - **17+:** Vertical [slide](../movement/forced-movement.md) 9
 
-**Effect:** This movement ignores [stability](../rule/character/stability.md). If you [slide](../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force move](../movement/forced-movement.md)ment had ended, but you keep moving through that creature's space.
+**Effect:** This movement ignores [stability](../rule/character/stability.md). If you [slide](../movement/forced-movement.md) into another creature, you resolve damage to both of you as if your [force movement](../movement/forced-movement.md) had ended, but you keep moving through that creature's space.
 
 ###### Iron Body {data-scc="mcdm.heroes.v1/feature.ability.null.level-6/iron-body" data-cost="9 Discipline" data-subclass="metakinetic"}
 
@@ -7546,10 +7548,10 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 - **12-16:** 17 psychic damage; [push](../movement/forced-movement.md) 5
 - **17+:** 23 psychic damage; [push](../movement/forced-movement.md) 7
 
-##### Synaptic Anchor {data-scc="mcdm.heroes.v1/feature.ability.null.level-8/synaptic-anchor" data-cost="11 Discipline"}
+##### Synaptic Anchor {data-scc="mcdm.heroes.v1/feature.ability.null.level-8/synaptic-anchor" data-cost="11 Discipline" data-subtype="triggered"}
 
 
-*You disrupt an enemy's strike and create a [feedback loop](../feature/ability/talent/level-1/feedback-loop.md) in their mind, preventing them from focusing on future attacks.*
+*You disrupt an enemy's strike and create a feedback loop in their mind, preventing them from focusing on future attacks.*
 
 | **Psionic**            |           **Free [triggered](../rule/combat/triggered-action.md)** |
 |------------------------|-----------------------------:|
@@ -7575,7 +7577,7 @@ Your [null tradition](../feature/null/level-1/null-tradition.md) grants your cho
 
 Choose one of the following abilities.
 
-###### Arrestor Cycle {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/arrestor-cycle" data-cost="11 Discipline" data-subclass="chronokinetic"}
+###### Arrestor Cycle {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/arrestor-cycle" data-cost="11 Discipline" data-subclass="chronokinetic" data-subtype="triggered"}
 
 
 *You trap your foe in a looping cycle of time, where they relive the last few seconds over and over again.*
@@ -7594,10 +7596,10 @@ Choose one of the following abilities.
 
 **Effect:** If the target loses their [turn](../rule/combat/turn.md), the round continues as if they had acted. A target who doesn't lose their [turn](../rule/combat/turn.md) takes psychic damage equal to twice your [Intuition](../rule/character/intuition.md) score for each main action they take until the end of their next [turn](../rule/combat/turn.md).
 
-###### Time Loop {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/time-loop" data-cost="11 Discipline" data-subclass="chronokinetic"}
+###### Time Loop {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/time-loop" data-cost="11 Discipline" data-subclass="chronokinetic" data-subtype="triggered"}
 
 
-*You show shadows what true [speed](../rule/character/speed.md) is.*
+*You show shadows what true speed is.*
 
 | **Psionic** | **Free [triggered](../rule/combat/triggered-action.md)** |
 |-------------|-------------------:|
@@ -7605,7 +7607,7 @@ Choose one of the following abilities.
 
 **Trigger:** Another creature on the encounter map ends their [turn](../rule/combat/turn.md).
 
-**Effect:** You take a [bonus](../rule/dice/bonuses-and-penalties.md) [turn](../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../rule/combat/combat-round.md).
+**Effect:** You take a bonus [turn](../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../rule/combat/combat-round.md).
 
 ##### 9th-Level Cryokinetic Abilities
 
@@ -7649,7 +7651,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-###### Inertial Absorption {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/inertial-absorption" data-cost="11 Discipline" data-subclass="metakinetic"}
+###### Inertial Absorption {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/inertial-absorption" data-cost="11 Discipline" data-subclass="metakinetic" data-subtype="triggered"}
 
 
 *You absorb an attack to empower your body.*
@@ -7719,7 +7721,7 @@ You gain one skill of your choice.
 
 ## Shadow {data-scc="mcdm.heroes.v1/class/shadow"}
 
-Subtlety is your art, the tip of the blade your brush. You studied at a secret college, specializing in alchemy, illusion, or [shadow](../class/shadow.md)-magics. Your training and knowledge place you among the elite ranks of assassins, spies, and commandos. But more potent than any weapon or sorcery is your insight into your enemies' weaknesses.
+Subtlety is your art, the tip of the blade your brush. You studied at a secret college, specializing in alchemy, illusion, or shadow-magics. Your training and knowledge place you among the elite ranks of assassins, spies, and commandos. But more potent than any weapon or sorcery is your insight into your enemies' weaknesses.
 
 **As a [shadow](../class/shadow.md), you possess abilities that deal significant damage, enable you to move swiftly across the battlefield and evade hazards, and allow you to fade from notice even in the midst of the most intense combat encounters. You also possess more skills than any other hero.**
 
@@ -7771,7 +7773,7 @@ As a 1st-level [shadow](../class/shadow.md), you gain the following features.
 
 #### Shadow College {data-scc="mcdm.heroes.v1/feature.shadow.level-1/shadow-college"}
 
-[Shadow](../class/shadow.md) colleges are secret institutions that [turn](../rule/combat/turn.md) ordinary folk into something else. Finding a college is the first step in a rigorous initiation process that [tests](../rule/test/test.md) the mettle of an applicant. Even those who make the cut often wash out—or are kicked out—as the master [shadows](../class/shadow.md) who teach stealth, magic, and assassination to their students are often less than gentle in their approach.
+[Shadow](../class/shadow.md) colleges are secret institutions that turn ordinary folk into something else. Finding a college is the first step in a rigorous initiation process that tests the mettle of an applicant. Even those who make the cut often wash out—or are kicked out—as the master [shadows](../class/shadow.md) who teach stealth, magic, and assassination to their students are often less than gentle in their approach.
 
 You graduated from a [shadow college](../feature/shadow/level-1/shadow-college.md) chosen from the following options, each of which grants you a skill. (*Quick Build:* College of Black Ash.)
 
@@ -7854,7 +7856,7 @@ You have the following ability.
 ###### I'm No Threat {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/im-no-threat" data-subclass="harlequin-mask"}
 
 
-*Taking on an illusory countenance gives you an advantage on [subterfuge](../feature/shadow/level-10/subterfuge.md).*
+*Taking on an illusory countenance gives you an advantage on subterfuge.*
 
 | **Magic**   | **[Maneuver](../rule/combat/turn.md)** |
 |-------------|-------------:|
@@ -7882,7 +7884,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 | Caustic Alchemy | [Defensive Roll](../feature/ability/shadow/level-1/defensive-roll.md)        |
 | Harlequin Mask  | [Clever Trick](../feature/ability/shadow/level-1/clever-trick.md)          |
 
-###### Clever Trick {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/clever-trick" data-cost="1 Insight" data-subclass="harlequin-mask"}
+###### Clever Trick {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/clever-trick" data-cost="1 Insight" data-subclass="harlequin-mask" data-subtype="triggered"}
 
 
 *You sow a moment of confusion in combat, to your enemy's peril.*
@@ -7895,7 +7897,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 
 **Effect:** Choose an enemy within [distance](../rule/combat/distance.md) of the triggering strike, including the enemy who targeted you. The [strike](../rule/combat/strike.md) targets that enemy instead.
 
-###### Defensive Roll {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll" data-subclass="caustic-alchemy"}
+###### Defensive Roll {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/defensive-roll" data-subclass="caustic-alchemy" data-subtype="triggered"}
 
 
 *When an enemy attacks, you roll with the impact to reduce the harm.*
@@ -7910,7 +7912,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 
 **Spend 1 Insight:** The [potency](../rule/character/potency.md) of any effects associated with the damage are reduced by 1 for you.
 
-###### In All This Confusion {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/in-all-this-confusion" data-subclass="black-ash"}
+###### In All This Confusion {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/in-all-this-confusion" data-subclass="black-ash" data-subtype="triggered"}
 
 
 *You vanish in a plume of black smoke to avoid danger.*
@@ -7929,7 +7931,7 @@ Your [shadow college](../feature/shadow/level-1/shadow-college.md) grants you a 
 
 You have the following ability.
 
-##### Hesitation Is Weakness {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness" data-cost="1 Insight"}
+##### Hesitation Is Weakness {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness" data-cost="1 Insight" data-subtype="triggered"}
 
 
 *Keep up the attack. Never give them a moment's grace.*
@@ -7954,7 +7956,7 @@ You specialize in dealing damage, then getting out of harm's way before the inev
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Teamwork Has Its Place](../feature/ability/shadow/level-1/teamwork-has-its-place.md).)
 
-###### Gasping in Pain {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/gasping-in-pain"}
+###### Gasping in Pain {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/gasping-in-pain" data-subtype="signature"}
 
 
 *Your precise strikes let your allies take advantage of a target's agony.*
@@ -7967,11 +7969,11 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 - **≤11:** 3 + A damage
 - **12-16:** 5 + A damage
-- **17+:** 8 + A damage; I < STRONG[, prone](../condition/prone.md)
+- **17+:** 8 + A damage; I < STRONG, [prone](../condition/prone.md)
 
 **Effect:** One ally within 5 squares of the target gains 1 [surge](../rule/resource/surge.md).
 
-###### I Work Better Alone {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/i-work-better-alone"}
+###### I Work Better Alone {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/i-work-better-alone" data-subtype="signature"}
 
 
 *"It's better, just you and me. Isn't it?"*
@@ -7988,7 +7990,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** If the target has none of your allies [adjacent](../rule/combat/adjacent.md) to them, you gain 1 [surge](../rule/resource/surge.md) before making the [power roll](../rule/dice/power-roll.md).
 
-###### Teamwork Has Its Place {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/teamwork-has-its-place"}
+###### Teamwork Has Its Place {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/teamwork-has-its-place" data-subtype="signature"}
 
 
 *You attack an enemy as an ally exposes their weakness.*
@@ -8005,7 +8007,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** If any ally is [adjacent](../rule/combat/adjacent.md) to the target, you gain 1 [surge](../rule/resource/surge.md) before making the [power roll](../rule/dice/power-roll.md).
 
-###### You Were Watching the Wrong One {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/you-were-watching-the-wrong-one"}
+###### You Were Watching the Wrong One {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/you-were-watching-the-wrong-one" data-subtype="signature"}
 
 
 *They can't watch both of you at once.*
@@ -8201,7 +8203,7 @@ Choose one of the following abilities.
 ###### In a Puff of Ash {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/in-a-puff-of-ash" data-cost="5 Insight" data-subclass="black-ash"}
 
 
-*You enchant a [strike](../rule/combat/strike.md) with your [teleport](../movement/teleport.md)ation magic.*
+*You enchant a [strike](../rule/combat/strike.md) with your [teleportation](../movement/teleport.md) magic.*
 
 | **Magic, [Melee](../rule/combat/melee.md), [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md), Weapon** |     **[Main action](../rule/combat/turn.md)** |
 |------------------------------------------|--------------------:|
@@ -8213,7 +8215,7 @@ Choose one of the following abilities.
 - **12-16:** 10 + A damage; you can [teleport](../movement/teleport.md) the target up to 3 squares
 - **17+:** 14 + A damage; you can [teleport](../movement/teleport.md) the target up to 5 squares
 
-###### Too Slow {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow" data-cost="5 Insight" data-subclass="black-ash"}
+###### Too Slow {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow" data-cost="5 Insight" data-subclass="black-ash" data-subtype="triggered"}
 
 
 *Your foe made a big mistake.*
@@ -8285,7 +8287,7 @@ Choose one of the following abilities.
 
 **Effect:** This [forced movement](../movement/forced-movement.md) ignores [stability](../rule/character/stability.md). Instead, the [forced movement](../movement/forced-movement.md) is reduced by a number equal to the target's [Intuition](../rule/character/intuition.md) score.
 
-###### So Gullible {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/so-gullible" data-cost="5 Insight" data-subclass="harlequin-mask"}
+###### So Gullible {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/so-gullible" data-cost="5 Insight" data-subclass="harlequin-mask" data-subtype="triggered"}
 
 
 *When your enemy strikes, you reveal you were in a different place all along.*
@@ -8376,8 +8378,8 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 **[Power Roll](../rule/dice/power-roll.md) + [Agility](../rule/character/agility.md):**
 
 - **≤11:** 7 + A damage; M < WEAK, [slowed](../condition/slowed.md) (save ends)
-- **12-16:** 11 + A damage; M < AVERAGE, [prone and](../condition/prone.md) can't stand (save ends)
-- **17+:** 16 + A damage; M < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **12-16:** 11 + A damage; M < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+- **17+:** 16 + A damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 ### 4th-Level Features
 
@@ -8397,7 +8399,7 @@ Your sense for stealth shows those around you how to evade notice. While you are
 
 Additionally, you have the following ability.
 
-##### Night Watch {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-4/night-watch"}
+##### Night Watch {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-4/night-watch" data-subtype="triggered"}
 
 
 *A steely dagger from out of the blue knocks another weapon off course.*
@@ -8448,7 +8450,7 @@ If the creature is the same [size](../rule/character/size.md) as you, you can di
 
 Whenever you reduce a non-minion creature to 0 [Stamina](../rule/health/stamina.md), you can immediately use a [free maneuver](../rule/combat/free-maneuver.md) to use your [Black Ash Teleport](../feature/ability/shadow/level-1/black-ash-teleport.md) ability.
 
-Additionally, you can now bring an [adjacent](../rule/combat/adjacent.md) willing creature along with you whenever you use a shadow ability to [teleport](../movement/teleport.md). The creature appears in an unoccupied space [adjacent](../rule/combat/adjacent.md) to the space into which you [teleport](../movement/teleport.md)ed. If no such space exists, they can't [teleport](../movement/teleport.md) with you.
+Additionally, you can now bring an [adjacent](../rule/combat/adjacent.md) willing creature along with you whenever you use a shadow ability to [teleport](../movement/teleport.md). The creature appears in an unoccupied space [adjacent](../rule/combat/adjacent.md) to the space into which you [teleported](../movement/teleport.md). If no such space exists, they can't [teleport](../movement/teleport.md) with you.
 
 ##### Volatile Reagents {data-scc="mcdm.heroes.v1/feature.shadow.level-5/volatile-reagents" data-subclass="caustic-alchemy"}
 
@@ -8591,7 +8593,7 @@ Choose one of the following abilities.
 |------------------|-----------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10** | **🎯 Three creatures** |
 
-**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its [potency](../rule/character/potency.md) at the end of the encounter.
+**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its potency at the end of the encounter.
 
 A creature who drinks the potion can spend up to 2 [Recoveries](../rule/health/recoveries.md), and has acid immunity, fire immunity, or poison immunity (their choice) equal to your level until the end of the encounter.
 
@@ -8604,7 +8606,7 @@ A creature who drinks the potion can spend up to 2 [Recoveries](../rule/health/r
 |------------------|-----------------------:|
 | **📏 [Ranged](../rule/combat/ranged.md) 10** | **🎯 Three creatures** |
 
-**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its [potency](../rule/character/potency.md) at the end of the encounter.
+**Effect:** You ready, hand, or lob a potion to each target, who can immediately quaff the potion (no action required). If they don't drink the potion right away, they must use the [Use Consumable](../feature/common/maneuvers/use-consumable.md) maneuver to consume it later. The potion loses its potency at the end of the encounter.
 
 A creature who drinks the potion receives benefits based on your [power roll](../rule/dice/power-roll.md).
 
@@ -8612,7 +8614,7 @@ A creature who drinks the potion receives benefits based on your [power roll](..
 
 - **≤11:** The creature's [speed](../rule/character/speed.md) is increased by 2 until the end of the encounter.
 - **12-16:** The creature can [fly](../movement/fly.md) until the end of the encounter.
-- **17+:** The creature [turns](../rule/combat/turn.md) invisible until the end of their next [turn](../rule/combat/turn.md).
+- **17+:** The creature turns invisible until the end of their next [turn](../rule/combat/turn.md).
 
 ##### 6th-Level Harlequin Mask Abilities
 
@@ -8927,7 +8929,7 @@ You can target three creatures simultaneously with your [Careful Observation](..
 
 #### Improved Umbral Form {data-scc="mcdm.heroes.v1/feature.shadow.level-10/improved-umbral-form"}
 
-You gain full control over the [shadow](../class/shadow.md) creature you become with your [Umbral Form](../feature/shadow/level-6/umbral-form.md) feature, and you can end the transformation at will (no action required). Additionally, you are always wreathed in darkness that grants you [concealment](../rule/combat/concealment.md) while in this form, and creatures no longer gain an [edge](../rule/dice/edge.md) on [strikes](../rule/combat/strike.md) against you.
+You gain full control over the shadow creature you become with your [Umbral Form](../feature/shadow/level-6/umbral-form.md) feature, and you can end the transformation at will (no action required). Additionally, you are always wreathed in darkness that grants you [concealment](../rule/combat/concealment.md) while in this form, and creatures no longer gain an [edge](../rule/dice/edge.md) on [strikes](../rule/combat/strike.md) against you.
 
 While you are in your [umbral form](../feature/shadow/level-6/umbral-form.md), you can spend 1 uninterrupted minute concentrating on a location where you've been before. At the end of that minute, you and each willing creature of your choice within 10 squares of you can [teleport](../movement/teleport.md) to unoccupied spaces of your choice within that location. Each creature who [teleports](../movement/teleport.md) this way is invisible for 1 hour or until they use an ability.
 
@@ -8941,7 +8943,7 @@ Additionally, you can spend [subterfuge](../feature/shadow/level-10/subterfuge.m
 
 ## Tactician {data-scc="mcdm.heroes.v1/class/tactician"}
 
-Strategist. Defender. Leader. With weapon in hand, you lead allies into the maw of battle, barking out commands that inspire your fellow heroes to move faster and strike more precisely. All the while, you stand between your compatriots and death, taunting the [followers](../rule/general/follower.md) of evil to best you if they can.
+Strategist. Defender. Leader. With weapon in hand, you lead allies into the maw of battle, barking out commands that inspire your fellow heroes to move faster and strike more precisely. All the while, you stand between your compatriots and death, taunting the followers of evil to best you if they can.
 
 **As a [tactician](../class/tactician.md), you have abilities that heal your allies and grant them increased damage, movement, and attacks, even as you leave your enemies struggling to respond.**
 
@@ -8992,11 +8994,11 @@ As a 1st-level [tactician](../class/tactician.md), you gain the following featur
 
 #### Tactical Doctrine {data-scc="mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine"}
 
-Warfare is as old as civilization—and perhaps even older. As battle became ever more complex, military leaders invented [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md), outlining how combatants should be structured, used, and deployed. Doctrine can be learned at war colleges passing on ancient martial traditions, or directly through blood and sweat on the battlefield. Whatever path brought you to your mastery of historically proven tactics, you choose a [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) from the following options, each of which grants you a skill. (*Quick Build:* Vanguard and the [Intimidate](../skill/interpersonal/intimidate.md) skill.)
+Warfare is as old as civilization—and perhaps even older. As battle became ever more complex, military leaders invented tactical doctrine, outlining how combatants should be structured, used, and deployed. Doctrine can be learned at war colleges passing on ancient martial traditions, or directly through blood and sweat on the battlefield. Whatever path brought you to your mastery of historically proven tactics, you choose a [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) from the following options, each of which grants you a skill. (*Quick Build:* Vanguard and the [Intimidate](../skill/interpersonal/intimidate.md) skill.)
 
 - **Insurgent:** Doing your duty, playing fair, and dying honorably in battle is your opponent's job. You'll do whatever it takes to keep your allies alive. You gain a skill from the [intrigue skill group](../skill/group/intrigue.md).
-- **Mastermind:** You have an encyclopedic knowledge of warfare, viewing the battlefield as a game board and seeking [victory](../rule/resource/victories.md) by thinking steps ahead of your opponents. You gain a skill from the [lore skill group](../skill/group/lore.md).
-- **Vanguard:** You have learned the stratagems of ancient heroes, letting you lead from the front lines and seek [victory](../rule/resource/victories.md) through sheer force of will and personality. You gain a skill from the [interpersonal skill group](../skill/group/interpersonal.md).
+- **Mastermind:** You have an encyclopedic knowledge of warfare, viewing the battlefield as a game board and seeking victory by thinking steps ahead of your opponents. You gain a skill from the [lore skill group](../skill/group/lore.md).
+- **Vanguard:** You have learned the stratagems of ancient heroes, letting you lead from the front lines and seek victory through sheer force of will and personality. You gain a skill from the [interpersonal skill group](../skill/group/interpersonal.md).
 
 Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) is your [subclass](../rule/general/subclass.md), and your choice of doctrine determines many of the features you'll gain as you gain new levels.
 
@@ -9074,7 +9076,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 | Mastermind | [Overwatch](../feature/ability/tactician/level-1/overwatch.md)        |
 | Vanguard   | [Parry](../feature/ability/tactician/level-1/parry.md)            |
 
-###### Advanced Tactics {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/advanced-tactics" data-subclass="insurgent"}
+###### Advanced Tactics {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/advanced-tactics" data-subclass="insurgent" data-subtype="triggered"}
 
 
 *Your leadership aids an ally.*
@@ -9089,7 +9091,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 **Spend 1 Focus:** If the damage has any [potency](../rule/character/potency.md) effect associated with it, the [potency](../rule/character/potency.md) is increased by 1.
 
-###### Overwatch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/overwatch" data-subclass="mastermind"}
+###### Overwatch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/overwatch" data-subclass="mastermind" data-subtype="triggered"}
 
 
 *Under your direction, an ally waits for just the right moment to strike.*
@@ -9104,7 +9106,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 **Spend 1 Focus:** If the target has R < AVERAGE, they are [slowed](../condition/slowed.md) ([EoT](../rule/combat/end-of-turn.md)).
 
-###### Parry {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/parry" data-subclass="vanguard"}
+###### Parry {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/parry" data-subclass="vanguard" data-subtype="triggered"}
 
 
 *Your quick reflexes cost an enemy the precision they seek.*
@@ -9123,7 +9125,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 You have drilled with a broad array of arms and armor, and have developed techniques to optimize their use. You can use and gain the benefits of two kits, including both their [signature abilities](../rule/combat/signature-ability.md). Whenever you would choose or change one kit, you can choose or change your second kit as well. See Chapter 6: [Kits](kits.md) for more information. (*Quick Build:* [Shining Armor](../kit/shining-armor.md), Sniper.)
 
-If both kits grant you the same benefit, you take one or the other and can't change your choice until you finish a [respite](../rule/resource/respite.md). (This usually means taking the higher of two [bonus](../rule/dice/bonuses-and-penalties.md)es.)
+If both kits grant you the same benefit, you take one or the other and can't change your choice until you finish a [respite](../rule/resource/respite.md). (This usually means taking the higher of two [bonuses](../rule/dice/bonuses-and-penalties.md).)
 
 For example, if you take the [Shining Armor](../kit/shining-armor.md) and [Sniper](../kit/sniper.md) kits, you gain the following benefits overall:
 
@@ -9136,11 +9138,11 @@ For example, if you take the [Shining Armor](../kit/shining-armor.md) and [Snipe
 - Disengage [Bonus](../rule/dice/bonuses-and-penalties.md): +1
 - You can use the [Patient Shot](../feature/ability/sniper/patient-shot.md) and [Protective Attack](../feature/ability/shining-armor/protective-attack.md) [signature abilities](../rule/combat/signature-ability.md).
 
-Kit [signature abilities](../rule/combat/signature-ability.md) have their kit's [bonus](../rule/dice/bonuses-and-penalties.md)es already applied, which might require you to adjust the [bonus](../rule/dice/bonuses-and-penalties.md)es of the [signature abilities](../rule/combat/signature-ability.md) you gain from a kit. For example, you might take the [Martial Artist](../kit/martial-artist.md) kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +2/+2/+2, and the Mountain kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +0/+0/+4. If you choose to use the Mountain kit's damage [bonus](../rule/dice/bonuses-and-penalties.md), then the [Battle Grace](../feature/ability/martial-artist/battle-grace.md) [signature ability](../rule/combat/signature-ability.md) from the [Martial Artist](../kit/martial-artist.md) kit loses the +2/+2/+2 [bonus](../rule/dice/bonuses-and-penalties.md) from that kit, reducing its usual 5/8/11 damage for its tier 1, tier 2, and tier 3 outcomes to 3/6/9. It then gains the +0/+0/+4 of the Mountain kit to deal 3/6/13 damage.
+Kit [signature abilities](../rule/combat/signature-ability.md) have their kit's [bonuses](../rule/dice/bonuses-and-penalties.md) already applied, which might require you to adjust the [bonuses](../rule/dice/bonuses-and-penalties.md) of the [signature abilities](../rule/combat/signature-ability.md) you gain from a kit. For example, you might take the [Martial Artist](../kit/martial-artist.md) kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +2/+2/+2, and the Mountain kit, which gives a [melee](../rule/combat/melee.md) weapon damage [bonus](../rule/dice/bonuses-and-penalties.md) of +0/+0/+4. If you choose to use the Mountain kit's damage [bonus](../rule/dice/bonuses-and-penalties.md), then the [Battle Grace](../feature/ability/martial-artist/battle-grace.md) [signature ability](../rule/combat/signature-ability.md) from the [Martial Artist](../kit/martial-artist.md) kit loses the +2/+2/+2 [bonus](../rule/dice/bonuses-and-penalties.md) from that kit, reducing its usual 5/8/11 damage for its tier 1, tier 2, and tier 3 outcomes to 3/6/9. It then gains the +0/+0/+4 of the Mountain kit to deal 3/6/13 damage.
 
 #### Mark {data-scc="mcdm.heroes.v1/feature.tactician.level-1/mark"}
 
-You know how to focus the attention of your allies as you push them toward [victory](../rule/resource/victories.md). You have the following ability.
+You know how to focus the attention of your allies as you push them toward victory. You have the following ability.
 
 ##### Mark {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/mark"}
 
@@ -9373,7 +9375,7 @@ Choose one of the following abilities.
 ###### Try Me Instead {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/try-me-instead" data-cost="5 Focus" data-subclass="insurgent"}
 
 
-*"Try picking on someone my [size](../rule/character/size.md)."*
+*"Try picking on someone my size."*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon** | **[Main action](../rule/combat/turn.md)** |
 |---------------------------|----------------:|
@@ -9425,7 +9427,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-###### No Dying on My Watch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/no-dying-on-my-watch" data-cost="5 Focus" data-subclass="vanguard"}
+###### No Dying on My Watch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-2/no-dying-on-my-watch" data-cost="5 Focus" data-subclass="vanguard" data-subtype="triggered"}
 
 
 *You prioritize saving an ally over your own safety.*
@@ -9492,7 +9494,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Rout {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-3/rout" data-cost="7 Focus"}
 
 
-*The tide begins to [turn](../rule/combat/turn.md).*
+*The tide begins to turn.*
 
 | **-**       | **[Maneuver](../rule/combat/turn.md)** |
 |-------------|-------------:|
@@ -9616,7 +9618,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |----------------|--------------------------------------:|
 | **📏 3 [burst](../rule/combat/burst.md)** | **🎯 Self and each ally in the area** |
 
-**Effect:** Each target gains 2 [surges](../rule/resource/surge.md). Additionally, they can spend a [Recovery](../rule/health/recoveries.md), remove any [conditions](../rule/combat/condition.md) or effects on them, and stand up if they [are prone](../condition/prone.md).
+**Effect:** Each target gains 2 [surges](../rule/resource/surge.md). Additionally, they can spend a [Recovery](../rule/health/recoveries.md), remove any [conditions](../rule/combat/condition.md) or effects on them, and stand up if they are [prone](../condition/prone.md).
 
 ##### You've Still Got Something Left {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-5/youve-still-got-something-left" data-cost="9 Focus"}
 
@@ -9649,7 +9651,7 @@ Your [tactical doctrine](../feature/tactician/level-1/tactical-doctrine.md) gran
 
 Choose one of the following abilities.
 
-###### Coordinated Execution {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/coordinated-execution" data-cost="9 Focus" data-subclass="insurgent"}
+###### Coordinated Execution {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/coordinated-execution" data-cost="9 Focus" data-subclass="insurgent" data-subtype="triggered"}
 
 
 *You direct your ally to make a killing blow.*
@@ -9711,10 +9713,10 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-###### Instant Retaliation {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/instant-retaliation" data-cost="9 Focus" data-subclass="vanguard"}
+###### Instant Retaliation {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-6/instant-retaliation" data-cost="9 Focus" data-subclass="vanguard" data-subtype="triggered"}
 
 
-*You [parry](../feature/ability/tactician/level-1/parry.md) with almost [supernatural](../rule/general/supernatural.md) [speed](../rule/character/speed.md).*
+*You parry with almost [supernatural](../rule/general/supernatural.md) speed.*
 
 | **[Melee](../rule/combat/melee.md), Weapon** | **Free [triggered](../rule/combat/triggered-action.md)** |
 | ------------------------------------|-------------------:|
@@ -9844,7 +9846,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **Effect:** The target gains 2 [surges](../rule/resource/surge.md) and can use a signature or [heroic ability](../rule/general/heroic-ability.md) as a free [triggered action](../rule/combat/triggered-action.md). The ability has a double [edge](../rule/dice/edge.md) on the [power roll](../rule/dice/power-roll.md), ignores [damage immunity](../rule/damage/damage-immunity.md), and increases the [potency](../rule/character/potency.md) of any [potency](../rule/character/potency.md) effects by 1.
 
-##### Finish Them! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-8/finish-them" data-cost="11 Focus"}
+##### Finish Them! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-8/finish-them" data-cost="11 Focus" data-subtype="triggered"}
 
 
 *You point out an opening to your ally so they can land a killing blow.*
@@ -9904,7 +9906,7 @@ Choose one of the following abilities.
 ###### Squad! Hit and Run! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-9/squad-hit-and-run" data-cost="11 Focus" data-subclass="insurgent"}
 
 
-*I had to pry this secret from the [shadow college](../feature/shadow/level-1/shadow-college.md)s.*
+*I had to pry this secret from the [shadow colleges](../feature/shadow/level-1/shadow-college.md).*
 
 | **[Ranged](../rule/combat/ranged.md)**       |            **[Main action](../rule/combat/turn.md)** |
 |------------------|---------------------------:|
@@ -10067,12 +10069,12 @@ A rare few people are born with the potential to harness psionic power, but only
 
 | Level | Features                                                                                                                                     | Abilities                     | Tradition Abilities |
 |-------|----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|---------------------|
-| 1st   | [Talent Tradition](../feature/talent/level-1/talent-tradition.md), [Clarity and Strain](../feature/talent/level-1/clarity-and-strain.md), [Mind Spike](../feature/ability/talent/level-1/mind-spike.md), [Psionic Augmentation](../feature/null/level-1/psionic-augmentation.md), [Talent Ward](../feature/talent/level-1/talent-ward.md), [Telepathic Speech](../feature/talent/level-1/telepathic-speech.md), [Tradition Features](../feature/talent/level-1/1st-level-tradition-features.md), [Talent Abilities](../feature/talent/level-1/talent-abilities.md) | Two signature, 3, 5           | -                   |
+| 1st   | [Talent Tradition](../feature/talent/level-1/talent-tradition.md), [Clarity and Strain](../feature/talent/level-1/clarity-and-strain.md), [Mind Spike](../feature/ability/talent/level-1/mind-spike.md), [Psionic Augmentation](../feature/talent/level-1/psionic-augmentation.md), [Talent Ward](../feature/talent/level-1/talent-ward.md), [Telepathic Speech](../feature/talent/level-1/telepathic-speech.md), [Tradition Features](../feature/talent/level-1/1st-level-tradition-features.md), [Talent Abilities](../feature/talent/level-1/talent-abilities.md) | Two signature, 3, 5           | -                   |
 | 2nd   | [Perk](../feature/talent/level-2/perk.md), [Tradition Feature](../feature/talent/level-2/2nd-level-tradition-feature.md), [Tradition Ability](../feature/talent/level-2/2nd-level-tradition-ability.md)                                                                                                   | Two signature, 3, 5           | 5                   |
 | 3rd   | [Scan](../feature/talent/level-3/scan.md), [7-Clarity Ability](../feature/talent/level-3/7-clarity-ability.md)                                                                                                                      | Two signature, 3, 5, 7        | 5                   |
 | 4th   | [Characteristic Increase](../feature/talent/level-4/characteristic-increase.md), [Mind Projection](../feature/talent/level-4/mind-projection.md), [Mind Recovery](../feature/talent/level-4/mind-recovery.md), [Perk](../feature/talent/level-4/perk.md), [Skill](../feature/talent/level-4/skill.md), [Suspensor Field](../feature/talent/level-4/suspensor-field.md)                                                         | Two signature, 3, 5, 7        | 5                   |
 | 5th   | [Tradition Feature](../feature/talent/level-5/5th-level-tradition-features.md), [9-Clarity Ability](../feature/talent/level-5/9-clarity-ability.md)                                                                                                         | Two signature, 3, 5, 7, 9     | 5                   |
-| 6th   | [Perk](../feature/talent/level-6/perk.md), [Psi Boost](../feature/null/level-7/psi-boost.md), [Tradition Ability](../feature/talent/level-6/6th-level-tradition-ability.md)                                                                                                           | Two signature, 3, 5, 7, 9     | 5, 9                |
+| 6th   | [Perk](../feature/talent/level-6/perk.md), [Psi Boost](../feature/talent/level-6/psi-boost.md), [Tradition Ability](../feature/talent/level-6/6th-level-tradition-ability.md)                                                                                                           | Two signature, 3, 5, 7, 9     | 5, 9                |
 | 7th   | [Ancestral Memory](../feature/talent/level-7/ancestral-memory.md), [Cascading Strain](../feature/talent/level-7/cascading-strain.md), [Characteristic Increase](../feature/talent/level-7/characteristic-increase.md), [Lucid Mind](../feature/talent/level-7/lucid-mind.md), [Skill](../feature/talent/level-7/skill.md)                                                               | Two signature, 3, 5, 7, 9     | 5, 9                |
 | 8th   | [Perk](../feature/talent/level-8/perk.md), [Tradition Feature](../feature/talent/level-8/8th-level-tradition-features.md), [11-Clarity Ability](../feature/talent/level-8/11-clarity-ability.md)                                                                                                  | Two signature, 3, 5, 7, 9, 11 | 5, 9                |
 | 9th   | [Fortress of Perfect Thought](../feature/talent/level-9/fortress-of-perfect-thought.md), [Tradition Ability](../feature/talent/level-9/9th-level-tradition-ability.md)                                                                                               | Two signature, 3, 5, 7, 9, 11 | 5, 9, 11            |
@@ -10084,7 +10086,7 @@ As a 1st-level [talent](../class/talent.md), you gain the following features.
 
 #### Talent Tradition {data-scc="mcdm.heroes.v1/feature.talent.level-1/talent-tradition"}
 
-Psionic abilities are grouped into categories according to their effects, with each category comprising one of many [talent tradition](../feature/talent/level-1/talent-tradition.md)s:
+Psionic abilities are grouped into categories according to their effects, with each category comprising one of many [talent traditions](../feature/talent/level-1/talent-tradition.md):
 
 - **Animapathy** abilities allow you to manipulate, meld, and exchange the souls of living things.
 - **Chronopathy** abilities allow you to view future and past events, and to manipulate time to aid allies and hinder foes.
@@ -10095,7 +10097,7 @@ Psionic abilities are grouped into categories according to their effects, with e
 - **Telekinesis** abilities allow you to physically manipulate creatures and objects.
 - **Telepathy** abilities allow you to communicate with, read, and influence the minds of other creatures.
 
-You choose a [talent tradition](../feature/talent/level-1/talent-tradition.md) from the following options: chronopathy, telekinesis, or telepathy. Your [talent tradition](../feature/talent/level-1/talent-tradition.md) is your [subclass](../rule/general/subclass.md), and your choice of tradition determines many of the features you'll gain as you gain new levels. (Other [talent tradition](../feature/talent/level-1/talent-tradition.md)s will be featured in future products.) (*Quick Build:* Telekinesis.)
+You choose a [talent tradition](../feature/talent/level-1/talent-tradition.md) from the following options: chronopathy, telekinesis, or telepathy. Your [talent tradition](../feature/talent/level-1/talent-tradition.md) is your [subclass](../rule/general/subclass.md), and your choice of tradition determines many of the features you'll gain as you gain new levels. (Other [talent traditions](../feature/talent/level-1/talent-tradition.md) will be featured in future products.) (*Quick Build:* Telekinesis.)
 
 #### Clarity and Strain {data-scc="mcdm.heroes.v1/feature.talent.level-1/clarity-and-strain"}
 
@@ -10144,7 +10146,7 @@ You have the following ability, which can be used as a [ranged](../rule/combat/r
 
 #### Psionic Augmentation {data-scc="mcdm.heroes.v1/feature.talent.level-1/psionic-augmentation"}
 
-Through meditation, you create pathways in your mind that enhance your statistics. Choose one of the following augmentations. You can change your augmentation and ward (see [Talent Ward](../feature/talent/level-1/talent-ward.md) below) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:*  [Force Augmentation](../feature/null/level-1/force-augmentation.md).)
+Through meditation, you create pathways in your mind that enhance your statistics. Choose one of the following augmentations. You can change your augmentation and ward (see [Talent Ward](../feature/talent/level-1/talent-ward.md) below) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:*  [Force Augmentation](../feature/talent/level-1/force-augmentation.md).)
 
 ##### Battle Augmentation {data-scc="mcdm.heroes.v1/feature.talent.level-1/battle-augmentation"}
 
@@ -10170,7 +10172,7 @@ You gain a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/
 
 #### Talent Ward {data-scc="mcdm.heroes.v1/feature.talent.level-1/talent-ward"}
 
-Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](../feature/null/level-1/psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](../feature/talent/level-1/repulsive-ward.md).)
+Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](../feature/talent/level-1/psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](../feature/talent/level-1/repulsive-ward.md).)
 
 ##### Entropy Ward {data-scc="mcdm.heroes.v1/feature.talent.level-1/entropy-ward"}
 
@@ -10225,7 +10227,7 @@ You have the following ability.
 
 You have the following ability.
 
-###### Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy"}
+###### Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You step back a split second to see if things play out a little differently.*
@@ -10242,7 +10244,7 @@ You have the following ability.
 
 You have the following ability.
 
-###### Feedback Loop {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/feedback-loop" data-subclass="telepathy"}
+###### Feedback Loop {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/feedback-loop" data-subclass="telepathy" data-subtype="triggered"}
 
 
 *Creating a brief psychic link between an enemy and their target gives that foe a taste of their own medicine.*
@@ -10296,7 +10298,7 @@ You have the following ability.
 
 You have the following ability.
 
-###### Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis"}
+###### Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis" data-subtype="triggered"}
 
 
 *They aren't going anywhere, but you might!*
@@ -10311,13 +10313,13 @@ You have the following ability.
 
 #### Talent Abilities {data-scc="mcdm.heroes.v1/feature.talent.level-1/talent-abilities"}
 
-You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent tradition](../feature/talent/level-1/talent-tradition.md)s or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
+You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent traditions](../feature/talent/level-1/talent-tradition.md) or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
 
 ##### Signature Abilities
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Incinerate](../feature/ability/talent/level-1/incinerate.md), [Kinetic Grip](../feature/ability/talent/level-1/kinetic-grip.md).)
 
-###### Entropic Bolt {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/entropic-bolt"}
+###### Entropic Bolt {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/entropic-bolt" data-subtype="signature"}
 
 
 *You advance an enemy's age for a moment.*
@@ -10336,7 +10338,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** You gain 1 clarity when you obtain a tier 2 or tier 3 outcome on the [power roll](../rule/dice/power-roll.md).
 
-###### Hoarfrost {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/hoarfrost"}
+###### Hoarfrost {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/hoarfrost" data-subtype="signature"}
 
 
 *You blast a foe with a pulse of cold energy.*
@@ -10353,7 +10355,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** You are [slowed](../condition/slowed.md) until the end of your next [turn](../rule/combat/turn.md). Additionally, a target [slowed](../condition/slowed.md) by this ability is [restrained](../condition/restrained.md) instead.
 
-###### Incinerate {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/incinerate"}
+###### Incinerate {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/incinerate" data-subtype="signature"}
 
 
 *The air erupts into a column of smokeless flame.*
@@ -10372,7 +10374,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** The size of the [cube](../rule/combat/cube.md) increases by 2, but the fire disappears at the end of your [turn](../rule/combat/turn.md).
 
-###### Kinetic Grip {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-grip"}
+###### Kinetic Grip {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-grip" data-subtype="signature"}
 
 
 *You lift and hurl your foe away from you.*
@@ -10389,7 +10391,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** You must vertical [push](../movement/forced-movement.md) the target instead of [sliding](../movement/forced-movement.md) them.
 
-###### Kinetic Pulse {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-pulse"}
+###### Kinetic Pulse {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-pulse" data-subtype="signature"}
 
 
 *The force of your mind hurls enemies backward.*
@@ -10406,7 +10408,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** The size of the [burst](../rule/combat/burst.md) increases by 2, and you are [bleeding](../condition/bleeding.md) until the start of your next [turn](../rule/combat/turn.md).
 
-###### Materialize {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/materialize"}
+###### Materialize {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/materialize" data-subtype="signature"}
 
 
 *You picture an object in your mind and give it form—directly above your opponent's head.*
@@ -10425,7 +10427,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** The object explodes after the damage is dealt, and each creature [adjacent](../rule/combat/adjacent.md) to the target takes damage equal to your [Reason](../rule/character/reason.md) score. You also take damage equal to your [Reason](../rule/character/reason.md) score that can't be reduced in any way.
 
-###### Optic Blast {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/optic-blast"}
+###### Optic Blast {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/optic-blast" data-subtype="signature"}
 
 
 *Your eyes emit rays of powerful enervating force.*
@@ -10436,15 +10438,15 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
-- **≤11:** 2 + R damage; M < WEAK[, prone](../condition/prone.md)
-- **12-16:** 4 + R damage; M < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 6 + R damage; M < STRONG[, prone](../condition/prone.md)
+- **≤11:** 2 + R damage; M < WEAK, [prone](../condition/prone.md)
+- **12-16:** 4 + R damage; M < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 6 + R damage; M < STRONG, [prone](../condition/prone.md)
 
 **Effect:** When targeting an object with a solid reflective surface or a creature carrying or wearing such an object (such as a mirror, an unpainted metal shield, or shiny metal plate armor), you can target one additional creature or object within 3 squares of the first target.
 
 **Strained:** You gain 1 [surge](../rule/resource/surge.md) that you can use immediately, and you take damage equal to your [Reason](../rule/character/reason.md) score that can't be reduced in any way.
 
-###### Spirit Sword {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/spirit-sword"}
+###### Spirit Sword {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/spirit-sword" data-subtype="signature"}
 
 
 *You form a blade of mind energy and stab your target, invigorating yourself.*
@@ -10699,9 +10701,9 @@ Choose one of the following abilities.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
-- **≤11:** 6 + R damage; M < WEAK[, prone](../condition/prone.md)
-- **12-16:** 10 + R damage; M < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 14 + R damage; M < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 6 + R damage; M < WEAK, [prone](../condition/prone.md)
+- **12-16:** 10 + R damage; M < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 14 + R damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 **Strained:** You take half the damage the target takes.
 
@@ -10839,7 +10841,7 @@ Your [Reason](../rule/character/reason.md) and [Presence](../rule/character/pres
 
 #### Mind Projection {data-scc="mcdm.heroes.v1/feature.talent.level-4/mind-projection"}
 
-As a maneuver, you project your mind outside your body. While you are in this state, your body remains unconscious [and prone](../condition/prone.md), and your mind is a separate entity with [size](../rule/character/size.md) 1T. Your mind automatically has [concealment](../rule/combat/concealment.md), and can freely move through solid matter. If you end your [turn](../rule/combat/turn.md) inside solid matter, you are forced out into the space where you entered it.
+As a maneuver, you project your mind outside your body. While you are in this state, your body remains unconscious and [prone](../condition/prone.md), and your mind is a separate entity with [size](../rule/character/size.md) 1T. Your mind automatically has [concealment](../rule/combat/concealment.md), and can freely move through solid matter. If you end your [turn](../rule/combat/turn.md) inside solid matter, you are forced out into the space where you entered it.
 
 Any abilities or features you use originate from your mind. Both your mind and your body can take damage while separated, with any such damage applied to your [Stamina](../rule/health/stamina.md). Your mind is instantly forced back into your body if you take any damage, and you can immediately return to your body as a [free maneuver](../rule/combat/free-maneuver.md).
 
@@ -10897,7 +10899,7 @@ The [distance](../rule/combat/distance.md) of your [ranged](../rule/combat/range
 
 ##### Speed of Thought {data-scc="mcdm.heroes.v1/feature.talent.level-5/speed-of-thought" data-subclass="chronopathy"}
 
-Once per [combat round](../rule/combat/combat-round.md) while you are not [dying](../rule/health/dying.md), you can spend 2 clarity when you use a [triggered action](../rule/combat/triggered-action.md) to [turn](../rule/combat/turn.md) it into a free [triggered action](../rule/combat/triggered-action.md).
+Once per [combat round](../rule/combat/combat-round.md) while you are not [dying](../rule/health/dying.md), you can spend 2 clarity when you use a [triggered action](../rule/combat/triggered-action.md) to turn it into a free [triggered action](../rule/combat/triggered-action.md).
 
 ##### Triangulate {data-scc="mcdm.heroes.v1/feature.talent.level-5/triangulate" data-subclass="telekinesis"}
 
@@ -10923,7 +10925,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Hypersonic {data-scc="mcdm.heroes.v1/feature.ability.talent.level-5/hypersonic" data-cost="9 Clarity"}
 
 
-*You move fast enough to [turn](../rule/combat/turn.md) around and watch your foes feel the aftermath.*
+*You move fast enough to turn around and watch your foes feel the aftermath.*
 
 | **Area, Charge, Psionic, Telekinesis** |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------------------|------------------------------:|
@@ -11212,7 +11214,7 @@ You have the following ability.
 
 ##### Low Gravity {data-scc="mcdm.heroes.v1/feature.talent.level-8/low-gravity" data-subclass="telekinesis"}
 
-Your mind can carry your body through tough times. You ignore [difficult terrain](../movement/difficult-terrain.md) and don't need to spend additional movement [while prone](../condition/prone.md).
+Your mind can carry your body through tough times. You ignore [difficult terrain](../movement/difficult-terrain.md) and don't need to spend additional movement while [prone](../condition/prone.md).
 
 ##### Mindlink {data-scc="mcdm.heroes.v1/feature.talent.level-8/mindlink" data-subclass="telepathy"}
 
@@ -11222,7 +11224,7 @@ During a [respite](../rule/resource/respite.md), you can choose a number of crea
 
 You have the following ability.
 
-###### Stasis Shield {data-scc="mcdm.heroes.v1/feature.ability.talent.level-8/stasis-shield" data-cost="3 Clarity" data-subclass="chronopathy"}
+###### Stasis Shield {data-scc="mcdm.heroes.v1/feature.ability.talent.level-8/stasis-shield" data-cost="3 Clarity" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You freeze time just long enough to bring the victim to safety!*
@@ -11233,7 +11235,7 @@ You have the following ability.
 
 **Trigger:** The target takes damage.
 
-**Effect:** The target is [teleport](../movement/teleport.md)ed to an unoccupied space [adjacent](../rule/combat/adjacent.md) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+**Effect:** The target is [teleported](../movement/teleport.md) to an unoccupied space [adjacent](../rule/combat/adjacent.md) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
 
 **Strained:** You can't target yourself, and you take the damage and any additional effects instead of the target.
 
@@ -11602,7 +11604,7 @@ You start off with the [Choreography](../feature/ability/troubadour/level-1/chor
 ##### Choreography {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/choreography"}
 
 
-*Taps, kicks, steps. It's all "[choreography](../feature/ability/troubadour/level-1/choreography.md)."*
+*Taps, kicks, steps. It's all "choreography."*
 
 | **Area, Magic, Performance** |                         **[No action](../rule/combat/turn.md)** |
 |------------------------------|--------------------------------------:|
@@ -11661,7 +11663,7 @@ You have the following performance ability, which is usable with your [Routines]
 |------------------------------|---------------------------------:|
 | **📏 2 [aura](../rule/combat/aura.md)**                | **🎯 Each creature in the area** |
 
-**Effect:** At the end of each of your [turns](../rule/combat/turn.md) while this performance is active, you can choose up to a number of targets equal to your [Presence](../rule/character/presence.md) score and [teleport](../movement/teleport.md) those targets to unoccupied spaces in the area. A target can't be [teleport](../movement/teleport.md)ed in a way that would harm them (such as over a cliff), leave them [dying](../rule/health/dying.md), or result in them suffering a [condition](../rule/combat/condition.md) or other negative effect.
+**Effect:** At the end of each of your [turns](../rule/combat/turn.md) while this performance is active, you can choose up to a number of targets equal to your [Presence](../rule/character/presence.md) score and [teleport](../movement/teleport.md) those targets to unoccupied spaces in the area. A target can't be [teleported](../movement/teleport.md) in a way that would harm them (such as over a cliff), leave them [dying](../rule/health/dying.md), or result in them suffering a [condition](../rule/combat/condition.md) or other negative effect.
 
 ##### Dramatic Monologue {data-scc="mcdm.heroes.v1/feature.troubadour.level-1/dramatic-monologue" data-subclass="auteur"}
 
@@ -11678,7 +11680,7 @@ You have the following ability.
 
 **Effect:** Choose one of the following effects:
 
-- You orate a rousing tale of [victory](../rule/resource/victories.md). One ally within [distance](../rule/combat/distance.md) gains an [edge](../rule/dice/edge.md) on the next [power roll](../rule/dice/power-roll.md) they make before the start of your next [turn](../rule/combat/turn.md).
+- You orate a rousing tale of victory. One ally within [distance](../rule/combat/distance.md) gains an [edge](../rule/dice/edge.md) on the next [power roll](../rule/dice/power-roll.md) they make before the start of your next [turn](../rule/combat/turn.md).
 - You weave a tale of high-stakes heroics. One ally within [distance](../rule/combat/distance.md) gains 1 [surge](../rule/resource/surge.md).
 - You insult a foe where they're most vulnerable. One enemy within [distance](../rule/combat/distance.md) takes a [bane](../rule/dice/bane.md) on the next [power roll](../rule/dice/power-roll.md) they make before the end of their next [turn](../rule/combat/turn.md).
 
@@ -11764,7 +11766,7 @@ Your [troubadour class act](../feature/troubadour/level-1/troubadour-class-act.m
 | Duelist   | [Riposte](../feature/ability/troubadour/level-1/riposte.md)                |
 | Virtuoso  | [Harmonize](../feature/ability/troubadour/level-1/harmonize.md)              |
 
-###### Harmonize {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/harmonize" data-cost="3 Drama" data-subclass="virtuoso"}
+###### Harmonize {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/harmonize" data-cost="3 Drama" data-subclass="virtuoso" data-subtype="triggered"}
 
 
 *Give the chorus a little punch.*
@@ -11779,7 +11781,7 @@ Your [troubadour class act](../feature/troubadour/level-1/troubadour-class-act.m
 
 **Spend 1+ Drama:** You can trigger this ability when a target uses an ability that has a [Heroic Resource](../rule/resource/heroic-resource.md) cost of 3 + each additional drama spent.
 
-###### Riposte {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/riposte" data-subclass="duelist"}
+###### Riposte {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/riposte" data-subclass="duelist" data-subtype="triggered"}
 
 
 *"I'd have brought treats had I known I'd be fighting a dog."*
@@ -11792,7 +11794,7 @@ Your [troubadour class act](../feature/troubadour/level-1/troubadour-class-act.m
 
 **Effect:** The target makes a [free strike](../feature/common/main-actions/free-strike.md) against the creature who made the triggering strike.
 
-###### Turnabout Is Fair Play {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/turnabout-is-fair-play" data-subclass="auteur"}
+###### Turnabout Is Fair Play {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/turnabout-is-fair-play" data-subclass="auteur" data-subtype="triggered"}
 
 
 *All's fair in love and whatever.*
@@ -11815,7 +11817,7 @@ Your performance centers around maneuvering through the scene of battle, maintai
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Witty Banter](../feature/ability/troubadour/level-1/witty-banter.md).)
 
-##### Artful Flourish {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/artful-flourish"}
+##### Artful Flourish {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/artful-flourish" data-subtype="signature"}
 
 
 *And they said practicing fencing was a waste!*
@@ -11834,7 +11836,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Spend 2+ Drama:** You can target one additional creature or object for every 2 drama spent.
 
-##### Cutting Sarcasm {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/cutting-sarcasm"}
+##### Cutting Sarcasm {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/cutting-sarcasm" data-subtype="signature"}
 
 
 *There you are, radiating your usual charisma.*
@@ -11849,7 +11851,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + P psychic damage; P < AVERAGE, [bleeding](../condition/bleeding.md) (save ends)
 - **17+:** 7 + P psychic damage; P < STRONG, [bleeding](../condition/bleeding.md) (save ends)
 
-##### Instigator {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/instigator"}
+##### Instigator {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/instigator" data-subtype="signature"}
 
 
 *I didn't do it! What?*
@@ -11866,7 +11868,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** The target is [taunted](../condition/taunted.md) by you or a willing ally [adjacent](../rule/combat/adjacent.md) to you until the end of the target's next [turn](../rule/combat/turn.md).
 
-##### Witty Banter {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/witty-banter"}
+##### Witty Banter {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/witty-banter" data-subtype="signature"}
 
 
 *A lyrical (and physical) jab insults an enemy and inspires an ally.*
@@ -11957,9 +11959,9 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **[Power Roll](../rule/dice/power-roll.md) + [Agility](../rule/character/agility.md) or [Presence](../rule/character/presence.md):**
 
-- **≤11:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < WEAK[, prone](../condition/prone.md)
-- **12-16:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < STRONG, [prone and](../condition/prone.md) can't stand ([EoT](../rule/combat/end-of-turn.md))
+- **≤11:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < WEAK, [prone](../condition/prone.md)
+- **12-16:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** [Taunted](../condition/taunted.md) ([EoT](../rule/combat/end-of-turn.md)); A < STRONG, [prone](../condition/prone.md) and can't stand ([EoT](../rule/combat/end-of-turn.md))
 
 ###### 5-Drama Ability
 
@@ -11989,7 +11991,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** You [turn](../rule/combat/turn.md) invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/character/speed.md) and you ignore [difficult terrain](../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
+**Effect:** You turn invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/character/speed.md) and you ignore [difficult terrain](../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
 
 ###### Flip the Script {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/flip-the-script" data-cost="5 Drama"}
 
@@ -12000,7 +12002,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-----------------|--------------------------------------:|
 | **📏 3 [burst](../rule/combat/burst.md)**  | **🎯 Self and each ally in the area** |
 
-**Effect:** Each target can [teleport](../movement/teleport.md) up to 5 squares. Any [teleport](../movement/teleport.md)ed target who was [slowed](../condition/slowed.md) is no longer [slowed](../condition/slowed.md).
+**Effect:** Each target can [teleport](../movement/teleport.md) up to 5 squares. Any [teleported](../movement/teleport.md) target who was [slowed](../condition/slowed.md) is no longer [slowed](../condition/slowed.md).
 
 ###### Method Acting {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/method-acting" data-cost="5 Drama"}
 
@@ -12105,7 +12107,7 @@ Choose one of the following abilities.
 ###### En Garde! {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-2/en-garde" data-cost="5 Drama" data-subclass="duelist"}
 
 
-*Wait, it's... Guard! [Turn](../rule/combat/turn.md)! Parry! Dodge! Spin! Thrust! Ha!*
+*Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon** |     **[Main action](../rule/combat/turn.md)** |
 |---------------------------|--------------------:|
@@ -12310,8 +12312,8 @@ You can ask the Director for two clues regarding an upcoming encounter or negoti
 By bragging, intimidating, leading, or lying, you attempt to spread one piece of information into the local area. Make a [Presence](../rule/character/presence.md) [test](../rule/test/test.md):
 
 - **≤11:** Your information reaches no one.
-- **12-16:** Your information reaches the nearest populated area of town [size](../rule/character/size.md) or larger. You and each ally present when you make the [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) in that area until one of you spends a [Recovery](../rule/health/recoveries.md).
-- **17+:** Your information reaches the nearest populated area of town [size](../rule/character/size.md) or larger, plus the next closest such population. You and allies present for your [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) made in those areas until you start your next [respite](../rule/resource/respite.md).
+- **12-16:** Your information reaches the nearest populated area of town size or larger. You and each ally present when you make the [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) in that area until one of you spends a [Recovery](../rule/health/recoveries.md).
+- **17+:** Your information reaches the nearest populated area of town size or larger, plus the next closest such population. You and allies present for your [test](../rule/test/test.md) gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) made in those areas until you start your next [respite](../rule/resource/respite.md).
 
 ##### Latest Goss {data-scc="mcdm.heroes.v1/feature.troubadour.level-4/latest-goss"}
 
@@ -12331,7 +12333,7 @@ Choose one of the following features.
 
 ###### Fix It in Post {data-scc="mcdm.heroes.v1/feature.troubadour.level-5/fix-it-in-post" data-subclass="auteur"}
 
-Once on each of your [turns](../rule/combat/turn.md), you can use a [free maneuver](../rule/combat/free-maneuver.md) to change one [condition](../rule/combat/condition.md) affecting a creature within [distance](../rule/combat/distance.md) of your [Dramatic Monologue](../feature/ability/troubadour/level-1/dramatic-monologue.md) ability. Choose one of the following [conditions](../rule/combat/condition.md) on the target: [bleeding](../condition/bleeding.md), [frightened](../condition/frightened.md)[, prone](../condition/prone.md), [slowed](../condition/slowed.md), or [taunted](../condition/taunted.md). You change that [condition](../rule/combat/condition.md) to another of those [conditions](../rule/combat/condition.md), maintaining the duration and origin of the original [condition](../rule/combat/condition.md). A target who is no longer prone can stand up.
+Once on each of your [turns](../rule/combat/turn.md), you can use a [free maneuver](../rule/combat/free-maneuver.md) to change one [condition](../rule/combat/condition.md) affecting a creature within [distance](../rule/combat/distance.md) of your [Dramatic Monologue](../feature/ability/troubadour/level-1/dramatic-monologue.md) ability. Choose one of the following [conditions](../rule/combat/condition.md) on the target: [bleeding](../condition/bleeding.md), [frightened](../condition/frightened.md), [prone](../condition/prone.md), [slowed](../condition/slowed.md), or [taunted](../condition/taunted.md). You change that [condition](../rule/combat/condition.md) to another of those [conditions](../rule/combat/condition.md), maintaining the duration and origin of the original [condition](../rule/combat/condition.md). A target who is no longer prone can stand up.
 
 ###### Take Two!
 
@@ -12390,7 +12392,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 ##### Action Hero {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-5/action-hero" data-cost="9 Drama"}
 
 
-*You wield your weapon at blistering [speed](../rule/character/speed.md), leaving everyone around you fighting for their lives.*
+*You wield your weapon at blistering speed, leaving everyone around you fighting for their lives.*
 
 | **Area, [Melee](../rule/combat/melee.md), Weapon** |               **[Main action](../rule/combat/turn.md)** |
 |-------------------------|------------------------------:|
@@ -12496,7 +12498,7 @@ Choose one of the following abilities.
 |-----------------|-----------------------------:|
 | **📏 5 [burst](../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Until the end of the encounter, each target gains the [speed](../rule/character/speed.md) [bonus](../rule/dice/bonuses-and-penalties.md), weapon [distance](../rule/combat/distance.md) [bonus](../rule/dice/bonuses-and-penalties.md), disengage [bonus](../rule/dice/bonuses-and-penalties.md), and [stability](../rule/character/stability.md) [bonus](../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonus](../rule/dice/bonuses-and-penalties.md)es.
+**Effect:** Until the end of the encounter, each target gains the [speed](../rule/character/speed.md) [bonus](../rule/dice/bonuses-and-penalties.md), weapon [distance](../rule/combat/distance.md) [bonus](../rule/dice/bonuses-and-penalties.md), disengage [bonus](../rule/dice/bonuses-and-penalties.md), and [stability](../rule/character/stability.md) [bonus](../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonuses](../rule/dice/bonuses-and-penalties.md).
 
 ##### 6th-Level Duelist Abilities
 
@@ -12545,9 +12547,9 @@ Choose one of the following abilities.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Presence](../rule/character/presence.md):**
 
-- **≤11:** 7 sonic damage; P < WEAK[, prone](../condition/prone.md)
-- **12-16:** 10 sonic damage; P < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 13 sonic damage; P < STRONG[, prone](../condition/prone.md)
+- **≤11:** 7 sonic damage; P < WEAK, [prone](../condition/prone.md)
+- **12-16:** 10 sonic damage; P < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 13 sonic damage; P < STRONG, [prone](../condition/prone.md)
 
 ###### Legendary Drum Fill {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-6/legendary-drum-fill" data-cost="9 Drama" data-subclass="virtuoso"}
 
@@ -12651,7 +12653,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** Until the end of the encounter, whenever you reduce a creature to 0 [Stamina](../rule/health/stamina.md) using an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) an ally within [distance](../rule/combat/distance.md) of that ability into the creature's space in a plume of rose petals. You or the [teleport](../movement/teleport.md)ed ally can then make a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md).
+**Effect:** Until the end of the encounter, whenever you reduce a creature to 0 [Stamina](../rule/health/stamina.md) using an ability, you can use a free [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) an ally within [distance](../rule/combat/distance.md) of that ability into the creature's space in a plume of rose petals. You or the [teleported](../movement/teleport.md) ally can then make a [melee](../rule/combat/melee.md) [free strike](../feature/common/main-actions/free-strike.md).
 
 ##### Power Ballad {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-8/power-ballad" data-cost="11 Drama"}
 
@@ -12703,7 +12705,7 @@ As a 9th-level [troubadour](../class/troubadour.md), you gain the following feat
 
 #### Roar of the Crowd {data-scc="mcdm.heroes.v1/feature.troubadour.level-9/roar-of-the-crowd"}
 
-You are empowered by your audience, near and far. You can't be made [frightened](../condition/frightened.md), and if you [are prone](../condition/prone.md), you can stand up as a [free maneuver](../rule/combat/free-maneuver.md).
+You are empowered by your audience, near and far. You can't be made [frightened](../condition/frightened.md), and if you are [prone](../condition/prone.md), you can stand up as a [free maneuver](../rule/combat/free-maneuver.md).
 
 Additionally, whenever you spend a [Recovery](../rule/health/recoveries.md), you can forgo regaining [Stamina](../rule/health/stamina.md) to invoke the roar of an invisible applauding audience. You and each ally within 3 squares of you gains [temporary Stamina](../rule/health/temporary-stamina.md) equal to 10 + the number of active bonds from your [Scene Partner](../feature/troubadour/level-1/scene-partner.md) feature + either your [Victories](../rule/resource/victories.md) or the number of players in your game (whichever is higher).
 
@@ -12735,7 +12737,7 @@ Choose one of the following abilities.
 ###### Rising Tension {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-9/rising-tension" data-cost="11 Drama" data-subclass="auteur"}
 
 
-*You narrate the tension of the scene and put all hope into your protagonist to [turn](../rule/combat/turn.md) things around.*
+*You narrate the tension of the scene and put all hope into your protagonist to turn things around.*
 
 | **Magic, [Ranged](../rule/combat/ranged.md)** |    **[Maneuver](../rule/combat/turn.md)** |
 |-------------------|----------------:|
@@ -12788,7 +12790,7 @@ Choose one of the following abilities.
 ###### Jam Session {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-9/jam-session" data-cost="11 Drama" data-subclass="virtuoso"}
 
 
-*Your [jam session](../feature/ability/troubadour/level-9/jam-session.md) creates new genres that compel everyone to get up and move.*
+*Your jam session creates new genres that compel everyone to get up and move.*
 
 | **Area, Magic** |               **[Main action](../rule/combat/turn.md)** |
 |-----------------|------------------------------:|

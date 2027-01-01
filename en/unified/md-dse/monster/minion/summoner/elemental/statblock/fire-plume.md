@@ -16,7 +16,6 @@ item_name: Fire Plume
 keywords:
     - Elemental (Fire)
 might: -2
-movement: —
 name: Fire Plume
 organization: Minion
 presence: 2
@@ -60,7 +59,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.elemental.statblock/fire-plume
     source: mcdm.summoner.v1
 might: -2
-movement: —
 name: Fire Plume
 organization: Minion
 presence: 2

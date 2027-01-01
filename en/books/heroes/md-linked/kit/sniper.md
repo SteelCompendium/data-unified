@@ -29,7 +29,7 @@ You wear no armor and wield a bow.
 
 ## Signature Ability
 
-### Patient Shot {data-scc="mcdm.heroes.v1/feature.ability.sniper/patient-shot"}
+### Patient Shot {data-scc="mcdm.heroes.v1/feature.ability.sniper/patient-shot" data-subtype="signature"}
 
 *Breathe... aim... wait... then strike!*
 

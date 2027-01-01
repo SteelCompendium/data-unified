@@ -24,11 +24,11 @@ type: treasure
 
 **Keywords:** Magic, Psionic
 
-**Item Prerequisite:** A spool of silk, a plank of stage wood, and the soul of a famous performer
+**[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** A spool of silk, a plank of stage wood, and the soul of a famous performer
 
-**Project Source:** A record of a soulbinder ritual in Anjali
+**[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** A record of a soulbinder ritual in Anjali
 
-**Project Roll Characteristic:** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
+**[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
 **Project Goal:** 450
 

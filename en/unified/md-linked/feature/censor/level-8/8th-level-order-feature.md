@@ -1,5 +1,15 @@
 ---
 class: censor
+effects:
+    - effect: Your [censor order](../level-1/censor-order.md) grants you a feature, as shown on the 8th-Level Order Features table.
+    - effect: |-
+        ###### 8th-Level Order Features Table
+
+        | Order                    | Feature             |
+        |--------------------------|---------------------|
+        | Exorcist                 | [Demonologist](demonologist.md)        |
+        | Oracle                   | [Their Past Revealed](their-past-revealed.md) |
+        | Paragon                  | Vow                 |
 level: "8"
 name: 8th-Level Order Feature
 scc: mcdm.heroes.v1/feature.censor.level-8/8th-level-order-feature

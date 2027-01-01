@@ -10,7 +10,7 @@ effects:
       tier3: 16 + **A** damage
     - effect: The target can make a [melee](../../../../rule/combat/melee.md) [free strike](../../../common/main-actions/free-strike.md) against you. If they do, you can make a [melee](../../../../rule/combat/melee.md) [free strike](../../../common/main-actions/free-strike.md) against the target.
       name: Effect
-flavor: Wait, it's... Guard! [Turn](../../../../rule/combat/turn.md)! Parry! Dodge! Spin! Thrust! Ha!
+flavor: Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -28,7 +28,7 @@ type: ability
 ---
 
 
-*Wait, it's... Guard! [Turn](../../../../rule/combat/turn.md)! Parry! Dodge! Spin! Thrust! Ha!*
+*Wait, it's... Guard! Turn! Parry! Dodge! Spin! Thrust! Ha!*
 
 | **[Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon** |     **[Main action](../../../../rule/combat/turn.md)** |
 |---------------------------|--------------------:|

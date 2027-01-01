@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "null",
+    "content": "Your [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) and [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) scores each increase to 5.",
     "feature_type": "feature",
     "item_id": "characteristic-increase",
     "item_name": "Characteristic Increase",

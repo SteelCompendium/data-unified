@@ -5,7 +5,7 @@ distance: '[Melee](../../../rule/combat/melee.md) 1'
 effects:
     - effect: The target gains a [bonus](../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../rule/character/speed.md) equal to your [Reason](../../../rule/character/reason.md), [Intuition](../../../rule/character/intuition.md), or [Presence](../../../rule/character/presence.md) score (your choice) until the start of your next [turn](../../../rule/combat/turn.md).
       name: Effect
-flavor: You fill yourself or an ally with a burst of [speed](../../../rule/character/speed.md).
+flavor: You fill yourself or an ally with a burst of speed.
 keywords:
     - Psionic
     - '[Melee](../../../rule/combat/melee.md)'
@@ -16,7 +16,7 @@ target: Self or one ally
 type: ability
 ---
 
-*You fill yourself or an ally with a burst of [speed](../../../rule/character/speed.md).*
+*You fill yourself or an ally with a burst of speed.*
 
 | **Psionic, [Melee](../../../rule/combat/melee.md)** | Maneuver               |
 |-------------------|------------------------|

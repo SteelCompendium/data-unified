@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 [essence](../level-1/essence.md) to use.
 feature_source: summoner
 feature_type: feature
 file_basename: 7-essence-ability
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 [essence](../level-1/essence.md) to use.
     feature_source: summoner
     level: "3"
     name: 7-Essence Ability

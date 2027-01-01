@@ -1,17 +1,22 @@
 ---
+disengage_bonus: "+1"
+equipment_text: You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md)—which become devastating natural weapons as your ferocity grows.
 file_basename: corven
 file_dpath: kit
 flavor: With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. Corven are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 item_id: corven
 item_name: Corven
 kit_type: Martial
+melee_damage_bonus: +2/+2/+2
 name: Corven
 scc: mcdm.heroes.v1/kit/corven
 source: mcdm.heroes.v1
+speed_bonus: "+3"
+stamina_bonus: +3 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a crow, becoming stealthy and quick. [Corven](corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
+With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. [Corven](corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 
 ```ds-feature
 distance: 1 [burst](../rule/combat/burst.md)

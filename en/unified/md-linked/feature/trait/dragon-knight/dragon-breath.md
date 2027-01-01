@@ -1,6 +1,8 @@
 ---
 ancestry: dragon-knight
 cost: 2 Points
+effects:
+    - effect: You have the following [signature ability](../../../rule/combat/signature-ability.md).
 name: Dragon Breath
 scc: mcdm.heroes.v1/feature.trait.dragon-knight/dragon-breath
 type: trait
@@ -8,7 +10,7 @@ type: trait
 
 You have the following [signature ability](../../../rule/combat/signature-ability.md).
 
-## Dragon Breath {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/dragon-breath"}
+## Dragon Breath {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/dragon-breath" data-subtype="signature"}
 
 *A furious exhalation of energy washes over your foes.*
 

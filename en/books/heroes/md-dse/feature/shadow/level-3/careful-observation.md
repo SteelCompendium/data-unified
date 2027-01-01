@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: careful-observation
 file_dpath: feature/shadow/level-3
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: You have the following ability.
     level: "3"
     name: Careful Observation
     scc: mcdm.heroes.v1/feature.shadow.level-3/careful-observation

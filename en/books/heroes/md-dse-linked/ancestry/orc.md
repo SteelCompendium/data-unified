@@ -11,7 +11,7 @@ source: mcdm.heroes.v1
 type: ancestry
 ---
 
-An anger that cannot be hidden. A [fury](../class/fury.md) that drives them in battle. [Orcs](orc.md) are famed throughout the world as consummate warriors—a reputation that the peace—loving [orcs](orc.md) find distasteful.
+An anger that cannot be hidden. A fury that drives them in battle. [Orcs](orc.md) are famed throughout the world as consummate warriors—a reputation that the peace—loving [orcs](orc.md) find distasteful.
 
 The fifth of the speaking peoples, [orcs](orc.md) arrived on [Orden](../rule/world/orden.md) after [humans](human.md) and elves. They made their homes in the borderlands between those two cultures, preferring the natural forests and avoiding the elf-haunted wodes. For generations, this put them directly in the path of [humans](human.md) who cut down the trees and built roads and farms.
 
@@ -125,9 +125,9 @@ Khorva shook her head. "[Orcs](orc.md) have no great love for battle. We love tr
 
 "It's about living with yourself. Sleeping at night."
 
-"Battles do not bring restful sleep," Khorva said. "The opposite, I find." "Battles bring glory! Battles make heroes!" Dazar insisted, and John felt like he learned something about the [dwarf](dwarf.md) in that moment. He could hear that Dazar believed this to be true, and knew it was a lie. It was a [test](../rule/test/test.md).
+"Battles do not bring restful sleep," Khorva said. "The opposite, I find." "Battles bring glory! Battles make heroes!" Dazar insisted, and John felt like he learned something about the [dwarf](dwarf.md) in that moment. He could hear that Dazar believed this to be true, and knew it was a lie. It was a test.
 
-"War makes only one thing. Corpses." Khorva looked down at the high theochron, who nodded. [Test](../rule/test/test.md) passed.
+"War makes only one thing. Corpses." Khorva looked down at the high theochron, who nodded. Test passed.
 
 "And veterans," Sir John said. "Who covet peace." Khorva nodded. Respect. "Aye," she said. She looked at each hero then at John again.
 

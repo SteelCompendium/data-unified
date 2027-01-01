@@ -29,6 +29,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: You have the following ability.
     feature_type: feature
     item_id: star-power
     item_name: Star Power

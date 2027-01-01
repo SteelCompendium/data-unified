@@ -5,7 +5,7 @@ distance: 5 [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura)
 effects:
     - effect: While this performance is active, each target who starts their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) in the area gains a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) until the end of their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
       name: Effect
-flavor: Taps, kicks, steps. It's all "[choreography](scc.v1:mcdm.heroes.v1/feature.ability.troubadour.level-1/choreography)."
+flavor: Taps, kicks, steps. It's all "choreography."
 keywords:
     - Area
     - Magic
@@ -18,7 +18,7 @@ type: ability
 ---
 
 
-*Taps, kicks, steps. It's all "[choreography](scc.v1:mcdm.heroes.v1/feature.ability.troubadour.level-1/choreography)."*
+*Taps, kicks, steps. It's all "choreography."*
 
 | **Area, Magic, Performance** |                         **[No action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |------------------------------|--------------------------------------:|

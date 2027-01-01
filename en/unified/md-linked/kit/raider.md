@@ -35,9 +35,9 @@ You wear light armor and wield a shield and a light weapon.
 
 ## Signature Ability
 
-### Raider's Awe {data-scc="mcdm.heroes.v1/feature.ability.raider/raiders-awe"}
+### Raider's Awe {data-scc="mcdm.heroes.v1/feature.ability.raider/raiders-awe" data-subtype="signature"}
 
-*You execute a brutal strike that leaves your foe reeling. (Previously known as "[Shock and Awe](../feature/tactician/level-7/shock-and-awe.md)")*
+*You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")*
 
 | **[Melee](../rule/combat/melee.md), [Ranged](../rule/combat/ranged.md), [Strike](../rule/combat/strike.md), Weapon** |     **Main action** |
 |-----------------------------------|--------------------:|

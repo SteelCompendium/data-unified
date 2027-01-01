@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: Your training has turned your body into the perfect psionic weapon, shaping pathways in your mind that enhance your physical form. Choose one of the following augmentations. You can change your augmentation by undergoing a psionic meditation as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Speed Augmentation](speed-augmentation.md).)
 feature_type: feature
 file_basename: psionic-augmentation
 file_dpath: feature/null/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: Your training has turned your body into the perfect psionic weapon, shaping pathways in your mind that enhance your physical form. Choose one of the following augmentations. You can change your augmentation by undergoing a psionic meditation as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Speed Augmentation](speed-augmentation.md).)
     level: "1"
     name: Psionic Augmentation
     scc: mcdm.heroes.v1/feature.null.level-1/psionic-augmentation

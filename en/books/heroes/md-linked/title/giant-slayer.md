@@ -25,9 +25,9 @@ type: title
 >
 > **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md):**
 >
-> - **≤11:** 7 damage; M < WEAK[, prone](../condition/prone.md) and can't stand (save ends)
-> - **12-16:** 11 damage; M < AVERAGE[, prone](../condition/prone.md) and can't stand (save ends)
-> - **17+:** 16 damage; M < STRONG[, prone](../condition/prone.md) and can't stand (save ends)
+> - **≤11:** 7 damage; M < WEAK, [prone](../condition/prone.md) and can't stand (save ends)
+> - **12-16:** 11 damage; M < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+> - **17+:** 16 damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 >
 > **Special:** If the target is [size](../rule/character/size.md) 2 or larger, you gain an [edge](../rule/dice/edge.md) on this ability.
 

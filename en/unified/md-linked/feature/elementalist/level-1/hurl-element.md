@@ -1,5 +1,7 @@
 ---
 class: elementalist
+effects:
+    - effect: You have the following ability, which can be used as a [ranged](../../../rule/combat/ranged.md) [free strike](../../common/main-actions/free-strike.md).
 level: "1"
 name: Hurl Element
 scc: mcdm.heroes.v1/feature.elementalist.level-1/hurl-element

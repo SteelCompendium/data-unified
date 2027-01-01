@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "You and your companion gain a +2 bonus to speed."
+      "effect": "You and your companion gain a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "You and your companion gain a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).",
     "feature_type": "feature",
     "item_id": "born-to-run",
     "item_name": "Born to Run",

@@ -8,7 +8,7 @@ After a hero makes an argument, an [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc)
 
 - An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) responds positively if the heroes increase the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc)'s [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest). "That's an excellent point." "You've given me much to consider." "Fair enough." "Makes sense to me."
 - An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) responds negatively if the heroes decrease their [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest). "I don't buy that." "Poppycock!" "I hear you, but I disagree." "That's not going to sway me."
-- An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) responds with im[patience](scc.v1:mcdm.heroes.v1/rule.negotiation/patience) if the heroes fail to increase or decrease their [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest). "I've heard that before." "Are you going to offer me anything real?" "This debate is tiresome." "BORING!"
+- An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) responds with impatience if the heroes fail to increase or decrease their [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest). "I've heard that before." "Are you going to offer me anything real?" "This debate is tiresome." "BORING!"
 
 Unless the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) is deceitful, it should be clear to the heroes if their argument helped convince the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc), if they need to take a new approach, or if the argument actually did more harm than good.
 

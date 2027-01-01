@@ -34,7 +34,7 @@ effects:
     - effect: The target takes a [bane](../rule/dice/bane.md) on their next [power roll](../rule/dice/power-roll.md) made before the end of their next [turn](../rule/combat/turn.md).
       name: Effect
 feature_type: ability
-flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "[Shock and Awe](../feature/tactician/level-7/shock-and-awe.md)")
+flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")
 keywords:
     - '[Melee](../rule/combat/melee.md)'
     - '[Ranged](../rule/combat/ranged.md)'
@@ -50,7 +50,7 @@ metadata:
           tier3: 8 + M or A damage
         - effect: The target takes a [bane](../rule/dice/bane.md) on their next [power roll](../rule/dice/power-roll.md) made before the end of their next [turn](../rule/combat/turn.md).
           name: Effect
-    flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "[Shock and Awe](../feature/tactician/level-7/shock-and-awe.md)")
+    flavor: You execute a brutal strike that leaves your foe reeling. (Previously known as "Shock and Awe")
     keywords:
         - '[Melee](../rule/combat/melee.md)'
         - '[Ranged](../rule/combat/ranged.md)'

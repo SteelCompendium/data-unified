@@ -3,7 +3,7 @@ agility: 3
 ev: "32"
 free_strike: 6
 immunities:
-    - Fire 5
+    - Fire 8
 intuition: 1
 keywords:
     - Devil
@@ -13,8 +13,8 @@ might: 1
 movement: Fly
 name: Devil High Judge
 organization: Leader
-presence: 2
-reason: 0
+presence: 4
+reason: 2
 scc: mcdm.monsters.v1/monster.devil.statblock/devil-high-judge
 size: 1M
 speed: 7
@@ -26,8 +26,8 @@ type: statblock
 |    Devil, Infernal     |          -          |      Level 6       |        Leader         |        EV 32         |
 |:----------------------:|:-------------------:|:------------------:|:---------------------:|:--------------------:|
 |     **1M**<br>Size     |   **7**<br>Speed    | **181**<br>Stamina |  **2**<br>Stability   | **6**<br>Free Strike |
-| **Fire 5**<br>Immunity | **Fly**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
-|    **+1**<br>Might     |  **+3**<br>Agility  |  **+0**<br>Reason  |  **+1**<br>Intuition  |  **+2**<br>Presence  |
+| **Fire 8**<br>Immunity | **Fly**<br>Movement |         -          | **-**<br>With Captain |  **-**<br>Weakness   |
+|    **+1**<br>Might     |  **+3**<br>Agility  |  **+2**<br>Reason  |  **+1**<br>Intuition  |  **+4**<br>Presence  |
 
 > 🏹 **Infernal Decree (Signature Ability)**
 >

@@ -1,5 +1,19 @@
 ---
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Auteur Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Duelist Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Virtuoso Abilities
+
+        Choose one of the following abilities.
 level: "9"
 name: 9th-Level Class Act Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-9/9th-level-class-act-ability
@@ -32,7 +46,7 @@ Choose one of the following abilities.
 ### Rising Tension {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-9/rising-tension" data-cost="11 Drama" data-subclass="auteur"}
 
 
-*You narrate the tension of the scene and put all hope into your protagonist to [turn](../../../rule/combat/turn.md) things around.*
+*You narrate the tension of the scene and put all hope into your protagonist to turn things around.*
 
 | **Magic, [Ranged](../../../rule/combat/ranged.md)** |    **[Maneuver](../../../rule/combat/turn.md)** |
 |-------------------|----------------:|
@@ -85,7 +99,7 @@ Choose one of the following abilities.
 ### Jam Session {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-9/jam-session" data-cost="11 Drama" data-subclass="virtuoso"}
 
 
-*Your [jam session](../../ability/troubadour/level-9/jam-session.md) creates new genres that compel everyone to get up and move.*
+*Your jam session creates new genres that compel everyone to get up and move.*
 
 | **Area, Magic** |               **[Main action](../../../rule/combat/turn.md)** |
 |-----------------|------------------------------:|

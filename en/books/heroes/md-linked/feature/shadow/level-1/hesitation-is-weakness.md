@@ -1,5 +1,7 @@
 ---
 class: shadow
+effects:
+    - effect: You have the following ability.
 level: "1"
 name: Hesitation Is Weakness
 scc: mcdm.heroes.v1/feature.shadow.level-1/hesitation-is-weakness
@@ -8,7 +10,7 @@ type: feature
 
 You have the following ability.
 
-## Hesitation Is Weakness {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness" data-cost="1 Insight"}
+## Hesitation Is Weakness {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/hesitation-is-weakness" data-cost="1 Insight" data-subtype="triggered"}
 
 
 *Keep up the attack. Never give them a moment's grace.*

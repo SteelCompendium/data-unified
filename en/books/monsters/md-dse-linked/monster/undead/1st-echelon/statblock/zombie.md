@@ -40,7 +40,7 @@ features:
           tier1: 4 damage
           tier2: 6 damage
           tier3: 7 damage; [grabbed](../../../../condition/grabbed.md)
-        - effect: 'A target who starts their turn [grabbed](../../../../condition/grabbed.md) by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the Find a Cure downtime project in Draw Steel: Heroes to end this effect.'
+        - effect: 'A target who starts their turn [grabbed](../../../../condition/grabbed.md) by the zombie takes 2 corruption damage. A creature who takes 5 or more corruption damage this way becomes insatiably hungry for flesh, and must complete the [Find a Cure](../../../../project/find-a-cure.md) downtime project in Draw Steel: Heroes to end this effect.'
           name: Effect
       feature_type: ability
       icon: "\U0001F5E1"

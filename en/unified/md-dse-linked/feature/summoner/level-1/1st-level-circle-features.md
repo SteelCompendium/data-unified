@@ -1,6 +1,17 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: Your circle grants you features as shown on the 1st-Level Summoner Circle Features table.
+    - effect: |-
+        ###### 1st-Level Summoner Circle Features
+
+        | Circle | Feature |
+        |--------|---------|
+        | Blight | [Death Snap](death-snap.md), [Soulsense](soulsense.md) |
+        | Graves | [Dead Men Tell All Tales](dead-men-tell-all-tales.md), [Rise!](rise.md) |
+        | Spring | [Fairy Whispers](fairy-whispers.md), [Pixie Dust](pixie-dust.md) |
+        | Storms | [Elemental Affinity](elemental-affinity.md), [Heart of Nature](heart-of-nature.md) |
 feature_source: circle
 feature_type: feature
 file_basename: 1st-level-circle-features
@@ -16,9 +27,8 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your circle grants you features as shown on the 1st-Level Summoner Circle Features table.
     - effect: |-
-        Your circle grants you features as shown on the 1st-Level Summoner Circle Features table.
-
         ###### 1st-Level Summoner Circle Features
 
         | Circle | Feature |
@@ -30,6 +40,17 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: Your circle grants you features as shown on the 1st-Level Summoner Circle Features table.
+        - effect: |-
+            ###### 1st-Level Summoner Circle Features
+
+            | Circle | Feature |
+            |--------|---------|
+            | Blight | [Death Snap](death-snap.md), [Soulsense](soulsense.md) |
+            | Graves | [Dead Men Tell All Tales](dead-men-tell-all-tales.md), [Rise!](rise.md) |
+            | Spring | [Fairy Whispers](fairy-whispers.md), [Pixie Dust](pixie-dust.md) |
+            | Storms | [Elemental Affinity](elemental-affinity.md), [Heart of Nature](heart-of-nature.md) |
     feature_source: circle
     level: "1"
     name: 1st-Level Circle Features

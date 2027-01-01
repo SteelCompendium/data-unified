@@ -35,7 +35,7 @@ features:
     - ability_type: Signature Ability
       distance: Ranged 5
       effects:
-        - effect: If the target has M < AVERAGE, they are [restrained](../../../../condition/restrained.md) until the end of their next turn.
+        - effect: If the target has M < AVERAGE, they are [restrained](../../../../condition/restrained.md) until the end of their next [turn](../../../../rule/combat/turn.md).
           name: Effect
         - cost: Spend 1 Ferocity
           effect: If the target has M < STRONG, they are [restrained](../../../../condition/restrained.md) (save ends).
@@ -53,7 +53,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: Whenever the spider makes a strike against a [restrained](../../../../condition/restrained.md) creature, the spider deals extra poison damage equal to twice their Intuition score.
+        - effect: Whenever the spider makes a [strike](../../../../rule/combat/strike.md) against a [restrained](../../../../condition/restrained.md) creature, the spider deals extra poison damage equal to twice their [Intuition](../../../../rule/character/intuition.md) score.
       feature_type: feature
       metadata:
         scc:

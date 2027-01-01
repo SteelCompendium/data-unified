@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: 'You gain one crafting, exploration, or intrigue perk of your choice. See Chapter 7: [Perks](../../../chapter/perks.md).'
 feature_type: feature
 file_basename: perk
 file_dpath: feature/fury/level-2
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: 'You gain one crafting, exploration, or intrigue perk of your choice. See Chapter 7: [Perks](../../../chapter/perks.md).'
     level: "2"
     name: Perk
     scc: mcdm.heroes.v1/feature.fury.level-2/perk

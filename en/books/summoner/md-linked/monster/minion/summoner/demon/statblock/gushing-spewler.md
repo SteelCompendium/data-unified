@@ -9,7 +9,6 @@ keywords:
     - Abyssal
     - Demon
 might: -2
-movement: —
 name: Gushing Spewler
 organization: Minion
 presence: 3

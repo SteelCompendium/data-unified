@@ -4,10 +4,10 @@ class: beastheart
 companion: bear
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 4 + the bear's Might score and is pushed up to 2 squares.
+    - effect: The target takes damage equal to 4 + the bear's [Might](../../../../../../rule/character/might.md) score and is [pushed](../../../../../../movement/forced-movement.md) up to 2 squares.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: The target is [force moved](../../../../../../movement/forced-movement.md) up to a number of additional squares equal to the bear's Might score.
+      effect: The target is [force moved](../../../../../../movement/forced-movement.md) up to a number of additional squares equal to the bear's [Might](../../../../../../rule/character/might.md) score.
 flavor: The bear casually swats the pesky foe into next week.
 keywords:
     - Companion
@@ -27,6 +27,6 @@ type: ability
 |------------------------------|------------------------------:|
 | **📏 Melee 1**               | **🎯 One creature or object** |
 
-**Effect:** The target takes damage equal to 4 + the bear's Might score and is pushed up to 2 squares.
+**Effect:** The target takes damage equal to 4 + the bear's [Might](../../../../../../rule/character/might.md) score and is [pushed](../../../../../../movement/forced-movement.md) up to 2 squares.
 
-**Spend 1 Ferocity:** The target is [force moved](../../../../../../movement/forced-movement.md) up to a number of additional squares equal to the bear's Might score.
+**Spend 1 Ferocity:** The target is [force moved](../../../../../../movement/forced-movement.md) up to a number of additional squares equal to the bear's [Might](../../../../../../rule/character/might.md) score.

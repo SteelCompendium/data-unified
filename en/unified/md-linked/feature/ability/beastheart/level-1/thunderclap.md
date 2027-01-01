@@ -1,15 +1,15 @@
 ---
-action_type: Triggered Action
+action_type: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
 class: beastheart
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - effect: You deal sonic damage equal to your Might score to the target and push them up to a number of squares equal to 1 + your Might score. If this [forced movement](../../../../movement/forced-movement.md) pushes the target away from the creature they damaged, the creature takes half the triggering damage.
+    - effect: You deal sonic damage equal to your [Might](../../../../rule/character/might.md) score to the target and [push](../../../../movement/forced-movement.md) them up to a number of squares equal to 1 + your [Might](../../../../rule/character/might.md) score. If this [forced movement](../../../../movement/forced-movement.md) [pushes](../../../../movement/forced-movement.md) the target away from the creature they damaged, the creature takes half the triggering damage.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: The [forced movement](../../../../movement/forced-movement.md) distance is doubled.
+      effect: The [forced movement](../../../../movement/forced-movement.md) [distance](../../../../rule/combat/distance.md) is doubled.
 flavor: The force of your counterattack cracks the air.
 keywords:
-    - Melee
+    - '[Melee](../../../../rule/combat/melee.md)'
     - Weapon
 level: "1"
 name: Thunderclap
@@ -22,12 +22,12 @@ type: ability
 
 *The force of your counterattack cracks the air.*
 
-| **Melee, Weapon** | **Triggered Action** |
+| **[Melee](../../../../rule/combat/melee.md), Weapon** | **[Triggered Action](../../../../rule/combat/triggered-action.md)** |
 |-------------------|---------------------:|
-| **📏 Melee 1**    | **🎯 One enemy**     |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1**    | **🎯 One enemy**     |
 
 **Trigger:** The target deals damage to a creature.
 
-**Effect:** You deal sonic damage equal to your Might score to the target and push them up to a number of squares equal to 1 + your Might score. If this [forced movement](../../../../movement/forced-movement.md) pushes the target away from the creature they damaged, the creature takes half the triggering damage.
+**Effect:** You deal sonic damage equal to your [Might](../../../../rule/character/might.md) score to the target and [push](../../../../movement/forced-movement.md) them up to a number of squares equal to 1 + your [Might](../../../../rule/character/might.md) score. If this [forced movement](../../../../movement/forced-movement.md) [pushes](../../../../movement/forced-movement.md) the target away from the creature they damaged, the creature takes half the triggering damage.
 
-**Spend 1 Ferocity:** The [forced movement](../../../../movement/forced-movement.md) distance is doubled.
+**Spend 1 Ferocity:** The [forced movement](../../../../movement/forced-movement.md) [distance](../../../../rule/combat/distance.md) is doubled.

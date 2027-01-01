@@ -1,5 +1,7 @@
 ---
 class: elementalist
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 essence to use. Alternatively, you can choose one of the 5-essence abilities you didn't select at 1st level (see 1st-Level Features).
 level: "2"
 name: New 5-Essence Ability
 scc: mcdm.heroes.v1/feature.elementalist.level-2/new-5-essence-ability
@@ -51,7 +53,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |-------------------------------|------------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**              | **🎯 Self or one ally** |
 
-**Effect:** The target is [teleport](../../../movement/teleport.md)ed to another space within [distance](../../../rule/combat/distance.md). Make a [power roll](../../../rule/dice/power-roll.md) that affects each enemy [adjacent](../../../rule/combat/adjacent.md) to the target's new space.
+**Effect:** The target is [teleported](../../../movement/teleport.md) to another space within [distance](../../../rule/combat/distance.md). Make a [power roll](../../../rule/dice/power-roll.md) that affects each enemy [adjacent](../../../rule/combat/adjacent.md) to the target's new space.
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Reason](../../../rule/character/reason.md):**
 

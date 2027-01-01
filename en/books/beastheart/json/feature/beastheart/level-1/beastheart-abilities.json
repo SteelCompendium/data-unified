@@ -1,13 +1,26 @@
 {
   "effects": [
     {
-      "effect": "Guided by the ebb and flow of battle, you trade off attacking with your companion and work together to unleash deadly combinations.\n\n#### Signature Ability\n\nChoose one signature ability from the following options. Signature abilities can be used at will. (*Quick Build:* Come On!)\n\n#### Heroic Abilities\n\nFrom traveling and fighting alongside your companion, you have learned a number of heroic abilities.\n\n##### 3-Ferocity Ability\n\nChoose one heroic ability from the following options, each of which costs 3 ferocity to use. (*Quick Build:* Hungry Like the Wolf.)\n\n##### 5-Ferocity Ability\n\nChoose one heroic ability from the following options, each of which costs 5 ferocity to use. (Quick Build: I Feed On Your Pain!)"
+      "effect": "Guided by the ebb and flow of battle, you trade off attacking with your companion and work together to unleash deadly combinations."
+    },
+    {
+      "effect": "#### Signature Ability\n\nChoose one [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from the following options. [Signature abilities](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) can be used at will. (*Quick Build:* [Come On!](scc.v1:mcdm.beastheart.v1/feature.ability.beastheart.level-1/come-on))"
+    },
+    {
+      "effect": "#### Heroic Abilities\n\nFrom traveling and fighting alongside your companion, you have learned a number of [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability)."
+    },
+    {
+      "effect": "##### 3-Ferocity Ability\n\nChoose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 3 ferocity to use. (*Quick Build:* [Hungry Like the Wolf](scc.v1:mcdm.beastheart.v1/feature.ability.beastheart.level-1/hungry-like-the-wolf).)"
+    },
+    {
+      "effect": "##### 5-Ferocity Ability\n\nChoose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 5 ferocity to use. (Quick Build: [I Feed On Your Pain!](scc.v1:mcdm.beastheart.v1/feature.ability.beastheart.level-1/i-feed-on-your-pain))"
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Guided by the ebb and flow of battle, you trade off attacking with your companion and work together to unleash deadly combinations.\n\n#### Signature Ability\n\nChoose one [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from the following options. [Signature abilities](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) can be used at will. (*Quick Build:* [Come On!](scc.v1:mcdm.beastheart.v1/feature.ability.beastheart.level-1/come-on))\n\n#### Heroic Abilities\n\nFrom traveling and fighting alongside your companion, you have learned a number of [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).\n\n##### 3-Ferocity Ability\n\nChoose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 3 ferocity to use. (*Quick Build:* [Hungry Like the Wolf](scc.v1:mcdm.beastheart.v1/feature.ability.beastheart.level-1/hungry-like-the-wolf).)\n\n##### 5-Ferocity Ability\n\nChoose one [heroic ability](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability) from the following options, each of which costs 5 ferocity to use. (Quick Build: [I Feed On Your Pain!](scc.v1:mcdm.beastheart.v1/feature.ability.beastheart.level-1/i-feed-on-your-pain))",
     "feature_type": "feature",
     "item_id": "beastheart-abilities",
     "item_name": "Beastheart Abilities",

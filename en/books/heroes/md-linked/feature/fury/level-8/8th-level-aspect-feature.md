@@ -1,5 +1,15 @@
 ---
 class: fury
+effects:
+    - effect: Your [primordial aspect](../level-1/primordial-aspect.md) grants you a feature, as shown on the 8th-Level Aspect Features table.
+    - effect: |-
+        ###### 8th-Level Aspect Features Table
+
+        | Aspect     | Feature            |
+        |------------|--------------------|
+        | Berserker  | [Strongest There Is](strongest-there-is.md) |
+        | Reaver     | [A Step Ahead](a-step-ahead.md)       |
+        | Stormwight | [Menagerie](menagerie.md)          |
 level: "8"
 name: 8th-Level Aspect Feature
 scc: mcdm.heroes.v1/feature.fury.level-8/8th-level-aspect-feature

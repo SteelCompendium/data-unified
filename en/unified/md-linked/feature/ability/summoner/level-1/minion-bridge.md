@@ -6,8 +6,8 @@ effects:
     - effect: You [shift](../../../../movement/shifting.md) into a square adjacent to the target, including vertically.
       name: Effect
     - effect: You can [shift](../../../../movement/shifting.md) into squares that contain one of your minions, even if they occupy [difficult terrain](../../../../movement/difficult-terrain.md). Each time you [shift](../../../../movement/shifting.md) into a square that contains one of your minions while using this maneuver, you can [shift](../../../../movement/shifting.md) an additional square.
-    - effect: An adjacent ally can [shift](../../../../movement/shifting.md) alongside you during this movement. They must end their movement in an unoccupied square adjacent to the last minion you moved through.
-      name: 1 Essence
+    - cost: 1 Essence
+      effect: An adjacent ally can [shift](../../../../movement/shifting.md) alongside you during this movement. They must end their movement in an unoccupied square adjacent to the last minion you moved through.
 feature_source: summoner
 flavor: Your minions do everything in their power to form a safe path for you to cross.
 keywords:

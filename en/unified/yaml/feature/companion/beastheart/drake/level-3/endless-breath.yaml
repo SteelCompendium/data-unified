@@ -1,9 +1,10 @@
 effects:
-    - effect: The drake's Drake Breath maneuver deals an extra 2 damage.
+    - effect: The drake's [Drake Breath](scc.v1:mcdm.beastheart.v1/feature.ability.companion.beastheart.drake.level-1/drake-breath) maneuver deals an extra 2 damage.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: The drake's [Drake Breath](scc.v1:mcdm.beastheart.v1/feature.ability.companion.beastheart.drake.level-1/drake-breath) maneuver deals an extra 2 damage.
     feature_type: feature
     item_id: endless-breath
     item_name: Endless Breath

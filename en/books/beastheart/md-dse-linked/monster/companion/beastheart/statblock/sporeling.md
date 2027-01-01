@@ -36,10 +36,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes poison damage equal to 3 + the sporeling's Might score, and the sporeling is invisible to the target until the end of the sporeling's next turn or they deal damage to the target.
+        - effect: The target takes poison damage equal to 3 + the sporeling's [Might](../../../../rule/character/might.md) score, and the sporeling is invisible to the target until the end of the sporeling's next [turn](../../../../rule/combat/turn.md) or they deal damage to the target.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: If the target has M < STRONG, they are [dazed](../../../../condition/dazed.md) until the end of their next turn.
+          effect: If the target has M < STRONG, they are [dazed](../../../../condition/dazed.md) until the end of their next [turn](../../../../rule/combat/turn.md).
       feature_type: ability
       flavor: The sporeling breathes a cloud of disorienting fumes.
       keywords:
@@ -53,7 +53,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has cover.
+        - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](../../../../rule/combat/cover.md).
       feature_type: feature
       metadata:
         scc:

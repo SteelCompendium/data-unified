@@ -19,7 +19,7 @@ type: title
 
 **Effect:** Choose one of the following benefits:
 
-- *Mother Hen:* You can spend 10 uninterrupted minutes to psionically enhance up to five willing creatures within 10 squares of you who understand a language you know. For the next hour, you and each target can communicate telepathically with each other no matter the [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance) between you.
+- *Mother Hen:* You can spend 10 uninterrupted minutes to psionically enhance up to five willing creatures within 10 squares of you who understand a language you know. For the next hour, you and each target can communicate telepathically with each other no matter the distance between you.
 - *Sneakers:* You gain the Sneak skill. If you already have this skill, you instead gain an [edge](scc.v1:mcdm.heroes.v1/rule.dice/edge) on [tests](scc.v1:mcdm.heroes.v1/rule.test/test) made using the Sneak skill. During [group tests](scc.v1:mcdm.heroes.v1/rule.test/group-test), you can both use the Sneak skill and assist another hero using the Sneak skill.
 - *Timely Distraction:* You have the following [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action).
 

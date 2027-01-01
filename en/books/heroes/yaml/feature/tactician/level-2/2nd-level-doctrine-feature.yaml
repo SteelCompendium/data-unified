@@ -1,7 +1,6 @@
 effects:
+    - effect: Your [tactical doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) grants you a feature, as shown on the 2nd-Level Doctrine Features table.
     - effect: |-
-        Your [tactical doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) grants you a feature, as shown on the 2nd-Level Doctrine Features table.
-
         ###### 2nd-Level Doctrine Features Table
 
         | Doctrine                    | Feature              |
@@ -13,6 +12,16 @@ feature_type: feature
 metadata:
     action_type: feature
     class: tactician
+    content: |-
+        Your [tactical doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) grants you a feature, as shown on the 2nd-Level Doctrine Features table.
+
+        ###### 2nd-Level Doctrine Features Table
+
+        | Doctrine                    | Feature              |
+        |-----------------------------|----------------------|
+        | Insurgent                   | [Infiltration Tactics](scc.v1:mcdm.heroes.v1/feature.tactician.level-2/infiltration-tactics) |
+        | Mastermind                  | Goaded               |
+        | Vanguard                    | [Melee Superiority](scc.v1:mcdm.heroes.v1/feature.tactician.level-2/melee-superiority)    |
     feature_type: feature
     item_id: 2nd-level-doctrine-feature
     item_name: 2nd-Level Doctrine Feature

@@ -1,5 +1,7 @@
 ---
 class: fury
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 ferocity to use.
 level: "5"
 name: 9-Ferocity Ability
 scc: mcdm.heroes.v1/feature.fury.level-5/9-ferocity-ability
@@ -25,7 +27,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 
 **Effect:** While [slowed](../../../condition/slowed.md) this way, the target takes 1 damage for every square they move, including from [forced movement](../../../movement/forced-movement.md).
 
-## My Turn! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-5/my-turn" data-cost="9 Ferocity"}
+## My Turn! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-5/my-turn" data-cost="9 Ferocity" data-subtype="triggered"}
 
 
 *You quickly strike back at a foe.*

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: Your primordial [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) is cold.
 feature_type: feature
 file_basename: primordial-storm-blizzard
 file_dpath: feature/fury/boren
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: Your primordial [damage type](scc.v1:mcdm.heroes.v1/rule.damage/damage-type) is cold.
     kit: boren
     name: 'Primordial Storm: Blizzard'
     scc: mcdm.heroes.v1/feature.fury.boren/primordial-storm-blizzard

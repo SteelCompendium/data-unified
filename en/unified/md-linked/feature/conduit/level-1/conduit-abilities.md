@@ -1,5 +1,23 @@
 ---
 class: conduit
+effects:
+    - effect: Your training and faith let you specialize in magic that buffs your allies, debuffs your foes, and allows you to hold your own in combat alongside your friends.
+    - effect: |-
+        ##### Signature Abilities
+
+        Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Blessed Light](../../ability/conduit/level-1/blessed-light.md), [Staggering Curse](../../ability/conduit/level-1/staggering-curse.md).)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You make use of a number of [heroic abilities](../../../rule/general/heroic-ability.md), all of which channel piety to empower them.
+    - effect: |-
+        ###### 3-Piety Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 piety to use. (*Quick Build:* [Violence Will Not Aid Thee](../../ability/conduit/level-1/violence-will-not-aid-thee.md).)
+    - effect: |-
+        ###### 5-Piety Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 piety to use. (*Quick Build:* [Curse of Terror](../../ability/conduit/level-1/curse-of-terror.md).)
 level: "1"
 name: Conduit Abilities
 scc: mcdm.heroes.v1/feature.conduit.level-1/conduit-abilities
@@ -12,7 +30,7 @@ Your training and faith let you specialize in magic that buffs your allies, debu
 
 Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Blessed Light](../../ability/conduit/level-1/blessed-light.md), [Staggering Curse](../../ability/conduit/level-1/staggering-curse.md).)
 
-### Blessed Light {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/blessed-light"}
+### Blessed Light {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/blessed-light" data-subtype="signature"}
 
 
 *Burning radiance falls upon your foe, transferring some of their energy to a nearby ally.*
@@ -29,7 +47,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** One ally within [distance](../../../rule/combat/distance.md) gains a number of [surges](../../../rule/resource/surge.md) equal to the [tier outcome](../../../rule/dice/tier-outcome.md) of your [power roll](../../../rule/dice/power-roll.md).
 
-### Drain {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/drain"}
+### Drain {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/drain" data-subtype="signature"}
 
 
 *You drain the energy from your target to revitalize yourself or an ally.*
@@ -46,7 +64,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You or one ally within [distance](../../../rule/combat/distance.md) can spend a [Recovery](../../../rule/health/recoveries.md).
 
-### Holy Lash {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/holy-lash"}
+### Holy Lash {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/holy-lash" data-subtype="signature"}
 
 
 *A tendril of divine energy shoots forth to draw in your foe.*
@@ -61,7 +79,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 5 + I holy damage; vertical [pull](../../../movement/forced-movement.md) 3
 - **17+:** 8 + I holy damage; vertical [pull](../../../movement/forced-movement.md) 4
 
-### Lightfall {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/lightfall"}
+### Lightfall {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/lightfall" data-subtype="signature"}
 
 
 *A rain of holy light scours your enemies and repositions your allies.*
@@ -78,7 +96,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You can [teleport](../../../movement/teleport.md) yourself and each ally in the area to unoccupied spaces in the area.
 
-### Sacrificial Offer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/sacrificial-offer"}
+### Sacrificial Offer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/sacrificial-offer" data-subtype="signature"}
 
 
 *Divine magic tears at your foe and defends a nearby friend.*
@@ -95,7 +113,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** Choose yourself or one ally within [distance](../../../rule/combat/distance.md). That character can impose a [bane](../../../rule/dice/bane.md) on one [power roll](../../../rule/dice/power-roll.md) made against them before the end of their next [turn](../../../rule/combat/turn.md).
 
-### Staggering Curse {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/staggering-curse"}
+### Staggering Curse {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/staggering-curse" data-subtype="signature"}
 
 
 *A blast of judgment disorients your foe.*
@@ -110,7 +128,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 5 + I holy damage; [slide](../../../movement/forced-movement.md) 2
 - **17+:** 8 + I holy damage; [slide](../../../movement/forced-movement.md) 3
 
-### Warrior's Prayer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/warriors-prayer"}
+### Warrior's Prayer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/warriors-prayer" data-subtype="signature"}
 
 
 *Your quickly uttered prayer lends aggressive divine energy to a friend engaged in [melee](../../../rule/combat/melee.md).*
@@ -127,7 +145,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You or one ally within [distance](../../../rule/combat/distance.md) gains [temporary Stamina](../../../rule/health/temporary-stamina.md) equal to your [Intuition](../../../rule/character/intuition.md) score.
 
-### Wither {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/wither"}
+### Wither {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/wither" data-subtype="signature"}
 
 
 *A bolt of holy energy saps the life from a foe.*
@@ -181,7 +199,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ### Judgment's Hammer {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/judgments-hammer" data-cost="3 Piety"}
 
 
-*Your divine [fury](../../../class/fury.md) is a hammer that crashes down upon the unrighteous.*
+*Your divine fury is a hammer that crashes down upon the unrighteous.*
 
 | **Magic, [Ranged](../../../rule/combat/ranged.md), [Strike](../../../rule/combat/strike.md)**  |               **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|
@@ -189,9 +207,9 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Intuition](../../../rule/character/intuition.md):**
 
-- **≤11:** 3 + I holy damage; A < WEAK[, prone](../../../condition/prone.md)
-- **12-16:** 6 + I holy damage; A < AVERAGE[, prone](../../../condition/prone.md)
-- **17+:** 9 + I holy damage; A < STRONG, [prone and](../../../condition/prone.md) can't stand (save ends)
+- **≤11:** 3 + I holy damage; A < WEAK, [prone](../../../condition/prone.md)
+- **12-16:** 6 + I holy damage; A < AVERAGE, [prone](../../../condition/prone.md)
+- **17+:** 9 + I holy damage; A < STRONG, [prone](../../../condition/prone.md) and can't stand (save ends)
 
 ### Violence Will Not Aid Thee {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-1/violence-will-not-aid-thee" data-cost="3 Piety"}
 
@@ -270,4 +288,4 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |-----------------|-----------------------------:|
 | **📏 4 [burst](../../../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Each target can spend a [Recovery](../../../rule/health/recoveries.md). Additionally, each target can use a free [triggered action](triggered-action.md) to end one effect on them that is ended by a [saving throw](../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../rule/combat/turn.md), or to stand up if [prone](../../../condition/prone.md).
+**Effect:** Each target can spend a [Recovery](../../../rule/health/recoveries.md). Additionally, each target can use a free [triggered action](../../../rule/combat/triggered-action.md) to end one effect on them that is ended by a [saving throw](../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../rule/combat/turn.md), or to stand up if [prone](../../../condition/prone.md).

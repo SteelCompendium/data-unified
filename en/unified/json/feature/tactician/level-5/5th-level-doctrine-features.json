@@ -1,13 +1,17 @@
 {
   "effects": [
     {
-      "effect": "Your [tactical doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) grants you two features, as shown on the 5th-Level Doctrine Features table.\n\n###### 5th-Level Doctrine Features Table\n\n| Doctrine   | Features                         |\n|------------|----------------------------------|\n| Insurgent  | [Distracted](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/distracted), [Leave No Trace](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/leave-no-trace)       |\n| Mastermind | [Anticipation](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/anticipation), [I Predicted That](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/i-predicted-that)   |\n| Vanguard   | [Shake It Off](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/shake-it-off), [Tactical Offensive](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/tactical-offensive) |"
+      "effect": "Your [tactical doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) grants you two features, as shown on the 5th-Level Doctrine Features table."
+    },
+    {
+      "effect": "###### 5th-Level Doctrine Features Table\n\n| Doctrine   | Features                         |\n|------------|----------------------------------|\n| Insurgent  | [Distracted](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/distracted), [Leave No Trace](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/leave-no-trace)       |\n| Mastermind | [Anticipation](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/anticipation), [I Predicted That](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/i-predicted-that)   |\n| Vanguard   | [Shake It Off](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/shake-it-off), [Tactical Offensive](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/tactical-offensive) |"
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "tactician",
+    "content": "Your [tactical doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) grants you two features, as shown on the 5th-Level Doctrine Features table.\n\n###### 5th-Level Doctrine Features Table\n\n| Doctrine   | Features                         |\n|------------|----------------------------------|\n| Insurgent  | [Distracted](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/distracted), [Leave No Trace](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/leave-no-trace)       |\n| Mastermind | [Anticipation](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/anticipation), [I Predicted That](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/i-predicted-that)   |\n| Vanguard   | [Shake It Off](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/shake-it-off), [Tactical Offensive](scc.v1:mcdm.heroes.v1/feature.tactician.level-5/tactical-offensive) |",
     "feature_type": "feature",
     "item_id": "5th-level-doctrine-features",
     "item_name": "5th-Level Doctrine Features",

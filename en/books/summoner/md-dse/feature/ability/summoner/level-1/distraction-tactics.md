@@ -1,6 +1,9 @@
 ---
 action_type: Free maneuver
 class: summoner
+cost: 5 Essence
+cost_amount: "5"
+cost_resource: Essence
 distance: Self
 effects:
     - effect: 'Until the end of the encounter or until you are [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), each [minion](scc.v1:mcdm.summoner.v1/feature.summoner.level-1/minions) under your control during the encounter is the target of the following effect:'
@@ -24,6 +27,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 5 Essence
 distance: Self
 effects:
     - effect: 'Until the end of the encounter or until you are [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), each [minion](scc.v1:mcdm.summoner.v1/feature.summoner.level-1/minions) under your control during the encounter is the target of the following effect:'
@@ -36,6 +40,7 @@ keywords:
 metadata:
     action_type: Free maneuver
     class: summoner
+    cost: 5 Essence
     distance: Self
     effects:
         - effect: 'Until the end of the encounter or until you are [dying](scc.v1:mcdm.heroes.v1/rule.health/dying), each [minion](scc.v1:mcdm.summoner.v1/feature.summoner.level-1/minions) under your control during the encounter is the target of the following effect:'

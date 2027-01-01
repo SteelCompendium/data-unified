@@ -11,4 +11,4 @@ source: mcdm.beastheart.v1
 type: perk
 ---
 
-Your companion can speak any language you can speak.
+Your [companion](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/companion) can speak any language you can speak.

@@ -2,6 +2,8 @@
 action_type: feature
 class: beastheart
 companion: sporeling
+effects:
+    - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](../../../../../rule/combat/cover.md).
 feature_type: feature
 file_basename: skulker
 file_dpath: feature/companion/beastheart/sporeling/level-1
@@ -16,11 +18,13 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has cover.
+    - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](../../../../../rule/combat/cover.md).
 feature_type: feature
 metadata:
     class: beastheart
     companion: sporeling
+    effects:
+        - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](../../../../../rule/combat/cover.md).
     level: "1"
     name: Skulker
     scc: mcdm.beastheart.v1/feature.companion.beastheart.sporeling.level-1/skulker

@@ -1,12 +1,17 @@
 ---
+disengage_bonus: "+1"
+equipment_text: You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md)—which become devastating natural weapons as your ferocity grows.
 flavor: With this stormwight kit, you channel your primordial ferocity into the form of a rat, becoming mobile and elusive. Raden are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
 kit_type: Martial
+melee_damage_bonus: +2/+2/+2
 name: Raden
 scc: mcdm.heroes.v1/kit/raden
+speed_bonus: "+3"
+stamina_bonus: +3 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a rat, becoming mobile and elusive. [Raden](raden.md) are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
+With this stormwight kit, you channel your primordial ferocity into the form of a rat, becoming mobile and elusive. [Raden](raden.md) are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
 
 ## Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.raden/aspect-benefits"}
 
@@ -33,7 +38,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is corruption.
 
 ## Signature Ability
 
-### Driving Pounce {data-scc="mcdm.heroes.v1/feature.ability.raden/driving-pounce"}
+### Driving Pounce {data-scc="mcdm.heroes.v1/feature.ability.raden/driving-pounce" data-subtype="signature"}
 
 *Your enemies try in vain to fall back from your pouncing attack.*
 
@@ -51,7 +56,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is corruption.
 
 ## Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.raden/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Raden](raden.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Raden](raden.md) [Growing Ferocity](../feature/fury/raden/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ### Raden Growing Ferocity Table
 

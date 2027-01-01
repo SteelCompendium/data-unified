@@ -1,5 +1,15 @@
 ---
 class: talent
+effects:
+    - effect: Your [talent tradition](../level-1/talent-tradition.md) grants you two features, as shown on the 8th-Level Tradition Features table.
+    - effect: |-
+        ###### 8th-Level Tradition Features Table
+
+        | Tradition   | Features                          |
+        |-------------|-----------------------------------|
+        | Chronopathy | [Doubling the Hours](doubling-the-hours.md), [Stasis Shield](../../ability/talent/level-8/stasis-shield.md) |
+        | Telekinesis | [Levitation Field](../../ability/talent/level-8/levitation-field.md), [Low Gravity](low-gravity.md)     |
+        | Telepathy   | [Mindlink](mindlink.md), [Universal Connection](universal-connection.md)    |
 level: "8"
 name: 8th-Level Tradition Features
 scc: mcdm.heroes.v1/feature.talent.level-8/8th-level-tradition-features
@@ -39,7 +49,7 @@ You have the following ability.
 
 ## Low Gravity {data-scc="mcdm.heroes.v1/feature.talent.level-8/low-gravity" data-subclass="telekinesis"}
 
-Your mind can carry your body through tough times. You ignore [difficult terrain](../../../movement/difficult-terrain.md) and don't need to spend additional movement [while prone](../../../condition/prone.md).
+Your mind can carry your body through tough times. You ignore [difficult terrain](../../../movement/difficult-terrain.md) and don't need to spend additional movement while [prone](../../../condition/prone.md).
 
 ## Mindlink {data-scc="mcdm.heroes.v1/feature.talent.level-8/mindlink" data-subclass="telepathy"}
 
@@ -49,7 +59,7 @@ During a [respite](../../../rule/resource/respite.md), you can choose a number o
 
 You have the following ability.
 
-### Stasis Shield {data-scc="mcdm.heroes.v1/feature.ability.talent.level-8/stasis-shield" data-cost="3 Clarity" data-subclass="chronopathy"}
+### Stasis Shield {data-scc="mcdm.heroes.v1/feature.ability.talent.level-8/stasis-shield" data-cost="3 Clarity" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You freeze time just long enough to bring the victim to safety!*
@@ -60,7 +70,7 @@ You have the following ability.
 
 **Trigger:** The target takes damage.
 
-**Effect:** The target is [teleport](../../../movement/teleport.md)ed to an unoccupied space [adjacent](../../../rule/combat/adjacent.md) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+**Effect:** The target is [teleported](../../../movement/teleport.md) to an unoccupied space [adjacent](../../../rule/combat/adjacent.md) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
 
 **Strained:** You can't target yourself, and you take the damage and any additional effects instead of the target.
 

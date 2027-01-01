@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever the spark makes a strike against a creature while rampaging, they can cause a target who has M \u003c AVERAGE to be [dazed](scc.v1:mcdm.heroes.v1/condition/dazed) until the end of the target's next turn."
+      "effect": "Whenever the spark makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they can cause a target who has M \u003c AVERAGE to be [dazed](scc.v1:mcdm.heroes.v1/condition/dazed) until the end of the target's next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever the spark makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they can cause a target who has M \u003c AVERAGE to be [dazed](scc.v1:mcdm.heroes.v1/condition/dazed) until the end of the target's next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).",
     "feature_type": "feature",
     "item_id": "electroshock",
     "item_name": "Electroshock",

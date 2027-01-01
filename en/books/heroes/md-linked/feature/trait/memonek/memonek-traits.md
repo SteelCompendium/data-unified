@@ -1,5 +1,11 @@
 ---
 ancestry: memonek
+effects:
+    - effect: '[Memonek](../../../ancestry/memonek.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Memonek Traits
+
+        You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](lightning-nimbleness.md), [Nonstop](nonstop.md).)
 name: Memonek Traits
 scc: mcdm.heroes.v1/feature.trait.memonek/memonek-traits
 type: trait
@@ -17,7 +23,7 @@ Your body is light for a creature of your height. Whenever another creature atte
 
 ## Purchased Memonek Traits
 
-You have 4 ancestry points to spend on the following traits. (*Quick Build:* Lightning Nimbleness, Nonstop.)
+You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](lightning-nimbleness.md), [Nonstop](nonstop.md).)
 
 ### I Am Law {data-scc="mcdm.heroes.v1/feature.trait.memonek/i-am-law" data-cost="1 Point"}
 
@@ -25,11 +31,11 @@ Your lawful nature and quick reflexes mean you give no quarter to creatures tryi
 
 ### Keeper of Order {data-scc="mcdm.heroes.v1/feature.trait.memonek/keeper-of-order" data-cost="2 Points"}
 
-Your connection to Axiom, the plane of Uttermost Law, allows you to manage chaos around you. Once per round when you or an [adjacent](../../../rule/combat/adjacent.md) creature makes a [power roll](../../../rule/dice/power-roll.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to remove an [edge](../../../rule/dice/edge.md) or a [bane](../../../rule/dice/bane.md) on the roll, to [turn](../../../rule/combat/turn.md) a double [edge](../../../rule/dice/edge.md) into an [edge](../../../rule/dice/edge.md), or to [turn](../../../rule/combat/turn.md) a double [bane](../../../rule/dice/bane.md) into a [bane](../../../rule/dice/bane.md).
+Your connection to Axiom, the plane of Uttermost Law, allows you to manage chaos around you. Once per round when you or an [adjacent](../../../rule/combat/adjacent.md) creature makes a [power roll](../../../rule/dice/power-roll.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to remove an [edge](../../../rule/dice/edge.md) or a [bane](../../../rule/dice/bane.md) on the roll, to turn a double [edge](../../../rule/dice/edge.md) into an [edge](../../../rule/dice/edge.md), or to turn a double [bane](../../../rule/dice/bane.md) into a [bane](../../../rule/dice/bane.md).
 
 ### Lightning Nimbleness {data-scc="mcdm.heroes.v1/feature.trait.memonek/lightning-nimbleness" data-cost="2 Points"}
 
-You can push your body to move at incredible [speeds](../../../rule/character/speed.md). Your [speed](../../../rule/character/speed.md) is 7.
+You can push your body to move at incredible speeds. Your [speed](../../../rule/character/speed.md) is 7.
 
 ### Nonstop {data-scc="mcdm.heroes.v1/feature.trait.memonek/nonstop" data-cost="2 Points"}
 
@@ -45,4 +51,4 @@ Your ordered mind can't be caught off guard. You can't be made [surprised](../..
 
 ### Useful Emotion {data-scc="mcdm.heroes.v1/feature.trait.memonek/useful-emotion" data-cost="1 Point"}
 
-Velloparatha—the worldsickness—might hinder you, but you know how to [turn](../../../rule/combat/turn.md) your pain into something your enemies feel. At the start of any combat, you gain 1 [surge](../../../rule/resource/surge.md).
+Velloparatha—the worldsickness—might hinder you, but you know how to turn your pain into something your enemies feel. At the start of any combat, you gain 1 [surge](../../../rule/resource/surge.md).

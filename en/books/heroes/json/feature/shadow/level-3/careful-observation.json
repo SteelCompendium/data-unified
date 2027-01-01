@@ -40,6 +40,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "shadow",
+    "content": "You have the following ability.",
     "feature_type": "feature",
     "item_id": "careful-observation",
     "item_name": "Careful Observation",

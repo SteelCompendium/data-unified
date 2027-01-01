@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: hands-of-the-maker
 file_dpath: feature/censor/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Hands of the Maker
     scc: mcdm.heroes.v1/feature.censor.level-1/hands-of-the-maker

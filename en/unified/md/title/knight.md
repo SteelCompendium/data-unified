@@ -3,14 +3,14 @@ echelon: "2"
 effect: 'Choose one of the following benefits:'
 flavor: Kneel, heroes. Arise, knights of Tor, and may your swords be ever sharp in our service.
 name: Knight
-prerequisite: A [noble](scc.v1:mcdm.heroes.v1/title/noble) or [monarch](scc.v1:mcdm.heroes.v1/title/monarch) grants you knighthood or a similar rank.
+prerequisite: A noble or monarch grants you knighthood or a similar rank.
 scc: mcdm.heroes.v1/title/knight
 type: title
 ---
 
 *Kneel, heroes. Arise, knights of Tor, and may your swords be ever sharp in our service.*
 
-**Prerequisite:** A [noble](scc.v1:mcdm.heroes.v1/title/noble) or [monarch](scc.v1:mcdm.heroes.v1/title/monarch) grants you knighthood or a similar rank.
+**Prerequisite:** A noble or monarch grants you knighthood or a similar rank.
 
 **Effect:** Choose one of the following benefits:
 

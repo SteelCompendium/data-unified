@@ -1,5 +1,23 @@
 ---
 class: fury
+effects:
+    - effect: You specialize in dealing massive damage on the battlefield, and have mastered unique martial abilities that allow you to strike hard and keep moving.
+    - effect: |-
+        ##### Signature Ability
+
+        Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [To the Death](../../ability/fury/level-1/to-the-death.md)!)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You fight with an array of [heroic abilities](../../../rule/general/heroic-ability.md), all of which cost ferocity to fuel them.
+    - effect: |-
+        ###### 3-Ferocity Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 ferocity to use. (*Quick Build:* Back!)
+    - effect: |-
+        ###### 5-Ferocity Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 ferocity to use. (*Quick Build:* [Blood for Blood](../../ability/fury/level-1/blood-for-blood.md)!)
 level: "1"
 name: Fury Abilities
 scc: mcdm.heroes.v1/feature.fury.level-1/fury-abilities
@@ -12,7 +30,7 @@ You specialize in dealing massive damage on the battlefield, and have mastered u
 
 Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [To the Death](../../ability/fury/level-1/to-the-death.md)!)
 
-### Brutal Slam {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam"}
+### Brutal Slam {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam" data-subtype="signature"}
 
 
 *The heavy impact of your weapon attacks drives your foes ever back.*
@@ -27,7 +45,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 6 + M damage; [push](../../../movement/forced-movement.md) 2
 - **17+:** 9 + M damage; [push](../../../movement/forced-movement.md) 4
 
-### Hit and Run {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/hit-and-run"}
+### Hit and Run {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/hit-and-run" data-subtype="signature"}
 
 
 *Staying in constant motion helps you slip out of reach after a brutal assault.*
@@ -44,7 +62,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Effect:** You can [shift](../../../movement/shifting.md) 1 square.
 
-### Impaled! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/impaled"}
+### Impaled! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/impaled" data-subtype="signature"}
 
 
 *You skewer your enemy like a boar upon a spit.*
@@ -59,7 +77,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + M damage; M < AVERAGE, [grabbed](../../../condition/grabbed.md)
 - **17+:** 7 + M damage; M < STRONG, [grabbed](../../../condition/grabbed.md)
 
-### To the Death! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/to-the-death"}
+### To the Death! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/to-the-death" data-subtype="signature"}
 
 
 *Your reckless assault leaves you tactically vulnerable.*

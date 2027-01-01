@@ -15,7 +15,6 @@ keywords:
     - Abyssal
     - Demon
 might: 0
-movement: —
 name: Archer Spittlich
 organization: Minion
 presence: 0
@@ -60,7 +59,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/archer-spittlich
     source: mcdm.summoner.v1
 might: 0
-movement: —
 name: Archer Spittlich
 organization: Minion
 presence: 0

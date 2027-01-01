@@ -30,9 +30,9 @@ type: title
 >
 > **[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might) or [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility):**
 >
-> - **≤11:** 7 damage; M < WEAK[, prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
-> - **12-16:** 11 damage; M < AVERAGE[, prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
-> - **17+:** 16 damage; M < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
+> - **≤11:** 7 damage; M < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
+> - **12-16:** 11 damage; M < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
+> - **17+:** 16 damage; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and can't stand (save ends)
 >
 > **Special:** If the target is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 2 or larger, you gain an [edge](scc.v1:mcdm.heroes.v1/rule.dice/edge) on this ability.
 

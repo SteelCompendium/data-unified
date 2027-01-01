@@ -13,7 +13,6 @@ keywords:
     - Infernal
 level: 1
 might: -1
-movement: —
 name: Devil Detective
 organization: Retainer
 presence: 0
@@ -76,7 +75,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.retainer.statblock/devil-detective
     source: mcdm.summoner.v1
 might: -1
-movement: —
 name: Devil Detective
 organization: Retainer
 presence: 0

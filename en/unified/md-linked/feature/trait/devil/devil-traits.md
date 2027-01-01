@@ -1,5 +1,11 @@
 ---
 ancestry: devil
+effects:
+    - effect: '[Devil](../../../ancestry/devil.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Devil Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beast Legs](beast-legs.md), [Impressive Horns](impressive-horns.md).)
 name: Devil Traits
 scc: mcdm.heroes.v1/feature.trait.devil/devil-traits
 type: trait
@@ -13,7 +19,7 @@ Your innate magic allows you to twist how your words are perceived to get a bett
 
 ## Purchased Devil Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Beast Legs, Impressive Horns.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beast Legs](beast-legs.md), [Impressive Horns](impressive-horns.md).)
 
 ### Barbed Tail {data-scc="mcdm.heroes.v1/feature.trait.devil/barbed-tail" data-cost="1 Point"}
 

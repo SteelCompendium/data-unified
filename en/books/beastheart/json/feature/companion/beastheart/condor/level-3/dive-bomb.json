@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever the condor makes a strike while rampaging, they deal extra damage equal to the number of squares they've moved on their turn (to a maximum of 5)."
+      "effect": "Whenever the condor makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they deal extra damage equal to the number of squares they've moved on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) (to a maximum of 5)."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever the condor makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), they deal extra damage equal to the number of squares they've moved on their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) (to a maximum of 5).",
     "feature_type": "feature",
     "item_id": "dive-bomb",
     "item_name": "Dive Bomb",

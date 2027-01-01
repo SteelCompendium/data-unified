@@ -18,7 +18,7 @@ In times of stress, you get headaches. Psionic energy builds up in your mind unt
 
 > ###### Psychic Blast (Special Heroic Resource Cost)
 >
-> *Psionic energy [bursts](scc.v1:mcdm.heroes.v1/rule.combat/burst) from your body in an iridescent shimmer.*
+> *Psionic energy bursts from your body in an iridescent shimmer.*
 >
 > | **Area, Psionic** |                  **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 > |-------------------|---------------------------------:|

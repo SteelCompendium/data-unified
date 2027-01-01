@@ -1,9 +1,10 @@
 effects:
-    - effect: At the start of each of your turns in combat, you gain 1d3 + 1 ferocity instead of 1d3.
+    - effect: At the start of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn) in combat, you gain 1d3 + 1 ferocity instead of 1d3.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: At the start of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn) in combat, you gain 1d3 + 1 ferocity instead of 1d3.
     feature_type: feature
     item_id: feral-heart
     item_name: Feral Heart

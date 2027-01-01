@@ -1,27 +1,31 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
-distance: 1 burst
+distance: 1 [burst](../../../../rule/combat/burst.md)
 effects:
     - effect: Relying on their instincts, your companion launches toward the nearest threat. Your companion lunges into the fray, attacking wildly with teeth, claws, or other weapons.
-    - effect: Your companion moves up to a number of squares equal to their Intuition score straight toward the closest enemy they are aware of, avoiding damaging terrain and ending the movement when they are adjacent to that enemy.
+    - effect: Your companion moves up to a number of squares equal to their [Intuition](../../../../rule/character/intuition.md) score straight toward the closest enemy they are aware of, avoiding [damaging terrain](../../../../movement/damaging-terrain.md) and ending the movement when they are [adjacent](../../../../rule/combat/adjacent.md) to that enemy.
       name: Effect
-    - effect: 'Your companion then makes the following power roll:'
-      roll: Power Roll + Might
+    - effect: 'Your companion then makes the following [power roll](../../../../rule/dice/power-roll.md):'
+      roll: Power Roll + [Might](../../../../rule/character/might.md)
       tier1: 1 + M damage
       tier2: 3 + M damage
       tier3: 4 + M damage
-    - effect: This ability gains the following benefit based on your wild nature.
-    - effect: '- **Guardian:** Each enemy target is [taunted](../../../../condition/taunted.md) by your companion until the start of your next turn. - **Prowler:** Each enemy target is [weakened](../../../../condition/weakened.md) until the start of your next turn. - **Punisher:** Your companion slides each target up to a number of squares equal to their Might score. - **Spark:** This strike deals cold, fire, lightning, or sonic damage. You gain 1 surge.'
+    - effect: This ability gains the following benefit based on your [wild nature](../../../beastheart/level-1/wild-nature.md).
+    - effect: |-
+        - **Guardian:** Each enemy target is [taunted](../../../../condition/taunted.md) by your companion until the start of your next [turn](../../../../rule/combat/turn.md).
+        - **Prowler:** Each enemy target is [weakened](../../../../condition/weakened.md) until the start of your next [turn](../../../../rule/combat/turn.md).
+        - **Punisher:** Your companion [slides](../../../../movement/forced-movement.md) each target up to a number of squares equal to their [Might](../../../../rule/character/might.md) score.
+        - **Spark:** This [strike](../../../../rule/combat/strike.md) deals cold, fire, lightning, or sonic damage. You gain 1 [surge](../../../../rule/resource/surge.md).
 keywords:
     - Area
     - Companion
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 level: "1"
 name: Feral Strike
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](../../../../rule/character/might.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-1/feral-strike
 subtype: signature
 target: Each creature in the area
@@ -33,23 +37,23 @@ type: ability
 
 Relying on their instincts, your companion launches toward the nearest threat. Your companion lunges into the fray, attacking wildly with teeth, claws, or other weapons.
 
-| **Area, Companion, Melee, Strike, Weapon** |                  **Main action** |
+| **Area, Companion, [Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon** |                  **[Main action](../../../../rule/combat/turn.md)** |
 |--------------------------------------------|---------------------------------:|
-| **📏 1 burst**                             | **🎯 Each creature in the area** |
+| **📏 1 [burst](../../../../rule/combat/burst.md)**                             | **🎯 Each creature in the area** |
 
-**Effect:** Your companion moves up to a number of squares equal to their Intuition score straight toward the closest enemy they are aware of, avoiding damaging terrain and ending the movement when they are adjacent to that enemy.
+**Effect:** Your companion moves up to a number of squares equal to their [Intuition](../../../../rule/character/intuition.md) score straight toward the closest enemy they are aware of, avoiding [damaging terrain](../../../../movement/damaging-terrain.md) and ending the movement when they are [adjacent](../../../../rule/combat/adjacent.md) to that enemy.
 
-Your companion then makes the following power roll:
+Your companion then makes the following [power roll](../../../../rule/dice/power-roll.md):
 
-**Power Roll + Might:**
+**[Power Roll](../../../../rule/dice/power-roll.md) + [Might](../../../../rule/character/might.md):**
 
 - **≤11:** 1 + M damage
 - **12-16:** 3 + M damage
 - **17+:** 4 + M damage
 
-This ability gains the following benefit based on your wild nature.
+This ability gains the following benefit based on your [wild nature](../../../beastheart/level-1/wild-nature.md).
 
-- **Guardian:** Each enemy target is [taunted](../../../../condition/taunted.md) by your companion until the start of your next turn.
-- **Prowler:** Each enemy target is [weakened](../../../../condition/weakened.md) until the start of your next turn.
-- **Punisher:** Your companion slides each target up to a number of squares equal to their Might score.
-- **Spark:** This strike deals cold, fire, lightning, or sonic damage. You gain 1 surge.
+- **Guardian:** Each enemy target is [taunted](../../../../condition/taunted.md) by your companion until the start of your next [turn](../../../../rule/combat/turn.md).
+- **Prowler:** Each enemy target is [weakened](../../../../condition/weakened.md) until the start of your next [turn](../../../../rule/combat/turn.md).
+- **Punisher:** Your companion [slides](../../../../movement/forced-movement.md) each target up to a number of squares equal to their [Might](../../../../rule/character/might.md) score.
+- **Spark:** This [strike](../../../../rule/combat/strike.md) deals cold, fire, lightning, or sonic damage. You gain 1 [surge](../../../../rule/resource/surge.md).

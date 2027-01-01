@@ -29,7 +29,7 @@ You wear no armor and wield a heavy weapon.
 
 ## Signature Ability
 
-### Devastating Rush {data-scc="mcdm.heroes.v1/feature.ability.panther/devastating-rush"}
+### Devastating Rush {data-scc="mcdm.heroes.v1/feature.ability.panther/devastating-rush" data-subtype="signature"}
 
 *The faster you move, the harder you hit.*
 

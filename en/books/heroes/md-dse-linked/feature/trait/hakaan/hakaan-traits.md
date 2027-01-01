@@ -1,6 +1,12 @@
 ---
 action_type: feature
 ancestry: hakaan
+effects:
+    - effect: '[Hakaan](../../../ancestry/hakaan.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Hakaan Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](doomsight.md), [Forceful](forceful.md).)
 feature_type: trait
 file_basename: hakaan-traits
 file_dpath: feature/trait/hakaan
@@ -14,15 +20,20 @@ type: trait
 
 ```ds-feature
 effects:
+    - effect: '[Hakaan](../../../ancestry/hakaan.md) heroes have access to the following traits.'
     - effect: |-
-        [Hakaan](../../../ancestry/hakaan.md) heroes have access to the following traits.
-
         #### Purchased Hakaan Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* Doomsight, Forceful.)
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](doomsight.md), [Forceful](forceful.md).)
 feature_type: trait
 metadata:
     ancestry: hakaan
+    effects:
+        - effect: '[Hakaan](../../../ancestry/hakaan.md) heroes have access to the following traits.'
+        - effect: |-
+            #### Purchased Hakaan Traits
+
+            You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](doomsight.md), [Forceful](forceful.md).)
     name: Hakaan Traits
     scc: mcdm.heroes.v1/feature.trait.hakaan/hakaan-traits
     type: trait

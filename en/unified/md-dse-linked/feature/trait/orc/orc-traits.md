@@ -1,6 +1,12 @@
 ---
 action_type: feature
 ancestry: orc
+effects:
+    - effect: '[Orc](../../../ancestry/orc.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Orc Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Glowing Recovery](glowing-recovery.md), [Grounded](grounded.md).)
 feature_type: trait
 file_basename: orc-traits
 file_dpath: feature/trait/orc
@@ -14,15 +20,20 @@ type: trait
 
 ```ds-feature
 effects:
+    - effect: '[Orc](../../../ancestry/orc.md) heroes have access to the following traits.'
     - effect: |-
-        [Orc](../../../ancestry/orc.md) heroes have access to the following traits.
-
         #### Purchased Orc Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* Glowing [Recovery](../../../rule/health/recoveries.md), Grounded.)
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Glowing Recovery](glowing-recovery.md), [Grounded](grounded.md).)
 feature_type: trait
 metadata:
     ancestry: orc
+    effects:
+        - effect: '[Orc](../../../ancestry/orc.md) heroes have access to the following traits.'
+        - effect: |-
+            #### Purchased Orc Traits
+
+            You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Glowing Recovery](glowing-recovery.md), [Grounded](grounded.md).)
     name: Orc Traits
     scc: mcdm.heroes.v1/feature.trait.orc/orc-traits
     type: trait

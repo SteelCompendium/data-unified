@@ -45,6 +45,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "elementalist",
+    "content": "You have the following ability.",
     "feature_type": "feature",
     "item_id": "return-to-formlessness",
     "item_name": "Return to Formlessness",

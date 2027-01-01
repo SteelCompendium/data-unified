@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 piety to use.
 level: "5"
 name: 9-Piety Ability
 scc: mcdm.heroes.v1/feature.conduit.level-5/9-piety-ability
@@ -23,7 +25,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 - **12-16:** 13 + I holy damage
 - **17+:** 17 + I holy damage
 
-**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../level-1/triggered-action.md) to move this effect to another creature within [distance](../../../rule/combat/distance.md).
+**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](../../../rule/health/recoveries.md). If the target is reduced to 0 [Stamina](../../../rule/health/stamina.md) before the end of the encounter, you can use a free [triggered action](../../../rule/combat/triggered-action.md) to move this effect to another creature within [distance](../../../rule/combat/distance.md).
 
 ## Penance {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-5/penance" data-cost="9 Piety"}
 
@@ -36,9 +38,9 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Intuition](../../../rule/character/intuition.md):**
 
-- **≤11:** 4 corruption damage; I < WEAK, [prone and](../../../condition/prone.md) can't stand (save ends)
-- **12-16:** 7 corruption damage; I < AVERAGE, [prone and](../../../condition/prone.md) can't stand (save ends)
-- **17+:** 11 corruption damage; I < STRONG, [prone and](../../../condition/prone.md) can't stand (save ends)
+- **≤11:** 4 corruption damage; I < WEAK, [prone](../../../condition/prone.md) and can't stand (save ends)
+- **12-16:** 7 corruption damage; I < AVERAGE, [prone](../../../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 corruption damage; I < STRONG, [prone](../../../condition/prone.md) and can't stand (save ends)
 
 ## Sanctuary {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-5/sanctuary" data-cost="9 Piety"}
 

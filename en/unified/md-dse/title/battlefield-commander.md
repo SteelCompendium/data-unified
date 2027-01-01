@@ -31,5 +31,5 @@ type: title
 >
 > **Effect:** Each target can use the [Charge](scc.v1:mcdm.heroes.v1/feature.common.main-actions/charge) main action.
 
-- *[Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown)ed Warrior:* You earn 1 [Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown).
+- *Renowned Warrior:* You earn 1 [Renown](scc.v1:mcdm.heroes.v1/rule.resource/renown).
 - *Student of War:* Choose a 1st-level doctrine feature from the [tactician](scc.v1:mcdm.heroes.v1/class/tactician) class. You gain that feature even if you don't have the [Tactical Doctrine](scc.v1:mcdm.heroes.v1/feature.tactician.level-1/tactical-doctrine) feature.

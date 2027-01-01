@@ -1,5 +1,7 @@
 ---
 class: talent
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 clarity to use.
 level: "5"
 name: 9-Clarity Ability
 scc: mcdm.heroes.v1/feature.talent.level-5/9-clarity-ability
@@ -24,7 +26,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ## Hypersonic {data-scc="mcdm.heroes.v1/feature.ability.talent.level-5/hypersonic" data-cost="9 Clarity"}
 
 
-*You move fast enough to [turn](../../../rule/combat/turn.md) around and watch your foes feel the aftermath.*
+*You move fast enough to turn around and watch your foes feel the aftermath.*
 
 | **Area, Charge, Psionic, Telekinesis** |               **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------------------|------------------------------:|

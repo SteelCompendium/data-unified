@@ -7,7 +7,7 @@ flavor: I like fighting these little guys. Means I don't have to waste money on 
 item_id: ratcatcher
 item_name: Ratcatcher
 name: Ratcatcher
-prerequisite: You defeat a leader or solo creature who is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 1S or smaller, such as a goblin [monarch](scc.v1:mcdm.heroes.v1/title/monarch).
+prerequisite: You defeat a leader or solo creature who is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 1S or smaller, such as a goblin monarch.
 scc: mcdm.heroes.v1/title/ratcatcher
 source: mcdm.heroes.v1
 type: title
@@ -15,7 +15,7 @@ type: title
 
 *I like fighting these little guys. Means I don't have to waste money on a helmet.*
 
-**Prerequisite:** You defeat a leader or solo creature who is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 1S or smaller, such as a goblin [monarch](scc.v1:mcdm.heroes.v1/title/monarch).
+**Prerequisite:** You defeat a leader or solo creature who is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 1S or smaller, such as a goblin monarch.
 
 **Effect:** Choose one of the following benefits:
 

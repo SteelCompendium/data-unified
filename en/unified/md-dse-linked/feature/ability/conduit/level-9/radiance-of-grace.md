@@ -6,7 +6,7 @@ cost_amount: "11"
 cost_resource: Piety
 distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
-    - effect: You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../../rule/combat/turn.md), and can stand up if they [are prone](../../../../condition/prone.md).
+    - effect: You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../../rule/combat/turn.md), and can stand up if they are [prone](../../../../condition/prone.md).
       name: Effect
 feature_type: ability
 file_basename: radiance-of-grace
@@ -30,7 +30,7 @@ type: ability
 cost: 11 Piety
 distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
-    - effect: You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../../rule/combat/turn.md), and can stand up if they [are prone](../../../../condition/prone.md).
+    - effect: You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../../rule/combat/turn.md), and can stand up if they are [prone](../../../../condition/prone.md).
       name: Effect
 feature_type: ability
 flavor: Intense light is emitted from your body, healing your allies.
@@ -43,7 +43,7 @@ metadata:
     cost: 11 Piety
     distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
     effects:
-        - effect: You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../../rule/combat/turn.md), and can stand up if they [are prone](../../../../condition/prone.md).
+        - effect: You can target yourself instead of one ally with this ability. Each target can spend any number of [Recoveries](../../../../rule/health/recoveries.md), can end any effects on them that are ended by a [saving throw](../../../../rule/general/saving-throw.md) or that end at the end of their [turn](../../../../rule/combat/turn.md), and can stand up if they are [prone](../../../../condition/prone.md).
           name: Effect
     flavor: Intense light is emitted from your body, healing your allies.
     keywords:

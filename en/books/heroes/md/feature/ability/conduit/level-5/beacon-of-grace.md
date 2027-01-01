@@ -8,7 +8,7 @@ effects:
       tier1: 8 + I holy damage
       tier2: 13 + I holy damage
       tier3: 17 + I holy damage
-    - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries). If the target is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) before the end of the encounter, you can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to move this effect to another creature within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
+    - effect: Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries). If the target is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) before the end of the encounter, you can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to move this effect to another creature within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
       name: Effect
 flavor: You ignite a foe with holy radiance, rewarding allies who attack them.
 keywords:
@@ -39,4 +39,4 @@ type: ability
 - **12-16:** 13 + I holy damage
 - **17+:** 17 + I holy damage
 
-**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries). If the target is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) before the end of the encounter, you can use a free [triggered action](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/triggered-action) to move this effect to another creature within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
+**Effect:** Until the end of the encounter, whenever you or any ally damages the target using an ability, that creature can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries). If the target is reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) before the end of the encounter, you can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to move this effect to another creature within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).

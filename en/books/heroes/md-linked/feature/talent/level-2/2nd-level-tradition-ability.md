@@ -1,5 +1,19 @@
 ---
 class: talent
+effects:
+    - effect: Your [talent tradition](../level-1/talent-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 2nd-Level Chronopathy Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Telekinesis Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Telepathy Ability
+
+        Choose one of the following abilities.
 level: "2"
 name: 2nd-Level Tradition Ability
 scc: mcdm.heroes.v1/feature.talent.level-2/2nd-level-tradition-ability
@@ -82,9 +96,9 @@ Choose one of the following abilities.
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Reason](../../../rule/character/reason.md):**
 
-- **≤11:** 6 + R damage; M < WEAK[, prone](../../../condition/prone.md)
-- **12-16:** 10 + R damage; M < AVERAGE[, prone](../../../condition/prone.md)
-- **17+:** 14 + R damage; M < STRONG, [prone and](../../../condition/prone.md) can't stand (save ends)
+- **≤11:** 6 + R damage; M < WEAK, [prone](../../../condition/prone.md)
+- **12-16:** 10 + R damage; M < AVERAGE, [prone](../../../condition/prone.md)
+- **17+:** 14 + R damage; M < STRONG, [prone](../../../condition/prone.md) and can't stand (save ends)
 
 **Strained:** You take half the damage the target takes.
 

@@ -4,9 +4,9 @@ class: "null"
 cost: 11 Discipline
 distance: Self
 effects:
-    - effect: You take a [bonus](../../../../rule/dice/bonuses-and-penalties.md) [turn](../../../../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../../../../rule/combat/combat-round.md).
+    - effect: You take a bonus [turn](../../../../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../../../../rule/combat/combat-round.md).
       name: Effect
-flavor: You show shadows what true [speed](../../../../rule/character/speed.md) is.
+flavor: You show shadows what true speed is.
 keywords:
     - Psionic
 level: "9"
@@ -20,7 +20,7 @@ type: ability
 ---
 
 
-*You show shadows what true [speed](../../../../rule/character/speed.md) is.*
+*You show shadows what true speed is.*
 
 | **Psionic** | **Free [triggered](../../../../rule/combat/triggered-action.md)** |
 |-------------|-------------------:|
@@ -28,4 +28,4 @@ type: ability
 
 **Trigger:** Another creature on the encounter map ends their [turn](../../../../rule/combat/turn.md).
 
-**Effect:** You take a [bonus](../../../../rule/dice/bonuses-and-penalties.md) [turn](../../../../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../../../../rule/combat/combat-round.md).
+**Effect:** You take a bonus [turn](../../../../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../../../../rule/combat/combat-round.md).

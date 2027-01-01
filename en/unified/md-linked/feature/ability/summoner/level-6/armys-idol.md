@@ -1,6 +1,7 @@
 ---
 action_type: Maneuver
 class: summoner
+cost: 9 Essence
 distance: 4 burst
 effects:
     - effect: You can use this ability as if in the space of one of your minions within your Summoner's Range.

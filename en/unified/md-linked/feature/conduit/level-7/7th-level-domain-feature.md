@@ -1,5 +1,24 @@
 ---
 class: conduit
+effects:
+    - effect: Choose one of your domains. You gain a domain feature for that domain, as shown on the 7th-Level [Conduit](../../../class/conduit.md) Domain Features table.
+    - effect: |-
+        ###### 7th-Level Conduit Domain Features Table
+
+        | Domain     | Feature                      |
+        |------------|------------------------------|
+        | Creation   | [Divine Quartermaster](divine-quartermaster.md)         |
+        | Death      | [Word of Death Deferred](word-of-death-deferred.md)       |
+        | Fate       | [Word of Fate Denied](word-of-fate-denied.md)          |
+        | Knowledge  | [Gods' Library](gods-library.md)                |
+        | Life       | [Font of Grace](font-of-grace.md)                |
+        | Love       | [Covenant of the Heart](covenant-of-the-heart.md)        |
+        | Nature     | [Nature's Bounty](natures-bounty.md)              |
+        | Protection | [Blessing of Iron](blessing-of-iron.md)             |
+        | Storm      | [Thunderstruck](thunderstruck.md)                |
+        | Sun        | [Light of the Burning Sun](light-of-the-burning-sun.md)     |
+        | Trickery   | [Trinity of Trickery](../../ability/conduit/level-7/trinity-of-trickery.md)          |
+        | War        | [Your Triumphs Are Remembered](your-triumphs-are-remembered.md) |
 level: "7"
 name: 7th-Level Domain Feature
 scc: mcdm.heroes.v1/feature.conduit.level-7/7th-level-domain-feature
@@ -12,18 +31,18 @@ Choose one of your domains. You gain a domain feature for that domain, as shown 
 
 | Domain     | Feature                      |
 |------------|------------------------------|
-| Creation   | [Divine Quartermaster](../../censor/level-7/divine-quartermaster.md)         |
-| Death      | [Word of Death Deferred](../../censor/level-7/word-of-death-deferred.md)       |
-| Fate       | [Word of Fate Denied](../../censor/level-7/word-of-fate-denied.md)          |
-| Knowledge  | Gods' Library                |
-| Life       | [Font of Grace](../../censor/level-7/font-of-grace.md)                |
-| Love       | [Covenant of the Heart](../../censor/level-7/covenant-of-the-heart.md)        |
-| Nature     | Nature's Bounty              |
-| Protection | [Blessing of Iron](../../censor/level-7/blessing-of-iron.md)             |
+| Creation   | [Divine Quartermaster](divine-quartermaster.md)         |
+| Death      | [Word of Death Deferred](word-of-death-deferred.md)       |
+| Fate       | [Word of Fate Denied](word-of-fate-denied.md)          |
+| Knowledge  | [Gods' Library](gods-library.md)                |
+| Life       | [Font of Grace](font-of-grace.md)                |
+| Love       | [Covenant of the Heart](covenant-of-the-heart.md)        |
+| Nature     | [Nature's Bounty](natures-bounty.md)              |
+| Protection | [Blessing of Iron](blessing-of-iron.md)             |
 | Storm      | [Thunderstruck](thunderstruck.md)                |
-| Sun        | [Light of the Burning Sun](../../censor/level-7/light-of-the-burning-sun.md)     |
-| Trickery   | [Trinity of Trickery](../../ability/censor/level-7/trinity-of-trickery.md)          |
-| War        | [Your Triumphs Are Remembered](../../censor/level-7/your-triumphs-are-remembered.md) |
+| Sun        | [Light of the Burning Sun](light-of-the-burning-sun.md)     |
+| Trickery   | [Trinity of Trickery](../../ability/conduit/level-7/trinity-of-trickery.md)          |
+| War        | [Your Triumphs Are Remembered](your-triumphs-are-remembered.md) |
 
 ## Blessing of Iron {data-scc="mcdm.heroes.v1/feature.conduit.level-7/blessing-of-iron" data-subclass="protection"}
 
@@ -31,7 +50,7 @@ The gods send divine favor to you and your allies. While you are not [dying](../
 
 ## Covenant of the Heart {data-scc="mcdm.heroes.v1/feature.conduit.level-7/covenant-of-the-heart" data-subclass="love"}
 
-You can maintain bonds with up to three willing creatures using your Invocation of the Heart feature. Additionally, you have the following ability.
+You can maintain bonds with up to three willing creatures using your [Invocation of the Heart](../level-4/invocation-of-the-heart.md) feature. Additionally, you have the following ability.
 
 ### Guided to Your Side {data-scc="mcdm.heroes.v1/feature.ability.conduit.level-7/guided-to-your-side" data-subclass="love"}
 
@@ -42,7 +61,7 @@ You can maintain bonds with up to three willing creatures using your Invocation 
 |--------------------|--------------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**   | **🎯 Self and each ally** |
 
-**Effect:** Each target is [teleport](../../../movement/teleport.md)ed to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your Invocation of the Heart feature. You don't need [line of effect](../../../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
+**Effect:** Each target is [teleported](../../../movement/teleport.md) to unoccupied spaces within 5 squares of a willing creature who you are bonded to with your [Invocation of the Heart](../level-4/invocation-of-the-heart.md) feature. You don't need [line of effect](../../../rule/combat/line-of-effect.md) to the bonded creature but you must be on the same world.
 
 ## Divine Quartermaster {data-scc="mcdm.heroes.v1/feature.conduit.level-7/divine-quartermaster" data-subclass="creation"}
 
@@ -89,17 +108,17 @@ You have the following ability.
 |--------------------|------------------------:|
 | **📏 [Ranged](../../../rule/combat/ranged.md) 10**   | **🎯 Self or one ally** |
 
-**Effect:** You create two illusory duplicates of the target, which appear anywhere within [distance](../../../rule/combat/distance.md). These duplicates last until the end of the encounter. On each of their [turns](../../../rule/combat/turn.md), the target can move each duplicate up to their [speed](../../../rule/character/speed.md). If the target is targeted by an ability, they can use a free [triggered action](../level-1/triggered-action.md) to switch places with a duplicate within their [line of effect](../../../rule/combat/line-of-effect.md), making the duplicate the target of the ability instead. When either duplicate takes damage, it is destroyed.
+**Effect:** You create two illusory duplicates of the target, which appear anywhere within [distance](../../../rule/combat/distance.md). These duplicates last until the end of the encounter. On each of their [turns](../../../rule/combat/turn.md), the target can move each duplicate up to their [speed](../../../rule/character/speed.md). If the target is targeted by an ability, they can use a free [triggered action](../../../rule/combat/triggered-action.md) to switch places with a duplicate within their [line of effect](../../../rule/combat/line-of-effect.md), making the duplicate the target of the ability instead. When either duplicate takes damage, it is destroyed.
 
 ## Word of Death Deferred {data-scc="mcdm.heroes.v1/feature.conduit.level-7/word-of-death-deferred" data-subclass="death"}
 
-You can stop death from taking your allies. When an ally within [distance](../../../rule/combat/distance.md) of your [Healing Grace](../../ability/conduit/level-1/healing-grace.md) ability dies and you are not [dying](../../../rule/health/dying.md), you can use a free [triggered action](../level-1/triggered-action.md) to instead have that ally fall unconscious until they regain [Stamina](../../../rule/health/stamina.md).
+You can stop death from taking your allies. When an ally within [distance](../../../rule/combat/distance.md) of your [Healing Grace](../../ability/conduit/level-1/healing-grace.md) ability dies and you are not [dying](../../../rule/health/dying.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to instead have that ally fall unconscious until they regain [Stamina](../../../rule/health/stamina.md).
 
 Additionally, your abilities deal an extra 5 damage to [winded](../../../rule/health/winded.md) creatures.
 
 ## Word of Fate Denied {data-scc="mcdm.heroes.v1/feature.conduit.level-7/word-of-fate-denied" data-subclass="fate"}
 
-When an ally within 10 squares takes damage that would leave them [dying](../../../rule/health/dying.md), you can use a free [triggered action](../level-1/triggered-action.md) to make yourself or another willing creature within 10 squares of you the target of the triggering damage instead. The creature you choose takes the damage and suffers any effects associated with it, and that damage can't be reduced in any way.
+When an ally within 10 squares takes damage that would leave them [dying](../../../rule/health/dying.md), you can use a free [triggered action](../../../rule/combat/triggered-action.md) to make yourself or another willing creature within 10 squares of you the target of the triggering damage instead. The creature you choose takes the damage and suffers any effects associated with it, and that damage can't be reduced in any way.
 
 ## Your Triumphs Are Remembered {data-scc="mcdm.heroes.v1/feature.conduit.level-7/your-triumphs-are-remembered" data-subclass="war"}
 

@@ -1,5 +1,15 @@
 ---
 class: talent
+effects:
+    - effect: Your [talent tradition](talent-tradition.md) grants you two features, as shown on the 1st-Level Tradition Features table.
+    - effect: |-
+        ###### 1st-Level Tradition Features Table
+
+        | Tradition   | Features                         |
+        |-------------|----------------------------------|
+        | Chronopathy | [Accelerate](../../ability/talent/level-1/accelerate.md), Again                |
+        | Telekinesis | [Minor Telekinesis](../../ability/talent/level-1/minor-telekinesis.md), [Repel](../../ability/talent/level-1/repel.md)         |
+        | Telepathy   | [Feedback Loop](../../ability/talent/level-1/feedback-loop.md), [Remote Assistance](../../ability/talent/level-1/remote-assistance.md) |
 level: "1"
 name: 1st-Level Tradition Features
 scc: mcdm.heroes.v1/feature.talent.level-1/1st-level-tradition-features
@@ -37,7 +47,7 @@ You have the following ability.
 
 You have the following ability.
 
-### Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy"}
+### Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You step back a split second to see if things play out a little differently.*
@@ -54,7 +64,7 @@ You have the following ability.
 
 You have the following ability.
 
-### Feedback Loop {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/feedback-loop" data-subclass="telepathy"}
+### Feedback Loop {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/feedback-loop" data-subclass="telepathy" data-subtype="triggered"}
 
 
 *Creating a brief psychic link between an enemy and their target gives that foe a taste of their own medicine.*
@@ -108,7 +118,7 @@ You have the following ability.
 
 You have the following ability.
 
-### Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis"}
+### Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis" data-subtype="triggered"}
 
 
 *They aren't going anywhere, but you might!*

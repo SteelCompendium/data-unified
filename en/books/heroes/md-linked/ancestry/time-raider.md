@@ -26,7 +26,7 @@ Up close, she could see the fine stitching along Lycaon's cheeks and forehead, t
 
 The taxiarch smiled to himself, nodded with respect at the woman's epithets. He placed his foot on a low piece of rubble, once part of the wall of the stone church, and leaned his arm on his knee. He was not dressed as the other war dogs. No black leather for him. He wore a gold breastplate with the embossed head of a ram molded into it, a white cape over his back. Gold greaves and red leather boots and gloves. The other war dogs only had patches of hair but his was long and blond.
 
-He struck a casual, jaunty pose. "Where is your worldship?" he said in a more reasonable voice. "Or came you here in a single-seater *starskimmer*?" At this, the alien's crystal eyes went wide, betraying surprise. "You see?" the taxiarch said, impressed with himself. "I am not a primitive like these peasants, who hounded you because you are alien." He nodded at the folk of the small town watching from the stables some distance away. "I am Ajax's elite. Better than his chosen. I was *made* for [victory](../rule/resource/victories.md)." Indeed, Taxiarch Lycaon looked almost fully [human](human.md). Handsome and fit like a statue from Phaedros, which his model had almost certainly been inspired by. Unless you looked closely, there was no sign he was a product of the body banks. "If you agree to *lead me*  to your vessel, I will let you go free."
+He struck a casual, jaunty pose. "Where is your worldship?" he said in a more reasonable voice. "Or came you here in a single-seater *starskimmer*?" At this, the alien's crystal eyes went wide, betraying surprise. "You see?" the taxiarch said, impressed with himself. "I am not a primitive like these peasants, who hounded you because you are alien." He nodded at the folk of the small town watching from the stables some distance away. "I am Ajax's elite. Better than his chosen. I was *made* for victory." Indeed, Taxiarch Lycaon looked almost fully [human](human.md). Handsome and fit like a statue from Phaedros, which his model had almost certainly been inspired by. Unless you looked closely, there was no sign he was a product of the body banks. "If you agree to *lead me*  to your vessel, I will let you go free."
 
 The alien sighed. "'Blaap blaap blaap,'" she said. "You should hear yourself. Like barking *thrazz*, you sound to me. Who holds your leash I wonder? For surely a microbrain such as you could not command any more than these rabble." She nodded her head at the other twenty or so war dogs.
 
@@ -92,7 +92,7 @@ The [time raider's](time-raider.md) right upper hand shot out, as though she'd b
 
 John felt his skin tighten as Dazar warded him, and from the sun's shadow cast by Taxiarch Lycaon the [polder](polder.md) Jackson Bootblack emerged, a rapier in each hand, and no one saw him move from where he'd been a moment before.
 
-The [hakaan](hakaan.md) [burst](../rule/combat/burst.md) into action and sped past him like a blur.
+The [hakaan](hakaan.md) burst into action and sped past him like a blur.
 
 At the same instant, a call—a horn. From directly behind John a blast of sound like a chord played by a dozen trumpets, and hope sang in his heart—the clarion call of the last Storm Knight!
 
@@ -110,7 +110,7 @@ Your mind is a formidable layer of defense. You have psychic immunity equal to y
 
 ### Purchased Time Raider Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Beyondsight, Psionic Gift with [Psionic Bolt](../feature/ability/time-raider/psionic-bolt.md).)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beyondsight](../feature/trait/time-raider/beyondsight.md), [Psionic Gift](../feature/trait/time-raider/psionic-gift.md) with [Psionic Bolt](../feature/ability/time-raider/psionic-bolt.md).)
 
 #### Beyondsight {data-scc="mcdm.heroes.v1/feature.trait.time-raider/beyondsight" data-cost="1 Point"}
 
@@ -132,7 +132,7 @@ Your multiple arms let you take on multiple tasks at the same time. Whenever you
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will.
 
-##### Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam"}
+##### Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam" data-subtype="signature"}
 
 *You slam an invisible force down upon the target.*
 
@@ -146,7 +146,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + R, I, or P damage; [push](../movement/forced-movement.md) 1
 - **17+:** 7 + R, I, or P damage; [push](../movement/forced-movement.md) 2; M < STRONG, [prone](../condition/prone.md)
 
-##### Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt"}
+##### Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt" data-subtype="signature"}
 
 *You shoot forth a purple beam of psychic force that moves your target.*
 
@@ -160,9 +160,9 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + R, I, or P psychic damage; [slide](../movement/forced-movement.md) 2
 - **17+:** 7 + R, I, or P psychic damage; [slide](../movement/forced-movement.md) 3
 
-##### Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration"}
+##### Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration" data-subtype="signature"}
 
-*You fill yourself or an ally with a burst of [speed](../rule/character/speed.md).*
+*You fill yourself or an ally with a burst of speed.*
 
 | **Psionic, [Melee](../rule/combat/melee.md)** | Maneuver               |
 |-------------------|------------------------|

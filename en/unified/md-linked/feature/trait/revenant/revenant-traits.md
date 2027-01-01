@@ -1,5 +1,11 @@
 ---
 ancestry: revenant
+effects:
+    - effect: '[Revenant](../../../ancestry/revenant.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Revenant Traits
+
+        You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your [size](../../../rule/character/size.md) is 1S. (*Quick Build:* [Bloodless](bloodless.md), plus [Undead Influence](undead-influence.md) if [size](../../../rule/character/size.md) 1S.)
 name: Revenant Traits
 scc: mcdm.heroes.v1/feature.trait.revenant/revenant-traits
 type: trait
@@ -19,7 +25,7 @@ Additionally, when your [Stamina](../../../rule/health/stamina.md) reaches the n
 
 ## Purchased Revenant Traits
 
-You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your [size](../../../rule/character/size.md) is 1S. (*Quick Build:* Bloodless, plus Undead Influence if [size](../../../rule/character/size.md) 1S.)
+You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your [size](../../../rule/character/size.md) is 1S. (*Quick Build:* [Bloodless](bloodless.md), plus [Undead Influence](undead-influence.md) if [size](../../../rule/character/size.md) 1S.)
 
 ### Bloodless {data-scc="mcdm.heroes.v1/feature.trait.revenant/bloodless" data-cost="2 Points"}
 
@@ -45,7 +51,7 @@ You always know the direction to the exact location of a creature who bears one 
 
 Additionally, you have the following [signature ability](../../../rule/combat/signature-ability.md). [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 
-#### Detonate Sigil {data-scc="mcdm.heroes.v1/feature.ability.revenant/detonate-sigil"}
+#### Detonate Sigil {data-scc="mcdm.heroes.v1/feature.ability.revenant/detonate-sigil" data-subtype="signature"}
 
 *A magic sigil you placed on a creature explodes with energy.*
 

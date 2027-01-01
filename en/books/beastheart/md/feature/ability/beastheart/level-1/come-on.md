@@ -1,24 +1,24 @@
 ---
-action_type: Main action
+action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
-distance: Melee 1 or ranged 5
+distance: '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
       tier1: 2 + M damage
       tier2: 3 + M damage
       tier3: 4 + M damage
-    - effect: Your companion can make a melee free strike. You both [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your Intuition score.
+    - effect: Your companion can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike). You both [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score.
       name: Effect
 flavor: You launch a flurry of attacks to cover your movement.
 keywords:
     - Beastheart
-    - Melee
-    - Ranged
-    - Strike
+    - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
+    - '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged)'
+    - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
     - Weapon
 level: "1"
 name: Come On!
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-1/come-on
 subtype: signature
 target: One creature or object
@@ -30,14 +30,14 @@ type: ability
 
 *You launch a flurry of attacks to cover your movement.*
 
-| **Beastheart, Melee, Ranged, Strike, Weapon** |               **Main action** |
+| **Beastheart, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** |               **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |-----------------------------------------------|------------------------------:|
-| **📏 Melee 1 or ranged 5**                    | **🎯 One creature or object** |
+| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1 or [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5**                    | **🎯 One creature or object** |
 
-**Power Roll + Might:**
+**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**
 
 - **≤11:** 2 + M damage
 - **12-16:** 3 + M damage
 - **17+:** 4 + M damage
 
-**Effect:** Your companion can make a melee free strike. You both [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your Intuition score.
+**Effect:** Your companion can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike). You both [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to a number of squares equal to your [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score.

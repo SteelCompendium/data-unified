@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: You gain one perk of your choice.
 feature_type: feature
 file_basename: perk
 file_dpath: feature/fury/level-8
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: You gain one perk of your choice.
     level: "8"
     name: Perk
     scc: mcdm.heroes.v1/feature.fury.level-8/perk

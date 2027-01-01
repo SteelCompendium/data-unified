@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: summoner
+    content: Each of your minions have their [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) increased by 3 and their [stability](scc.v1:mcdm.heroes.v1/rule.character/stability) increased by 1.
     feature_source: summoner
     feature_type: feature
     item_id: elite-formation

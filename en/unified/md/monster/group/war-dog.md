@@ -97,3 +97,67 @@ Below the inner council are hundreds of officers and thousands of soldiers. A si
 ### War Dog Languages
 
 Most war dogs speak Caelian and one Vaslorian human language.
+
+### War Dogs-1st Echelon
+
+The Body Banks are filled with the remains of enemies of the state, conquered peoples, war dogs who have experienced a second death, and even scraps of monsters and animals that might prove useful. Though the creation of new war dogs is by no means an exact process, the flesh sculptors of the Body Banks take great pride in crafting a highly destructive, single-mindedly fanatical army.
+
+The vast majority of war dogs are simple amalgams of humanoids fused, stitched, and welded together with stolen Upper World technology and forbidden alchemy. Their unnatural origin is on clear display: patchwork skin, mismatched limbs, and unsettling proportions marking them as artificial revenants.
+
+### War Dogs-2nd Echelon
+
+War dogs, like any soldiers, are outfitted to carry out warfare with weapons, armor, and no end of ghastly tools. But Ajax's war dog forces are no ordinary army, and they bear extraordinary equipment.
+
+#### Shrikeguns
+
+The shrikegun is a new kind of weapon fit for a new kind of soldier. Each shrikegun is a rapid-firing bolt-thrower that replaces the draw of a crossbow with the compact energy of torsion springs. When loosed, a standard shrikegun throws a five-inch, iron-tipped wooden stake hard enough to reliably pierce steel plate at 50 yards. The stabilization grooves cut into the stakes create a shrill whistle when they are fired, leading to many less-disciplined armies breaking upon hearing the "shrike scream" of a loosed volley.
+
+#### Fuse-Iron
+
+Some war dogs use fuse-iron weapons that emit flames or cause explosions. While the exact properties of fuse-iron depend on its specific alloy and shape, the material is known for turning physical force into heat and light. Special arrangements of fuse-iron utilize crush cavities to create concussive detonations that are incredibly powerful, if not particularly reliable. Fuse-iron is expensive, accident-prone, and almost impossible to work with in large quantities, so that fuse-iron equipment is granted only to war dog specialists.
+
+#### Houndweapons
+
+Insubordinate war dogs are usually punished with a trip back to the Body Banks, but individuals who need to be made an example of are condemned to an even harsher fate: becoming a houndweapon. These living weapons are horrific blends of flesh, machine, and spirit create as powerful and terribly cruel tools of war. Only the highest-ranking and most capable war dogs can requisition houndweapons, given those living armaments' power and the time and difficulty involved in making them.
+
+##### No Loyalty Collar?
+
+The war doc and the iron priest are among the most zealous war dogs in their ranks. When placed into positions of authority, they are often called upon to determine which war dogs are ready for combat and which units should be scrapped for parts.
+
+### War Dogs-3rd Echelon
+
+As a war dog proves their loyalty and gains the favor of their superiors, they might be rewarded with special attention from the flesh sculptors of the Body Banks, smoothing out their construction and supplying them with higher-quality parts. War dogs who have risen through the ranks this way pride themselves on their nearly ordinary appearances.
+
+#### Happy Accidents
+
+Making war dogs is more art than science, and happy little accidents can create war dogs with unusual characteristics. These war dogs are given great attention by the flesh sculptors, both to further improve the abilities of these deviants and to learn how to replicate their creation.
+
+#### Made to Order
+
+War dogs are most often made by playing the odds, with each new resurrection assumed to create certain ratios of infantry, mages, specialists, and so on. However, by radically altering their creation processes and providing special materials, war dogs can be made who bear little resemblance to any humanoid, and who possess power beyond that of any typical conscript.
+
+These monstrous war dogs are developed to fulfill specific roles and combat niches, and are often fused with inorganic materials after their rebirth as living war machines. Monstrous war dogs are uniformly respected for having been chosen for greatness, and they consider their unnatural forms a badge of honor bestowed by Ajax.
+
+### War Dogs-4th Echelon
+
+At the apex of the war dog command structure, a number of infamous figures are known for their brutal tactics, legendary battle prowess, and unbreakable loyalty to Ajax.
+
+#### Castellan Hoplon
+
+Hoplon's scars are not from the Body Banks, but from years of combat and hard-fought sieges. A master of the harrying retreat, the holdfast, and the last stand, Hoplon is there to lead the defense wherever the fighting is most intense and the lines threaten to buckle
+
+#### Iron Champion Doru
+
+Upon the accidental creation of the Iron Champion, only the intervention of Ajax was able to stop Doru's rampage. His raw strength and untempered aggression make him a valuable combatant, but it is his mysterious regeneration that makes him a true monster on the battlefield
+
+#### Logostician Vesper
+
+A master of logistical support and a living portal network, Vesper is the emergent personality of several dozen potent psychic minds working in concert. From their position within an armored and highly mobile flesh chassis, Vesper manages supply lines and transport for the forces of the Iron Saint.
+
+#### Soulbinder Psyche
+
+Viewed by other war dogs as "The Goddess of the Banks," Psyche possesses a spirit that can return from the Body Banks again and again without ever losing her core self. She is a master of the connection between soul and flesh, and a talented mage besides
+
+#### Strategos Alkestis
+
+Leader of the Legion Alkestis and one of the most brilliant commanders ever to be born a war dog, Alkestis has made her legion one of the most feared of Ajax's armies. The Silver Wolf is known for her battlefield tactics and a willingness to stoop to any depths to gain an edge on her enemies.

@@ -7,7 +7,7 @@
       "distance": "Melee 1",
       "effects": [
         {
-          "effect": "The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) while adjacent to the condor until the end of your next turn.",
+          "effect": "The target takes damage equal to 3 + the condor's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score. Additionally, enemies are [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) while [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the condor until the end of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).",
           "name": "Effect"
         },
         {
@@ -35,7 +35,7 @@
     {
       "effects": [
         {
-          "effect": "While the condor is [flying](scc.v1:mcdm.heroes.v1/movement/fly) and has a speed greater than 0, ranged strikes against them take a bane."
+          "effect": "While the condor is [flying](scc.v1:mcdm.heroes.v1/movement/fly) and has a [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) greater than 0, [ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) [strikes](scc.v1:mcdm.heroes.v1/rule.combat/strike) against them take a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane)."
         }
       ],
       "feature_type": "feature",

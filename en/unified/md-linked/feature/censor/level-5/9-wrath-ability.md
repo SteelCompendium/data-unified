@@ -1,5 +1,7 @@
 ---
 class: censor
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 wrath to use.
 level: "5"
 name: 9-Wrath Ability
 scc: mcdm.heroes.v1/feature.censor.level-5/9-wrath-ability

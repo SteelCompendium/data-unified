@@ -99,10 +99,10 @@ While you climb or ride a creature, you gain an [edge](../dice/edge.md) on [mele
 **[Power Roll](../dice/power-roll.md) + [Might](../character/might.md) or [Agility](../character/agility.md):**
 
 - **≤11:** You fall off the creature into an unoccupied [adjacent](adjacent.md) space of your choice, taking falling damage and landing [prone](../../condition/prone.md) as usual (see Falling below).
-- **12-16:** You slide down the creature into an unoccupied [adjacent](adjacent.md) space of your choice and don't l[and prone](../../condition/prone.md).
+- **12-16:** You slide down the creature into an unoccupied [adjacent](adjacent.md) space of your choice and don't land [prone](../../condition/prone.md).
 - **17+:** You continue to hold on to the creature.
 
-If you are [knocked prone](../../condition/prone.md) while climbing or riding a creature, you fall and l[and prone](../../condition/prone.md) in an [adjacent](adjacent.md) space of your choice, taking damage as usual from the fall.
+If you are [knocked prone](../../condition/prone.md) while climbing or riding a creature, you fall and land [prone](../../condition/prone.md) in an [adjacent](adjacent.md) space of your choice, taking damage as usual from the fall.
 
 ### Jump {data-scc="mcdm.heroes.v1/movement/jump"}
 
@@ -120,7 +120,7 @@ You can't jump farther or higher than the [distance](distance.md) of the effect 
 
 ### Crawl {data-scc="mcdm.heroes.v1/movement/crawl"}
 
-If you [are prone](../../condition/prone.md) (see [Conditions](condition.md) in Chapter 5: [Classes](../../chapter/classes.md)), you can remain prone and [crawl](../../movement/crawl.md) on the ground. Doing so costs you 1 additional square of movement for every square you [crawl](../../movement/crawl.md). If you intentionally want to [crawl](../../movement/crawl.md), you can [fall prone](../../condition/prone.md) as a [free maneuver](free-maneuver.md). While voluntarily prone, you can choose to stand as a [free maneuver](free-maneuver.md).
+If you are [prone](../../condition/prone.md) (see [Conditions](condition.md) in Chapter 5: [Classes](../../chapter/classes.md)), you can remain prone and [crawl](../../movement/crawl.md) on the ground. Doing so costs you 1 additional square of movement for every square you [crawl](../../movement/crawl.md). If you intentionally want to [crawl](../../movement/crawl.md), you can [fall prone](../../condition/prone.md) as a [free maneuver](free-maneuver.md). While voluntarily prone, you can choose to stand as a [free maneuver](free-maneuver.md).
 
 ### Fly {data-scc="mcdm.heroes.v1/movement/fly"}
 
@@ -136,17 +136,17 @@ When a creature [teleports](../../movement/teleport.md), they move from one spac
 
 - [Teleporting](../../movement/teleport.md) doesn't provoke [opportunity attacks](opportunity-attack.md) or other effects that are triggered by a creature moving.
 - When a creature [teleports](../../movement/teleport.md), they bypass any obstacles between the space they leave and their destination space.
-- A creature [teleporting](../../movement/teleport.md) themself must have [line of effect](line-of-effect.md) to their destination space. A creature [teleporting](../../movement/teleport.md) another creature must have [line of effect](line-of-effect.md) from the space the [teleport](../../movement/teleport.md)ed creature leaves and to their destination space.
+- A creature [teleporting](../../movement/teleport.md) themself must have [line of effect](line-of-effect.md) to their destination space. A creature [teleporting](../../movement/teleport.md) another creature must have [line of effect](line-of-effect.md) from the space the [teleported](../../movement/teleport.md) creature leaves and to their destination space.
 - A [teleporting](../../movement/teleport.md) creature's destination space can't be occupied by another creature or object.
 - The effect that lets a creature [teleport](../../movement/teleport.md) indicates how far they can [teleport](../../movement/teleport.md). That [distance](distance.md) can be greater than the creature's [speed](../character/speed.md).
 - If a creature can [teleport](../../movement/teleport.md) as part of their usual movement, they can use the [Advance](../../feature/common/move-actions/advance.md) move action to [teleport](../../movement/teleport.md) a number of squares up to their usual [speed](../character/speed.md), unmodified by [conditions](condition.md) or effects.
-- If a creature [teleports](../../movement/teleport.md) [while prone](../../condition/prone.md), they can be standing when they reach their destination space provided they are able to stand. If a prone creature is [teleport](../../movement/teleport.md)ed by another creature, it is up to that creature whether the [teleport](../../movement/teleport.md)ed creature remains prone or stands if they are able.
+- If a creature [teleports](../../movement/teleport.md) while [prone](../../condition/prone.md), they can be standing when they reach their destination space provided they are able to stand. If a prone creature is [teleported](../../movement/teleport.md) by another creature, it is up to that creature whether the [teleported](../../movement/teleport.md) creature remains prone or stands if they are able.
 - If you [teleport](../../movement/teleport.md) while affected by the [grabbed](../../condition/grabbed.md) or [restrained](../../condition/restrained.md) [conditions](condition.md), those [conditions](condition.md) end for you.
 - When a creature [teleports](../../movement/teleport.md), they must leave the space where they start and enter a new space. A creature can't [teleport](../../movement/teleport.md) to and from the same space.
 
 ## Falling {data-scc="mcdm.heroes.v1/rule.health/falling"}
 
-When a creature falls 2 or more squares and lands on the ground, they take 2 damage for each square they fall (to a maximum of 50 damage) and l[and prone](../../condition/prone.md). A creature who falls can reduce the effective height of the fall by a number of squares equal to their [Agility](../character/agility.md) score (to a minimum of 0). Falling into liquid that is 1 square or more deep reduces the effective height of a fall by 4 squares (to a minimum of 0).
+When a creature falls 2 or more squares and lands on the ground, they take 2 damage for each square they fall (to a maximum of 50 damage) and land [prone](../../condition/prone.md). A creature who falls can reduce the effective height of the fall by a number of squares equal to their [Agility](../character/agility.md) score (to a minimum of 0). Falling into liquid that is 1 square or more deep reduces the effective height of a fall by 4 squares (to a minimum of 0).
 
 Falling is not [forced movement](../../movement/forced-movement.md), but being force moved downward is considered falling. Movement from falling doesn't provoke [opportunity attacks](opportunity-attack.md) (see [Opportunity Attacks](opportunity-attack.md) below).
 
@@ -206,7 +206,7 @@ When you force move a creature into another creature, the movement ends and both
 
 It's possible to move a creature or object of a larger [size](../character/size.md) into several creatures of a smaller [size](../character/size.md) at the same time. When this happens, the larger creature in the collision takes damage only once, not once for each smaller creature they slam into.
 
-If a creature is killed by damage from an ability or effect that also [force move](../../movement/forced-movement.md)s them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
+If a creature is killed by damage from an ability or effect that also [force moves](../../movement/forced-movement.md) them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
 
 You can [force move](../../movement/forced-movement.md) another creature into yourself with a pull or a slide.
 

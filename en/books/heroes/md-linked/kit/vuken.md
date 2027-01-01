@@ -1,12 +1,17 @@
 ---
+disengage_bonus: "+1"
+equipment_text: You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md)—which become devastating natural weapons as your ferocity grows.
 flavor: With this stormwight kit, you channel your primordial ferocity into the form of a wolf, becoming a fleet-footed hunter. Vuken are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
 kit_type: Martial
+melee_damage_bonus: +2/+2/+2
 name: Vuken
 scc: mcdm.heroes.v1/kit/vuken
+speed_bonus: "+2"
+stamina_bonus: +9 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a wolf, becoming a fleet-footed hunter. [Vuken](vuken.md) are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
+With this stormwight kit, you channel your primordial ferocity into the form of a wolf, becoming a fleet-footed hunter. [Vuken](vuken.md) are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
 
 ## Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.vuken/aspect-benefits"}
 
@@ -33,7 +38,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is lightning.
 
 ## Signature Ability
 
-### Unbalancing Attack {data-scc="mcdm.heroes.v1/feature.ability.vuken/unbalancing-attack"}
+### Unbalancing Attack {data-scc="mcdm.heroes.v1/feature.ability.vuken/unbalancing-attack" data-subtype="signature"}
 
 *A wild assault forces your foe onto their back.*
 
@@ -43,13 +48,13 @@ Your primordial [damage type](../rule/damage/damage-type.md) is lightning.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md):**
 
-- **≤11:** 4 + M damage; A < WEAK[, prone](../condition/prone.md)
-- **12-16:** 7 + M damage; A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 9 + M damage; A < STRONG[, prone](../condition/prone.md)
+- **≤11:** 4 + M damage; A < WEAK, [prone](../condition/prone.md)
+- **12-16:** 7 + M damage; A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 9 + M damage; A < STRONG, [prone](../condition/prone.md)
 
 ## Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.vuken/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Vuken](vuken.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Vuken](vuken.md) [Growing Ferocity](../feature/fury/vuken/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ### Vuken Growing Ferocity Table
 

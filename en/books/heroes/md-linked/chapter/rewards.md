@@ -43,7 +43,7 @@ When a hero finds a treasure, they learn its properties if they examine it for 5
 
 #### Wearing Treasures
 
-Many treasures, such as cloaks, jewelry, hats, and boots, must be worn. Unless the Director deems otherwise, these items [supernatural](../rule/general/supernatural.md)ly resize themselves to fit the creature using them.
+Many treasures, such as cloaks, jewelry, hats, and boots, must be worn. Unless the Director deems otherwise, these items [supernaturally](../rule/general/supernatural.md) resize themselves to fit the creature using them.
 
 Wearable treasures have keywords that indicate which part of the body they are meant to adorn—Arms, Feet, Hands, Head, Neck, or Waist. The Ring keyword marks treasures typically worn on the finger. You can wear any number of treasures that have the same body keyword as long as the Director deems it reasonable. For example, it might be fine for a four-armed [time raider](../ancestry/time-raider.md) to wear two pairs of bracers, but the Director might decide that the same hero can't benefit from wearing two magic cloaks at once. If the Director decides you're wearing too many treasures with the same body keyword, none of those treasures function.
 
@@ -71,7 +71,7 @@ The Magic and Psionic keywords for treasures refer to how those treasures are cr
 
 #### Stamina Bonuses and Damage Bonuses
 
-If two treasures give a creature a [bonus](../rule/dice/bonuses-and-penalties.md) to their [Stamina](../rule/health/stamina.md) or a [bonus](../rule/dice/bonuses-and-penalties.md) to the [rolled damage](../rule/damage/rolled-damage.md) of their abilities, only the higher [bonus](../rule/dice/bonuses-and-penalties.md) applies unless the treasure's description notes otherwise. [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md)es and damage [bonus](../rule/dice/bonuses-and-penalties.md)es from [consumables](../rule/treasure/consumable.md) ignore this rule, and can be stacked with other [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md)es and damage [bonus](../rule/dice/bonuses-and-penalties.md)es granted by treasures.
+If two treasures give a creature a [bonus](../rule/dice/bonuses-and-penalties.md) to their [Stamina](../rule/health/stamina.md) or a [bonus](../rule/dice/bonuses-and-penalties.md) to the [rolled damage](../rule/damage/rolled-damage.md) of their abilities, only the higher [bonus](../rule/dice/bonuses-and-penalties.md) applies unless the treasure's description notes otherwise. [Stamina](../rule/health/stamina.md) [bonuses](../rule/dice/bonuses-and-penalties.md) and damage [bonuses](../rule/dice/bonuses-and-penalties.md) from [consumables](../rule/treasure/consumable.md) ignore this rule, and can be stacked with other [Stamina](../rule/health/stamina.md) [bonuses](../rule/dice/bonuses-and-penalties.md) and damage [bonuses](../rule/dice/bonuses-and-penalties.md) granted by treasures.
 
 ### Consumables {data-scc="mcdm.heroes.v1/rule.treasure/consumable"}
 
@@ -253,7 +253,7 @@ Any fire caused by the oil is extinguished after burning for 1 hour.
 
 **Project Goal:** 45 (yields 1d3 teeth)
 
-**Effect:** As a maneuver, you attach a lachomp tooth to a weapon, allowing that weapon to [supernatural](../rule/general/supernatural.md)ly flicker in and out of reality. Your next strike that uses the weapon can tear through multiple targets in a line (for a [ranged](../rule/combat/ranged.md) [strike](../rule/combat/strike.md)) or surrounding you (for a [melee](../rule/combat/melee.md) [strike](../rule/combat/strike.md)). The [strike](../rule/combat/strike.md) adds the following effects to the [tier outcomes](../rule/dice/tier-outcome.md) of the [power roll](../rule/dice/power-roll.md):
+**Effect:** As a maneuver, you attach a lachomp tooth to a weapon, allowing that weapon to [supernaturally](../rule/general/supernatural.md) flicker in and out of reality. Your next strike that uses the weapon can tear through multiple targets in a line (for a [ranged](../rule/combat/ranged.md) [strike](../rule/combat/strike.md)) or surrounding you (for a [melee](../rule/combat/melee.md) [strike](../rule/combat/strike.md)). The [strike](../rule/combat/strike.md) adds the following effects to the [tier outcomes](../rule/dice/tier-outcome.md) of the [power roll](../rule/dice/power-roll.md):
 
 - **≤11:** You can affect one additional target with this [strike](../rule/combat/strike.md).
 - **12-16:** You can affect up to three additional targets with this [strike](../rule/combat/strike.md).
@@ -313,7 +313,9 @@ Enterprising mages within various thieves' guilds have developed variations of t
 
 **Noxious Cloud:** Filled with a green or putrid yellow haze, this sphere spreads a choking, foul-smelling mist when broken. Each creature who enters the cloud for the first time in a [combat round](../rule/combat/combat-round.md) or starts their turn there takes 5 poison damage. Additionally, any creature is [weakened](../condition/weakened.md) while in the fog.
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An ounce of undead flesh. **Thunderhead Cloud:** Small lightning bolts arc around the black cloud in this sphere, which creates a 3 [cube](../rule/combat/cube.md) of cloud and lightning when broken. Each creature who enters the cloud for the first time in a [combat round](../rule/combat/combat-round.md) or starts their turn there takes 5 lightning damage. Additionally, any creature is [slowed](../condition/slowed.md) while in the cloud.
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An ounce of undead flesh.
+
+**Thunderhead Cloud:** Small lightning bolts arc around the black cloud in this sphere, which creates a 3 [cube](../rule/combat/cube.md) of cloud and lightning when broken. Each creature who enters the cloud for the first time in a [combat round](../rule/combat/combat-round.md) or starts their turn there takes 5 lightning damage. Additionally, any creature is [slowed](../condition/slowed.md) while in the cloud.
 
 **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A spool of copper wire.
 
@@ -713,11 +715,11 @@ Infinite Library detailing incomplete instructions for building a sun
 
 **Project Goal:** 360
 
-**Effect:** When opened as a maneuver, this vial [bursts](../rule/combat/burst.md) into a storm of multicolored lights. You and each ally within 5 squares of you regain 1d6 [Recoveries](../rule/health/recoveries.md). However, any mortal using this treasure draws the interest of a powerful fey noble.
+**Effect:** When opened as a maneuver, this vial bursts into a storm of multicolored lights. You and each ally within 5 squares of you regain 1d6 [Recoveries](../rule/health/recoveries.md). However, any mortal using this treasure draws the interest of a powerful fey noble.
 
 ### Trinkets {data-scc="mcdm.heroes.v1/rule.treasure/trinket"}
 
-Trinkets are treasures that can be used at will without a reduction in their [potency](../rule/character/potency.md). They generally provide a small benefit, such as allowing you to see farther or become a bit better at picking locks.
+Trinkets are treasures that can be used at will without a reduction in their potency. They generally provide a small benefit, such as allowing you to see farther or become a bit better at picking locks.
 
 Like [consumables](../rule/treasure/consumable.md), trinket treasures are organized by [echelon](../rule/general/echelon.md). You can carry any number of trinkets.
 
@@ -781,7 +783,7 @@ Additionally, when you are targeted by any effect that deals lightning damage, y
 
 ##### Deadweight {data-scc="mcdm.heroes.v1/treasure.1st-echelon.trinket/deadweight"}
 
-*Though this humanoid femur is coated in lead, it feels impossibly heavy for its [size](../rule/character/size.md).*
+*Though this humanoid femur is coated in lead, it feels impossibly heavy for its size.*
 
 **Keywords:** Magic
 
@@ -1223,7 +1225,7 @@ A trapped spirit remains in the lantern for 10 minutes. They remember being trap
 
 ### Leveled Treasures {data-scc="mcdm.heroes.v1/rule.treasure/leveled-treasure"}
 
-Like [trinkets](../rule/treasure/trinket.md), leveled treasures can be used at will without a reduction in [potency](../rule/character/potency.md). However, leveled treasures tap into their wielder's will in a way that [trinkets](../rule/treasure/trinket.md) don't, becoming more powerful and increasing their capabilities as you gain new levels.
+Like [trinkets](../rule/treasure/trinket.md), leveled treasures can be used at will without a reduction in potency. However, leveled treasures tap into their wielder's will in a way that [trinkets](../rule/treasure/trinket.md) don't, becoming more powerful and increasing their capabilities as you gain new levels.
 
 #### Leveled Benefits
 
@@ -1273,7 +1275,7 @@ Magic and psionic armor and shields are the primary tools of heroes always ready
 
 **Keywords:** Heavy Armor, Magic
 
-**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A set of wings from a [flying](../movement/fly.md) carp, a set of chain mail rusted by seawater
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A set of wings from a flying carp, a set of chain mail rusted by seawater
 
 **[Project Source](../rule/downtime/project-source.md):** Texts or lore in Zaliac
 
@@ -1383,7 +1385,7 @@ Magic and psionic armor and shields are the primary tools of heroes always ready
 
 **1st Level:** You gain a +6 [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) while you wear this armor. Additionally, you gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to lie about or conceal your identity.
 
-**5th Level:** The armor's [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) increases to +12. Additionally, whenever you take damage, you can use a [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) up to 5 squares. If you do, you create an illusion of you [dying](../rule/health/dying.md) in your previous space, which fades at the end of your next [turn](../rule/combat/turn.md).
+**5th Level:** The armor's [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) increases to +12. Additionally, whenever you take damage, you can use a [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md) up to 5 squares. If you do, you create an illusion of you dying in your previous space, which fades at the end of your next [turn](../rule/combat/turn.md).
 
 **9th Level:** The armor's [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) increases to +21. Whenever you use the armor's [triggered action](../rule/combat/triggered-action.md) to [teleport](../movement/teleport.md), you can [teleport](../movement/teleport.md) up to a number of squares equal to the damage taken (minimum 5 squares). Additionally, if a creature dealt you the triggering damage, you become invisible to that creature until the end of your next [turn](../rule/combat/turn.md).
 
@@ -1421,7 +1423,7 @@ Magic and psionic armor and shields are the primary tools of heroes always ready
 
 **Project Goal:** 450
 
-**1st Level:** While you wear this armor, you gain a +6 [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md), but any magic ability gains an [edge](../rule/dice/edge.md) when targeting you. Additionally, you instinctively know the location of any creature with [concealment](../rule/combat/concealment.md) within 2 squares. You can also [turn](../rule/combat/turn.md) invisible as a maneuver. Your invisibility ends if you take damage or use an ability, or at the end of your next [turn](../rule/combat/turn.md).
+**1st Level:** While you wear this armor, you gain a +6 [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md), but any magic ability gains an [edge](../rule/dice/edge.md) when targeting you. Additionally, you instinctively know the location of any creature with [concealment](../rule/combat/concealment.md) within 2 squares. You can also turn invisible as a maneuver. Your invisibility ends if you take damage or use an ability, or at the end of your next [turn](../rule/combat/turn.md).
 
 **5th Level:** The armor's [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) increases to +12, you instinctively know the location of any creature with [concealment](../rule/combat/concealment.md) within 5 squares, and your invisibility no longer ends at the end of your next [turn](../rule/combat/turn.md). Additionally, you have psychic immunity 5.
 
@@ -1631,7 +1633,7 @@ For combat-focused heroes, weapons channeling magic and psionic power can easily
 
 **1st Level:** Any weapon ability that deals [rolled damage](../rule/damage/rolled-damage.md) using this weapon gains a +1 damage [bonus](../rule/dice/bonuses-and-penalties.md). Additionally, whenever you deal [rolled damage](../rule/damage/rolled-damage.md) with this weapon, you can immediately [shift](../movement/shifting.md) 1 square. As well, while you wield or carry the weapon and are present in a negotiation, if an [NPC](../rule/general/npc.md) in the negotiation has the greed, legacy, power, or revelry motivation, their starting interest increases by 1 (to a maximum of 5).
 
-**5th Level:** The weapon's damage [bonus](../rule/dice/bonuses-and-penalties.md) increases to +2. Additionally, when you make an [opportunity attack](../rule/combat/opportunity-attack.md) against an enemy of your [size](../rule/character/size.md) or smaller, you can use [fancy footwork](../feature/ability/swashbuckler/fancy-footwork.md) to knock them [prone](../condition/prone.md). You also earn 1 [Renown](../rule/resource/renown.md).
+**5th Level:** The weapon's damage [bonus](../rule/dice/bonuses-and-penalties.md) increases to +2. Additionally, when you make an [opportunity attack](../rule/combat/opportunity-attack.md) against an enemy of your [size](../rule/character/size.md) or smaller, you can use fancy footwork to knock them [prone](../condition/prone.md). You also earn 1 [Renown](../rule/resource/renown.md).
 
 **9th Level:** The weapon's damage [bonus](../rule/dice/bonuses-and-penalties.md) increases to +3. Additionally, you have a double [edge](../rule/dice/edge.md) on any [test](../rule/test/test.md) you make using a skill you have from the [interpersonal skill group](../skill/group/interpersonal.md).
 
@@ -1797,7 +1799,7 @@ For combat-focused heroes, weapons channeling magic and psionic power can easily
 
 ##### Third Eye Seeker {data-scc="mcdm.heroes.v1/treasure.leveled.weapon/third-eye-seeker"}
 
-*The [shifting](../movement/shifting.md) patterns on this bow's crystalline grip resemble dozens of blinking eyes.*
+*The shifting patterns on this bow's crystalline grip resemble dozens of blinking eyes.*
 
 **Keywords:** Bow, Psionic
 
@@ -1809,7 +1811,9 @@ For combat-focused heroes, weapons channeling magic and psionic power can easily
 
 **Project Goal:** 450
 
-**1st Level:** Any weapon ability that deals [rolled damage](../rule/damage/rolled-damage.md) using this weapon deals an extra 1 psychic damage. Additionally, any damage-dealing weapon ability using the weapon that achieves a tier 3 outcome also leaves the target [dazed](../condition/dazed.md) until the end of their next [turn](../rule/combat/turn.md). **5th Level:** The weapon's extra psychic damage increases to 2. Additionally, whenever a creature within [distance](../rule/combat/distance.md) of your [ranged](../rule/combat/ranged.md) weapon free strike uses a [triggered action](../rule/combat/triggered-action.md), you can use a [triggered action](../rule/combat/triggered-action.md) after their [triggered action](../rule/combat/triggered-action.md) resolves to make a [ranged](../rule/combat/ranged.md) weapon free strike using this weapon against the creature.
+**1st Level:** Any weapon ability that deals [rolled damage](../rule/damage/rolled-damage.md) using this weapon deals an extra 1 psychic damage. Additionally, any damage-dealing weapon ability using the weapon that achieves a tier 3 outcome also leaves the target [dazed](../condition/dazed.md) until the end of their next [turn](../rule/combat/turn.md).
+
+**5th Level:** The weapon's extra psychic damage increases to 2. Additionally, whenever a creature within [distance](../rule/combat/distance.md) of your [ranged](../rule/combat/ranged.md) weapon free strike uses a [triggered action](../rule/combat/triggered-action.md), you can use a [triggered action](../rule/combat/triggered-action.md) after their [triggered action](../rule/combat/triggered-action.md) resolves to make a [ranged](../rule/combat/ranged.md) weapon free strike using this weapon against the creature.
 
 **9th Level:** The weapon's extra psychic damage increases to 3. Additionally, you have a double [edge](../rule/dice/edge.md) on weapon abilities that use the weapon against creatures who have used a psionic ability since the end of your last [turn](../rule/combat/turn.md).
 
@@ -1899,7 +1903,7 @@ In addition to armor, shields, [implements](../rule/treasure/implement.md), and 
 
 ##### Lightning Treads {data-scc="mcdm.heroes.v1/treasure.leveled.other/lightning-treads"}
 
-*Sparks strike from these boots whenever they touch the ground, increasing in number as the wearer gathers [speed](../rule/character/speed.md).*
+*Sparks strike from these boots whenever they touch the ground, increasing in number as the wearer gathers speed.*
 
 **Keywords:** Feet, Magic
 
@@ -1915,7 +1919,7 @@ In addition to armor, shields, [implements](../rule/treasure/implement.md), and 
 
 **5th Level:** The extra lightning damage granted by the treads increases to 2. Additionally, for each square you move on your [turn](../rule/combat/turn.md) before you use a weapon ability that deals [rolled damage](../rule/damage/rolled-damage.md) using your unarmed [strikes](../rule/combat/strike.md), this extra damage increases by 1 (to a maximum of 4).
 
-**9th Level:** The extra lightning damage granted by the treads increases to 3, and your movement can increase that extra damage to a maximum of 6. Additionally, you can use a maneuver to perform a [flying](../movement/fly.md) lightning kick on one [adjacent](../rule/combat/adjacent.md) creature. That target is [pushed](../movement/forced-movement.md) up to 5 squares, and you can move to any square [adjacent](../rule/combat/adjacent.md) to the target after the [push](../movement/forced-movement.md).
+**9th Level:** The extra lightning damage granted by the treads increases to 3, and your movement can increase that extra damage to a maximum of 6. Additionally, you can use a maneuver to perform a flying lightning kick on one [adjacent](../rule/combat/adjacent.md) creature. That target is [pushed](../movement/forced-movement.md) up to 5 squares, and you can move to any square [adjacent](../rule/combat/adjacent.md) to the target after the [push](../movement/forced-movement.md).
 
 ##### Revenger's Wrap {data-scc="mcdm.heroes.v1/treasure.leveled.other/revengers-wrap"}
 
@@ -1975,13 +1979,13 @@ Whether drawn from a stone, gifted by a lake spirit, forged by a god, or used to
 
 Though its size and make are often debated, the sword is consistently described as having a crossguard made from pure starlight. When wielded, a brilliant metal blade springs forth from that hilt, suiting the holder's taste in weapons. Those who touch the blade are filled with the vigor and power of the heroes who have held it before.
 
-**Suited for [Victory](../rule/resource/victories.md):** This sword takes on the size, shape, and make that the wielder wills into it. It can be a light, medium, or heavy weapon, and you can change its weapon type and appearance as a [free maneuver](../rule/combat/free-maneuver.md). Any weapon ability that deals [rolled damage](../rule/damage/rolled-damage.md) using the Blade of a Thousand Years gains a +5 damage [bonus](../rule/dice/bonuses-and-penalties.md), and that ability always deals holy damage. Any creature with weakness to holy damage who takes damage from this weapon is also [frightened](../condition/frightened.md) and [weakened](../condition/weakened.md) until the end of their next [turn](../rule/combat/turn.md).
+**Suited for Victory:** This sword takes on the size, shape, and make that the wielder wills into it. It can be a light, medium, or heavy weapon, and you can change its weapon type and appearance as a [free maneuver](../rule/combat/free-maneuver.md). Any weapon ability that deals [rolled damage](../rule/damage/rolled-damage.md) using the Blade of a Thousand Years gains a +5 damage [bonus](../rule/dice/bonuses-and-penalties.md), and that ability always deals holy damage. Any creature with weakness to holy damage who takes damage from this weapon is also [frightened](../condition/frightened.md) and [weakened](../condition/weakened.md) until the end of their next [turn](../rule/combat/turn.md).
 
 **Rally the Righteous:** This blade fills all around it with hope and courage. Each ally within 1 mile of the weapon gains an [edge](../rule/dice/edge.md) on weapon abilities and magic abilities, and has [damage immunity](../rule/damage/damage-immunity.md) 5. Additionally, each such creature's [Stamina](../rule/health/stamina.md) maximum increases by 15 and they gain a +15 [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) when this ability first affects them.
 
 **Turn the Tide:** Each enemy minion within 1 mile of the sword is [dazed](../condition/dazed.md). Any enemy leader or solo creature in that area takes a [bane](../rule/dice/bane.md) on [ability rolls](../rule/dice/ability-roll.md).
 
-**[Victory](../rule/resource/victories.md)'s Assurance:** This weapon always appears on the eve before what will later come to be known as a historic battle. It disappears after 24 hours or when the battle is won, whichever comes first. By taking the blade, the wielder unwittingly enters into a pact with the weapon. If they don't secure [victory](../rule/resource/victories.md) against monumental odds or some great foe by the time the sword disappears, they are pulled into the sword, preventing any chance of resurrection, and forever dooming them to lend their strength to the heroes of other ages.
+**Victory's Assurance:** This weapon always appears on the eve before what will later come to be known as a historic battle. It disappears after 24 hours or when the battle is won, whichever comes first. By taking the blade, the wielder unwittingly enters into a pact with the weapon. If they don't secure victory against monumental odds or some great foe by the time the sword disappears, they are pulled into the sword, preventing any chance of resurrection, and forever dooming them to lend their strength to the heroes of other ages.
 
 **Soul of the Martyr:** If the wielder dies while holding this blade, their soul is drawn into the starlight hilt, where it remains for the rest of time to prevent any chance of resurrection. The sword disappears, but the lingering feeling of hope that spreads from it remains. For the next hour, the effects of Rally the Righteous increase to provide a double [edge](../rule/dice/edge.md) on weapon abilities and magic abilities, [damage immunity](../rule/damage/damage-immunity.md) 10, an increase to [Stamina](../rule/health/stamina.md) maximum of 30, and a [bonus](../rule/dice/bonuses-and-penalties.md) to [Stamina](../rule/health/stamina.md) of +30.
 
@@ -1995,7 +1999,7 @@ This scepter waits high in the sky, resting within an endlessly raging cyclone. 
 
 The Encepter is said to have first manifested in a young world doomed to apocalypse—unless every last inhabitant of that world could stand together. The scepter is said to impose either dominion or obliteration over any threat its light is drawn around. Today, it is most commonly known as a bad omen, and should the Encepter reveal itself, folk know that the world teeters on the brink of destruction. Whether any of the stories are true, few can say, for the only living eyes that have witnessed the Encepter belong to dragons deep in slumber.
 
-**Shining [Presence](../rule/character/presence.md):** The one who wields the Encepter is always cast in a brilliant glow. Any [power roll](../rule/dice/power-roll.md) made by the wielder that uses [Presence](../rule/character/presence.md) automatically achieves a tier 3 outcome, though the wielder can still roll in an attempt to score a critical success or [critical hit](../rule/combat/critical-hit.md).
+**Shining Presence:** The one who wields the Encepter is always cast in a brilliant glow. Any [power roll](../rule/dice/power-roll.md) made by the wielder that uses [Presence](../rule/character/presence.md) automatically achieves a tier 3 outcome, though the wielder can still roll in an attempt to score a critical success or [critical hit](../rule/combat/critical-hit.md).
 
 **Champion's Lasso:** As a [free maneuver](../rule/combat/free-maneuver.md), the wielder of the scepter can trigger a glowing line of light that traces their path as they move, or can dismiss the glowing line. If the wielder crosses over this line, each creature and object of the wielder's choice enclosed inside the line and within 2 squares above and below it are considered lassoed by the Encepter. Creatures remain lassoed until the lasso is released or until a new line is drawn.
 
@@ -2057,7 +2061,7 @@ The easiest way to create custom titles is to modify an existing title's require
 
 > **For the Director: Perks as Custom Titles**
 >
-> You can [turn](../rule/combat/turn.md) a perk into a 1st-[echelon](../rule/general/echelon.md) title simply by giving it a prerequisite (see Chapter 7: [Perks](perks.md)). For example, a hero might gain the Familiar perk as a title instead if they complete a quest for an archmage, who then teaches the hero the conjuring ritual as a reward.
+> You can turn a perk into a 1st-[echelon](../rule/general/echelon.md) title simply by giving it a prerequisite (see Chapter 7: [Perks](perks.md)). For example, a hero might gain the Familiar perk as a title instead if they complete a quest for an archmage, who then teaches the hero the conjuring ritual as a reward.
 
 ### How Many Titles?
 
@@ -2095,7 +2099,7 @@ Titles suitable for 1st-[echelon](../rule/general/echelon.md) characters are pre
 
 **Effect:** Choose one of the following benefits:
 
-- *Leverage:* You know a priceless secret. The Director chooses the type of person who would value this secret—usually a member of a particular faction, such as a Higaran [noble](../title/noble.md), or a type of person, such as a fence of stolen goods. When engaged in a negotiation with this type of person, you can offer this secret. If they accept, their interest increases by 3 (to a maximum of 5). You can share this secret only once.
+- *Leverage:* You know a priceless secret. The Director chooses the type of person who would value this secret—usually a member of a particular faction, such as a Higaran noble, or a type of person, such as a fence of stolen goods. When engaged in a negotiation with this type of person, you can offer this secret. If they accept, their interest increases by 3 (to a maximum of 5). You can share this secret only once.
 - *Rare Books:* You add rare, ancient books to your collection. Whenever you undertake a [research project](../rule/downtime/research-project.md), roll 1d6 for each dead language you know and add the total to the [project roll](../rule/downtime/project-roll.md).
 - *Susurrus Codex:* You find a sinister book that whispers advice in a voice no one else can hear. As long as you follow the book's advice, you gain an [edge](../rule/dice/edge.md) on [Reason](../rule/character/reason.md) [tests](../rule/test/test.md) and take a [bane](../rule/dice/bane.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md). You can stop following the book's advice at any time, but the book won't speak to you for the rest of the day.
 
@@ -2146,7 +2150,7 @@ Titles suitable for 1st-[echelon](../rule/general/echelon.md) characters are pre
 
 #### Dwarven Legionnaire {data-scc="mcdm.heroes.v1/title/dwarven-legionnaire"}
 
-*I have learned much. It might be your courage that inspires others. Watch your opponent's shield as well as their sword. And above all, [stand fast](../feature/censor/level-5/stand-fast.md), and do not yield.*
+*I have learned much. It might be your courage that inspires others. Watch your opponent's shield as well as their sword. And above all, stand fast, and do not yield.*
 
 **Prerequisite:** You fight alongside three or more [dwarves](../ancestry/dwarf.md).
 
@@ -2234,7 +2238,7 @@ Additionally, the Director assigns you one of the following benefits, as appropr
 
 **Effect:** Choose one of the following benefits:
 
-- *Beast [Bane](../rule/dice/bane.md):* Creatures with the Animal keyword take a [bane](../rule/dice/bane.md) on [strikes](../rule/combat/strike.md) made against you.
+- *Beast Bane:* Creatures with the Animal keyword take a [bane](../rule/dice/bane.md) on [strikes](../rule/combat/strike.md) made against you.
 - *Monster Soother:* You gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to calm or tame nonsapient creatures.
 - *Monster Trophy:* You decorate your equipment with a trophy from a creature you defeated. While the trophy is visible, you gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to intimidate sapient creatures.
 
@@ -2246,7 +2250,7 @@ Additionally, the Director assigns you one of the following benefits, as appropr
 
 **Effect:** The faction will perform one favor for the party, provided it doesn't interfere with the faction's goals.
 
-Additionally, the faction is a good source of information. The Director chooses a skill from the [crafting](../skill/group/crafting.md) or [lore](../skill/group/lore.md) skill groups appropriate to the faction, such as the Criminal Underworld skill for an outlaw gang, the Blacksmithing skill for a blacksmith's guild, or the Society skill for a [noble](../title/noble.md) house. While in a settlement where the faction has a presence, you gain this skill if you don't already have it. If you already have the skill, you instead gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made using the skill.
+Additionally, the faction is a good source of information. The Director chooses a skill from the [crafting](../skill/group/crafting.md) or [lore](../skill/group/lore.md) skill groups appropriate to the faction, such as the Criminal Underworld skill for an outlaw gang, the Blacksmithing skill for a blacksmith's guild, or the Society skill for a noble house. While in a settlement where the faction has a presence, you gain this skill if you don't already have it. If you already have the skill, you instead gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made using the skill.
 
 #### Presumed Dead {data-scc="mcdm.heroes.v1/title/presumed-dead"}
 
@@ -2262,7 +2266,7 @@ At a dramatic moment determined by the Director, you rejoin your party with an e
 
 *I like fighting these little guys. Means I don't have to waste money on a helmet.*
 
-**Prerequisite:** You defeat a leader or solo creature who is [size](../rule/character/size.md) 1S or smaller, such as a goblin [monarch](../title/monarch.md).
+**Prerequisite:** You defeat a leader or solo creature who is [size](../rule/character/size.md) 1S or smaller, such as a goblin monarch.
 
 **Effect:** Choose one of the following benefits:
 
@@ -2317,7 +2321,7 @@ The Director chooses one of the following benefits, based on the fate your capto
 
 **Effect:** Choose one of the following benefits:
 
-- *[Flying](../movement/fly.md) Circus:* When you are [adjacent](../rule/combat/adjacent.md) to a willing ally on their [turn](../rule/combat/turn.md), you can use a [triggered action](../rule/combat/triggered-action.md) to [push](../movement/forced-movement.md) them up to 2 squares if their [size](../rule/character/size.md) is the same as yours, or 4 squares if they are smaller. If this [push](../movement/forced-movement.md) causes the ally to fall, they can use a maneuver before they fall to reduce the height of the fall by 2.
+- *Flying Circus:* When you are [adjacent](../rule/combat/adjacent.md) to a willing ally on their [turn](../rule/combat/turn.md), you can use a [triggered action](../rule/combat/triggered-action.md) to [push](../movement/forced-movement.md) them up to 2 squares if their [size](../rule/character/size.md) is the same as yours, or 4 squares if they are smaller. If this [push](../movement/forced-movement.md) causes the ally to fall, they can use a maneuver before they fall to reduce the height of the fall by 2.
 - *Spotlight:* You magically cause a creature within 10 squares to shed light for 5 squares. This light lasts for 1 minute, until the creature is more than 10 squares away from you, or until you dismiss the effect (no action required). While illuminated, a creature can't sneak or hide, they take a [bane](../rule/dice/bane.md) on [tests](../rule/test/test.md) made to perform any action secretly, and they gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made using the Lead, Music, or Perform skills.
 - *Supporting Player:* You gain an [edge](../rule/dice/edge.md) on [group tests](../rule/test/group-test.md) using [Presence](../rule/character/presence.md) and on [tests](../rule/test/test.md) made to assist another creature with a [Presence](../rule/character/presence.md) [test](../rule/test/test.md).
 - *Work the Crowd:* While any of your allies is playing music or performing, you gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made to conceal objects, hide, pick pockets, or sneak.
@@ -2368,7 +2372,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 
 **Effect:** Choose one of the following benefits:
 
-- *Dirty Fighting:* While you are standing, your [melee](../rule/combat/melee.md) [strikes](../rule/combat/strike.md) gain a +3 damage [bonus](../rule/dice/bonuses-and-penalties.md) against [prone creature](../condition/prone.md)s. Additionally, being prone doesn't impose a [bane](../rule/dice/bane.md) on your [strikes](../rule/combat/strike.md).
+- *Dirty Fighting:* While you are standing, your [melee](../rule/combat/melee.md) [strikes](../rule/combat/strike.md) gain a +3 damage [bonus](../rule/dice/bonuses-and-penalties.md) against [prone creatures](../condition/prone.md). Additionally, being prone doesn't impose a [bane](../rule/dice/bane.md) on your [strikes](../rule/combat/strike.md).
 - *Foes as Weapons:* Whenever you have a creature of your [size](../rule/character/size.md) or smaller [grabbed](../condition/grabbed.md), you can use them as a weapon when you make a [melee](../rule/combat/melee.md) weapon free strike. Both the target and the [grabbed](../condition/grabbed.md) enemy take the [strike](../rule/combat/strike.md)'s damage.
 - *Instant Celebrity:* You earn 1 [Renown](../rule/resource/renown.md).
 - *Showstopper:* You have the following ability, which can be paid for using the [Heroic Resource](../rule/resource/heroic-resource.md) of your class.
@@ -2419,7 +2423,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 >
 > **Effect:** Each target can use the [Charge](../feature/common/main-actions/charge.md) main action.
 
-- *[Renown](../rule/resource/renown.md)ed Warrior:* You earn 1 [Renown](../rule/resource/renown.md).
+- *Renowned Warrior:* You earn 1 [Renown](../rule/resource/renown.md).
 - *Student of War:* Choose a 1st-level doctrine feature from the [tactician](../class/tactician.md) class. You gain that feature even if you don't have the [Tactical Doctrine](../feature/tactician/level-1/tactical-doctrine.md) feature.
 
 #### Blood Magic {data-scc="mcdm.heroes.v1/title/blood-magic"}
@@ -2431,7 +2435,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 **Effect:** Choose one of the following benefits:
 
 - *Blood Mage:* When you use an area ability with the Magic or Psionic keyword, you can take damage equal to your level to increase the ability's area by 1 until the end of the encounter. If the area is a line, you increase the size of one dimension, not both. This damage can't be reduced in any way. You can use this benefit only once per use of an ability.
-- *Bloody Murder:* When you deal [rolled damage](../rule/damage/rolled-damage.md) to a creature with a [strike](../rule/combat/strike.md), you can take damage equal to your level to deal twice that much corruption damage to the creature. The damage you take from this title can't be reduced in any way. You can use this benefit only once per ability. If the creature is reduced to 0 [Stamina](../rule/health/stamina.md) by this corruption damage, the creature explodes in a [shower of blood](../feature/ability/fury/level-9/shower-of-blood.md) and you regain the [Stamina](../rule/health/stamina.md) you lost. You can't use this benefit on creatures without blood, such as constructs, elementals, or undead.
+- *Bloody Murder:* When you deal [rolled damage](../rule/damage/rolled-damage.md) to a creature with a [strike](../rule/combat/strike.md), you can take damage equal to your level to deal twice that much corruption damage to the creature. The damage you take from this title can't be reduced in any way. You can use this benefit only once per ability. If the creature is reduced to 0 [Stamina](../rule/health/stamina.md) by this corruption damage, the creature explodes in a shower of blood and you regain the [Stamina](../rule/health/stamina.md) you lost. You can't use this benefit on creatures without blood, such as constructs, elementals, or undead.
 - *I Reject This Evil Power!:* You gain corruption immunity equal to your level.
 
 #### Corsair {data-scc="mcdm.heroes.v1/title/corsair"}
@@ -2443,7 +2447,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 **Effect:** Choose one of the following benefits:
 
 - *Artillerist:* You gain a +5 damage [bonus](../rule/dice/bonuses-and-penalties.md) when using a ship's weapons
-- *Black Flag:* You have a recognizable flag that strikes terror on the high seas. While your flag is [flying](../movement/fly.md) from your ship, crewmembers of other ships who have [line of effect](../rule/combat/line-of-effect.md) to the flag take a [bane](../rule/dice/bane.md) on [strikes](../rule/combat/strike.md) made against your ship or its crew.
+- *Black Flag:* You have a recognizable flag that strikes terror on the high seas. While your flag is flying from your ship, crewmembers of other ships who have [line of effect](../rule/combat/line-of-effect.md) to the flag take a [bane](../rule/dice/bane.md) on [strikes](../rule/combat/strike.md) made against your ship or its crew.
 - *Fearsome Reputation:* You earn 1 [Renown](../rule/resource/renown.md).
 - *Scoundrel Tactics:* While aboard a ship, you can use the following skills to make a [test](../rule/test/test.md) to influence another ship up to 5 miles away whose crewmembers have [line of effect](../rule/combat/line-of-effect.md) to you, and you gain an [edge](../rule/dice/edge.md) when you do so. You can use Disguise to hide your ship's identity or general type, Intimidate to convince another ship's crew to flee or surrender, or Hide or Sneak to let your ship avoid notice.
 
@@ -2462,7 +2466,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 
 *Do you enjoy the vintage? Yes, you can understand my tongue now. One does not drink at my table and leave unchanged.*
 
-**Prerequisite:** You eat and drink with an elf [monarch](../title/monarch.md) or archfey.
+**Prerequisite:** You eat and drink with an elf monarch or archfey.
 
 **Effect:** You know the Khelt language. Additionally, choose one of the following benefits:
 
@@ -2489,9 +2493,9 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 >
 > **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md):**
 >
-> - **≤11:** 7 damage; M < WEAK[, prone](../condition/prone.md) and can't stand (save ends)
-> - **12-16:** 11 damage; M < AVERAGE[, prone](../condition/prone.md) and can't stand (save ends)
-> - **17+:** 16 damage; M < STRONG[, prone](../condition/prone.md) and can't stand (save ends)
+> - **≤11:** 7 damage; M < WEAK, [prone](../condition/prone.md) and can't stand (save ends)
+> - **12-16:** 11 damage; M < AVERAGE, [prone](../condition/prone.md) and can't stand (save ends)
+> - **17+:** 16 damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 >
 > **Special:** If the target is [size](../rule/character/size.md) 2 or larger, you gain an [edge](../rule/dice/edge.md) on this ability.
 
@@ -2517,7 +2521,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 
 **Effect:** Choose one of the following benefits:
 
-- *Mother Hen:* You can spend 10 uninterrupted minutes to psionically enhance up to five willing creatures within 10 squares of you who understand a language you know. For the next hour, you and each target can communicate telepathically with each other no matter the [distance](../rule/combat/distance.md) between you.
+- *Mother Hen:* You can spend 10 uninterrupted minutes to psionically enhance up to five willing creatures within 10 squares of you who understand a language you know. For the next hour, you and each target can communicate telepathically with each other no matter the distance between you.
 - *Sneakers:* You gain the Sneak skill. If you already have this skill, you instead gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made using the Sneak skill. During [group tests](../rule/test/group-test.md), you can both use the Sneak skill and assist another hero using the Sneak skill.
 - *Timely Distraction:* You have the following [triggered action](../rule/combat/triggered-action.md).
 
@@ -2537,7 +2541,7 @@ Titles suitable for 2nd-[echelon](../rule/general/echelon.md) characters are pre
 
 *Kneel, heroes. Arise, knights of Tor, and may your swords be ever sharp in our service.*
 
-**Prerequisite:** A [noble](../title/noble.md) or [monarch](../title/monarch.md) grants you knighthood or a similar rank.
+**Prerequisite:** A noble or monarch grants you knighthood or a similar rank.
 
 **Effect:** Choose one of the following benefits:
 
@@ -2599,7 +2603,7 @@ Taking the Boffin benefit lets you use the following boffin properties as a mane
 
 #### Sworn Hunter {data-scc="mcdm.heroes.v1/title/sworn-hunter"}
 
-*I will follow you to the ends of the earth—just so I can kick you off the [edge](../rule/dice/edge.md).*
+*I will follow you to the ends of the earth—just so I can kick you off the edge.*
 
 **Prerequisite:** You have the [Marshal](../title/marshal.md) title, and you take down an entire criminal organization.
 
@@ -2702,14 +2706,14 @@ Titles suitable for 3rd-[echelon](../rule/general/echelon.md) characters are pre
 **Effect:** Choose one of the following benefits:
 
 - *First Mate:* You have a pirate [retainer](../rule/general/retainer.md), such as a **[human](../ancestry/human.md) warrior**, chosen by the Director from *Draw Steel: Monsters*. This [retainer](../rule/general/retainer.md)'s level increases to your level.
-- *[Swashbuckler](../kit/swashbuckler.md):* You can automatically climb at full [speed](../rule/character/speed.md) while moving
+- *Swashbuckler:* You can automatically climb at full [speed](../rule/character/speed.md) while moving
 - *Treasure Keeper:* You earn 1 [Wealth](../rule/resource/wealth.md).
 - *Weather Wizard:* Once per day, you can spend 10 uninterrupted minutes to magically alter mundane weather in a 5-mile radius around you. The weather moves with you and persists for 6 hours or until you dismiss it as a [free maneuver](../rule/combat/free-maneuver.md). Choose from one of the following weather types:
   - *Calm:* Wind-powered vessels and technology cease working
   - *Fog:* Visibility is reduced to 6 squares.
-  - *High Winds:* The [speed](../rule/character/speed.md) of wind-powered vessels is doubled.
+  - *High Winds:* The speed of wind-powered vessels is doubled.
   - *Light Winds:* No effects due to weather.
-  - *Storm:* The crew of an unsheltered wind-powered vessel must make a medium group [Reason](../rule/character/reason.md) [test](../rule/test/test.md). On a failure, the vessel needs repairs and moves at half [speed](../rule/character/speed.md) until those repairs are made.
+  - *Storm:* The crew of an unsheltered wind-powered vessel must make a medium group [Reason](../rule/character/reason.md) [test](../rule/test/test.md). On a failure, the vessel needs repairs and moves at half speed until those repairs are made.
 
 #### Maestro {data-scc="mcdm.heroes.v1/title/maestro"}
 
@@ -2744,12 +2748,12 @@ Titles suitable for 3rd-[echelon](../rule/general/echelon.md) characters are pre
 
 *The sword Vanartha has been remade, mightier now than on the day it was forged.*
 
-**Prerequisite:** You complete a downtime project to imbue armor, an [implement](../rule/treasure/implement.md), or a weapon with a 9th-level [enhancement](../rule/treasure/enhancement.md).
+**Prerequisite:** You complete a downtime project to imbue armor, an [implement](../rule/treasure/implement.md), or a weapon with a 9th-level [enhancement](../project/imbue-treasure.md).
 
 **Effect:** Choose one of the following benefits:
 
-- *Masterpiece:* The armor, [implement](../rule/treasure/implement.md), or weapon can be imbued a fourth time, with any [enhancement](../rule/treasure/enhancement.md) the item qualifies for.
-- *Research Dividends:* You gain the [item prerequisite](../rule/downtime/item-prerequisite.md) for an armor, [implement](../rule/treasure/implement.md), or weapon [enhancement](../rule/treasure/enhancement.md) of your choice. Additionally, you learn the [project source](../rule/downtime/project-source.md) language for that [enhancement](../rule/treasure/enhancement.md).
+- *Masterpiece:* The armor, [implement](../rule/treasure/implement.md), or weapon can be imbued a fourth time, with any [enhancement](../project/imbue-treasure.md) the item qualifies for.
+- *Research Dividends:* You gain the [item prerequisite](../rule/downtime/item-prerequisite.md) for an armor, [implement](../rule/treasure/implement.md), or weapon [enhancement](../project/imbue-treasure.md) of your choice. Additionally, you learn the [project source](../rule/downtime/project-source.md) language for that [enhancement](../project/imbue-treasure.md).
 - *Skilled Hands:* You have a skill from the [crafting skill group](../skill/group/crafting.md) that would have been used during the creation of the prerequisite item. If you already have that skill, you instead gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) made using the skill. Additionally, you gain a second skill of your choice from the [crafting skill group](../skill/group/crafting.md).
 - *Strong Hands Make Light Work:* Whenever you make a [project roll](../rule/downtime/project-roll.md), you can use [Might](../rule/character/might.md) as the [project roll](../rule/downtime/project-roll.md) [characteristic](../rule/character/characteristic.md).
 
@@ -2757,11 +2761,11 @@ Titles suitable for 3rd-[echelon](../rule/general/echelon.md) characters are pre
 
 *Technically, I'm called Lord Morninghill these days. I did a little favor for Duke Kenway at the Battle of Black Forest.*
 
-**Prerequisite:** A [monarch](../title/monarch.md) or important [noble](../title/noble.md) grants you a [noble](../title/noble.md) rank.
+**Prerequisite:** A monarch or important noble grants you a [noble](../title/noble.md) rank.
 
 **Effect:** Choose one of the following benefits:
 
-- *I Know How to Talk to These People:* You gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) made to interact with royals, nobles, and their feudal [followers](../rule/general/follower.md), provided they are aware of your [noble](../title/noble.md) rank.
+- *I Know How to Talk to These People:* You gain an [edge](../rule/dice/edge.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md) made to interact with royals, nobles, and their feudal followers, provided they are aware of your [noble](../title/noble.md) rank.
 - *Noble Splendor:* You earn 1 [Renown](../rule/resource/renown.md) and 1 [Wealth](../rule/resource/wealth.md).
 - *Retinue:* The number of [followers](../rule/general/follower.md) you can recruit increases by two.
 
@@ -2785,7 +2789,7 @@ Titles suitable for 3rd-[echelon](../rule/general/echelon.md) characters are pre
 
 **Prerequisite:** An enemy leader or solo creature reduces you to 0 [Stamina](../rule/health/stamina.md).
 
-**Effect:** You gain a visible scar in a location of your choice. Additionally, your [Stamina](../rule/health/stamina.md) maximum increases by 20, and the creature who [scarred](../title/scarred.md) you takes a [bane](../rule/dice/bane.md) on abilities against you.
+**Effect:** You gain a visible scar in a location of your choice. Additionally, your [Stamina](../rule/health/stamina.md) maximum increases by 20, and the creature who scarred you takes a [bane](../rule/dice/bane.md) on abilities against you.
 
 **Special:** You can gain this title multiple times. The second and each subsequent time that you gain it, your Stamima maximum doesn't increase..
 
@@ -2889,7 +2893,7 @@ Additionally, choose one of the following benefits:
 
 #### Peace Bringer {data-scc="mcdm.heroes.v1/title/peace-bringer"}
 
-*There goes Diana, [peace bringer](../title/peace-bringer.md). She has won many a [victory](../rule/resource/victories.md) with her sword, but her greatest deed was convincing two nations to stop fighting.*
+*There goes Diana, peace bringer. She has won many a victory with her sword, but her greatest deed was convincing two nations to stop fighting.*
 
 **Prerequisite:** You conduct a successful negotiation on which the fate of a nation or a world stands.
 
@@ -3019,7 +3023,7 @@ Treasures such as magic swords, psionic crowns, and even healing potions are rar
 
 ### Earning Wealth
 
-Each hero starts with a [Wealth](../rule/resource/wealth.md) score of 1 that can be improved by their choice of career during character creation (see Chapter 4: [Background](background.md)). Your hero earns [Wealth](../rule/resource/wealth.md) whenever you find and keep a massive amount of monetary treasure, such as a hoard of coins and gems from a dragon's lair, or several unique and valuable paintings gifted by a [monarch](../title/monarch.md) as a reward for a job well done.
+Each hero starts with a [Wealth](../rule/resource/wealth.md) score of 1 that can be improved by their choice of career during character creation (see Chapter 4: [Background](background.md)). Your hero earns [Wealth](../rule/resource/wealth.md) whenever you find and keep a massive amount of monetary treasure, such as a hoard of coins and gems from a dragon's lair, or several unique and valuable paintings gifted by a monarch as a reward for a job well done.
 
 In general, a hero earns 1 wealth every second level of play. The Director can increase this rate if they wish.
 

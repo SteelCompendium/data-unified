@@ -1,7 +1,6 @@
 ---
 agility: 2
 cost: 9 essence for one champion
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 free_strike_damage_type: Poison
 immunities:
@@ -19,7 +18,7 @@ scc: mcdm.summoner.v1/monster.champion.summoner.fey.statblock/celestial-attendan
 size: "2"
 speed: 7
 stability: 0
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ---
 

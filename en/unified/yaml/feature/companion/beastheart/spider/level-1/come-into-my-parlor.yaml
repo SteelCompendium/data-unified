@@ -1,9 +1,10 @@
 effects:
-    - effect: Whenever the spider makes a strike against a [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) creature, the spider deals extra poison damage equal to twice their Intuition score.
+    - effect: Whenever the spider makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) creature, the spider deals extra poison damage equal to twice their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: Whenever the spider makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) creature, the spider deals extra poison damage equal to twice their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score.
     feature_type: feature
     item_id: come-into-my-parlor
     item_name: Come Into My Parlor

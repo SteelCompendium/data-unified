@@ -149,20 +149,20 @@ Younger dragons still settling their domains have been known to scour ruins and 
 > **1st Echelon**
 >
 > - **Components:** Dragon scales, horns, or venom glands
-> - **Titles:** Dragon Blooded
-> - **Wealth:** Each hero earns 1 wealth
+> - **Titles:** [Dragon Blooded](scc.v1:mcdm.heroes.v1/title/dragon-blooded)
+> - **[Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth):** Each hero earns 1 [wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth)
 >
 > **2nd Echelon**
 >
-> - **Treasures:** Kuran'zoi Prismscale, Purified Jelly
+> - **Treasures:** [Kuran'zoi Prismscale](scc.v1:mcdm.heroes.v1/treasure.leveled.armor/kuranzoi-prismscale), [Purified Jelly](scc.v1:mcdm.heroes.v1/treasure.2nd-echelon.consumable/purified-jelly)
 >
 > **3rd Echelon**
 >
-> - **Project Sources:** Notes in Vastariax for the Dragon Soul armor enhancement, notes in Zaliac for a Thunderhead Bident
+> - **[Project Sources](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Notes in Vastariax for the [Dragon Soul](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) armor [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), notes in Zaliac for a [Thunderhead Bident](scc.v1:mcdm.heroes.v1/treasure.leveled.weapon/thunderhead-bident)
 >
 > **4th Echelon**
 >
-> - **Treasures:** Blade of Quintessence, Page from the Infinite Library: Solaris
+> - **Treasures:** [Blade of Quintessence](scc.v1:mcdm.heroes.v1/treasure.leveled.weapon/blade-of-quintessence), [Page from the Infinite Library: Solaris](scc.v1:mcdm.heroes.v1/treasure.4th-echelon.consumable/page-from-the-infinite-library-solaris)
 
 #### Draco Nobilis
 

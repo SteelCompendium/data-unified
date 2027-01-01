@@ -6,7 +6,7 @@ cost_amount: "5"
 cost_resource: Drama
 distance: 3 [burst](../../../../rule/combat/burst.md)
 effects:
-    - effect: Each target can [teleport](../../../../movement/teleport.md) up to 5 squares. Any [teleport](../../../../movement/teleport.md)ed target who was [slowed](../../../../condition/slowed.md) is no longer [slowed](../../../../condition/slowed.md).
+    - effect: Each target can [teleport](../../../../movement/teleport.md) up to 5 squares. Any [teleported](../../../../movement/teleport.md) target who was [slowed](../../../../condition/slowed.md) is no longer [slowed](../../../../condition/slowed.md).
       name: Effect
 feature_type: ability
 file_basename: flip-the-script
@@ -29,7 +29,7 @@ type: ability
 cost: 5 Drama
 distance: 3 [burst](../../../../rule/combat/burst.md)
 effects:
-    - effect: Each target can [teleport](../../../../movement/teleport.md) up to 5 squares. Any [teleport](../../../../movement/teleport.md)ed target who was [slowed](../../../../condition/slowed.md) is no longer [slowed](../../../../condition/slowed.md).
+    - effect: Each target can [teleport](../../../../movement/teleport.md) up to 5 squares. Any [teleported](../../../../movement/teleport.md) target who was [slowed](../../../../condition/slowed.md) is no longer [slowed](../../../../condition/slowed.md).
       name: Effect
 feature_type: ability
 flavor: You try a different take on events, justifying the new locations everyone ended up in.
@@ -42,7 +42,7 @@ metadata:
     cost: 5 Drama
     distance: 3 [burst](../../../../rule/combat/burst.md)
     effects:
-        - effect: Each target can [teleport](../../../../movement/teleport.md) up to 5 squares. Any [teleport](../../../../movement/teleport.md)ed target who was [slowed](../../../../condition/slowed.md) is no longer [slowed](../../../../condition/slowed.md).
+        - effect: Each target can [teleport](../../../../movement/teleport.md) up to 5 squares. Any [teleported](../../../../movement/teleport.md) target who was [slowed](../../../../condition/slowed.md) is no longer [slowed](../../../../condition/slowed.md).
           name: Effect
     flavor: You try a different take on events, justifying the new locations everyone ended up in.
     keywords:

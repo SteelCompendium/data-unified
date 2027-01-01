@@ -1,6 +1,12 @@
 ---
 action_type: feature
 ancestry: memonek
+effects:
+    - effect: '[Memonek](../../../ancestry/memonek.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Memonek Traits
+
+        You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](lightning-nimbleness.md), [Nonstop](nonstop.md).)
 feature_type: trait
 file_basename: memonek-traits
 file_dpath: feature/trait/memonek
@@ -14,15 +20,20 @@ type: trait
 
 ```ds-feature
 effects:
+    - effect: '[Memonek](../../../ancestry/memonek.md) heroes have access to the following traits.'
     - effect: |-
-        [Memonek](../../../ancestry/memonek.md) heroes have access to the following traits.
-
         #### Purchased Memonek Traits
 
-        You have 4 ancestry points to spend on the following traits. (*Quick Build:* Lightning Nimbleness, Nonstop.)
+        You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](lightning-nimbleness.md), [Nonstop](nonstop.md).)
 feature_type: trait
 metadata:
     ancestry: memonek
+    effects:
+        - effect: '[Memonek](../../../ancestry/memonek.md) heroes have access to the following traits.'
+        - effect: |-
+            #### Purchased Memonek Traits
+
+            You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](lightning-nimbleness.md), [Nonstop](nonstop.md).)
     name: Memonek Traits
     scc: mcdm.heroes.v1/feature.trait.memonek/memonek-traits
     type: trait

@@ -43,7 +43,7 @@ When a hero finds a treasure, they learn its properties if they examine it for 5
 
 #### Wearing Treasures
 
-Many treasures, such as cloaks, jewelry, hats, and boots, must be worn. Unless the Director deems otherwise, these items [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural)ly resize themselves to fit the creature using them.
+Many treasures, such as cloaks, jewelry, hats, and boots, must be worn. Unless the Director deems otherwise, these items [supernaturally](scc.v1:mcdm.heroes.v1/rule.general/supernatural) resize themselves to fit the creature using them.
 
 Wearable treasures have keywords that indicate which part of the body they are meant to adorn—Arms, Feet, Hands, Head, Neck, or Waist. The Ring keyword marks treasures typically worn on the finger. You can wear any number of treasures that have the same body keyword as long as the Director deems it reasonable. For example, it might be fine for a four-armed [time raider](scc.v1:mcdm.heroes.v1/ancestry/time-raider) to wear two pairs of bracers, but the Director might decide that the same hero can't benefit from wearing two magic cloaks at once. If the Director decides you're wearing too many treasures with the same body keyword, none of those treasures function.
 
@@ -71,7 +71,7 @@ The Magic and Psionic keywords for treasures refer to how those treasures are cr
 
 #### Stamina Bonuses and Damage Bonuses
 
-If two treasures give a creature a [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to their [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) or a [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to the [rolled damage](scc.v1:mcdm.heroes.v1/rule.damage/rolled-damage) of their abilities, only the higher [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) applies unless the treasure's description notes otherwise. [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties)es and damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties)es from [consumables](scc.v1:mcdm.heroes.v1/rule.treasure/consumable) ignore this rule, and can be stacked with other [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties)es and damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties)es granted by treasures.
+If two treasures give a creature a [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to their [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) or a [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to the [rolled damage](scc.v1:mcdm.heroes.v1/rule.damage/rolled-damage) of their abilities, only the higher [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) applies unless the treasure's description notes otherwise. [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonuses](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) and damage [bonuses](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) from [consumables](scc.v1:mcdm.heroes.v1/rule.treasure/consumable) ignore this rule, and can be stacked with other [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonuses](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) and damage [bonuses](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) granted by treasures.
 
 ## Titles
 
@@ -103,7 +103,7 @@ The easiest way to create custom titles is to modify an existing title's require
 
 > **For the Director: Perks as Custom Titles**
 >
-> You can [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) a perk into a 1st-[echelon](scc.v1:mcdm.heroes.v1/rule.general/echelon) title simply by giving it a prerequisite (see Chapter 7: [Perks](scc.v1:mcdm.heroes.v1/chapter/perks)). For example, a hero might gain the Familiar perk as a title instead if they complete a quest for an archmage, who then teaches the hero the conjuring ritual as a reward.
+> You can turn a perk into a 1st-[echelon](scc.v1:mcdm.heroes.v1/rule.general/echelon) title simply by giving it a prerequisite (see Chapter 7: [Perks](scc.v1:mcdm.heroes.v1/chapter/perks)). For example, a hero might gain the Familiar perk as a title instead if they complete a quest for an archmage, who then teaches the hero the conjuring ritual as a reward.
 
 ### How Many Titles?
 
@@ -133,7 +133,7 @@ Treasures such as magic swords, psionic crowns, and even healing potions are rar
 
 ### Earning Wealth
 
-Each hero starts with a [Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth) score of 1 that can be improved by their choice of career during character creation (see Chapter 4: [Background](scc.v1:mcdm.heroes.v1/chapter/background)). Your hero earns [Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth) whenever you find and keep a massive amount of monetary treasure, such as a hoard of coins and gems from a dragon's lair, or several unique and valuable paintings gifted by a [monarch](scc.v1:mcdm.heroes.v1/title/monarch) as a reward for a job well done.
+Each hero starts with a [Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth) score of 1 that can be improved by their choice of career during character creation (see Chapter 4: [Background](scc.v1:mcdm.heroes.v1/chapter/background)). Your hero earns [Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth) whenever you find and keep a massive amount of monetary treasure, such as a hoard of coins and gems from a dragon's lair, or several unique and valuable paintings gifted by a monarch as a reward for a job well done.
 
 In general, a hero earns 1 wealth every second level of play. The Director can increase this rate if they wish.
 

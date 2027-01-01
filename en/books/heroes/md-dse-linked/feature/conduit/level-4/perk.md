@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: You gain one perk of your choice.
 feature_type: feature
 file_basename: perk
 file_dpath: feature/conduit/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: You gain one perk of your choice.
     level: "4"
     name: Perk
     scc: mcdm.heroes.v1/feature.conduit.level-4/perk

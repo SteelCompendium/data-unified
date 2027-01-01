@@ -8,7 +8,7 @@ effects:
       tier1: 6 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target 1 square
       tier2: 10 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target up to 3 squares
       tier3: 14 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target up to 5 squares
-flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ation magic.
+flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleportation](scc.v1:mcdm.heroes.v1/movement/teleport) magic.
 keywords:
     - Magic
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
@@ -28,7 +28,7 @@ type: ability
 ---
 
 
-*You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ation magic.*
+*You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleportation](scc.v1:mcdm.heroes.v1/movement/teleport) magic.*
 
 | **Magic, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** |     **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |------------------------------------------|--------------------:|

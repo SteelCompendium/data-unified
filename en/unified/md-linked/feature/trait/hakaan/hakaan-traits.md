@@ -1,5 +1,11 @@
 ---
 ancestry: hakaan
+effects:
+    - effect: '[Hakaan](../../../ancestry/hakaan.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Hakaan Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](doomsight.md), [Forceful](forceful.md).)
 name: Hakaan Traits
 scc: mcdm.heroes.v1/feature.trait.hakaan/hakaan-traits
 type: trait
@@ -13,7 +19,7 @@ Your stature reflects your giant forebears. Your [size](../../../rule/character/
 
 ## Purchased Hakaan Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Doomsight, Forceful.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](doomsight.md), [Forceful](forceful.md).)
 
 ### All Is a Feather {data-scc="mcdm.heroes.v1/feature.trait.hakaan/all-is-a-feather" data-cost="1 Point"}
 

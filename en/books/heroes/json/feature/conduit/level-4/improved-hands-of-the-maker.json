@@ -1,0 +1,24 @@
+{
+  "effects": [
+    {
+      "effect": "When you use your [Hands of the Maker](scc.v1:mcdm.heroes.v1/feature.ability.conduit.level-1/hands-of-the-maker) ability, you can create a mundane object that is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 2 or smaller."
+    }
+  ],
+  "feature_type": "feature",
+  "metadata": {
+    "action_type": "feature",
+    "class": "conduit",
+    "content": "When you use your [Hands of the Maker](scc.v1:mcdm.heroes.v1/feature.ability.conduit.level-1/hands-of-the-maker) ability, you can create a mundane object that is [size](scc.v1:mcdm.heroes.v1/rule.character/size) 2 or smaller.",
+    "feature_type": "feature",
+    "item_id": "improved-hands-of-the-maker",
+    "item_name": "Improved Hands of the Maker",
+    "level": 4,
+    "scc": [
+      "mcdm.heroes.v1/feature.conduit.level-4/improved-hands-of-the-maker"
+    ],
+    "subclass": "creation",
+    "type": "feature/conduit/level-4"
+  },
+  "name": "Improved Hands of the Maker",
+  "type": "feature"
+}

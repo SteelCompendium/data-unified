@@ -1,6 +1,7 @@
 ---
 action_type: Main action
 class: summoner
+cost: 7 Essence
 distance: 10 × 1 line within 1
 effects:
     - roll: Power Roll + Reason

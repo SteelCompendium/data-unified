@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: Your mind can carry your body through tough times. You ignore [difficult terrain](../../../movement/difficult-terrain.md) and don't need to spend additional movement while [prone](../../../condition/prone.md).
 feature_type: feature
 file_basename: low-gravity
 file_dpath: feature/talent/level-8
@@ -16,10 +18,12 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: Your mind can carry your body through tough times. You ignore [difficult terrain](../../../movement/difficult-terrain.md) and don't need to spend additional movement [while prone](../../../condition/prone.md).
+    - effect: Your mind can carry your body through tough times. You ignore [difficult terrain](../../../movement/difficult-terrain.md) and don't need to spend additional movement while [prone](../../../condition/prone.md).
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: Your mind can carry your body through tough times. You ignore [difficult terrain](../../../movement/difficult-terrain.md) and don't need to spend additional movement while [prone](../../../condition/prone.md).
     level: "8"
     name: Low Gravity
     scc: mcdm.heroes.v1/feature.talent.level-8/low-gravity

@@ -21,11 +21,11 @@ The following 1st-echelon [trinket](../rule/treasure/trinket.md) was designed fo
 
 **Keywords:** Arms, Magic
 
-**Item Prerequisite:** The tail of a [size](../rule/character/size.md) 3 or larger rattlesnake
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** The tail of a [size](../rule/character/size.md) 3 or larger rattlesnake
 
-**Project Source:** Texts or lore in Anjali
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Anjali
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 150
 
@@ -43,11 +43,11 @@ The following 2nd-echelon [trinkets](../rule/treasure/trinket.md) were designed 
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A vial of pitling spit, and a jar of human blood
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A vial of pitling spit, and a jar of human blood
 
-**Project Source:** Texts or lore in Tholl
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Tholl
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 300
 
@@ -59,11 +59,11 @@ The following 2nd-echelon [trinkets](../rule/treasure/trinket.md) were designed 
 
 **Keywords:** Arms, Magic
 
-**Item Prerequisite:** Blood-soaked chains that restrained a demon for at least 30 days
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Blood-soaked chains that restrained a demon for at least 30 days
 
-**Project Source:** Texts or lore in the Tholl
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in the Tholl
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Presence](../rule/character/presence.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Presence](../rule/character/presence.md)
 
 **Project Goal:** 300
 
@@ -77,11 +77,11 @@ The following 2nd-echelon [trinkets](../rule/treasure/trinket.md) were designed 
 
 **Keywords:** Magic
 
-**Item Prerequisite:** Twenty lightning bolts frozen in time
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** Twenty lightning bolts frozen in time
 
-**Project Source:** Texts or lore in the First Language
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in the First Language
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 300
 
@@ -99,11 +99,11 @@ The following 3rd-echelon [trinkets](../rule/treasure/trinket.md) were designed 
 
 **Keywords:** Magic, Psionic
 
-**Item Prerequisite:** A spool of silk, a plank of stage wood, and the soul of a famous performer
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A spool of silk, a plank of stage wood, and the soul of a famous performer
 
-**Project Source:** A record of a soulbinder ritual in Anjali
+**[Project Source](../rule/downtime/project-source.md):** A record of a soulbinder ritual in Anjali
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 450
 
@@ -121,13 +121,13 @@ You can also pull the strings of your allies to keep them out of harm's way. Whe
 
 **Keywords:** Magic
 
-**Item Prerequisite:** The remains of an elemental
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** The remains of an elemental
 
-**Project Source:** Records in Rhorvic
+**[Project Source](../rule/downtime/project-source.md):** Records in Rhorvic
 
 **Special:** The treasure must be crafted within a cave in Quintessence
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 450
 
@@ -141,11 +141,11 @@ Additionally, you can shatter and destroy the crystallized essence as a maneuver
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A king's cape and a solid gold flagpole
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A king's cape and a solid gold flagpole
 
-**Project Source:** Texts or lore in Caelian
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Caelian
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 450
 
@@ -163,11 +163,11 @@ The following 4th-echelon [trinkets](../rule/treasure/trinket.md) were designed 
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A mundane broom, a hag's hut, and a hag's kiss
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A mundane broom, a hag's hut, and a hag's kiss
 
-**Project Source:** Texts or lore in Khelt
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Khelt
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 600
 
@@ -183,11 +183,11 @@ While riding in the hagbasket, [power rolls](../rule/dice/power-roll.md) made ag
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A king's deathbed veil and a solid brass flagpole
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A king's deathbed veil and a solid brass flagpole
 
-**Project Source:** Texts or lore in Caelian
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Caelian
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md) or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 600
 
@@ -209,11 +209,11 @@ The following [implements](../rule/treasure/implement.md) were designed for [sum
 
 **Keywords:** Implement, Magic
 
-**Item Prerequisite:** A silver ingot and a written strategy from 33 warleaders
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A silver ingot and a written strategy from 33 warleaders
 
-**Project Source:** Texts or lore in Caelian
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Caelian
 
-**Project Roll Characteristic:** [Reason](../rule/character/reason.md), [Intuition](../rule/character/intuition.md), or [Presence](../rule/character/presence.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md), [Intuition](../rule/character/intuition.md), or [Presence](../rule/character/presence.md)
 
 **Project Goal:** 450
 
@@ -231,11 +231,11 @@ The following [implements](../rule/treasure/implement.md) were designed for [sum
 
 **Keywords:** Implement, Magic
 
-**Item Prerequisite:** A tree branch and fealty from three hundred or more sworn followers
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** A tree branch and fealty from three hundred or more sworn followers
 
-**Project Source:** Texts or lore in Zaliac
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Zaliac
 
-**Project Roll Characteristic:** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Presence](../rule/character/presence.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Presence](../rule/character/presence.md)
 
 **Project Goal:** 450
 
@@ -251,11 +251,11 @@ The following [implements](../rule/treasure/implement.md) were designed for [sum
 
 **Keywords:** Implement, Magic
 
-**Item Prerequisite:** The spiral shell of a fallen armory snail and whirlwinds captured from Quintessence
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** The spiral shell of a fallen armory snail and whirlwinds captured from Quintessence
 
-**Project Source:** Texts or lore in Kalliak
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Kalliak
 
-**Project Roll Characteristic:** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Might](../rule/character/might.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 450
 
@@ -271,11 +271,11 @@ The following [implements](../rule/treasure/implement.md) were designed for [sum
 
 **Keywords:** Implement, Magic
 
-**Item Prerequisite:** An iron ingot and a singing tree's wood found in Arcadia
+**[Item Prerequisite](../rule/downtime/item-prerequisite.md):** An iron ingot and a singing tree's wood found in Arcadia
 
-**Project Source:** Texts or lore in Khelt
+**[Project Source](../rule/downtime/project-source.md):** Texts or lore in Khelt
 
-**Project Roll Characteristic:** [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
+**[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md), or [Intuition](../rule/character/intuition.md)
 
 **Project Goal:** 450
 

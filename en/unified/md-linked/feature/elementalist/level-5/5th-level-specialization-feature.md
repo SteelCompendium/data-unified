@@ -1,5 +1,16 @@
 ---
 class: elementalist
+effects:
+    - effect: Your [elemental specialization](../level-1/elemental-specialization.md) grants you a feature, as shown on the 5th-Level [Elemental Specialization](../level-1/elemental-specialization.md) Features table.
+    - effect: |-
+        ###### 5th-Level Elemental Specialization Features Table
+
+        | Specialization | Feature                      |
+        |----------------|------------------------------|
+        | Earth          | [The Mountain Does Not Move](the-mountain-does-not-move.md)   |
+        | Fire           | [Smoldering Step](smoldering-step.md)              |
+        | Green          | [Hide of Tenfold Shields](hide-of-tenfold-shields.md)      |
+        | Void           | [Pierce the Veil of Substance](pierce-the-veil-of-substance.md) |
 level: "5"
 name: 5th-Level Specialization Feature
 scc: mcdm.heroes.v1/feature.elementalist.level-5/5th-level-specialization-feature
@@ -19,7 +30,7 @@ Your [elemental specialization](../level-1/elemental-specialization.md) grants y
 
 ## Hide of Tenfold Shields {data-scc="mcdm.heroes.v1/feature.elementalist.level-5/hide-of-tenfold-shields" data-subclass="green"}
 
-Your animal forms become hardier. You gain [temporary Stamina](../../../rule/health/temporary-stamina.md) equal to your level when you enter an [animal form](../../../complication/animal-form.md) in combat, which is added to any [temporary Stamina](../../../rule/health/temporary-stamina.md) provided by the [animal form](../../../complication/animal-form.md).
+Your animal forms become hardier. You gain [temporary Stamina](../../../rule/health/temporary-stamina.md) equal to your level when you enter an [animal form](../level-2/disciple-of-the-green.md) in combat, which is added to any [temporary Stamina](../../../rule/health/temporary-stamina.md) provided by the [animal form](../level-2/disciple-of-the-green.md).
 
 Additionally, an [adjacent](../../../rule/combat/adjacent.md) ally can use a maneuver to pet you. If they do so, you can lose [temporary Stamina](../../../rule/health/temporary-stamina.md) down to a minimum of 0. The ally gains [temporary Stamina](../../../rule/health/temporary-stamina.md) equal to the amount you lost.
 

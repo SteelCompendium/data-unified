@@ -1,10 +1,10 @@
 ability_type: Signature
 distance: Melee 1
 effects:
-    - effect: The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.
+    - effect: The target takes acid damage equal to 3 + the ball's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: A target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns.
+      effect: A target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way takes acid damage equal to the ball's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score at the end of each of the ball's [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 feature_type: ability
 flavor: With a sickening squelch, the ball oozes around their hapless prey.
 keywords:
@@ -15,7 +15,7 @@ metadata:
     ability_type: Signature
     action_type: Maneuver
     class: beastheart
-    content: "*With a sickening squelch, the ball oozes around their hapless prey.*\n\n| **Companion, Melee, Weapon** |     **Maneuver** |\n|------------------------------|-----------------:|\n| **\U0001F4CF Melee 1**               | **\U0001F3AF One enemy** |\n\n**Effect:** The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.\n\n**Spend 1 Ferocity:** A target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns."
+    content: "*With a sickening squelch, the ball oozes around their hapless prey.*\n\n| **Companion, Melee, Weapon** |     **Maneuver** |\n|------------------------------|-----------------:|\n| **\U0001F4CF Melee 1**               | **\U0001F3AF One enemy** |\n\n**Effect:** The target takes acid damage equal to 3 + the ball's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.\n\n**Spend 1 Ferocity:** A target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way takes acid damage equal to the ball's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score at the end of each of the ball's [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn)."
     distance: Melee 1
     feature_type: ability
     flavor: With a sickening squelch, the ball oozes around their hapless prey.

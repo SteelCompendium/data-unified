@@ -7,9 +7,9 @@ cost_resource: Piety
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
 effects:
     - roll: Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
-      tier1: 8 + I damage; A < WEAK, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-      tier2: 12 + I damage; A < AVERAGE, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-      tier3: 16 + I damage; A < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+      tier1: 8 + I damage; A < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+      tier2: 12 + I damage; A < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+      tier3: 16 + I damage; A < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
 feature_type: ability
 file_basename: blade-of-the-heavens
 file_dpath: feature/ability/conduit/level-6
@@ -27,9 +27,9 @@ scc: mcdm.heroes.v1/feature.ability.conduit.level-6/blade-of-the-heavens
 source: mcdm.heroes.v1
 subclass: war
 target: One creature
-tier1: 8 + I damage; A < WEAK, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-tier2: 12 + I damage; A < AVERAGE, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-tier3: 16 + I damage; A < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+tier1: 8 + I damage; A < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+tier2: 12 + I damage; A < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+tier3: 16 + I damage; A < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
 type: ability
 ---
 
@@ -38,9 +38,9 @@ cost: 9 Piety
 distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
 effects:
     - roll: Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
-      tier1: 8 + I damage; A < WEAK, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-      tier2: 12 + I damage; A < AVERAGE, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-      tier3: 16 + I damage; A < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+      tier1: 8 + I damage; A < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+      tier2: 12 + I damage; A < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+      tier3: 16 + I damage; A < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
 feature_type: ability
 flavor: A greatsword streams down from the sky, threatening to pin your foe.
 keywords:
@@ -54,9 +54,9 @@ metadata:
     distance: '[Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 5'
     effects:
         - roll: Power Roll + [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
-          tier1: 8 + I damage; A < WEAK, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-          tier2: 12 + I damage; A < AVERAGE, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-          tier3: 16 + I damage; A < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+          tier1: 8 + I damage; A < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+          tier2: 12 + I damage; A < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+          tier3: 16 + I damage; A < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
     flavor: A greatsword streams down from the sky, threatening to pin your foe.
     keywords:
         - Magic
@@ -68,9 +68,9 @@ metadata:
     scc: mcdm.heroes.v1/feature.ability.conduit.level-6/blade-of-the-heavens
     subclass: war
     target: One creature
-    tier1: 8 + I damage; A < WEAK, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-    tier2: 12 + I damage; A < AVERAGE, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
-    tier3: 16 + I damage; A < STRONG, [prone and](scc.v1:mcdm.heroes.v1/condition/prone) [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+    tier1: 8 + I damage; A < WEAK, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+    tier2: 12 + I damage; A < AVERAGE, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
+    tier3: 16 + I damage; A < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) (save ends)
     type: ability
 name: Blade of the Heavens
 target: One creature

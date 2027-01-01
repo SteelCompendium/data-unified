@@ -29,7 +29,7 @@ You wear light armor and wield a medium weapon.
 
 ## Signature Ability
 
-### Unmooring {data-scc="mcdm.heroes.v1/feature.ability.battlemind/unmooring"}
+### Unmooring {data-scc="mcdm.heroes.v1/feature.ability.battlemind/unmooring" data-subtype="signature"}
 
 *Your weapon unleashes psionic energy that reduces your target's weight.*
 

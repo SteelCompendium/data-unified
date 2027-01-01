@@ -34,7 +34,7 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: '**2d10 + highest characteristic:**'
+        - roll: 2d10 + highest characteristic
           tier1: 5 damage
           tier2: 5 damage, 3 corruption damage
           tier3: 5 damage, 6 corruption damage; M < STRONG [bleeding](../../../condition/bleeding.md) ([save](../../../rule/general/saving-throw.md) ends)

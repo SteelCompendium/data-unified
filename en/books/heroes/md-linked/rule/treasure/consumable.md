@@ -182,7 +182,7 @@ Any fire caused by the oil is extinguished after burning for 1 hour.
 
 **Project Goal:** 45 (yields 1d3 teeth)
 
-**Effect:** As a maneuver, you attach a lachomp tooth to a weapon, allowing that weapon to [supernatural](../general/supernatural.md)ly flicker in and out of reality. Your next strike that uses the weapon can tear through multiple targets in a line (for a [ranged](../combat/ranged.md) [strike](../combat/strike.md)) or surrounding you (for a [melee](../combat/melee.md) [strike](../combat/strike.md)). The [strike](../combat/strike.md) adds the following effects to the [tier outcomes](../dice/tier-outcome.md) of the [power roll](../dice/power-roll.md):
+**Effect:** As a maneuver, you attach a lachomp tooth to a weapon, allowing that weapon to [supernaturally](../general/supernatural.md) flicker in and out of reality. Your next strike that uses the weapon can tear through multiple targets in a line (for a [ranged](../combat/ranged.md) [strike](../combat/strike.md)) or surrounding you (for a [melee](../combat/melee.md) [strike](../combat/strike.md)). The [strike](../combat/strike.md) adds the following effects to the [tier outcomes](../dice/tier-outcome.md) of the [power roll](../dice/power-roll.md):
 
 - **≤11:** You can affect one additional target with this [strike](../combat/strike.md).
 - **12-16:** You can affect up to three additional targets with this [strike](../combat/strike.md).
@@ -242,7 +242,9 @@ Enterprising mages within various thieves' guilds have developed variations of t
 
 **Noxious Cloud:** Filled with a green or putrid yellow haze, this sphere spreads a choking, foul-smelling mist when broken. Each creature who enters the cloud for the first time in a [combat round](../combat/combat-round.md) or starts their turn there takes 5 poison damage. Additionally, any creature is [weakened](../../condition/weakened.md) while in the fog.
 
-**[Item Prerequisite](../downtime/item-prerequisite.md):** An ounce of undead flesh. **Thunderhead Cloud:** Small lightning bolts arc around the black cloud in this sphere, which creates a 3 [cube](../combat/cube.md) of cloud and lightning when broken. Each creature who enters the cloud for the first time in a [combat round](../combat/combat-round.md) or starts their turn there takes 5 lightning damage. Additionally, any creature is [slowed](../../condition/slowed.md) while in the cloud.
+**[Item Prerequisite](../downtime/item-prerequisite.md):** An ounce of undead flesh.
+
+**Thunderhead Cloud:** Small lightning bolts arc around the black cloud in this sphere, which creates a 3 [cube](../combat/cube.md) of cloud and lightning when broken. Each creature who enters the cloud for the first time in a [combat round](../combat/combat-round.md) or starts their turn there takes 5 lightning damage. Additionally, any creature is [slowed](../../condition/slowed.md) while in the cloud.
 
 **[Item Prerequisite](../downtime/item-prerequisite.md):** A spool of copper wire.
 
@@ -642,4 +644,4 @@ Infinite Library detailing incomplete instructions for building a sun
 
 **Project Goal:** 360
 
-**Effect:** When opened as a maneuver, this vial [bursts](../combat/burst.md) into a storm of multicolored lights. You and each ally within 5 squares of you regain 1d6 [Recoveries](../health/recoveries.md). However, any mortal using this treasure draws the interest of a powerful fey noble.
+**Effect:** When opened as a maneuver, this vial bursts into a storm of multicolored lights. You and each ally within 5 squares of you regain 1d6 [Recoveries](../health/recoveries.md). However, any mortal using this treasure draws the interest of a powerful fey noble.

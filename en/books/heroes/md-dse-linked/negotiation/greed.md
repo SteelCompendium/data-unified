@@ -13,7 +13,7 @@ An [NPC](../rule/general/npc.md) with the [greed](greed.md) [motivation](../rule
 
 Greed-driven [NPCs](../rule/general/npc.md) might share their wealth with a select group of people they love, such as a noble lord who indulges his children's every desire. Some [NPCs](../rule/general/npc.md) might be greedy for resources other than money, such as a demon who wants to collect and devour souls, or a troll lord who hungers endlessly for the flesh of others.
 
-An [NPC](../rule/general/npc.md) with the [greed](greed.md) [pitfall](../rule/negotiation/pitfall.md) has no [interest](../rule/negotiation/interest.md) in accumulating wealth or other resources, and becomes offended if anyone tries to buy their partnership. They hold their ideals above material desires.
+An [NPC](../rule/general/npc.md) with the [greed](greed.md) [pitfall](../rule/negotiation/pitfall.md) has no interest in accumulating wealth or other resources, and becomes offended if anyone tries to buy their partnership. They hold their ideals above material desires.
 
 Arguments that appeal to a greed [motivation](../rule/negotiation/motivation.md) contend that helping the heroes will increase the [NPC](../rule/general/npc.md)'s wealth or assets. Example arguments include the following:
 

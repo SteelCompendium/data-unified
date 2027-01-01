@@ -47,7 +47,7 @@ In a tactical game, you have many choices each [combat round](../rule/combat/com
 
 As you play with the same group of characters, you learn what they can all do. You discover synergies, "combos." Some of them intended by the designers, some not! You start to learn these unique characters, and to rely on them to do their cool things. It's a great feeling when another player comes up with a cool plan that relies on your unique abilities.
 
-You learn which characters are the "squishies" who need to be protected or healed. You learn which characters can push themselves right to the [edge](../rule/dice/edge.md) and keep fighting. "Don't worry about healing Barlaca. She's our [fury](../class/fury.md). She's happier with 3 [Stamina](../rule/health/stamina.md)." Our game is not *about* tactics. It's not a wargame. But it is tactical.
+You learn which characters are the "squishies" who need to be protected or healed. You learn which characters can push themselves right to the edge and keep fighting. "Don't worry about healing Barlaca. She's our [fury](../class/fury.md). She's happier with 3 [Stamina](../rule/health/stamina.md)." Our game is not *about* tactics. It's not a wargame. But it is tactical.
 
 ### Heroic
 
@@ -93,8 +93,8 @@ For us, fantasy includes magic, like wizards casting spells, and psionics, the n
 
 We know that many folks are coming to this game having only experienced d20 fantasy RPGs. This section details a few key distinctions between this game and typical d20 fantasy that you'll notice right away. These aren't the only distinctions, but they're the most obvious.
 
-- **Character options are different.** We strongly recommend you start exploring *Draw Steel* by looking through the character creation section before you decide what you want to play. You can't just assume the [conduit](../class/conduit.md) is "basically a cleric." In some ways, it is! But in other ways, it's quite different. You might have some cool character archetype you love to play in d20 fantasy, and you're [dying](../rule/health/dying.md) to see how that might work in *Draw Steel*. But you'll have a lot more fun if you start by browsing the [Ancestries](ancestries.md) and [Classes](classes.md) sections and getting inspired. Once you know a bit more about how the game works, you'll have a better handle on how to build your favorite character the *Draw Steel* way.
-- **Smaller [bonus](../rule/dice/bonuses-and-penalties.md)es and [penalties](../rule/dice/bonuses-and-penalties.md).** *Draw Steel* is built around the roll of two ten-sided dice to produce three possible outcomes—tier 1, tier 2, or tier 3. On the surface, this might not seem that different from rolling a twenty-sided die and having two outcomes—success or failure. But we've run the math. A lot. A [bonus](../rule/dice/bonuses-and-penalties.md) of +1 or [penalty](../rule/dice/bonuses-and-penalties.md) of −2 is significant in *Draw Steel*, much more so than in a typical d20 fantasy game. That means you should feel pretty good attempting most [power rolls](../rule/dice/power-roll.md)—the rolls you make to determine success both in and out of combat—if you have a decent [characteristic](../rule/character/characteristic.md) [bonus](../rule/dice/bonuses-and-penalties.md) to add to those rolls. And if you have a specific skill that applies to a [power roll](../rule/dice/power-roll.md) made as a [test](../rule/test/test.md) outside of combat, you'll do even better.
+- **Character options are different.** We strongly recommend you start exploring *Draw Steel* by looking through the character creation section before you decide what you want to play. You can't just assume the [conduit](../class/conduit.md) is "basically a cleric." In some ways, it is! But in other ways, it's quite different. You might have some cool character archetype you love to play in d20 fantasy, and you're dying to see how that might work in *Draw Steel*. But you'll have a lot more fun if you start by browsing the [Ancestries](ancestries.md) and [Classes](classes.md) sections and getting inspired. Once you know a bit more about how the game works, you'll have a better handle on how to build your favorite character the *Draw Steel* way.
+- **Smaller [bonuses](../rule/dice/bonuses-and-penalties.md) and [penalties](../rule/dice/bonuses-and-penalties.md).** *Draw Steel* is built around the roll of two ten-sided dice to produce three possible outcomes—tier 1, tier 2, or tier 3. On the surface, this might not seem that different from rolling a twenty-sided die and having two outcomes—success or failure. But we've run the math. A lot. A [bonus](../rule/dice/bonuses-and-penalties.md) of +1 or [penalty](../rule/dice/bonuses-and-penalties.md) of −2 is significant in *Draw Steel*, much more so than in a typical d20 fantasy game. That means you should feel pretty good attempting most [power rolls](../rule/dice/power-roll.md)—the rolls you make to determine success both in and out of combat—if you have a decent [characteristic](../rule/character/characteristic.md) [bonus](../rule/dice/bonuses-and-penalties.md) to add to those rolls. And if you have a specific skill that applies to a [power roll](../rule/dice/power-roll.md) made as a [test](../rule/test/test.md) outside of combat, you'll do even better.
 - **Abilities automatically deal damage.** When you use an ability—one of the unique combat features that defines your character—you can still have a bad [turn](../rule/combat/turn.md)! A tier 1 outcome with minimal damage and effects is the worst outcome you can obtain with an ability. It's not awesome. But you're still always making progress. The question is: Who's making progress faster? You or the monsters? Since there's no, "I miss, who's next?" in this game, fights typically last 3 or fewer rounds. A fight that lasts 5 rounds is a *long* fight. Because everyone's always doing damage!
 - **You don't need to rest all the time.** Most d20 fantasy games are games of attrition. Your spell slots and other features dwindle as the adventuring day goes on. In *Draw Steel*, you need to rest to regain your [Stamina](../rule/health/stamina.md) and [Recoveries](../rule/health/recoveries.md)—the stats that determine how robust you are in combat. But all characters earn the capability to use their magic and other awesome abilities as they adventure, encouraging you to press on heroically.
 - **Our game has a lot of skills.** Your character can make use of a long list of skills, but we don't expect you to memorize that list. We get into why the [Tests](tests.md) chapter features so many skills, but the short version is that we think having a lot of skills allows you to create more distinct and specialized heroes, which supports the sort of gameplay we want to see in *Draw Steel*. And skills in the game aren't tied to [characteristics](../rule/character/characteristic.md). If you're trying to lose someone in a crowd, you can use [Presence](../rule/character/presence.md)—the [characteristic](../rule/character/characteristic.md) that represents your character's force of personality—to try to hide! Why not?
@@ -129,7 +129,7 @@ Whenever you see a rule or game term in the glossary index underlined in cross-r
 
 **[Artifact](rewards.md):** A powerful treasure that can unbalance the game.
 
-**[Artisan](../career/artisan.md):** A [follower](../rule/general/follower.md) who undertakes [crafting projects](../rule/downtime/crafting-project.md) for a hero.
+**[Artisan](../rule/general/follower-types.md):** A [follower](../rule/general/follower.md) who undertakes [crafting projects](../rule/downtime/crafting-project.md) for a hero.
 
 **[Aura](../rule/combat/aura.md):** When an ability or other effect creates an aura, that area is expressed as "X aura." The number X is the radius of the aura, which always originates from the creature or object who created it, extends from the outside of the creator's space, and moves with them.
 
@@ -257,7 +257,7 @@ Whenever you see a rule or game term in the glossary index underlined in cross-r
 
 **[Enemy](../rule/combat/enemy.md):** A creature who is hostile to another creature.
 
-**[Enhancement](../rule/treasure/enhancement.md):** A property given to an armor, [implement](../rule/treasure/implement.md), or weapon treasure that a hero creates as part of a [crafting project](../rule/downtime/crafting-project.md).
+**[Enhancement](../project/imbue-treasure.md):** A property given to an armor, [implement](../rule/treasure/implement.md), or weapon treasure that a hero creates as part of a [crafting project](../rule/downtime/crafting-project.md).
 
 **[Escape Grab](../feature/common/maneuvers/escape-grab.md) Maneuver:** A maneuver that allows a [grabbed](../condition/grabbed.md) creature to make an [ability roll](../rule/dice/ability-roll.md) to escape.
 
@@ -465,11 +465,11 @@ Whenever you see a rule or game term in the glossary index underlined in cross-r
 
 **[Ride](../feature/common/move-actions/ride.md) Move Action:** A move action that allows a rider on a mount to move the mount up to the mount's [speed](../rule/character/speed.md), taking the rider with them.
 
-**[Rolled Damage](../rule/damage/rolled-damage.md):** Variable damage determined by the outcome of an [ability roll](../rule/dice/ability-roll.md). Effects that grant [bonus](../rule/dice/bonuses-and-penalties.md)es to rolled damage have no effect on damage that is dealt without an [ability roll](../rule/dice/ability-roll.md).
+**[Rolled Damage](../rule/damage/rolled-damage.md):** Variable damage determined by the outcome of an [ability roll](../rule/dice/ability-roll.md). Effects that grant [bonuses](../rule/dice/bonuses-and-penalties.md) to rolled damage have no effect on damage that is dealt without an [ability roll](../rule/dice/ability-roll.md).
 
-**[Sage](../career/sage.md):** A [follower](../rule/general/follower.md) who undertakes [research projects](../rule/downtime/research-project.md) for a hero.
+**[Sage](../rule/general/follower-types.md):** A [follower](../rule/general/follower.md) who undertakes [research projects](../rule/downtime/research-project.md) for a hero.
 
-**[Saint](../rule/world/saint.md):** A legendary disciple of a god who can grant [divine power](../feature/conduit/level-10/divine-power.md) to creatures who venerate them.
+**[Saint](../rule/world/saint.md):** A legendary disciple of a god who can grant divine power to creatures who venerate them.
 
 **[Save Ends](../rule/general/saving-throw.md):** An effect noted as "(save ends)" lasts until the creature affected by it succeeds on a [saving throw](../rule/general/saving-throw.md), or until a combat encounter ends.
 
@@ -555,7 +555,7 @@ Whenever you see a rule or game term in the glossary index underlined in cross-r
 
 **[Trinket](../rule/treasure/trinket.md):** A treasure that can be used at will without any reduction in its power.
 
-**[Troubadour](../class/troubadour.md):** A class for a hero who is a storytelling [swashbuckler](../kit/swashbuckler.md).
+**[Troubadour](../class/troubadour.md):** A class for a hero who is a storytelling swashbuckler.
 
 **[Turn](../rule/combat/turn.md):** A creature's turn in combat consists of a main action, a maneuver, and a move action.
 

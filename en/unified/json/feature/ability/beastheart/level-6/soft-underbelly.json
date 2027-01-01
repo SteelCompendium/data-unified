@@ -1,15 +1,15 @@
 {
   "cost": "9 Ferocity",
-  "distance": "Melee 2",
+  "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 2",
   "effects": [
     {
-      "roll": "Power Roll + Might",
+      "roll": "Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)",
       "tier1": "10 + M damage; A \u003c WEAK [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)",
       "tier2": "15 + M damage; A \u003c AVERAGE [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)",
       "tier3": "20 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)"
     },
     {
-      "effect": "While [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, the target has damage weakness 5.",
+      "effect": "While [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, the target has [damage weakness](scc.v1:mcdm.heroes.v1/rule.damage/damage-weakness) 5.",
       "name": "Effect"
     }
   ],
@@ -17,23 +17,23 @@
   "flavor": "Your companion ducks under your enemy's guard and rakes open their soft vitals, leaving them vulnerable.",
   "keywords": [
     "Companion",
-    "Melee",
-    "Strike",
+    "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+    "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
     "Weapon"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*Your companion ducks under your enemy's guard and rakes open their soft vitals, leaving them vulnerable.*\n\n| **Companion, Melee, Strike, Weapon** | **Main action** |\n|--------------------------------------|----------------:|\n| **📏 Melee 2**                       | **🎯 One creature** |\n\n**Power Roll + Might:**\n\n- **≤11:** 10 + M damage; A \u003c WEAK [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n- **12-16:** 15 + M damage; A \u003c AVERAGE [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n- **17+:** 20 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n\n**Effect:** While [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, the target has damage weakness 5.",
-    "distance": "Melee 2",
+    "content": "*Your companion ducks under your enemy's guard and rakes open their soft vitals, leaving them vulnerable.*\n\n| **Companion, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|--------------------------------------|----------------:|\n| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 2**                       | **🎯 One creature** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 10 + M damage; A \u003c WEAK [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n- **12-16:** 15 + M damage; A \u003c AVERAGE [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n- **17+:** 20 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends)\n\n**Effect:** While [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) this way, the target has [damage weakness](scc.v1:mcdm.heroes.v1/rule.damage/damage-weakness) 5.",
+    "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 2",
     "feature_type": "ability",
     "flavor": "Your companion ducks under your enemy's guard and rakes open their soft vitals, leaving them vulnerable.",
     "item_id": "soft-underbelly",
     "item_name": "Soft Underbelly",
     "keywords": [
       "Companion",
-      "Melee",
-      "Strike",
+      "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+      "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
       "Weapon"
     ],
     "level": 6,
@@ -47,5 +47,5 @@
   "name": "Soft Underbelly",
   "target": "One creature",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

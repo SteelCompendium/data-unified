@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: 'You gain one interpersonal, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../../../chapter/heroes/perks.md).'
 feature_type: feature
 file_basename: perk
 file_dpath: feature/censor/level-2
@@ -15,10 +17,12 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: 'You gain one interpersonal, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../../../chapter/perks.md).'
+    - effect: 'You gain one interpersonal, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../../../chapter/heroes/perks.md).'
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: 'You gain one interpersonal, lore, or [supernatural](../../../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../../../chapter/heroes/perks.md).'
     level: "2"
     name: Perk
     scc: mcdm.heroes.v1/feature.censor.level-2/perk

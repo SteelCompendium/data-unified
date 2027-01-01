@@ -50,7 +50,6 @@ features:
       icon: ⭐️
       name: Dragon Heart
       type: feature
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 immunities:
     - Affinity 5
@@ -72,5 +71,5 @@ role: ""
 size: "2"
 speed: 6
 stability: 4
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock

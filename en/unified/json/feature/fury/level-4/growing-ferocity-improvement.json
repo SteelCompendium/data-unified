@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Your [Growing Ferocity](scc.v1:mcdm.heroes.v1/feature.fury.boren/growing-ferocity) feature provides additional benefits when you have 8 or more ferocity."
+      "effect": "Your [Growing Ferocity](scc.v1:mcdm.heroes.v1/feature.fury.level-1/growing-ferocity) feature provides additional benefits when you have 8 or more ferocity."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "Your [Growing Ferocity](scc.v1:mcdm.heroes.v1/feature.fury.level-1/growing-ferocity) feature provides additional benefits when you have 8 or more ferocity.",
     "feature_type": "feature",
     "item_id": "growing-ferocity-improvement",
     "item_name": "Growing Ferocity Improvement",

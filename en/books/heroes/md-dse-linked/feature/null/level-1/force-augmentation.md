@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: Your damage-dealing psionic abilities gain a +1 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [rolled damage](../../../rule/damage/rolled-damage.md).
 feature_type: feature
 file_basename: force-augmentation
 file_dpath: feature/null/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: Your damage-dealing psionic abilities gain a +1 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [rolled damage](../../../rule/damage/rolled-damage.md).
     level: "1"
     name: Force Augmentation
     scc: mcdm.heroes.v1/feature.null.level-1/force-augmentation

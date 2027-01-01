@@ -7,13 +7,13 @@ cost_resource: Piety
 distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
     - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-      tier1: 3 + I holy damage; A < WEAK[, prone](../../../../condition/prone.md)
-      tier2: 6 + I holy damage; A < AVERAGE[, prone](../../../../condition/prone.md)
-      tier3: 9 + I holy damage; A < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier1: 3 + I holy damage; A < WEAK, [prone](../../../../condition/prone.md)
+      tier2: 6 + I holy damage; A < AVERAGE, [prone](../../../../condition/prone.md)
+      tier3: 9 + I holy damage; A < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 feature_type: ability
 file_basename: judgments-hammer
 file_dpath: feature/ability/conduit/level-1
-flavor: Your divine [fury](../../../../class/fury.md) is a hammer that crashes down upon the unrighteous.
+flavor: Your divine fury is a hammer that crashes down upon the unrighteous.
 item_id: judgments-hammer
 item_name: Judgment's Hammer
 keywords:
@@ -26,9 +26,9 @@ power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)
 scc: mcdm.heroes.v1/feature.ability.conduit.level-1/judgments-hammer
 source: mcdm.heroes.v1
 target: One creature or object
-tier1: 3 + I holy damage; A < WEAK[, prone](../../../../condition/prone.md)
-tier2: 6 + I holy damage; A < AVERAGE[, prone](../../../../condition/prone.md)
-tier3: 9 + I holy damage; A < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+tier1: 3 + I holy damage; A < WEAK, [prone](../../../../condition/prone.md)
+tier2: 6 + I holy damage; A < AVERAGE, [prone](../../../../condition/prone.md)
+tier3: 9 + I holy damage; A < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 type: ability
 ---
 
@@ -37,11 +37,11 @@ cost: 3 Piety
 distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
     - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-      tier1: 3 + I holy damage; A < WEAK[, prone](../../../../condition/prone.md)
-      tier2: 6 + I holy damage; A < AVERAGE[, prone](../../../../condition/prone.md)
-      tier3: 9 + I holy damage; A < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier1: 3 + I holy damage; A < WEAK, [prone](../../../../condition/prone.md)
+      tier2: 6 + I holy damage; A < AVERAGE, [prone](../../../../condition/prone.md)
+      tier3: 9 + I holy damage; A < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 feature_type: ability
-flavor: Your divine [fury](../../../../class/fury.md) is a hammer that crashes down upon the unrighteous.
+flavor: Your divine fury is a hammer that crashes down upon the unrighteous.
 keywords:
     - Magic
     - '[Ranged](../../../../rule/combat/ranged.md)'
@@ -53,10 +53,10 @@ metadata:
     distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
     effects:
         - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-          tier1: 3 + I holy damage; A < WEAK[, prone](../../../../condition/prone.md)
-          tier2: 6 + I holy damage; A < AVERAGE[, prone](../../../../condition/prone.md)
-          tier3: 9 + I holy damage; A < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
-    flavor: Your divine [fury](../../../../class/fury.md) is a hammer that crashes down upon the unrighteous.
+          tier1: 3 + I holy damage; A < WEAK, [prone](../../../../condition/prone.md)
+          tier2: 6 + I holy damage; A < AVERAGE, [prone](../../../../condition/prone.md)
+          tier3: 9 + I holy damage; A < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
+    flavor: Your divine fury is a hammer that crashes down upon the unrighteous.
     keywords:
         - Magic
         - '[Ranged](../../../../rule/combat/ranged.md)'
@@ -66,9 +66,9 @@ metadata:
     power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
     scc: mcdm.heroes.v1/feature.ability.conduit.level-1/judgments-hammer
     target: One creature or object
-    tier1: 3 + I holy damage; A < WEAK[, prone](../../../../condition/prone.md)
-    tier2: 6 + I holy damage; A < AVERAGE[, prone](../../../../condition/prone.md)
-    tier3: 9 + I holy damage; A < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+    tier1: 3 + I holy damage; A < WEAK, [prone](../../../../condition/prone.md)
+    tier2: 6 + I holy damage; A < AVERAGE, [prone](../../../../condition/prone.md)
+    tier3: 9 + I holy damage; A < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
     type: ability
 name: Judgment's Hammer
 target: One creature or object

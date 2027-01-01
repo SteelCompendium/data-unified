@@ -38,13 +38,17 @@
   },
   "effects": [
     {
-      "effect": "Choose one of the following features.\n\n###### We Can't Be Upstaged!\n\nYou have the following performance ability, which is usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature."
+      "effect": "Choose one of the following features."
+    },
+    {
+      "effect": "###### We Can't Be Upstaged!\n\nYou have the following performance ability, which is usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "troubadour",
+    "content": "Choose one of the following features.\n\n###### We Can't Be Upstaged!\n\nYou have the following performance ability, which is usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature.",
     "feature_type": "feature",
     "item_id": "duelist-features",
     "item_name": "Duelist Features",

@@ -12,7 +12,6 @@ keywords:
     - Rival
 level: 5
 might: 0
-movement: —
 name: Rival Summoner
 organization: Elite
 presence: 1
@@ -101,7 +100,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.rival.2nd-echelon.statblock/rival-summoner
     source: mcdm.summoner.v1
 might: 0
-movement: —
 name: Rival Summoner
 organization: Elite
 presence: 1

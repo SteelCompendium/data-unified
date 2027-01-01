@@ -16,7 +16,7 @@ type: class
 weak_potency: '[Might](../rule/character/might.md) − 2'
 ---
 
-You do not temper the heat of battle within you. You unleash it! Your experience in the wild taught you the secrets of predators, and now, like the raptor, the [panther](../kit/panther.md), the wolf, you channel [unfettered](../feature/fury/level-5/unfettered.md) anger into martial prowess. Primordial Chaos is your ally. Let others use finesse to clean up the wreckage left in your wake.
+You do not temper the heat of battle within you. You unleash it! Your experience in the wild taught you the secrets of predators, and now, like the raptor, the panther, the wolf, you channel unfettered anger into martial prowess. Primordial Chaos is your ally. Let others use finesse to clean up the wreckage left in your wake.
 
 **As a [fury](fury.md), you devastate foes with overwhelming might, hurl yourself and enemies around the battlefield, and grow stronger as your ferocity increases. Nature has no concept of fairness—and neither do you.**
 
@@ -50,7 +50,7 @@ You do not temper the heat of battle within you. You unleash it! Your experience
 
 | Level | Features                                                                                                                        | Abilities                 | Aspect Abilities |
 |-------|---------------------------------------------------------------------------------------------------------------------------------|---------------------------|------------------|
-| 1st   | [Primordial Aspect](../feature/fury/level-1/primordial-aspect.md), [Ferocity](../feature/fury/level-1/ferocity.md), [Growing Ferocity](../feature/fury/boren/growing-ferocity.md), [Aspect Features](../feature/fury/level-1/1st-level-aspect-features.md), [Aspect Triggered Action](../feature/fury/level-1/aspect-triggered-action.md), [Mighty Leaps](../feature/fury/level-1/mighty-leaps.md), [Fury Abilities](../feature/fury/level-1/fury-abilities.md)           | Signature, 3, 5           | -                |
+| 1st   | [Primordial Aspect](../feature/fury/level-1/primordial-aspect.md), [Ferocity](../feature/fury/level-1/ferocity.md), [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md), [Aspect Features](../feature/fury/level-1/1st-level-aspect-features.md), [Aspect Triggered Action](../feature/fury/level-1/aspect-triggered-action.md), [Mighty Leaps](../feature/fury/level-1/mighty-leaps.md), [Fury Abilities](../feature/fury/level-1/fury-abilities.md)           | Signature, 3, 5           | -                |
 | 2nd   | [Perk](../feature/fury/level-2/perk.md), [Aspect Feature](../feature/fury/level-2/2nd-level-aspect-feature.md), [Aspect Ability](../feature/fury/level-2/2nd-level-aspect-ability.md)                                                                                            | Signature, 3, 5           | 5                |
 | 3rd   | [Aspect Feature](../feature/fury/level-3/3rd-level-aspect-feature.md), [7-Ferocity Ability](../feature/fury/level-3/7-ferocity-ability.md)                                                                                              | Signature, 3, 5, 7        | 5                |
 | 4th   | [Characteristic Increase](../feature/fury/level-4/characteristic-increase.md), [Damaging Ferocity](../feature/fury/level-4/damaging-ferocity.md), [Growing Ferocity Improvement](../feature/fury/level-4/growing-ferocity-improvement.md), [Perk](../feature/fury/level-4/perk.md), [Primordial Attunement](../feature/fury/level-4/primordial-attunement.md), [Primordial Strike](../feature/fury/level-4/primordial-strike.md), [Skill](../feature/fury/level-4/skill.md) | Signature, 3, 5, 7        | 5                |
@@ -101,7 +101,7 @@ When you use an ability outside of combat that lets you spend unlimited ferocity
 
 You gain certain benefits in combat based on the amount of ferocity you have (see 1st-Level Aspect Features for details). These benefits last until the end of your [turn](../rule/combat/turn.md), even if a benefit would become unavailable to you because of the amount of ferocity you spend during your [turn](../rule/combat/turn.md).
 
-Some [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) benefits can be applied only if you are a specific level or higher, with the level of those benefits noted in the various [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) tables in this section.
+Some [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) benefits can be applied only if you are a specific level or higher, with the level of those benefits noted in the various [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) tables in this section.
 
 ##### Berserker Growing Ferocity Table
 
@@ -139,7 +139,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 #### Beast Shape {data-scc="mcdm.heroes.v1/feature.fury.level-1/beast-shape" data-subclass="stormwight"}
 
-You can use and gain the benefits of a stormwight kit (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)). Your stormwight kit grants you a number of benefits, including benefits tied to your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature.
+You can use and gain the benefits of a stormwight kit (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)). Your stormwight kit grants you a number of benefits, including benefits tied to your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature.
 
 #### Kit {data-scc="mcdm.heroes.v1/feature.fury.level-1/kit"}
 
@@ -149,13 +149,13 @@ You can use and gain the benefits of a kit. See Chapter 6: [Kits](../chapter/kit
 
 You are never [surprised](../rule/combat/surprised.md). Additionally, whenever you would [push](../movement/forced-movement.md) a target with [forced movement](../movement/forced-movement.md), you can [slide](../movement/forced-movement.md) them instead.
 
-As your ferocity grows, you gain benefits as noted on the Reaver [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the Reaver [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 #### Primordial Strength {data-scc="mcdm.heroes.v1/feature.fury.level-1/primordial-strength" data-subclass="berserker"}
 
 Whenever you damage an object with a weapon [strike](../rule/combat/strike.md), the [strike](../rule/combat/strike.md) deals extra damage equal to your [Might](../rule/character/might.md) score. Additionally, whenever you [push](../movement/forced-movement.md) another creature into an object, the creature takes extra damage equal to your [Might](../rule/character/might.md) score.
 
-As your ferocity grows, you gain benefits as noted on the Berserker [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the Berserker [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 #### Relentless Hunter {data-scc="mcdm.heroes.v1/feature.fury.level-1/relentless-hunter" data-subclass="stormwight"}
 
@@ -173,7 +173,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 | Reaver                   | [Unearthly Reflexes](../feature/ability/fury/level-1/unearthly-reflexes.md) |
 | Stormwight               | [Furious Change](../feature/ability/fury/level-1/furious-change.md)     |
 
-##### Furious Change {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/furious-change" data-subclass="stormwight"}
+##### Furious Change {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/furious-change" data-subclass="stormwight" data-subtype="triggered"}
 
 
 *In your anger, you revert to a more bestial form.*
@@ -184,11 +184,11 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 **Trigger:** You lose [Stamina](../rule/health/stamina.md) and are not [dying](../rule/health/dying.md).
 
-**Effect:** You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your [Might](../rule/character/might.md) score and can enter your [animal form](../complication/animal-form.md) or hybrid form.
+**Effect:** You gain [temporary Stamina](../rule/health/temporary-stamina.md) equal to your [Might](../rule/character/might.md) score and can enter your [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form.
 
 **Spend 1 Ferocity:** If you are not [dying](../rule/health/dying.md), you can spend a [Recovery](../rule/health/recoveries.md).
 
-##### Lines of Force {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/lines-of-force" data-subclass="berserker"}
+##### Lines of Force {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/lines-of-force" data-subclass="berserker" data-subtype="triggered"}
 
 
 *You redirect the energy of motion.*
@@ -203,7 +203,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 **Spend 1 Ferocity:** The [forced movement](../movement/forced-movement.md) [distance](../rule/combat/distance.md) gains a [bonus](../rule/dice/bonuses-and-penalties.md) equal to twice your [Might](../rule/character/might.md) score instead.
 
-##### Unearthly Reflexes {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes" data-subclass="reaver"}
+##### Unearthly Reflexes {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/unearthly-reflexes" data-subclass="reaver" data-subtype="triggered"}
 
 
 *You are as elusive as a hummingbird.*
@@ -230,7 +230,7 @@ You specialize in dealing massive damage on the battlefield, and have mastered u
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [To the Death](../feature/ability/fury/level-1/to-the-death.md)!)
 
-##### Brutal Slam {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam"}
+##### Brutal Slam {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/brutal-slam" data-subtype="signature"}
 
 
 *The heavy impact of your weapon attacks drives your foes ever back.*
@@ -245,7 +245,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 6 + M damage; [push](../movement/forced-movement.md) 2
 - **17+:** 9 + M damage; [push](../movement/forced-movement.md) 4
 
-##### Hit and Run {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/hit-and-run"}
+##### Hit and Run {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/hit-and-run" data-subtype="signature"}
 
 
 *Staying in constant motion helps you slip out of reach after a brutal assault.*
@@ -262,7 +262,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 
 **Effect:** You can [shift](../movement/shifting.md) 1 square.
 
-##### Impaled! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/impaled"}
+##### Impaled! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/impaled" data-subtype="signature"}
 
 
 *You skewer your enemy like a boar upon a spit.*
@@ -277,7 +277,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + M damage; M < AVERAGE, [grabbed](../condition/grabbed.md)
 - **17+:** 7 + M damage; M < STRONG, [grabbed](../condition/grabbed.md)
 
-##### To the Death! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/to-the-death"}
+##### To the Death! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-1/to-the-death" data-subtype="signature"}
 
 
 *Your reckless assault leaves you tactically vulnerable.*
@@ -442,7 +442,7 @@ As a 2nd-level [fury](fury.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.heroes.v1/feature.fury.level-2/perk"}
 
-You gain one crafting, exploration, or intrigue perk of your choice. See Chapter 7: [Perks](../chapter/perks.md).
+You gain one crafting, exploration, or intrigue perk of your choice. See Chapter 7: [Perks](../chapter/heroes/perks.md).
 
 ### 2nd-Level Aspect Feature {data-scc="mcdm.heroes.v1/feature.fury.level-2/2nd-level-aspect-feature"}
 
@@ -606,7 +606,7 @@ Additionally, you have a [bonus](../rule/dice/bonuses-and-penalties.md) to [stab
 
 You can speak with animals and elementals. Additionally, you automatically sense the presence of animals and elementals within 10 squares of you, even if they are hidden.
 
-When you are in a negotiation with an animal or elemental, you treat your [Renown](../rule/resource/renown.md) as 1 higher than usual. This stacks with the increase to your effective [Renown](../rule/resource/renown.md) in a negotiation with an animal of your type while in [animal form](../complication/animal-form.md) (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)).
+When you are in a negotiation with an animal or elemental, you treat your [Renown](../rule/resource/renown.md) as 1 higher than usual. This stacks with the increase to your effective [Renown](../rule/resource/renown.md) in a negotiation with an animal of your type while in [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md) (see [Stormwight Kits](../feature/fury/stormwight-kits/kit-features.md)).
 
 #### See Through Their Tricks {data-scc="mcdm.heroes.v1/feature.fury.level-3/see-through-their-tricks" data-subclass="reaver"}
 
@@ -674,7 +674,7 @@ The first time you take damage each [combat round](../rule/combat/combat-round.m
 
 ### Growing Ferocity Improvement {data-scc="mcdm.heroes.v1/feature.fury.level-4/growing-ferocity-improvement"}
 
-Your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature provides additional benefits when you have 8 or more ferocity.
+Your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature provides additional benefits when you have 8 or more ferocity.
 
 ### Perk {data-scc="mcdm.heroes.v1/feature.fury.level-4/perk"}
 
@@ -710,7 +710,7 @@ Your [primordial aspect](../feature/fury/level-1/primordial-aspect.md) grants yo
 
 #### Bounder {data-scc="mcdm.heroes.v1/feature.fury.level-5/bounder" data-subclass="berserker"}
 
-Your jump [distance](../rule/combat/distance.md) and height double (see Movement Types in Chapter 10: [Combat](../chapter/combat.md)). Additionally, when you fall, you reduce the effective height of your fall by a number of squares equal to your jump [distance](../rule/combat/distance.md) for the purpose of determining damage and whether you [land prone](../condition/prone.md) (see Falling in Chapter 10). You [are not prone](../condition/prone.md) after falling and landing on another creature.
+Your jump [distance](../rule/combat/distance.md) and height double (see Movement Types in Chapter 10: [Combat](../chapter/combat.md)). Additionally, when you fall, you reduce the effective height of your fall by a number of squares equal to your jump [distance](../rule/combat/distance.md) for the purpose of determining damage and whether you [land prone](../condition/prone.md) (see Falling in Chapter 10). You are not [prone](../condition/prone.md) after falling and landing on another creature.
 
 #### Stormborn {data-scc="mcdm.heroes.v1/feature.fury.level-5/stormborn" data-subclass="stormwight"}
 
@@ -741,7 +741,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 
 **Effect:** While [slowed](../condition/slowed.md) this way, the target takes 1 damage for every square they move, including from [forced movement](../movement/forced-movement.md).
 
-#### My Turn! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-5/my-turn" data-cost="9 Ferocity"}
+#### My Turn! {data-scc="mcdm.heroes.v1/feature.ability.fury.level-5/my-turn" data-cost="9 Ferocity" data-subtype="triggered"}
 
 
 *You quickly strike back at a foe.*
@@ -860,10 +860,10 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-##### Death Strike {data-scc="mcdm.heroes.v1/feature.ability.fury.level-6/death-strike" data-cost="9 Ferocity" data-subclass="reaver"}
+##### Death Strike {data-scc="mcdm.heroes.v1/feature.ability.fury.level-6/death-strike" data-cost="9 Ferocity" data-subclass="reaver" data-subtype="triggered"}
 
 
-*Once you taste your foe's blood, you become more efficient and [turn](../rule/combat/turn.md) every killing blow into an opportunity.*
+*Once you taste your foe's blood, you become more efficient and turn every killing blow into an opportunity.*
 
 | **[Melee](../rule/combat/melee.md), [Strike](../rule/combat/strike.md), Weapon** | **Free [triggered](../rule/combat/triggered-action.md)** |
 |---------------------------|-------------------:|
@@ -946,7 +946,7 @@ When you gain ferocity at the start of each of your [turns](../rule/combat/turn.
 
 ### Growing Ferocity Improvement {data-scc="mcdm.heroes.v1/feature.fury.level-7/growing-ferocity-improvement"}
 
-Your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature provides additional benefits when you have 10 or more ferocity.
+Your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature provides additional benefits when you have 10 or more ferocity.
 
 ### Skill {data-scc="mcdm.heroes.v1/feature.fury.level-7/skill"}
 
@@ -1019,7 +1019,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 #### Primordial Rage {data-scc="mcdm.heroes.v1/feature.ability.fury.level-8/primordial-rage" data-cost="11 Ferocity"}
 
 
-*Your ferocity manifests into [primordial power](../feature/fury/level-10/primordial-power.md).*
+*Your ferocity manifests into primordial power.*
 
 | **Magic**   | **[Maneuver](../rule/combat/turn.md)** |
 |-------------|-------------:|
@@ -1186,7 +1186,7 @@ Your [Might](../rule/character/might.md) and [Agility](../rule/character/agility
 
 ### Growing Ferocity Improvement {data-scc="mcdm.heroes.v1/feature.fury.level-10/growing-ferocity-improvement"}
 
-Your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature provides additional benefits when you have 12 or more ferocity.
+Your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature provides additional benefits when you have 12 or more ferocity.
 
 ### Perk {data-scc="mcdm.heroes.v1/feature.fury.level-10/perk"}
 
@@ -1235,9 +1235,9 @@ You have the following ability.
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** You can shapeshift into the animal defined by your stormwight kit, into a hybrid form, or back into your true form. While in [animal form](../complication/animal-form.md) or hybrid form, you can speak as you usually do, and you can also speak to animals who share your form. If you are in a negotiation with an animal while in [animal form](../complication/animal-form.md), you treat your [Renown](../rule/resource/renown.md) as 2 higher than usual.
+**Effect:** You can shapeshift into the animal defined by your stormwight kit, into a hybrid form, or back into your true form. While in [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md) or hybrid form, you can speak as you usually do, and you can also speak to animals who share your form. If you are in a negotiation with an animal while in [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md), you treat your [Renown](../rule/resource/renown.md) as 2 higher than usual.
 
-**Spend 1 Ferocity:** As a [free maneuver](../rule/combat/free-maneuver.md), you can shapeshift a second time, either into another [animal form](../complication/animal-form.md), into your hybrid form, or back into your true form.
+**Spend 1 Ferocity:** As a [free maneuver](../rule/combat/free-maneuver.md), you can shapeshift a second time, either into another [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md), into your hybrid form, or back into your true form.
 
 #### Primordial Storm {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/primordial-storm"}
 
@@ -1249,7 +1249,7 @@ You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md
 
 #### Kit Bonuses {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/kit-bonuses"}
 
-These [bonus](../rule/dice/bonuses-and-penalties.md)es apply in your true form, your [animal form](../complication/animal-form.md), and your hybrid form. See Chapter 6: [Kits](../chapter/kits.md) for information on [kit bonuses](../feature/fury/boren/kit-bonuses.md).
+These [bonuses](../rule/dice/bonuses-and-penalties.md) apply in your true form, your [animal form](../feature/fury/stormwight-kits/aspect-benefits-and-animal-form.md), and your hybrid form. See Chapter 6: [Kits](../chapter/kits.md) for information on kit bonuses.
 
 #### Signature Ability
 
@@ -1257,11 +1257,11 @@ You gain a new [signature ability](../rule/combat/signature-ability.md) from you
 
 #### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.stormwight-kits/growing-ferocity"}
 
-Each stormwight kit grants a set of benefits for your [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) feature.
+Each stormwight kit grants a set of benefits for your [Growing Ferocity](../feature/fury/level-1/growing-ferocity.md) feature.
 
 ### Boren {data-scc="mcdm.heroes.v1/kit/boren"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a bear, becoming large, durable, and imposing. [Boren](../kit/boren.md) are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
+With this stormwight kit, you channel your primordial ferocity into the form of a bear, becoming large, durable, and imposing. [Boren](../kit/boren.md) are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
 
 #### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.boren/aspect-benefits"}
 
@@ -1287,7 +1287,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is cold.
 
 #### Signature Ability
 
-##### Bear Claws {data-scc="mcdm.heroes.v1/feature.ability.boren/bear-claws"}
+##### Bear Claws {data-scc="mcdm.heroes.v1/feature.ability.boren/bear-claws" data-subtype="signature"}
 
 *Attacks with your sharp and deadly claws grab the weak.*
 
@@ -1318,7 +1318,7 @@ As your ferocity grows, you gain benefits as noted on the [Boren](../kit/boren.m
 
 ### Corven {data-scc="mcdm.heroes.v1/kit/corven"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a crow, becoming stealthy and quick. [Corven](../kit/corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
+With this stormwight kit, you channel your primordial ferocity into the form of a crow, becoming stealthy and quick. [Corven](../kit/corven.md) are tied to the mountain passes and the hot winds that flow through them. This aspect is associated with the warm and fast-rising anabatic wind.
 
 #### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.corven/aspect-benefits"}
 
@@ -1345,7 +1345,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is fire.
 
 #### Signature Ability
 
-##### Wing Buffet {data-scc="mcdm.heroes.v1/feature.ability.corven/wing-buffet"}
+##### Wing Buffet {data-scc="mcdm.heroes.v1/feature.ability.corven/wing-buffet" data-subtype="signature"}
 
 *Foes who try to close in around you do so at their peril.*
 
@@ -1363,7 +1363,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is fire.
 
 #### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.corven/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Corven](../kit/corven.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Corven](../kit/corven.md) [Growing Ferocity](../feature/fury/corven/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ##### Corven Growing Ferocity Table
 
@@ -1378,7 +1378,7 @@ As your ferocity grows, you gain benefits as noted on the [Corven](../kit/corven
 
 ### Raden {data-scc="mcdm.heroes.v1/kit/raden"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a rat, becoming mobile and elusive. [Raden](../kit/raden.md) are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
+With this stormwight kit, you channel your primordial ferocity into the form of a rat, becoming mobile and elusive. [Raden](../kit/raden.md) are associated with the wild nature of the rat, before cities became their habitat. This aspect is associated with the rat flood—a surge of corrupted water that draws forth hordes of rats.
 
 #### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.raden/aspect-benefits"}
 
@@ -1405,7 +1405,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is corruption.
 
 #### Signature Ability
 
-##### Driving Pounce {data-scc="mcdm.heroes.v1/feature.ability.raden/driving-pounce"}
+##### Driving Pounce {data-scc="mcdm.heroes.v1/feature.ability.raden/driving-pounce" data-subtype="signature"}
 
 *Your enemies try in vain to fall back from your pouncing attack.*
 
@@ -1423,7 +1423,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is corruption.
 
 #### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.raden/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Raden](../kit/raden.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Raden](../kit/raden.md) [Growing Ferocity](../feature/fury/raden/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ##### Raden Growing Ferocity Table
 
@@ -1438,7 +1438,7 @@ As your ferocity grows, you gain benefits as noted on the [Raden](../kit/raden.m
 
 ### Vuken {data-scc="mcdm.heroes.v1/kit/vuken"}
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a wolf, becoming a fleet-footed hunter. [Vuken](../kit/vuken.md) are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
+With this stormwight kit, you channel your primordial ferocity into the form of a wolf, becoming a fleet-footed hunter. [Vuken](../kit/vuken.md) are tied to forests and open steppes, and this aspect is associated with the thunderstorm.
 
 #### Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.vuken/aspect-benefits"}
 
@@ -1465,7 +1465,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is lightning.
 
 #### Signature Ability
 
-##### Unbalancing Attack {data-scc="mcdm.heroes.v1/feature.ability.vuken/unbalancing-attack"}
+##### Unbalancing Attack {data-scc="mcdm.heroes.v1/feature.ability.vuken/unbalancing-attack" data-subtype="signature"}
 
 *A wild assault forces your foe onto their back.*
 
@@ -1475,13 +1475,13 @@ Your primordial [damage type](../rule/damage/damage-type.md) is lightning.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md):**
 
-- **≤11:** 4 + M damage; A < WEAK[, prone](../condition/prone.md)
-- **12-16:** 7 + M damage; A < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 9 + M damage; A < STRONG[, prone](../condition/prone.md)
+- **≤11:** 4 + M damage; A < WEAK, [prone](../condition/prone.md)
+- **12-16:** 7 + M damage; A < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 9 + M damage; A < STRONG, [prone](../condition/prone.md)
 
 #### Growing Ferocity {data-scc="mcdm.heroes.v1/feature.fury.vuken/growing-ferocity"}
 
-As your ferocity grows, you gain benefits as noted on the [Vuken](../kit/vuken.md) [Growing Ferocity](../feature/fury/boren/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
+As your ferocity grows, you gain benefits as noted on the [Vuken](../kit/vuken.md) [Growing Ferocity](../feature/fury/vuken/growing-ferocity.md) table. Benefits are cumulative except where an improved benefit replaces a lesser benefit.
 
 ##### Vuken Growing Ferocity Table
 

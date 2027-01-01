@@ -1,44 +1,44 @@
 {
   "cost": "5 Ferocity",
-  "distance": "Melee 1",
+  "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
   "effects": [
     {
-      "effect": "This ability targets only creatures who are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and are your companion's size or smaller.",
+      "effect": "This ability targets only creatures who are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and are your companion's [size](scc.v1:mcdm.heroes.v1/rule.character/size) or smaller.",
       "name": "Special",
-      "roll": "Power Roll + Might",
+      "roll": "Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)",
       "tier1": "6 + M damage; M \u003c WEAK the target is swallowed",
       "tier2": "10 + M damage; M \u003c AVERAGE the target is swallowed",
       "tier3": "14 + M damage; M \u003c STRONG the target is swallowed"
     },
     {
-      "effect": "A swallowed creature shares your companion's space, is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained), and has line of effect only to your companion. Nothing has line of effect to the swallowed creature.",
+      "effect": "A swallowed creature shares your companion's space, is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained), and has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) only to your companion. Nothing has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the swallowed creature.",
       "name": "Effect"
     },
     {
-      "effect": "Once per round at the start of your turn, the swallowed creature takes acid damage equal to 1 + your companion's Might score. If the swallowed creature escapes the grab, your companion immediately regurgitates the creature, who lands [prone](scc.v1:mcdm.heroes.v1/condition/prone) in an unoccupied square adjacent to your companion. Your companion can also regurgitate a swallowed creature as a free maneuver. Your companion can have only one creature swallowed at a time."
+      "effect": "Once per round at the start of your [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), the swallowed creature takes acid damage equal to 1 + your companion's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score. If the swallowed creature escapes the grab, your companion immediately regurgitates the creature, who lands [prone](scc.v1:mcdm.heroes.v1/condition/prone) in an unoccupied square [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to your companion. Your companion can also regurgitate a swallowed creature as a [free maneuver](scc.v1:mcdm.heroes.v1/rule.combat/free-maneuver). Your companion can have only one creature swallowed at a time."
     }
   ],
   "feature_type": "ability",
   "flavor": "What do you have in your mouth? No! Bad boy!",
   "keywords": [
     "Companion",
-    "Melee",
-    "Strike",
+    "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+    "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
     "Weapon"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*What do you have in your mouth? No! Bad boy!*\n\n| **Companion, Melee, Strike, Weapon** | **Main action** |\n|--------------------------------------|----------------:|\n| **📏 Melee 1**                       | **🎯 One creature** |\n\n**Special:** This ability targets only creatures who are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and are your companion's size or smaller.\n\n**Power Roll + Might:**\n\n- **≤11:** 6 + M damage; M \u003c WEAK the target is swallowed\n- **12-16:** 10 + M damage; M \u003c AVERAGE the target is swallowed\n- **17+:** 14 + M damage; M \u003c STRONG the target is swallowed\n\n**Effect:** A swallowed creature shares your companion's space, is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained), and has line of effect only to your companion. Nothing has line of effect to the swallowed creature.\n\nOnce per round at the start of your turn, the swallowed creature takes acid damage equal to 1 + your companion's Might score. If the swallowed creature escapes the grab, your companion immediately regurgitates the creature, who lands [prone](scc.v1:mcdm.heroes.v1/condition/prone) in an unoccupied square adjacent to your companion. Your companion can also regurgitate a swallowed creature as a free maneuver. Your companion can have only one creature swallowed at a time.",
-    "distance": "Melee 1",
+    "content": "*What do you have in your mouth? No! Bad boy!*\n\n| **Companion, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|--------------------------------------|----------------:|\n| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1**                       | **🎯 One creature** |\n\n**Special:** This ability targets only creatures who are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and are your companion's [size](scc.v1:mcdm.heroes.v1/rule.character/size) or smaller.\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 6 + M damage; M \u003c WEAK the target is swallowed\n- **12-16:** 10 + M damage; M \u003c AVERAGE the target is swallowed\n- **17+:** 14 + M damage; M \u003c STRONG the target is swallowed\n\n**Effect:** A swallowed creature shares your companion's space, is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) and [restrained](scc.v1:mcdm.heroes.v1/condition/restrained), and has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) only to your companion. Nothing has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the swallowed creature.\n\nOnce per round at the start of your [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), the swallowed creature takes acid damage equal to 1 + your companion's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score. If the swallowed creature escapes the grab, your companion immediately regurgitates the creature, who lands [prone](scc.v1:mcdm.heroes.v1/condition/prone) in an unoccupied square [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to your companion. Your companion can also regurgitate a swallowed creature as a [free maneuver](scc.v1:mcdm.heroes.v1/rule.combat/free-maneuver). Your companion can have only one creature swallowed at a time.",
+    "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
     "feature_type": "ability",
     "flavor": "What do you have in your mouth? No! Bad boy!",
     "item_id": "omnomnom",
     "item_name": "Omnomnom",
     "keywords": [
       "Companion",
-      "Melee",
-      "Strike",
+      "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+      "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
       "Weapon"
     ],
     "level": 2,
@@ -52,5 +52,5 @@
   "name": "Omnomnom",
   "target": "One creature",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

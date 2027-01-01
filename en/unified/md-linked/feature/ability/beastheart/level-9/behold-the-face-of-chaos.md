@@ -1,12 +1,12 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 11 Ferocity
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - effect: Your companion [teleports](../../../../movement/teleport.md) up to their speed.
+    - effect: Your companion [teleports](../../../../movement/teleport.md) up to their [speed](../../../../rule/character/speed.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 13 + I psychic damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 20 + I psychic damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 27 + I psychic damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -14,12 +14,12 @@ flavor: Your companion appears next to their victim in the guise of a heart-stop
 keywords:
     - Companion
     - Magic
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 level: "9"
 name: Behold the Face of Chaos
-power_roll_characteristic: Intuition
+power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/behold-the-face-of-chaos
 subclass: prowler
 target: One creature
@@ -31,13 +31,13 @@ type: ability
 
 *Your companion appears next to their victim in the guise of a heart-stopping nightmare.*
 
-| **Companion, Magic, Melee, Strike, Weapon** | **Main action** |
+| **Companion, Magic, [Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon** | **[Main action](../../../../rule/combat/turn.md)** |
 |---------------------------------------------|----------------:|
-| **📏 Melee 1**                              | **🎯 One creature** |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1**                              | **🎯 One creature** |
 
-**Effect:** Your companion [teleports](../../../../movement/teleport.md) up to their speed.
+**Effect:** Your companion [teleports](../../../../movement/teleport.md) up to their [speed](../../../../rule/character/speed.md).
 
-**Power Roll + Intuition:**
+**[Power Roll](../../../../rule/dice/power-roll.md) + [Intuition](../../../../rule/character/intuition.md):**
 
 - **≤11:** 13 + I psychic damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
 - **12-16:** 20 + I psychic damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)

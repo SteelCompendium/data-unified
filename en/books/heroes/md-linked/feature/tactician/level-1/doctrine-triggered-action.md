@@ -1,5 +1,15 @@
 ---
 class: tactician
+effects:
+    - effect: Your [tactical doctrine](tactical-doctrine.md) grants you a [triggered action](../../../rule/combat/triggered-action.md), as shown on the Doctrine [Triggered Actions](../../../rule/combat/triggered-action.md) table.
+    - effect: |-
+        ###### Doctrine Triggered Actions Table
+
+        | Doctrine   | [Triggered Action](../../../rule/combat/triggered-action.md) |
+        |------------|------------------|
+        | Insurgent  | [Advanced Tactics](../../ability/tactician/level-1/advanced-tactics.md) |
+        | Mastermind | [Overwatch](../../ability/tactician/level-1/overwatch.md)        |
+        | Vanguard   | [Parry](../../ability/tactician/level-1/parry.md)            |
 level: "1"
 name: Doctrine Triggered Action
 scc: mcdm.heroes.v1/feature.tactician.level-1/doctrine-triggered-action
@@ -16,7 +26,7 @@ Your [tactical doctrine](tactical-doctrine.md) grants you a [triggered action](.
 | Mastermind | [Overwatch](../../ability/tactician/level-1/overwatch.md)        |
 | Vanguard   | [Parry](../../ability/tactician/level-1/parry.md)            |
 
-### Advanced Tactics {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/advanced-tactics" data-subclass="insurgent"}
+### Advanced Tactics {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/advanced-tactics" data-subclass="insurgent" data-subtype="triggered"}
 
 
 *Your leadership aids an ally.*
@@ -31,7 +41,7 @@ Your [tactical doctrine](tactical-doctrine.md) grants you a [triggered action](.
 
 **Spend 1 Focus:** If the damage has any [potency](../../../rule/character/potency.md) effect associated with it, the [potency](../../../rule/character/potency.md) is increased by 1.
 
-### Overwatch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/overwatch" data-subclass="mastermind"}
+### Overwatch {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/overwatch" data-subclass="mastermind" data-subtype="triggered"}
 
 
 *Under your direction, an ally waits for just the right moment to strike.*
@@ -46,7 +56,7 @@ Your [tactical doctrine](tactical-doctrine.md) grants you a [triggered action](.
 
 **Spend 1 Focus:** If the target has R < AVERAGE, they are [slowed](../../../condition/slowed.md) ([EoT](../../../rule/combat/end-of-turn.md)).
 
-### Parry {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/parry" data-subclass="vanguard"}
+### Parry {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-1/parry" data-subclass="vanguard" data-subtype="triggered"}
 
 
 *Your quick reflexes cost an enemy the precision they seek.*

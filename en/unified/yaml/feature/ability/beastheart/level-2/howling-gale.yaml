@@ -1,11 +1,11 @@
 cost: 5 Ferocity
-distance: 3 cube within 5
+distance: 3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 5
 effects:
-    - roll: Power Roll + Might
-      tier1: 6 cold or sonic damage; slide 1
-      tier2: 9 cold or sonic damage; slide 2
-      tier3: 13 cold or sonic damage; slide 4
-    - effect: Until the end of your next turn, you and your companion can [fly](scc.v1:mcdm.heroes.v1/movement/fly) and gain a +3 bonus to speed.
+    - roll: Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
+      tier1: 6 cold or sonic damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1
+      tier2: 9 cold or sonic damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2
+      tier3: 13 cold or sonic damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4
+    - effect: Until the end of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), you and your companion can [fly](scc.v1:mcdm.heroes.v1/movement/fly) and gain a +3 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).
       name: Effect
 feature_type: ability
 flavor: A blizzard or thunderstorm sends foes flying and lifts you like a feather.
@@ -14,10 +14,10 @@ keywords:
     - Companion
     - Magic
 metadata:
-    action_type: Main action
+    action_type: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
     class: beastheart
-    content: "*A blizzard or thunderstorm sends foes flying and lifts you like a feather.*\n\n| **Area, Companion, Magic** | **Main action** |\n|----------------------------|----------------:|\n| **\U0001F4CF 3 cube within 5**     | **\U0001F3AF Each enemy in the area** |\n\n**Power Roll + Might:**\n\n- **≤11:** 6 cold or sonic damage; slide 1\n- **12-16:** 9 cold or sonic damage; slide 2\n- **17+:** 13 cold or sonic damage; slide 4\n\n**Effect:** Until the end of your next turn, you and your companion can [fly](scc.v1:mcdm.heroes.v1/movement/fly) and gain a +3 bonus to speed."
-    distance: 3 cube within 5
+    content: "*A blizzard or thunderstorm sends foes flying and lifts you like a feather.*\n\n| **Area, Companion, Magic** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|----------------------------|----------------:|\n| **\U0001F4CF 3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 5**     | **\U0001F3AF Each enemy in the area** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 6 cold or sonic damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1\n- **12-16:** 9 cold or sonic damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2\n- **17+:** 13 cold or sonic damage; [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 4\n\n**Effect:** Until the end of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), you and your companion can [fly](scc.v1:mcdm.heroes.v1/movement/fly) and gain a +3 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed)."
+    distance: 3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 5
     feature_type: ability
     flavor: A blizzard or thunderstorm sends foes flying and lifts you like a feather.
     item_id: howling-gale
@@ -35,4 +35,4 @@ metadata:
 name: Howling Gale
 target: Each enemy in the area
 type: feature
-usage: Main action
+usage: '[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'

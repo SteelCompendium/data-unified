@@ -6,7 +6,7 @@ effects:
     - roll: Power Roll + [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility)
       tier1: 3 + A damage
       tier2: 5 + A damage
-      tier3: 8 + A damage; I < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier3: 8 + A damage; I < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
     - effect: One ally within 5 squares of the target gains 1 [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
       name: Effect
 feature_type: ability
@@ -28,7 +28,7 @@ subtype: signature
 target: One creature
 tier1: 3 + A damage
 tier2: 5 + A damage
-tier3: 8 + A damage; I < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+tier3: 8 + A damage; I < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
 type: ability
 ---
 
@@ -38,7 +38,7 @@ effects:
     - roll: Power Roll + [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility)
       tier1: 3 + A damage
       tier2: 5 + A damage
-      tier3: 8 + A damage; I < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+      tier3: 8 + A damage; I < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
     - effect: One ally within 5 squares of the target gains 1 [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
       name: Effect
 feature_type: ability
@@ -55,7 +55,7 @@ metadata:
         - roll: Power Roll + [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility)
           tier1: 3 + A damage
           tier2: 5 + A damage
-          tier3: 8 + A damage; I < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier3: 8 + A damage; I < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
         - effect: One ally within 5 squares of the target gains 1 [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
           name: Effect
     flavor: Your precise strikes let your allies take advantage of a target's agony.
@@ -71,7 +71,7 @@ metadata:
     target: One creature
     tier1: 3 + A damage
     tier2: 5 + A damage
-    tier3: 8 + A damage; I < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+    tier3: 8 + A damage; I < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)
     type: ability
 name: Gasping in Pain
 target: One creature

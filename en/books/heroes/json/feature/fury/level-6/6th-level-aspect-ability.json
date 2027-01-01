@@ -1,13 +1,23 @@
 {
   "effects": [
     {
-      "effect": "Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).\n\n##### 6th-Level Berserker Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Reaver Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Stormwight Abilities\n\nChoose one of the following abilities."
+      "effect": "Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability)."
+    },
+    {
+      "effect": "##### 6th-Level Berserker Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 6th-Level Reaver Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 6th-Level Stormwight Abilities\n\nChoose one of the following abilities."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "Your [primordial aspect](scc.v1:mcdm.heroes.v1/feature.fury.level-1/primordial-aspect) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).\n\n##### 6th-Level Berserker Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Reaver Abilities\n\nChoose one of the following abilities.\n\n##### 6th-Level Stormwight Abilities\n\nChoose one of the following abilities.",
     "feature_type": "feature",
     "item_id": "6th-level-aspect-ability",
     "item_name": "6th-Level Aspect Ability",

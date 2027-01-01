@@ -1,12 +1,12 @@
 ---
-action_type: Triggered Action
+action_type: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
 class: beastheart
 distance: Self
 effects:
     - effect: You take half the damage and [teleport](../../../../movement/teleport.md) up to 5 squares.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: When you [teleport](../../../../movement/teleport.md) this way, each enemy adjacent to your original space takes lightning or fire damage (your choice) equal to your Intuition score.
+      effect: When you [teleport](../../../../movement/teleport.md) this way, each enemy [adjacent](../../../../rule/combat/adjacent.md) to your original space takes lightning or fire damage (your choice) equal to your [Intuition](../../../../rule/character/intuition.md) score.
 feature_type: ability
 file_basename: pyre
 file_dpath: feature/ability/beastheart/level-1
@@ -31,20 +31,20 @@ effects:
     - effect: You take half the damage and [teleport](../../../../movement/teleport.md) up to 5 squares.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: When you [teleport](../../../../movement/teleport.md) this way, each enemy adjacent to your original space takes lightning or fire damage (your choice) equal to your Intuition score.
+      effect: When you [teleport](../../../../movement/teleport.md) this way, each enemy [adjacent](../../../../rule/combat/adjacent.md) to your original space takes lightning or fire damage (your choice) equal to your [Intuition](../../../../rule/character/intuition.md) score.
 feature_type: ability
 flavor: You burn to ash before your foes' eyes.
 keywords:
     - Magic
 metadata:
-    action_type: Triggered Action
+    action_type: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
     class: beastheart
     distance: Self
     effects:
         - effect: You take half the damage and [teleport](../../../../movement/teleport.md) up to 5 squares.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: When you [teleport](../../../../movement/teleport.md) this way, each enemy adjacent to your original space takes lightning or fire damage (your choice) equal to your Intuition score.
+          effect: When you [teleport](../../../../movement/teleport.md) this way, each enemy [adjacent](../../../../rule/combat/adjacent.md) to your original space takes lightning or fire damage (your choice) equal to your [Intuition](../../../../rule/character/intuition.md) score.
     flavor: You burn to ash before your foes' eyes.
     keywords:
         - Magic
@@ -59,5 +59,5 @@ name: Pyre
 target: Self
 trigger: You take damage.
 type: feature
-usage: Triggered Action
+usage: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
 ```

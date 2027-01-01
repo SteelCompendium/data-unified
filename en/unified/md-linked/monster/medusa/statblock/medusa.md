@@ -125,10 +125,4 @@ type: statblock
 > |-----------------|---------------:|
 > | **📏 10 burst** | **🎯 Special** |
 >
-> **Power Roll + 4:**
->
-> - **≤11:** 8 acid damage; P < 3 [weakened](../../../condition/weakened.md) (save ends)
-> - **12-16:** 13 acid damage; P < 4 [weakened](../../../condition/weakened.md) (save ends)
-> - **17+:** 17 acid damage; P < 5 [weakened](../../../condition/weakened.md) (save ends)
->
 > **Effect:** As a free triggered action, each stone statue and creature [restrained](../../../condition/restrained.md) or [slowed](../../../condition/slowed.md) by Petrify within distance moves up to their speed and uses a [signature ability](../../../rule/combat/signature-ability.md) that gains an edge, targeting an enemy of the medusa's choice. A stone statue without its own statistics has speed 5 and uses the medusa's [free strike](../../../feature/common/main-actions/free-strike.md).

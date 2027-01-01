@@ -1,5 +1,5 @@
 ---
-agility: -1
+agility: -2
 ev: "72"
 file_basename: ashen-hoarder
 file_dpath: monster/ashen-hoarder/statblock
@@ -29,7 +29,7 @@ weaknesses:
 ---
 
 ```ds-sb
-agility: -1
+agility: -2
 ev: "72"
 features:
     - effects:
@@ -48,7 +48,7 @@ features:
           tier1: 10 damage; if one target has M < 2 they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends); if the other target has A < 2 they are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
           tier2: 15 damage; if one target has M < 3 they are [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends); if the other target has A < 3 they are [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
           tier3: 18 damage; M < 4 [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends); A < 2 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)
-        - effect: The ashen hoarder can have up to two size 1 creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at a time.                                                                              |  |
+        - effect: The ashen hoarder can have up to two size 1 creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at a time.
           name: Effect
       feature_type: ability
       icon: "\U0001F5E1"

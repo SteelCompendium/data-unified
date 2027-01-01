@@ -34,10 +34,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The boar moves up to their speed in a straight line. When this movement ends, they can deal damage equal to 3 + their Might score to an adjacent target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their Might score.
+        - effect: The boar moves up to their [speed](../../../../rule/character/speed.md) in a straight line. When this movement ends, they can deal damage equal to 3 + their [Might](../../../../rule/character/might.md) score to an [adjacent](../../../../rule/combat/adjacent.md) target. If the boar moved closer to the target as part of this movement, the boar deals extra damage equal to their [Might](../../../../rule/character/might.md) score.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: The target is [bleeding](../../../../condition/bleeding.md) until the end of their next turn.
+          effect: The target is [bleeding](../../../../condition/bleeding.md) until the end of their next [turn](../../../../rule/combat/turn.md).
       feature_type: ability
       flavor: With an enraged snort, the boar lunges forward to rip open foes with their tusks.
       keywords:
@@ -52,7 +52,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: While the boar is winded, they have damage immunity equal to their Might score and ignore the effects of [bleeding](../../../../condition/bleeding.md).
+        - effect: While the boar is [winded](../../../../rule/health/winded.md), they have [damage immunity](../../../../rule/damage/damage-immunity.md) equal to their [Might](../../../../rule/character/might.md) score and ignore the effects of [bleeding](../../../../condition/bleeding.md).
       feature_type: feature
       metadata:
         scc:

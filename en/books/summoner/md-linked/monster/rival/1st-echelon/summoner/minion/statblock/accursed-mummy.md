@@ -11,7 +11,6 @@ keywords:
     - Mummy
     - Undead
 might: 2
-movement: —
 name: Accursed Mummy
 organization: Minion
 presence: -1

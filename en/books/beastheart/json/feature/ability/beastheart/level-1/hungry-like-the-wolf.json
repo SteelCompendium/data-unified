@@ -1,12 +1,12 @@
 {
   "cost": "3 Ferocity",
-  "distance": "Melee 1",
+  "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
   "effects": [
     {
-      "roll": "Power Roll + Might",
-      "tier1": "4 + M damage; your companion can spend a Recovery",
-      "tier2": "7 + M damage; you and your companion can each spend a Recovery",
-      "tier3": "11 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (EoT); you and your companion can each spend a Recovery and shift up to 2 squares"
+      "roll": "Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)",
+      "tier1": "4 + M damage; your companion can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries)",
+      "tier2": "7 + M damage; you and your companion can each spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries)",
+      "tier3": "11 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) ([EoT](scc.v1:mcdm.heroes.v1/rule.combat/end-of-turn)); you and your companion can each spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries) and [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares"
     }
   ],
   "feature_type": "ability",
@@ -14,15 +14,15 @@
   "keywords": [
     "Companion",
     "Magic",
-    "Melee",
-    "Strike",
+    "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+    "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
     "Weapon"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*The enemy's blood flows like wine, invigorating your companion.*\n\n| **Companion, Magic, Melee, Strike, Weapon** | **Main action** |\n|---------------------------------------------|----------------:|\n| **📏 Melee 1**                              | **🎯 One creature** |\n\n**Power Roll + Might:**\n\n- **≤11:** 4 + M damage; your companion can spend a Recovery\n- **12-16:** 7 + M damage; you and your companion can each spend a Recovery\n- **17+:** 11 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (EoT); you and your companion can each spend a Recovery and shift up to 2 squares",
-    "distance": "Melee 1",
+    "content": "*The enemy's blood flows like wine, invigorating your companion.*\n\n| **Companion, Magic, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|---------------------------------------------|----------------:|\n| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1**                              | **🎯 One creature** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 4 + M damage; your companion can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries)\n- **12-16:** 7 + M damage; you and your companion can each spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries)\n- **17+:** 11 + M damage; A \u003c STRONG [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) ([EoT](scc.v1:mcdm.heroes.v1/rule.combat/end-of-turn)); you and your companion can each spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries) and [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to 2 squares",
+    "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
     "feature_type": "ability",
     "flavor": "The enemy's blood flows like wine, invigorating your companion.",
     "item_id": "hungry-like-the-wolf",
@@ -30,8 +30,8 @@
     "keywords": [
       "Companion",
       "Magic",
-      "Melee",
-      "Strike",
+      "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+      "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
       "Weapon"
     ],
     "level": 1,
@@ -44,5 +44,5 @@
   "name": "Hungry Like the Wolf",
   "target": "One creature",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

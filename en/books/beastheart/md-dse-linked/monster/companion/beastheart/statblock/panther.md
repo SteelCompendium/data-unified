@@ -35,10 +35,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes damage equal to 3 + the panther's Might score, and if they have M < AVERAGE, they are knocked [prone](../../../../condition/prone.md).
+        - effect: The target takes damage equal to 3 + the panther's [Might](../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are knocked [prone](../../../../condition/prone.md).
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: The panther can jump up to a number of squares equal to their speed before using this ability. If they jump at least 1 square in this way, a target who has M < STRONG is knocked [prone](../../../../condition/prone.md).
+          effect: The panther can [jump](../../../../movement/jump.md) up to a number of squares equal to their [speed](../../../../rule/character/speed.md) before using this ability. If they jump at least 1 square in this way, a target who has M < STRONG is knocked [prone](../../../../condition/prone.md).
       feature_type: ability
       flavor: The panther bunches up, then uncoils into a deadly leap.
       keywords:
@@ -53,7 +53,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: Whenever the panther takes the Advance move action or the Charge action, they can [jump](../../../../movement/jump.md) up to a number of squares equal to their speed in any direction, including vertically, as part of this movement.
+        - effect: Whenever the panther takes the [Advance](../../../../feature/common/move-actions/advance.md) move action or the [Charge](../../../../feature/common/main-actions/charge.md) action, they can [jump](../../../../movement/jump.md) up to a number of squares equal to their [speed](../../../../rule/character/speed.md) in any direction, including vertically, as part of this movement.
       feature_type: feature
       metadata:
         scc:

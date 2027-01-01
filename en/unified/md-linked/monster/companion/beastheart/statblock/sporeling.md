@@ -30,7 +30,7 @@ type: statblock
 | **Poison 3**<br>Immunity | **—**<br>Movement | **[Track](../../../../skill/intrigue/track.md)**<br>Skills |                     |                          |
 |     **+2**<br>Might      | **+2**<br>Agility |                   **-1**<br>Reason                    | **+2**<br>Intuition |    **+1**<br>Presence    |
 
-## Spore Puff {data-scc="mcdm.beastheart.v1/feature.ability.companion.beastheart.sporeling.level-1/spore-puff"}
+## Spore Puff {data-scc="mcdm.beastheart.v1/feature.ability.companion.beastheart.sporeling.level-1/spore-puff" data-subtype="signature"}
 
 *The sporeling breathes a cloud of disorienting fumes.*
 
@@ -38,24 +38,24 @@ type: statblock
 |------------------------------|-----------------:|
 | **📏 Melee 1**               | **🎯 One enemy** |
 
-**Effect:** The target takes poison damage equal to 3 + the sporeling's Might score, and the sporeling is invisible to the target until the end of the sporeling's next turn or they deal damage to the target.
+**Effect:** The target takes poison damage equal to 3 + the sporeling's [Might](../../../../rule/character/might.md) score, and the sporeling is invisible to the target until the end of the sporeling's next [turn](../../../../rule/combat/turn.md) or they deal damage to the target.
 
-**Spend 1 Ferocity:** If the target has M < STRONG, they are [dazed](../../../../condition/dazed.md) until the end of their next turn.
+**Spend 1 Ferocity:** If the target has M < STRONG, they are [dazed](../../../../condition/dazed.md) until the end of their next [turn](../../../../rule/combat/turn.md).
 
 ## Skulker {data-scc="mcdm.beastheart.v1/feature.companion.beastheart.sporeling.level-1/skulker"}
 
-The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has cover.
+The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](../../../../rule/combat/cover.md).
 
 ## Sporeling Advancement Features {data-scc="mcdm.beastheart.v1/monster.companion.beastheart.advancement-features/sporeling"}
 
 ### Slowing Spores {data-scc="mcdm.beastheart.v1/feature.companion.beastheart.sporeling.level-3/slowing-spores"}
 
-Whenever the sporeling makes a strike against a creature while rampaging, the sporeling can cause the target to be [slowed](../../../../condition/slowed.md) until the end of the target's next turn.
+Whenever the sporeling makes a [strike](../../../../rule/combat/strike.md) against a creature while [rampaging](../../../../feature/beastheart/level-1/rampage.md), the sporeling can cause the target to be [slowed](../../../../condition/slowed.md) until the end of the target's next [turn](../../../../rule/combat/turn.md).
 
 ### Plant Walk {data-scc="mcdm.beastheart.v1/feature.companion.beastheart.sporeling.level-6/plant-walk"}
 
-Once on each of your turns while the sporeling is rampaging, you can [teleport](../../../../movement/teleport.md) to a space within 15 squares as a free maneuver, provided the space or an adjacent space contains the sporeling or plants or fungus of size 1S or larger. You then gain an edge on the next strike you make before the end of your turn.
+Once on each of your [turns](../../../../rule/combat/turn.md) while the sporeling is [rampaging](../../../../feature/beastheart/level-1/rampage.md), you can [teleport](../../../../movement/teleport.md) to a space within 15 squares as a [free maneuver](../../../../rule/combat/free-maneuver.md), provided the space or an [adjacent](../../../../rule/combat/adjacent.md) space contains the sporeling or plants or fungus of [size](../../../../rule/character/size.md) 1S or larger. You then gain an [edge](../../../../rule/dice/edge.md) on the next [strike](../../../../rule/combat/strike.md) you make before the end of your [turn](../../../../rule/combat/turn.md).
 
 ### Trailing Mycelia {data-scc="mcdm.beastheart.v1/feature.companion.beastheart.sporeling.level-10/trailing-mycelia"}
 
-While the sporeling is rampaging, you and the sporeling sprout rootlike, gripping mycelia along your limbs, and whenever you or the sporeling makes a strike against a creature who has M < STRONG, the creature is [grabbed](../../../../condition/grabbed.md) by the attacker. Additionally, you and the sporeling can't be force moved or knocked [prone](../../../../condition/prone.md) until the sporeling's rampage ends.
+While the sporeling is [rampaging](../../../../feature/beastheart/level-1/rampage.md), you and the sporeling sprout rootlike, gripping mycelia along your limbs, and whenever you or the sporeling makes a [strike](../../../../rule/combat/strike.md) against a creature who has M < STRONG, the creature is [grabbed](../../../../condition/grabbed.md) by the attacker. Additionally, you and the sporeling can't be [force moved](../../../../movement/forced-movement.md) or knocked [prone](../../../../condition/prone.md) until the sporeling's [rampage](../../../../feature/beastheart/level-1/rampage.md) ends.

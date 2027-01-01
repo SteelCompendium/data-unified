@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: talent
+    content: 'You gain one interpersonal, lore, or [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) perk of your choice. See Chapter 7: [Perks](scc.v1:mcdm.heroes.v1/chapter/perks).'
     feature_type: feature
     item_id: perk
     item_name: Perk

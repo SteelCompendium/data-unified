@@ -10,7 +10,7 @@ source: mcdm.beastheart.v1
 type: chapter
 ---
 
-The following perks can be taken only by beastheart characters.
+The following perks can be taken only by [beastheart](scc.v1:mcdm.beastheart.v1/class/beastheart) characters.
 
 ## Exploration Perks
 

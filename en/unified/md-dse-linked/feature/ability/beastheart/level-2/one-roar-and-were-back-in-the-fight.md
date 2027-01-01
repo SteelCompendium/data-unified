@@ -1,12 +1,12 @@
 ---
-action_type: Maneuver
+action_type: '[Maneuver](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 5 Ferocity
 cost_amount: "5"
 cost_resource: Ferocity
-distance: Ranged 5
+distance: '[Ranged](../../../../rule/combat/ranged.md) 5'
 effects:
-    - effect: Your companion and the target can each gain 2 surges, spend up to 2 Recoveries, and end one condition or effect on them that is ended by a saving throw or that ends at the end of their turn.
+    - effect: Your companion and the target can each gain 2 [surges](../../../../rule/resource/surge.md), spend up to 2 [Recoveries](../../../../rule/health/recoveries.md), and end one [condition](../../../../rule/combat/condition.md) or effect on them that is ended by a [saving throw](../../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../../rule/combat/turn.md).
       name: Effect
 feature_type: ability
 file_basename: one-roar-and-were-back-in-the-fight
@@ -27,21 +27,21 @@ type: ability
 
 ```ds-feature
 cost: 5 Ferocity
-distance: Ranged 5
+distance: '[Ranged](../../../../rule/combat/ranged.md) 5'
 effects:
-    - effect: Your companion and the target can each gain 2 surges, spend up to 2 Recoveries, and end one condition or effect on them that is ended by a saving throw or that ends at the end of their turn.
+    - effect: Your companion and the target can each gain 2 [surges](../../../../rule/resource/surge.md), spend up to 2 [Recoveries](../../../../rule/health/recoveries.md), and end one [condition](../../../../rule/combat/condition.md) or effect on them that is ended by a [saving throw](../../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../../rule/combat/turn.md).
       name: Effect
 feature_type: ability
 flavor: Your companion builds up courage with a roar, growl, or aggressive display.
 keywords:
     - Companion
 metadata:
-    action_type: Maneuver
+    action_type: '[Maneuver](../../../../rule/combat/turn.md)'
     class: beastheart
     cost: 5 Ferocity
-    distance: Ranged 5
+    distance: '[Ranged](../../../../rule/combat/ranged.md) 5'
     effects:
-        - effect: Your companion and the target can each gain 2 surges, spend up to 2 Recoveries, and end one condition or effect on them that is ended by a saving throw or that ends at the end of their turn.
+        - effect: Your companion and the target can each gain 2 [surges](../../../../rule/resource/surge.md), spend up to 2 [Recoveries](../../../../rule/health/recoveries.md), and end one [condition](../../../../rule/combat/condition.md) or effect on them that is ended by a [saving throw](../../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../../rule/combat/turn.md).
           name: Effect
     flavor: Your companion builds up courage with a roar, growl, or aggressive display.
     keywords:
@@ -55,5 +55,5 @@ metadata:
 name: One Roar and We're Back In the Fight
 target: One ally
 type: feature
-usage: Maneuver
+usage: '[Maneuver](../../../../rule/combat/turn.md)'
 ```

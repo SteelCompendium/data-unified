@@ -1,0 +1,17 @@
+effects:
+    - effect: The weapon improved by your [Sanctified Weapon](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/sanctified-weapon) feature grants a +3 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [rolled damage](scc.v1:mcdm.heroes.v1/rule.damage/rolled-damage) instead of +1.
+feature_type: feature
+metadata:
+    action_type: feature
+    class: conduit
+    content: The weapon improved by your [Sanctified Weapon](scc.v1:mcdm.heroes.v1/feature.conduit.level-1/sanctified-weapon) feature grants a +3 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [rolled damage](scc.v1:mcdm.heroes.v1/rule.damage/rolled-damage) instead of +1.
+    feature_type: feature
+    item_id: improved-sanctified-weapon
+    item_name: Improved Sanctified Weapon
+    level: 4
+    scc:
+        - mcdm.heroes.v1/feature.conduit.level-4/improved-sanctified-weapon
+    subclass: war
+    type: feature/conduit/level-4
+name: Improved Sanctified Weapon
+type: feature

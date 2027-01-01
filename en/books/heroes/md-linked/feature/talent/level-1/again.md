@@ -1,5 +1,7 @@
 ---
 class: talent
+effects:
+    - effect: You have the following ability.
 level: "1"
 name: Again
 scc: mcdm.heroes.v1/feature.talent.level-1/again
@@ -9,7 +11,7 @@ type: feature
 
 You have the following ability.
 
-## Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy"}
+## Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You step back a split second to see if things play out a little differently.*

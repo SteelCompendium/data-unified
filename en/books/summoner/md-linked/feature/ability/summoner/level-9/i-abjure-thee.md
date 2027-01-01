@@ -1,6 +1,7 @@
 ---
 action_type: Main action
 class: summoner
+cost: 11 Essence
 distance: 3 burst
 effects:
     - effect: Each enemy minion in the area is permanently removed from the encounter map. Up to three non-leader or non-solo enemies in the area are removed from the encounter for 1 [round](../../../../rule/combat/combat-round.md).

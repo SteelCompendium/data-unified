@@ -5,7 +5,6 @@ cost_amount: "9"
 cost_resource: essence for one champion
 file_basename: demon-lords-aspect
 file_dpath: monster/champion/summoner/demon/statblock
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 free_strike_damage_type: Corruption
 immunities:
@@ -27,7 +26,7 @@ size: "2"
 source: mcdm.summoner.v1
 speed: 5
 stability: 2
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ---
 
@@ -84,7 +83,6 @@ features:
       icon: ⭐️
       name: Frenzy
       type: feature
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 immunities:
     - Corruption 5
@@ -106,6 +104,6 @@ role: ""
 size: "2"
 speed: 5
 stability: 2
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ```

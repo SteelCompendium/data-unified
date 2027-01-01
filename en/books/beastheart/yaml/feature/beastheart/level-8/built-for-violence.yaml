@@ -1,9 +1,10 @@
 effects:
-    - effect: You and your companion gain a +2 damage bonus to maneuvers that deal damage. When you or your companion pushes a creature, you can vertical push that creature.
+    - effect: You and your companion gain a +2 damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to maneuvers that deal damage. When you or your companion [pushes](scc.v1:mcdm.heroes.v1/movement/forced-movement) a creature, you can vertical [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) that creature.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: You and your companion gain a +2 damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to maneuvers that deal damage. When you or your companion [pushes](scc.v1:mcdm.heroes.v1/movement/forced-movement) a creature, you can vertical [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) that creature.
     feature_type: feature
     item_id: built-for-violence
     item_name: Built for Violence

@@ -1,9 +1,10 @@
 effects:
-    - effect: While the basilisk is rampaging, you and the basilisk have damage immunity 10 as you become nearly impervious living statues.
+    - effect: While the basilisk is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the basilisk have [damage immunity](scc.v1:mcdm.heroes.v1/rule.damage/damage-immunity) 10 as you become nearly impervious living statues.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: While the basilisk is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the basilisk have [damage immunity](scc.v1:mcdm.heroes.v1/rule.damage/damage-immunity) 10 as you become nearly impervious living statues.
     feature_type: feature
     item_id: heart-of-stone
     item_name: Heart of Stone

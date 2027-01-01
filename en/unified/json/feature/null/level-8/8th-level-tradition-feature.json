@@ -1,13 +1,17 @@
 {
   "effects": [
     {
-      "effect": "Your [null tradition](scc.v1:mcdm.heroes.v1/feature.null.level-1/null-tradition) grants you a feature, as shown on the 8th-Level Tradition Features table.\n\n###### 8th-Level Tradition Features Table\n\n| Tradition     | Feature           |\n|---------------|-------------------|\n| Chronokinetic | [Shared Momentum](scc.v1:mcdm.heroes.v1/feature.null.level-8/shared-momentum)   |\n| Cryokinetic   | [Synaptic Triage](scc.v1:mcdm.heroes.v1/feature.null.level-8/synaptic-triage)   |\n| Metakinetic   | [Inertial Dampener](scc.v1:mcdm.heroes.v1/feature.null.level-8/inertial-dampener) |"
+      "effect": "Your [null tradition](scc.v1:mcdm.heroes.v1/feature.null.level-1/null-tradition) grants you a feature, as shown on the 8th-Level Tradition Features table."
+    },
+    {
+      "effect": "###### 8th-Level Tradition Features Table\n\n| Tradition     | Feature           |\n|---------------|-------------------|\n| Chronokinetic | [Shared Momentum](scc.v1:mcdm.heroes.v1/feature.null.level-8/shared-momentum)   |\n| Cryokinetic   | [Synaptic Triage](scc.v1:mcdm.heroes.v1/feature.null.level-8/synaptic-triage)   |\n| Metakinetic   | [Inertial Dampener](scc.v1:mcdm.heroes.v1/feature.null.level-8/inertial-dampener) |"
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "null",
+    "content": "Your [null tradition](scc.v1:mcdm.heroes.v1/feature.null.level-1/null-tradition) grants you a feature, as shown on the 8th-Level Tradition Features table.\n\n###### 8th-Level Tradition Features Table\n\n| Tradition     | Feature           |\n|---------------|-------------------|\n| Chronokinetic | [Shared Momentum](scc.v1:mcdm.heroes.v1/feature.null.level-8/shared-momentum)   |\n| Cryokinetic   | [Synaptic Triage](scc.v1:mcdm.heroes.v1/feature.null.level-8/synaptic-triage)   |\n| Metakinetic   | [Inertial Dampener](scc.v1:mcdm.heroes.v1/feature.null.level-8/inertial-dampener) |",
     "feature_type": "feature",
     "item_id": "8th-level-tradition-feature",
     "item_name": "8th-Level Tradition Feature",

@@ -18,11 +18,11 @@ type: treasure
 
 **Keywords:** Magic
 
-**Item Prerequisite:** Twenty lightning bolts frozen in time
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** Twenty lightning bolts frozen in time
 
-**Project Source:** Texts or lore in the First Language
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in the First Language
 
-**Project Roll Characteristic:** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
 
 **Project Goal:** 300
 

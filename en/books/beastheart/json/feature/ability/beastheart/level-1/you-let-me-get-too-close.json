@@ -1,15 +1,15 @@
 {
   "cost": "5 Ferocity",
-  "distance": "Melee 1",
+  "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
   "effects": [
     {
-      "roll": "Power Roll + Might",
+      "roll": "Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)",
       "tier1": "8 + M damage; M \u003c WEAK [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)",
       "tier2": "12 + M damage; M \u003c AVERAGE [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)",
       "tier3": "16 + M damage; M \u003c STRONG [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)"
     },
     {
-      "effect": "If you grab the target while your companion is adjacent to them, your companion can make a melee free strike against the target.",
+      "effect": "If you grab the target while your companion is [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to them, your companion can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against the target.",
       "name": "Effect"
     }
   ],
@@ -18,15 +18,15 @@
   "keywords": [
     "Beastheart",
     "Charge",
-    "Melee",
-    "Strike",
+    "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+    "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
     "Weapon"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*The wilderness has no concept of fair play.*\n\n| **Beastheart, Charge, Melee, Strike, Weapon** | **Main action** |\n|-----------------------------------------------|----------------:|\n| **📏 Melee 1**                                | **🎯 One creature** |\n\n**Power Roll + Might:**\n\n- **≤11:** 8 + M damage; M \u003c WEAK [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)\n- **12-16:** 12 + M damage; M \u003c AVERAGE [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)\n- **17+:** 16 + M damage; M \u003c STRONG [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)\n\n**Effect:** If you grab the target while your companion is adjacent to them, your companion can make a melee free strike against the target.",
-    "distance": "Melee 1",
+    "content": "*The wilderness has no concept of fair play.*\n\n| **Beastheart, Charge, [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), [Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike), Weapon** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|-----------------------------------------------|----------------:|\n| **📏 [Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1**                                | **🎯 One creature** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 8 + M damage; M \u003c WEAK [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)\n- **12-16:** 12 + M damage; M \u003c AVERAGE [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)\n- **17+:** 16 + M damage; M \u003c STRONG [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)\n\n**Effect:** If you grab the target while your companion is [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to them, your companion can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against the target.",
+    "distance": "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) 1",
     "feature_type": "ability",
     "flavor": "The wilderness has no concept of fair play.",
     "item_id": "you-let-me-get-too-close",
@@ -34,8 +34,8 @@
     "keywords": [
       "Beastheart",
       "Charge",
-      "Melee",
-      "Strike",
+      "[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)",
+      "[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)",
       "Weapon"
     ],
     "level": 1,
@@ -48,5 +48,5 @@
   "name": "You Let Me Get Too Close",
   "target": "One creature",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

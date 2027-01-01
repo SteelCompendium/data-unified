@@ -18,7 +18,7 @@ scc: mcdm.heroes.v1/feature.ability.elementalist.level-1/explosive-assistance
 subclass: fire
 subtype: triggered
 target: Self or one ally
-trigger: The target [force move](scc.v1:mcdm.heroes.v1/movement/forced-movement)s a creature or object.
+trigger: The target [force moves](scc.v1:mcdm.heroes.v1/movement/forced-movement) a creature or object.
 type: ability
 ---
 
@@ -29,7 +29,7 @@ type: ability
 |--------------------------|------------------------:|
 | **📏 [Ranged](scc.v1:mcdm.heroes.v1/rule.combat/ranged) 10**         | **🎯 Self or one ally** |
 
-**Trigger:** The target [force move](scc.v1:mcdm.heroes.v1/movement/forced-movement)s a creature or object. 
+**Trigger:** The target [force moves](scc.v1:mcdm.heroes.v1/movement/forced-movement) a creature or object. 
 
 **Effect:** The [forced movement](scc.v1:mcdm.heroes.v1/movement/forced-movement) [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance) gains a [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) equal to your [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) score.
 

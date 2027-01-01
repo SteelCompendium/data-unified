@@ -35,7 +35,7 @@ features:
         - roll: Power Roll + 2
           tier1: 7 damage
           tier2: 11 damage; [push](../../../movement/forced-movement.md) 1; M < 1 [prone](../../../condition/prone.md)
-          tier3: 14 damage; [push](../../../movement/forced-movement.md) 2; M < 1 [prone](../../../condition/prone.md)
+          tier3: 14 damage; [push](../../../movement/forced-movement.md) 2; M < 2 [prone](../../../condition/prone.md)
       feature_type: ability
       icon: "\U0001F5E1"
       keywords:

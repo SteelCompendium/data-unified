@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: fury
+effects:
+    - effect: 'You gain one skill of your choice. See Skills in Chapter 9: [Tests](../../../chapter/tests.md).'
 feature_type: feature
 file_basename: skill
 file_dpath: feature/fury/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: fury
+    effects:
+        - effect: 'You gain one skill of your choice. See Skills in Chapter 9: [Tests](../../../chapter/tests.md).'
     level: "4"
     name: Skill
     scc: mcdm.heroes.v1/feature.fury.level-4/skill

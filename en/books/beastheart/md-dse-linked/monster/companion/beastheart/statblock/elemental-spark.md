@@ -36,10 +36,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes lightning damage equal to 2 + the spark's Might score.
+        - effect: The target takes lightning damage equal to 2 + the spark's [Might](../../../../rule/character/might.md) score.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: The distance increases to melee 5.
+          effect: The [distance](../../../../rule/combat/distance.md) increases to [melee](../../../../rule/combat/melee.md) 5.
       feature_type: ability
       flavor: An arc of lightning crackles from the spark.
       keywords:
@@ -54,7 +54,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: The first time on a turn that you or the spark deal lightning damage, you gain 1 surge.
+        - effect: The first time on a [turn](../../../../rule/combat/turn.md) that you or the spark deal lightning damage, you gain 1 [surge](../../../../rule/resource/surge.md).
       feature_type: feature
       metadata:
         scc:

@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: You gain one skill of your choice.
 feature_source: summoner
 level: "4"
 name: Skill

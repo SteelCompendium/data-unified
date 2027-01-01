@@ -9,7 +9,7 @@ source: mcdm.heroes.v1
 type: rule
 ---
 
-Armor imbued with an enhancement grants you special benefits while it is worn. Additionally, when your armor receives its 1st-level enhancement, it also grants a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md). A 5th-level enhancement increases the [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) to +12, and a 9th-level enhancement increases it to +21.
+Armor imbued with an [enhancement](../../project/imbue-treasure.md) grants you special benefits while it is worn. Additionally, when your armor receives its 1st-level [enhancement](../../project/imbue-treasure.md), it also grants a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md). A 5th-level [enhancement](../../project/imbue-treasure.md) increases the [Stamina](../health/stamina.md) [bonus](../dice/bonuses-and-penalties.md) to +12, and a 9th-level [enhancement](../../project/imbue-treasure.md) increases it to +21.
 
 > **Clothing as Armor Treasures**
 >
@@ -19,7 +19,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 **[Item Prerequisite](../downtime/item-prerequisite.md):** Varies
 
-**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](enhancement.md)
+**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](../downtime/project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -31,7 +31,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 **Disguise:** You can use a maneuver to cause this armor to take the form of any type of clothing that you have been in the presence of—a noble's dress, a guard's uniform, a cultist's robes, and so forth. The armor loses none of its protective qualities while transformed into other clothing.
 
-**Iridescent:** When you are the sole target of an ability, you can use a free [triggered action](../combat/triggered-action.md) to reveal that the ability was targeting an afterimage of you in the same space as you. The [power roll](../dice/power-roll.md) for the ability is treated as an 11. You can't use this [enhancement](enhancement.md) again until you earn 1 or more [Victories](../resource/victories.md).
+**Iridescent:** When you are the sole target of an ability, you can use a free [triggered action](../combat/triggered-action.md) to reveal that the ability was targeting an afterimage of you in the same space as you. The [power roll](../dice/power-roll.md) for the ability is treated as an 11. You can't use this [enhancement](../../project/imbue-treasure.md) again until you earn 1 or more [Victories](../resource/victories.md).
 
 **Magic Resistance I:** Your [characteristic](../character/characteristic.md) scores are treated as 1 higher (to a maximum of 2) for the purpose of resisting the [potencies](../character/potency.md) of magic abilities.
 
@@ -47,7 +47,7 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 ###### 1st-Level Armor Enhancements Table
 
-| [Enhancement](enhancement.md)          | [Item Prerequisite](../downtime/item-prerequisite.md)                                                                                | [Project Source](../downtime/project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)          | [Item Prerequisite](../downtime/item-prerequisite.md)                                                                                | [Project Source](../downtime/project-source.md) Language |
 |----------------------|--------------------------------------------------------------------------------------------------|-------------------------|
 | Awe                  | A lock of hair from a fey, taken in amicable bargain for Charming or in violence for Threatening | Khelt                   |
 | [Damage Immunity](../damage/damage-immunity.md) I    | Elemental sand left behind when an elemental enters [Orden](../world/orden.md) from Quintessence                      | Zaliac                  |
@@ -62,9 +62,9 @@ Armor imbued with an enhancement grants you special benefits while it is worn. A
 
 ###### 5th-Level Armor Enhancement
 
-**[Item Prerequisite](../downtime/item-prerequisite.md):** Armor with a 1st-level [enhancement](enhancement.md); varies
+**[Item Prerequisite](../downtime/item-prerequisite.md):** Armor with a 1st-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](enhancement.md)
+**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](../downtime/project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -88,7 +88,7 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 **Magic Resistance II:** Your [characteristic](../character/characteristic.md) scores are treated as 2 higher (to a maximum of 3) for the purpose of resisting the [potencies](../character/potency.md) of magic abilities. This benefit replaces Magic Resistance I.
 
-**Phasing II:** When you use the armor's Phasing I [enhancement](enhancement.md), you can move through 3 squares of solid matter per [turn](../combat/turn.md).
+**Phasing II:** When you use the armor's Phasing I [enhancement](../../project/imbue-treasure.md), you can move through 3 squares of solid matter per [turn](../combat/turn.md).
 
 **Psionic Resistance II:** Your [characteristic](../character/characteristic.md) scores are treated as 2 higher (to a maximum of 3) for the purpose of resisting the [potencies](../character/potency.md) of psionic abilities. This benefit replaces Psionic Resistance I.
 
@@ -98,11 +98,11 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 **Shattering:** Whenever an enemy scores a [critical hit](../combat/critical-hit.md) against you, they take 10 sonic damage.
 
-**Tempest II:** When you use the armor's Tempest I [enhancement](enhancement.md), the affected creature takes 8 lightning damage and you [push](../../movement/forced-movement.md) them up to 3 squares.
+**Tempest II:** When you use the armor's Tempest I [enhancement](../../project/imbue-treasure.md), the affected creature takes 8 lightning damage and you [push](../../movement/forced-movement.md) them up to 3 squares.
 
 ###### 5th-Level Armor Enhancements Table
 
-| [Enhancement](enhancement.md)           | [Item Prerequisite](../downtime/item-prerequisite.md)                                                                 | [Project Source](../downtime/project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)           | [Item Prerequisite](../downtime/item-prerequisite.md)                                                                 | [Project Source](../downtime/project-source.md) Language |
 |-----------------------|-----------------------------------------------------------------------------------|-------------------------|
 | Absorption            | A mirror blessed by a priest of a god of magic                                    | The First Language      |
 | [Damage Immunity](../damage/damage-immunity.md) II    | The essence of an elemental who is still alive                                    | Zaliac                  |
@@ -118,9 +118,9 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 ###### 9th-Level Armor Enhancement
 
-**[Item Prerequisite](../downtime/item-prerequisite.md):** Armor with a 5th-level [enhancement](enhancement.md); varies
+**[Item Prerequisite](../downtime/item-prerequisite.md):** Armor with a 5th-level [enhancement](../../project/imbue-treasure.md); varies
 
-**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](enhancement.md)
+**[Project Source](../downtime/project-source.md):** Texts or lore in a language determined by the [enhancement](../../project/imbue-treasure.md)
 
 **[Project Roll](../downtime/project-roll.md) [Characteristic](../character/characteristic.md):** [Might](../character/might.md), [Reason](../character/reason.md), or [Intuition](../character/intuition.md)
 
@@ -134,23 +134,23 @@ You can use an absorbed ability as if you knew it, making [power rolls](../dice/
 
 **Life:** Whenever you would die, you can spend a [Recovery](../health/recoveries.md) to regain [Stamina](../health/stamina.md) instead. If you have no [Recoveries](../health/recoveries.md) to spend, you die.
 
-**Magic Resistance III:** The benefit of the armor's Magic Resistance II [enhancement](enhancement.md) extends to each ally within 3 squares of you.
+**Magic Resistance III:** The benefit of the armor's Magic Resistance II [enhancement](../../project/imbue-treasure.md) extends to each ally within 3 squares of you.
 
 **Phasing III:** Your movement doesn't provoke [opportunity attacks](../combat/opportunity-attack.md), and you can move through the space of any enemy as if they were an ally. You can't end your [turn](../combat/turn.md) in an enemy's space.
 
-**Psionic Resistance III:** The benefit of the armor's Psionic Resistance II [enhancement](enhancement.md) extends to each ally within 3 squares of you.
+**Psionic Resistance III:** The benefit of the armor's Psionic Resistance II [enhancement](../../project/imbue-treasure.md) extends to each ally within 3 squares of you.
 
 **Temporal Flux:** Whenever you move out of a square, you can choose to leave an imprint behind that lasts until the end of the encounter, until your imprint takes 20 or more damage, or until you create a new imprint. The square is occupied by your imprint, and you can share that space with it.
 
 On your [turn](../combat/turn.md), you can [teleport](../../movement/teleport.md) to the imprint's space as a [free maneuver](../combat/free-maneuver.md). When you are targeted by an ability, you can use a free [triggered action](../combat/triggered-action.md) to [teleport](../../movement/teleport.md) to your imprint, and the [power roll](../dice/power-roll.md) for the ability is an automatic tier 1 result.
 
-**Unbending:** You can't be subjected to [forced movement](../../movement/forced-movement.md) unless you choose to be. Effects that ignore [Stability](../character/stability.md) also ignore this [enhancement](enhancement.md).
+**Unbending:** You can't be subjected to [forced movement](../../movement/forced-movement.md) unless you choose to be. Effects that ignore [Stability](../character/stability.md) also ignore this [enhancement](../../project/imbue-treasure.md).
 
 **Dragon Soul II:** While you are [winded](../health/winded.md), your head transforms into a dragon's head and you have the following ability.
 
 ###### 9th-Level Armor Enhancements Table
 
-| [Enhancement](enhancement.md)            | [Item Prerequisite](../downtime/item-prerequisite.md)                                                                                    | [Project Source](../downtime/project-source.md) Language |
+| [Enhancement](../../project/imbue-treasure.md)            | [Item Prerequisite](../downtime/item-prerequisite.md)                                                                                    | [Project Source](../downtime/project-source.md) Language |
 |------------------------|------------------------------------------------------------------------------------------------------|-------------------------|
 | Devil's Bargain        | The wing of an archdevil                                                                             | Anjali                  |
 | Dragon Soul II         | An offering of gems, coins, and art stolen from a dragon's hoard, sacrificed in ritual fire          | Vastariax               |

@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: lightning-lord
 file_dpath: feature/ability/conduit/level-6
-flavor: Lightning [bursts](scc.v1:mcdm.heroes.v1/rule.combat/burst) forth from your body in several directions.
+flavor: Lightning bursts forth from your body in several directions.
 item_id: lightning-lord
 item_name: Lightning Lord
 keywords:
@@ -45,7 +45,7 @@ effects:
     - effect: The targets are [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) one at a time, starting with the target nearest to you, and can be [pushed](scc.v1:mcdm.heroes.v1/movement/forced-movement) into other targets in the same line.
       name: Effect
 feature_type: ability
-flavor: Lightning [bursts](scc.v1:mcdm.heroes.v1/rule.combat/burst) forth from your body in several directions.
+flavor: Lightning bursts forth from your body in several directions.
 keywords:
     - Area
     - Magic
@@ -61,7 +61,7 @@ metadata:
           tier3: 13 lightning damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3
         - effect: The targets are [force moved](scc.v1:mcdm.heroes.v1/movement/forced-movement) one at a time, starting with the target nearest to you, and can be [pushed](scc.v1:mcdm.heroes.v1/movement/forced-movement) into other targets in the same line.
           name: Effect
-    flavor: Lightning [bursts](scc.v1:mcdm.heroes.v1/rule.combat/burst) forth from your body in several directions.
+    flavor: Lightning bursts forth from your body in several directions.
     keywords:
         - Area
         - Magic

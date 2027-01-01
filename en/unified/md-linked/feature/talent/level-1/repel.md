@@ -1,5 +1,7 @@
 ---
 class: talent
+effects:
+    - effect: You have the following ability.
 level: "1"
 name: Repel
 scc: mcdm.heroes.v1/feature.talent.level-1/repel
@@ -9,7 +11,7 @@ type: feature
 
 You have the following ability.
 
-## Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis"}
+## Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis" data-subtype="triggered"}
 
 
 *They aren't going anywhere, but you might!*

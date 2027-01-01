@@ -67,7 +67,7 @@ You can build your culture one aspect at a time, or you can use the following ta
 
 ### Why Build a Culture?
 
-Building a character is about more than adding up your stats, picking skills and abilities, and recording that information on a character sheet. You're building a hero—a main character in a story, be it a one-shot or a heroic campaign. Think about the personality and the past of who you are creating. That's why the game lets you build a culture rather than simply saying, "Pick three skills and a [bonus](../rule/dice/bonuses-and-penalties.md) language." We want players to imagine their heroes as complex and intricate characters.
+Building a character is about more than adding up your stats, picking skills and abilities, and recording that information on a character sheet. You're building a hero—a main character in a story, be it a one-shot or a heroic campaign. Think about the personality and the past of who you are creating. That's why the game lets you build a culture rather than simply saying, "Pick three skills and a bonus language." We want players to imagine their heroes as complex and intricate characters.
 
 ## Careers
 
@@ -93,11 +93,11 @@ Some careers allow you to learn extra languages, chosen from those available in 
 
 #### Renown
 
-Some careers increase your starting [Renown](../rule/resource/renown.md) score (from a base score of 0). See [Renown](../rule/resource/renown.md) in Chapter 13: [Rewards](rewards.md) for more information.
+Some careers increase your starting [Renown](../rule/resource/renown.md) score (from a base score of 0). See [Renown](../rule/resource/renown.md) in Chapter 13: [Rewards](heroes/rewards.md) for more information.
 
 #### Perk
 
-Your career provides you with a specific type of perk—a special feature that lets you customize your character, with a focus outside of combat. See Chapter 7: [Perks](perks.md) for more information.
+Your career provides you with a specific type of perk—a special feature that lets you customize your character, with a focus outside of combat. See Chapter 7: [Perks](heroes/perks.md) for more information.
 
 ### Inciting Incident
 

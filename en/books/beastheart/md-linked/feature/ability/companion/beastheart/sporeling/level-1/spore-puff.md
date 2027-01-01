@@ -4,10 +4,10 @@ class: beastheart
 companion: sporeling
 distance: Melee 1
 effects:
-    - effect: The target takes poison damage equal to 3 + the sporeling's Might score, and the sporeling is invisible to the target until the end of the sporeling's next turn or they deal damage to the target.
+    - effect: The target takes poison damage equal to 3 + the sporeling's [Might](../../../../../../rule/character/might.md) score, and the sporeling is invisible to the target until the end of the sporeling's next [turn](../../../../../../rule/combat/turn.md) or they deal damage to the target.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: If the target has M < STRONG, they are [dazed](../../../../../../condition/dazed.md) until the end of their next turn.
+      effect: If the target has M < STRONG, they are [dazed](../../../../../../condition/dazed.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).
 flavor: The sporeling breathes a cloud of disorienting fumes.
 keywords:
     - Companion
@@ -26,6 +26,6 @@ type: ability
 |------------------------------|-----------------:|
 | **📏 Melee 1**               | **🎯 One enemy** |
 
-**Effect:** The target takes poison damage equal to 3 + the sporeling's Might score, and the sporeling is invisible to the target until the end of the sporeling's next turn or they deal damage to the target.
+**Effect:** The target takes poison damage equal to 3 + the sporeling's [Might](../../../../../../rule/character/might.md) score, and the sporeling is invisible to the target until the end of the sporeling's next [turn](../../../../../../rule/combat/turn.md) or they deal damage to the target.
 
-**Spend 1 Ferocity:** If the target has M < STRONG, they are [dazed](../../../../../../condition/dazed.md) until the end of their next turn.
+**Spend 1 Ferocity:** If the target has M < STRONG, they are [dazed](../../../../../../condition/dazed.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).

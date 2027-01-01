@@ -2,6 +2,8 @@
 action_type: feature
 class: beastheart
 companion: bear
+effects:
+    - effect: You gain a +1 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to your [stability](scc.v1:mcdm.heroes.v1/rule.character/stability).
 feature_type: feature
 file_basename: strong-like-bear
 file_dpath: feature/companion/beastheart/bear/level-1
@@ -16,11 +18,13 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: You gain a +1 bonus to your stability.
+    - effect: You gain a +1 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to your [stability](scc.v1:mcdm.heroes.v1/rule.character/stability).
 feature_type: feature
 metadata:
     class: beastheart
     companion: bear
+    effects:
+        - effect: You gain a +1 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to your [stability](scc.v1:mcdm.heroes.v1/rule.character/stability).
     level: "1"
     name: Strong Like Bear
     scc: mcdm.beastheart.v1/feature.companion.beastheart.bear.level-1/strong-like-bear

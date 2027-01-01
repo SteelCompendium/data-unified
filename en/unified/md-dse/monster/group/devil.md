@@ -53,10 +53,10 @@ Most devils speak Anjal and Caelian, among other languages. The more powerful a 
 >
 > **Components:** An archdevil's wing, archdevil's blood, soul chalk, a wide selection of true names
 >
-> **Project Sources:** Notes in Anjali for the Devil's Bargain armor enhancement or a Hellcharger Helm, notes in Hyrallic for a Mediator's Charm
+> **[Project Sources](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Notes in Anjali for the [Devil's Bargain](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) armor [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) or a [Hellcharger Helm](scc.v1:mcdm.heroes.v1/treasure.1st-echelon.trinket/hellcharger-helm), notes in Hyrallic for a [Mediator's Charm](scc.v1:mcdm.heroes.v1/treasure.2nd-echelon.trinket/mediators-charm)
 >
-> **Titles:** Diabolist, Maestro
+> **Titles:** [Diabolist](scc.v1:mcdm.heroes.v1/title/diabolist), [Maestro](scc.v1:mcdm.heroes.v1/title/maestro)
 >
-> **Treasures:** G'Allios Visiting Card, Thief of Joy
+> **Treasures:** [G'Allios Visiting Card](scc.v1:mcdm.heroes.v1/treasure.3rd-echelon.consumable/gallios-visiting-card), [Thief of Joy](scc.v1:mcdm.heroes.v1/treasure.leveled.other/thief-of-joy)
 >
-> **Wealth:** Each hero can earn 1 wealth in exchange for a small favor
+> **[Wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth):** Each hero can earn 1 [wealth](scc.v1:mcdm.heroes.v1/rule.resource/wealth) in exchange for a small favor

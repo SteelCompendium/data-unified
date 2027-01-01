@@ -8,7 +8,7 @@ effects:
       tier1: Vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 5
       tier2: Vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 7
       tier3: Vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 9
-    - effect: This movement ignores [stability](scc.v1:mcdm.heroes.v1/rule.character/stability). If you [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) into another creature, you resolve damage to both of you as if your [force move](scc.v1:mcdm.heroes.v1/movement/forced-movement)ment had ended, but you keep moving through that creature's space.
+    - effect: This movement ignores [stability](scc.v1:mcdm.heroes.v1/rule.character/stability). If you [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) into another creature, you resolve damage to both of you as if your [force movement](scc.v1:mcdm.heroes.v1/movement/forced-movement) had ended, but you keep moving through that creature's space.
       name: Effect
 flavor: You channel your discipline into momentum that defies gravity.
 keywords:
@@ -38,4 +38,4 @@ type: ability
 - **12-16:** Vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 7
 - **17+:** Vertical [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) 9
 
-**Effect:** This movement ignores [stability](scc.v1:mcdm.heroes.v1/rule.character/stability). If you [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) into another creature, you resolve damage to both of you as if your [force move](scc.v1:mcdm.heroes.v1/movement/forced-movement)ment had ended, but you keep moving through that creature's space.
+**Effect:** This movement ignores [stability](scc.v1:mcdm.heroes.v1/rule.character/stability). If you [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) into another creature, you resolve damage to both of you as if your [force movement](scc.v1:mcdm.heroes.v1/movement/forced-movement) had ended, but you keep moving through that creature's space.

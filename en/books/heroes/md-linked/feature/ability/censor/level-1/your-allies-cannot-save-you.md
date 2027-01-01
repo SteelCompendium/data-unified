@@ -9,7 +9,7 @@ effects:
       tier3: 8 + M holy damage
     - effect: Each enemy [adjacent](../../../../rule/combat/adjacent.md) to the target is [pushed](../../../../movement/forced-movement.md) away from the target up to a number of squares equal to your [Presence](../../../../rule/character/presence.md) score.
       name: Effect
-flavor: Your magic [strike](../../../../rule/combat/strike.md) [turns](../../../../rule/combat/turn.md) your foe's guilt into a burst of holy power.
+flavor: Your magic [strike](../../../../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -27,7 +27,7 @@ type: ability
 ---
 
 
-*Your magic [strike](../../../../rule/combat/strike.md) [turns](../../../../rule/combat/turn.md) your foe's guilt into a burst of holy power.*
+*Your magic [strike](../../../../rule/combat/strike.md) turns your foe's guilt into a burst of holy power.*
 
 | **[Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon**  |               **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|

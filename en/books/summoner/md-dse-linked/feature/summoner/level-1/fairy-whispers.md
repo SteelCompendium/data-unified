@@ -1,6 +1,12 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: 'Whenever you send a minion to perform a task for you outside of combat, they can bring back a rumor from the destination to which you sent them. When the minion returns, make a [Reason](../../../rule/character/reason.md) [test](../../../rule/test/test.md):'
+      tier1: You learn an undoubtedly false common rumor.
+      tier2: You learn a common rumor that is most likely true.
+      tier3: You learn an obscure rumor that could either be true or false.
+    - effect: You gain a [bane](../../../rule/dice/bane.md) on the test for each subsequent rumor you collect either on the same day or in the same location.
 feature_source: circle
 feature_type: feature
 file_basename: fairy-whispers
@@ -17,17 +23,20 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: |-
-        Whenever you send a minion to perform a task for you outside of combat, they can bring back a rumor from the destination to which you sent them. When the minion returns, make a [Reason](../../../rule/character/reason.md) [test](../../../rule/test/test.md):
-
-        - **≤11:** You learn an undoubtedly false common rumor.
-        - **12-16:** You learn a common rumor that is most likely true.
-        - **17+:** You learn an obscure rumor that could either be true or false.
-
-        You gain a [bane](../../../rule/dice/bane.md) on the test for each subsequent rumor you collect either on the same day or in the same location.
+    - effect: 'Whenever you send a minion to perform a task for you outside of combat, they can bring back a rumor from the destination to which you sent them. When the minion returns, make a [Reason](../../../rule/character/reason.md) [test](../../../rule/test/test.md):'
+      tier1: You learn an undoubtedly false common rumor.
+      tier2: You learn a common rumor that is most likely true.
+      tier3: You learn an obscure rumor that could either be true or false.
+    - effect: You gain a [bane](../../../rule/dice/bane.md) on the test for each subsequent rumor you collect either on the same day or in the same location.
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: 'Whenever you send a minion to perform a task for you outside of combat, they can bring back a rumor from the destination to which you sent them. When the minion returns, make a [Reason](../../../rule/character/reason.md) [test](../../../rule/test/test.md):'
+          tier1: You learn an undoubtedly false common rumor.
+          tier2: You learn a common rumor that is most likely true.
+          tier3: You learn an obscure rumor that could either be true or false.
+        - effect: You gain a [bane](../../../rule/dice/bane.md) on the test for each subsequent rumor you collect either on the same day or in the same location.
     feature_source: circle
     level: "1"
     name: Fairy Whispers

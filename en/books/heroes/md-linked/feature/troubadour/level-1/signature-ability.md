@@ -1,5 +1,19 @@
 ---
 class: troubadour
+effects:
+    - effect: Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Witty Banter](../../ability/troubadour/level-1/witty-banter.md).)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You master a range of [heroic abilities](../../../rule/general/heroic-ability.md), all of which cost drama to empower them.
+    - effect: |-
+        ###### 3-Drama Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 drama to use. (*Quick Build:* [Harsh Critic](../../ability/troubadour/level-1/harsh-critic.md).)
+    - effect: |-
+        ###### 5-Drama Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 drama to use. (*Quick Build:* [Dramatic Reversal](../../ability/troubadour/level-1/dramatic-reversal.md).)
 level: "1"
 name: Signature Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-1/signature-ability
@@ -8,7 +22,7 @@ type: feature
 
 Choose one [signature ability](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Witty Banter](../../ability/troubadour/level-1/witty-banter.md).)
 
-## Artful Flourish {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/artful-flourish"}
+## Artful Flourish {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/artful-flourish" data-subtype="signature"}
 
 
 *And they said practicing fencing was a waste!*
@@ -27,7 +41,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Spend 2+ Drama:** You can target one additional creature or object for every 2 drama spent.
 
-## Cutting Sarcasm {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/cutting-sarcasm"}
+## Cutting Sarcasm {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/cutting-sarcasm" data-subtype="signature"}
 
 
 *There you are, radiating your usual charisma.*
@@ -42,7 +56,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 - **12-16:** 5 + P psychic damage; P < AVERAGE, [bleeding](../../../condition/bleeding.md) (save ends)
 - **17+:** 7 + P psychic damage; P < STRONG, [bleeding](../../../condition/bleeding.md) (save ends)
 
-## Instigator {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/instigator"}
+## Instigator {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/instigator" data-subtype="signature"}
 
 
 *I didn't do it! What?*
@@ -59,7 +73,7 @@ Choose one [signature ability](../../../rule/combat/signature-ability.md) from t
 
 **Effect:** The target is [taunted](../../../condition/taunted.md) by you or a willing ally [adjacent](../../../rule/combat/adjacent.md) to you until the end of the target's next [turn](../../../rule/combat/turn.md).
 
-## Witty Banter {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/witty-banter"}
+## Witty Banter {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/witty-banter" data-subtype="signature"}
 
 
 *A lyrical (and physical) jab insults an enemy and inspires an ally.*
@@ -150,9 +164,9 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Agility](../../../rule/character/agility.md) or [Presence](../../../rule/character/presence.md):**
 
-- **≤11:** [Taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)); A < WEAK[, prone](../../../condition/prone.md)
-- **12-16:** [Taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)); A < AVERAGE[, prone](../../../condition/prone.md)
-- **17+:** [Taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)); A < STRONG, [prone and](../../../condition/prone.md) can't stand ([EoT](../../../rule/combat/end-of-turn.md))
+- **≤11:** [Taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)); A < WEAK, [prone](../../../condition/prone.md)
+- **12-16:** [Taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)); A < AVERAGE, [prone](../../../condition/prone.md)
+- **17+:** [Taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)); A < STRONG, [prone](../../../condition/prone.md) and can't stand ([EoT](../../../rule/combat/end-of-turn.md))
 
 ### 5-Drama Ability
 
@@ -182,7 +196,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |-------------|-------------:|
 | **📏 Self** |  **🎯 Self** |
 
-**Effect:** You [turn](../../../rule/combat/turn.md) invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../rule/character/speed.md) and you ignore [difficult terrain](../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
+**Effect:** You turn invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../rule/character/speed.md) and you ignore [difficult terrain](../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
 
 ### Flip the Script {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/flip-the-script" data-cost="5 Drama"}
 
@@ -193,7 +207,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |-----------------|--------------------------------------:|
 | **📏 3 [burst](../../../rule/combat/burst.md)**  | **🎯 Self and each ally in the area** |
 
-**Effect:** Each target can [teleport](../../../movement/teleport.md) up to 5 squares. Any [teleport](../../../movement/teleport.md)ed target who was [slowed](../../../condition/slowed.md) is no longer [slowed](../../../condition/slowed.md).
+**Effect:** Each target can [teleport](../../../movement/teleport.md) up to 5 squares. Any [teleported](../../../movement/teleport.md) target who was [slowed](../../../condition/slowed.md) is no longer [slowed](../../../condition/slowed.md).
 
 ### Method Acting {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/method-acting" data-cost="5 Drama"}
 

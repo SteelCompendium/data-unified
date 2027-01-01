@@ -4,7 +4,7 @@ class: beastheart
 companion: condor
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](../../../../../../condition/weakened.md) while adjacent to the condor until the end of your next turn.
+    - effect: The target takes damage equal to 3 + the condor's [Might](../../../../../../rule/character/might.md) score. Additionally, enemies are [weakened](../../../../../../condition/weakened.md) while [adjacent](../../../../../../rule/combat/adjacent.md) to the condor until the end of your next [turn](../../../../../../rule/combat/turn.md).
       name: Effect
     - cost: Spend 1 Ferocity
       effect: An enemy who would be [weakened](../../../../../../condition/weakened.md) by this ability is [taunted](../../../../../../condition/taunted.md) instead.
@@ -30,7 +30,7 @@ type: ability
 ```ds-feature
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](../../../../../../condition/weakened.md) while adjacent to the condor until the end of your next turn.
+    - effect: The target takes damage equal to 3 + the condor's [Might](../../../../../../rule/character/might.md) score. Additionally, enemies are [weakened](../../../../../../condition/weakened.md) while [adjacent](../../../../../../rule/combat/adjacent.md) to the condor until the end of your next [turn](../../../../../../rule/combat/turn.md).
       name: Effect
     - cost: Spend 1 Ferocity
       effect: An enemy who would be [weakened](../../../../../../condition/weakened.md) by this ability is [taunted](../../../../../../condition/taunted.md) instead.
@@ -46,7 +46,7 @@ metadata:
     companion: condor
     distance: Melee 1
     effects:
-        - effect: The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](../../../../../../condition/weakened.md) while adjacent to the condor until the end of your next turn.
+        - effect: The target takes damage equal to 3 + the condor's [Might](../../../../../../rule/character/might.md) score. Additionally, enemies are [weakened](../../../../../../condition/weakened.md) while [adjacent](../../../../../../rule/combat/adjacent.md) to the condor until the end of your next [turn](../../../../../../rule/combat/turn.md).
           name: Effect
         - cost: Spend 1 Ferocity
           effect: An enemy who would be [weakened](../../../../../../condition/weakened.md) by this ability is [taunted](../../../../../../condition/taunted.md) instead.

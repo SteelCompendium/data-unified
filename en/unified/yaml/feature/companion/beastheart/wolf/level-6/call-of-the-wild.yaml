@@ -1,9 +1,10 @@
 effects:
-    - effect: While the wolf is rampaging, you and the wolf gain a +2 bonus to speed, and creatures within 5 squares can't be hidden or have concealment from you or the wolf.
+    - effect: While the wolf is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the wolf gain a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed), and creatures within 5 squares can't be hidden or have [concealment](scc.v1:mcdm.heroes.v1/rule.combat/concealment) from you or the wolf.
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: While the wolf is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the wolf gain a +2 [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to [speed](scc.v1:mcdm.heroes.v1/rule.character/speed), and creatures within 5 squares can't be hidden or have [concealment](scc.v1:mcdm.heroes.v1/rule.combat/concealment) from you or the wolf.
     feature_type: feature
     item_id: call-of-the-wild
     item_name: Call of the Wild

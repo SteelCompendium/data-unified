@@ -8,7 +8,6 @@ keywords:
     - Abyssal
     - Demon
 might: 2
-movement: —
 name: Ensnarer
 organization: Minion
 presence: -1

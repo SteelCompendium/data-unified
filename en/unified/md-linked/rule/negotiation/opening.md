@@ -6,7 +6,7 @@ type: rule
 
 A negotiation begins when the heroes ask something of an [NPC](../general/npc.md) and the Director deems that the circumstances require a negotiation. Those circumstances always involve the heroes requiring assistance that could change the course of the adventure, and having the [NPC](../general/npc.md) conflicted about working with them. Unlike combat, which can be thrust upon the heroes by violent allies or unexpected circumstances, the heroes must be the ones to willingly start a negotiation. Characters must want something from an [NPC](../general/npc.md). Otherwise they have no reason to negotiate!
 
-The Director can decide that an [NPC](../general/npc.md) who has something the players want could show up at their door and ask if the heroes want to negotiate. But it's always okay for the characters to say, "Not [interest](interest.md)ed," and refuse to do so.
+The Director can decide that an [NPC](../general/npc.md) who has something the players want could show up at their door and ask if the heroes want to negotiate. But it's always okay for the characters to say, "Not interested," and refuse to do so.
 
 ## Stop Combat, Start Negotiation
 

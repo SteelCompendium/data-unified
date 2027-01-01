@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: 'You can interpret diagrams and charts even if you don''t understand the language associated with them. You are considered fluent in all languages for the purpose of understanding the [project source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) for any crafting or [research project](scc.v1:mcdm.heroes.v1/rule.downtime/research-project) (see Chapter 12: [Downtime Projects](scc.v1:mcdm.heroes.v1/chapter/downtime-projects)).'
 feature_type: feature
 file_basename: blessing-of-comprehension
 file_dpath: feature/censor/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: 'You can interpret diagrams and charts even if you don''t understand the language associated with them. You are considered fluent in all languages for the purpose of understanding the [project source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) for any crafting or [research project](scc.v1:mcdm.heroes.v1/rule.downtime/research-project) (see Chapter 12: [Downtime Projects](scc.v1:mcdm.heroes.v1/chapter/downtime-projects)).'
     level: "1"
     name: Blessing of Comprehension
     scc: mcdm.heroes.v1/feature.censor.level-1/blessing-of-comprehension

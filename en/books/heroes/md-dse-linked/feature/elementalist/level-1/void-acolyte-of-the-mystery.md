@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: You use your immersion in the mystery of void magic to expand the reach of that magic better than other mages. The [distance](../../../rule/combat/distance.md) of all your abilities that have the Magic, [Ranged](../../../rule/combat/ranged.md), and Void keywords increases by 2 squares.
 feature_type: feature
 file_basename: void-acolyte-of-the-mystery
 file_dpath: feature/elementalist/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: You use your immersion in the mystery of void magic to expand the reach of that magic better than other mages. The [distance](../../../rule/combat/distance.md) of all your abilities that have the Magic, [Ranged](../../../rule/combat/ranged.md), and Void keywords increases by 2 squares.
     level: "1"
     name: 'Void: Acolyte of the Mystery'
     scc: mcdm.heroes.v1/feature.elementalist.level-1/void-acolyte-of-the-mystery

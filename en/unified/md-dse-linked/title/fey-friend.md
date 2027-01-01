@@ -7,7 +7,7 @@ flavor: Do you enjoy the vintage? Yes, you can understand my tongue now. One doe
 item_id: fey-friend
 item_name: Fey Friend
 name: Fey Friend
-prerequisite: You eat and drink with an elf [monarch](monarch.md) or archfey.
+prerequisite: You eat and drink with an elf monarch or archfey.
 scc: mcdm.heroes.v1/title/fey-friend
 source: mcdm.heroes.v1
 type: title
@@ -15,7 +15,7 @@ type: title
 
 *Do you enjoy the vintage? Yes, you can understand my tongue now. One does not drink at my table and leave unchanged.*
 
-**Prerequisite:** You eat and drink with an elf [monarch](monarch.md) or archfey.
+**Prerequisite:** You eat and drink with an elf monarch or archfey.
 
 **Effect:** You know the Khelt language. Additionally, choose one of the following benefits:
 

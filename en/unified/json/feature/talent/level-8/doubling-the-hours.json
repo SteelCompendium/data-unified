@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "talent",
+    "content": "While you have 5 or more [Victories](scc.v1:mcdm.heroes.v1/rule.resource/victories), you can undertake an additional [respite](scc.v1:mcdm.heroes.v1/rule.resource/respite) activity during a [respite](scc.v1:mcdm.heroes.v1/rule.resource/respite).",
     "feature_type": "feature",
     "item_id": "doubling-the-hours",
     "item_name": "Doubling the Hours",

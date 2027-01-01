@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](repulsive-ward.md).)
 feature_type: feature
 file_basename: talent-ward
 file_dpath: feature/talent/level-1
@@ -15,10 +17,12 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](../../null/level-1/psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](repulsive-ward.md).)
+    - effect: Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](repulsive-ward.md).)
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../../../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](repulsive-ward.md).)
     level: "1"
     name: Talent Ward
     scc: mcdm.heroes.v1/feature.talent.level-1/talent-ward

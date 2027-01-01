@@ -52,7 +52,7 @@ He poked the tip of his boot at the chalk symbol surrounding him on the floor. N
 
 He walked out of the circle. Nothing happened. No one, it seemed, cared.
 
-A few moments later, the door to a small home, little more than a wooden shack, on the outskirts of a small village opened. A well-dressed [devil](scc.v1:mcdm.heroes.v1/ancestry/devil) peeked out and then slowly emerged, stepping onto the dirt road that led through the center of the village. A keep stood atop a hill in the [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
+A few moments later, the door to a small home, little more than a wooden shack, on the outskirts of a small village opened. A well-dressed [devil](scc.v1:mcdm.heroes.v1/ancestry/devil) peeked out and then slowly emerged, stepping onto the dirt road that led through the center of the village. A keep stood atop a hill in the distance.
 
 "Ah," the [devil](scc.v1:mcdm.heroes.v1/ancestry/devil) said.
 

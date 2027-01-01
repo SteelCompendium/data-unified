@@ -1,12 +1,30 @@
 ---
 class: beastheart
+effects:
+    - effect: Your [wild nature](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/wild-nature) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).
+    - effect: |-
+        ##### 9th-Level Guardian Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Prowler Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Punisher Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Spark Abilities
+
+        Choose one of the following abilities.
 level: "9"
 name: 9th-Level Wild Nature Ability
 scc: mcdm.beastheart.v1/feature.beastheart.level-9/9th-level-wild-nature-ability
 type: feature
 ---
 
-Your wild nature grants your choice of one of two heroic abilities.
+Your [wild nature](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/wild-nature) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).
 
 ##### 9th-Level Guardian Abilities
 

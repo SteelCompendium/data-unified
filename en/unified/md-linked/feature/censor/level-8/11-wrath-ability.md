@@ -1,5 +1,7 @@
 ---
 class: censor
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 wrath to use.
 level: "8"
 name: 11-Wrath Ability
 scc: mcdm.heroes.v1/feature.censor.level-8/11-wrath-ability
@@ -62,7 +64,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 ## Your Allies Turn on You! {data-scc="mcdm.heroes.v1/feature.ability.censor.level-8/your-allies-turn-on-you" data-cost="11 Wrath"}
 
 
-*You [turn](../../../rule/combat/turn.md) your enemies' ire to the target.*
+*You turn your enemies' ire to the target.*
 
 | **[Ranged](../../../rule/combat/ranged.md), [Strike](../../../rule/combat/strike.md), Weapon** |               **[Main action](../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|

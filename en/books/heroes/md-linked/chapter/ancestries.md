@@ -27,7 +27,7 @@ This chapter details twelve ancestries for the game:
 
 **[Human](../ancestry/human.md):** [Humans](../ancestry/human.md) are the most numerous people in [Orden](../rule/world/orden.md) and many other fantasy worlds! In *Draw Steel*, [humans](../ancestry/human.md) have all the diversity that our species displays in real life—and they can sense the presence of [supernatural](../rule/general/supernatural.md) energy!
 
-**[Memonek](../ancestry/memonek.md):** Originating on Axiom, the Plane of Uttermost Law, [memonek](../ancestry/memonek.md) are a machine people made of metal, marble, glass, and other inorganic materials. Their bodies are lightweight, making them easier to move and letting them fall at slower [speeds](../rule/character/speed.md).
+**[Memonek](../ancestry/memonek.md):** Originating on Axiom, the Plane of Uttermost Law, [memonek](../ancestry/memonek.md) are a machine people made of metal, marble, glass, and other inorganic materials. Their bodies are lightweight, making them easier to move and letting them fall at slower speeds.
 
 **[Orc](../ancestry/orc.md):** [Orcs](../ancestry/orc.md) have skin in green tones and stand slightly taller and wider than [humans](../ancestry/human.md). A [supernatural](../rule/general/supernatural.md) energy they call "the blood fire" flows through their veins, igniting colorful lines in an [orc's](../ancestry/orc.md) skin during life-or-death battles.
 
@@ -311,7 +311,7 @@ He poked the tip of his boot at the chalk symbol surrounding him on the floor. N
 
 He walked out of the circle. Nothing happened. No one, it seemed, cared.
 
-A few moments later, the door to a small home, little more than a wooden shack, on the outskirts of a small village opened. A well-dressed [devil](../ancestry/devil.md) peeked out and then slowly emerged, stepping onto the dirt road that led through the center of the village. A keep stood atop a hill in the [distance](../rule/combat/distance.md).
+A few moments later, the door to a small home, little more than a wooden shack, on the outskirts of a small village opened. A well-dressed [devil](../ancestry/devil.md) peeked out and then slowly emerged, stepping onto the dirt road that led through the center of the village. A keep stood atop a hill in the distance.
 
 "Ah," the [devil](../ancestry/devil.md) said.
 
@@ -379,7 +379,7 @@ Your innate magic allows you to twist how your words are perceived to get a bett
 
 #### Purchased Devil Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Beast Legs, Impressive Horns.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beast Legs](../feature/trait/devil/beast-legs.md), [Impressive Horns](../feature/trait/devil/impressive-horns.md).)
 
 ##### Barbed Tail {data-scc="mcdm.heroes.v1/feature.trait.devil/barbed-tail" data-cost="1 Point"}
 
@@ -505,7 +505,7 @@ Your hardened scales grant you [damage immunity](../rule/damage/damage-immunity.
 
 #### Purchased Dragon Knight Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](../feature/ability/dragon-knight/dragon-breath.md), Prismatic Scales.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](../feature/trait/dragon-knight/dragon-breath.md), [Prismatic Scales](../feature/trait/dragon-knight/prismatic-scales.md).)
 
 ##### Draconian Guard {data-scc="mcdm.heroes.v1/feature.trait.dragon-knight/draconian-guard" data-cost="1 Point"}
 
@@ -515,7 +515,7 @@ Whenever you or an [adjacent](../rule/combat/adjacent.md) creature takes damage 
 
 You have the following [signature ability](../rule/combat/signature-ability.md).
 
-###### Draconian Pride {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/draconian-pride"}
+###### Draconian Pride {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/draconian-pride" data-subtype="signature"}
 
 *You let loose a mighty roar to shake your foes' spirits.*
 
@@ -533,7 +533,7 @@ You have the following [signature ability](../rule/combat/signature-ability.md).
 
 You have the following [signature ability](../rule/combat/signature-ability.md).
 
-###### Dragon Breath {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/dragon-breath"}
+###### Dragon Breath {data-scc="mcdm.heroes.v1/feature.ability.dragon-knight/dragon-breath" data-subtype="signature"}
 
 *A furious exhalation of energy washes over your foes.*
 
@@ -565,7 +565,7 @@ You possess wings powerful enough to take you airborne. While using your wings t
 
 ## Dwarf {data-scc="mcdm.heroes.v1/ancestry/dwarf"}
 
-Possessed of a strength that belies their [size](../rule/character/size.md), [dwarves](../ancestry/dwarf.md) have flesh infused with stone—a silico-organic hybrid making them physically denser than other humanoids. They enjoy a reputation in [Orden](../rule/world/orden.md) as savvy engineers and technologists thanks to the lore they inherited from their elder siblings, the long-extinct steel [dwarves](../ancestry/dwarf.md).
+Possessed of a strength that belies their size, [dwarves](../ancestry/dwarf.md) have flesh infused with stone—a silico-organic hybrid making them physically denser than other humanoids. They enjoy a reputation in [Orden](../rule/world/orden.md) as savvy engineers and technologists thanks to the lore they inherited from their elder siblings, the long-extinct steel [dwarves](../ancestry/dwarf.md).
 
 [Dwarves](../ancestry/dwarf.md) are the children of the elder god Ord, and a common phrase among [dwarves](../ancestry/dwarf.md) is "Ord made the world"-their way of saying, "What will be, will be." They take great pride in knowing that along with Aan, Eth, and Kul, their god created the mundane world, and many [dwarves](../ancestry/dwarf.md) leave their homes to see the world and seek glory in Ord's name.
 
@@ -677,7 +677,7 @@ You can carve a rune onto your skin with 10 uninterrupted minutes of work, which
 
 **Detection:** Pick a specific type of creature (such as goblins or [humans](../ancestry/human.md)) or object (such as gems or potions). Your rune glows softly when you are within 20 squares of any creature or object of that type, even if you don't have [line of effect](../rule/combat/line-of-effect.md) to the creature or object. You can change the type of creature or object as a maneuver.
 
-**Light:** Your skin sheds light for 10 squares. You can [turn](../rule/combat/turn.md) this light on and off as a maneuver.
+**Light:** Your skin sheds light for 10 squares. You can turn this light on and off as a maneuver.
 
 **Voice:** As a maneuver, you can communicate telepathically with a willing creature you have met before and who is within 1 mile of you. You must know the creature's name, and they must speak and understand a language you know. You and the creature can respond to one another as if having a spoken conversation. You can communicate with a different creature by changing the rune.
 
@@ -685,7 +685,7 @@ You can have one rune active at a time, and can change or remove a rune with 10 
 
 #### Purchased Dwarf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Grounded, Spark Off Your Skin.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Grounded](../feature/trait/dwarf/grounded.md), [Spark Off Your Skin](../feature/trait/dwarf/spark-off-your-skin.md).)
 
 ##### Great Fortitude {data-scc="mcdm.heroes.v1/feature.trait.dwarf/great-fortitude" data-cost="2 Points"}
 
@@ -783,9 +783,9 @@ Llyander turned and marched off. "Come!" they called. The children ran to catch 
 
 "I enjoy the favor of Lord Tear," Llyander said. "We are old friends. With me as your guide, he will treat you well—likely bestow favor upon you! You should be in anticipation of great treasure." They smiled.
 
-The elf stopped suddenly and spun toward them, serious but kindly. They pointed to each of the children in [turn](../rule/combat/turn.md).
+The elf stopped suddenly and spun toward them, serious but kindly. They pointed to each of the children in turn.
 
-"I will instruct you on the proper etiquette, but remember this: Lord Tear will [test](../rule/test/test.md) us. Some [tests](../rule/test/test.md) for you and some for me. The [high elves](../ancestry/high-elf.md) and the [wode elves](../ancestry/wode-elf.md) are but distant cousins. You will hear much that is polite, much that is flattering, but it is all another kind of glamor. It hides deep tensions, recently exacerbated by the treaty with Ajax."
+"I will instruct you on the proper etiquette, but remember this: Lord Tear will test us. Some tests for you and some for me. The [high elves](../ancestry/high-elf.md) and the [wode elves](../ancestry/wode-elf.md) are but distant cousins. You will hear much that is polite, much that is flattering, but it is all another kind of glamor. It hides deep tensions, recently exacerbated by the treaty with Ajax."
 
 The children nodded. The elf, satisfied, marched off and they followed.
 
@@ -801,7 +801,7 @@ You can magically alter your appearance to better blend in with your surrounding
 
 #### Purchased Wode Elf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Swift, Otherworldly Grace.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Swift](../feature/trait/wode-elf/swift.md), [Otherworldly Grace](../feature/trait/wode-elf/otherworldly-grace.md).)
 
 ##### Forest Walk {data-scc="mcdm.heroes.v1/feature.trait.wode-elf/forest-walk" data-cost="1 Point"}
 
@@ -827,7 +827,7 @@ You have [speed](../rule/character/speed.md) 6.
 
 You have the following [signature ability](../rule/combat/signature-ability.md). [Signature abilities](../rule/combat/signature-ability.md) can be used at will.
 
-###### The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends"}
+###### The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends" data-subtype="signature"}
 
 *Thorny vines erupt from every surface and attempt to bind your foe.*
 
@@ -875,7 +875,7 @@ The king tapped the scroll against his lap, seeming to have reached a decision.
 
 Llyander nodded deferentially, silently congratulating the king on his insight.
 
-"Alas, your escort's efforts are for naught." Then the king's face became softer. He held up the heavy scroll. "But this is not nothing," he said. "We made a treaty with Ajax to deliver unto him any artifacts our search teams discover from the ruins of this city. He benefits from this bargain more than we. But this, methinks, will stay with us. It was written by my grandmother's grandmother in the youth of the world, and there are some things which must be denied the Iron [Saint](../rule/world/saint.md), even should they violate the treaty."
+"Alas, your escort's efforts are for naught." Then the king's face became softer. He held up the heavy scroll. "But this is not nothing," he said. "We made a treaty with Ajax to deliver unto him any artifacts our search teams discover from the ruins of this city. He benefits from this bargain more than we. But this, methinks, will stay with us. It was written by my grandmother's grandmother in the youth of the world, and there are some things which must be denied the Iron Saint, even should they violate the treaty."
 
 Llyander turned to the children and smiled brilliantly, eyebrows waggling in a show of glee. Wenna and Credan couldn't help but smile. "Well, you see children?" Llyander said. "We only have *more* to do, not everything to do."
 
@@ -891,7 +891,7 @@ Lord Tear glided down the steps until he was standing, as tall as Llyander, befo
 
 "And smart," Meliora said.
 
-"I'm [surprised](../rule/combat/surprised.md) how kind he is," Jeremy said. "He seems a good king." Llyander chuckled. Wenna noticed. She didn't say anything at first, but eventually she couldn't resist. "What?"
+"I'm surprised how kind he is," Jeremy said. "He seems a good king." Llyander chuckled. Wenna noticed. She didn't say anything at first, but eventually she couldn't resist. "What?"
 
 Llyander raised an eyebrow, then walked in front of the children so that as the [wode elf](../ancestry/wode-elf.md) spoke, their back was to the king.
 
@@ -923,7 +923,7 @@ A magic glamor makes others perceive you as interesting and engaging, granting y
 
 #### Purchased High Elf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* High Senses, Otherworldly Grace.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [High Senses](../feature/trait/high-elf/high-senses.md), [Otherworldly Grace](../feature/trait/high-elf/otherworldly-grace.md).)
 
 ##### Glamor of Terror {data-scc="mcdm.heroes.v1/feature.trait.high-elf/glamor-of-terror" data-cost="2 Points"}
 
@@ -953,9 +953,9 @@ Your mind allows you to maintain your focus in any situation. You can't be made 
 
 In spite of their friendly, outgoing nature, the rare presence of a [hakaan](../ancestry/hakaan.md) in [human](../ancestry/human.md) society is considered a harbinger. An omen of dark times.
 
-Descended from a tribe of giants in upper Vanigar, the original Haka'an tribe made a bargain with Holkatya the Vanigar trickster god. They traded some of their gigantic [size](../rule/character/size.md) and strength for the ability to see the future.
+Descended from a tribe of giants in upper Vanigar, the original Haka'an tribe made a bargain with Holkatya the Vanigar trickster god. They traded some of their gigantic size and strength for the ability to see the future.
 
-But Holkatya betrayed them, and the only future a [hakaan](../ancestry/hakaan.md) is allowed to see is the moment and nature of their own death. These visions are never of some mundane tragedy. No [hakaan](../ancestry/hakaan.md) ever received a vision of [dying](../rule/health/dying.md) from choking on a grape. This Doomsight is always momentous. Always dramatic.
+But Holkatya betrayed them, and the only future a [hakaan](../ancestry/hakaan.md) is allowed to see is the moment and nature of their own death. These visions are never of some mundane tragedy. No [hakaan](../ancestry/hakaan.md) ever received a vision of dying from choking on a grape. This Doomsight is always momentous. Always dramatic.
 
 The Doomsight can happen at any moment. It does not come for all or even most [hakaan](../ancestry/hakaan.md), but when it comes, it is considered an act of overwhelming hubris to ignore it. Trying to escape the Doomsight means a painful, tragic death, and cursing your family to live with shame.
 
@@ -969,9 +969,9 @@ The gate, or door, or whatever it was started to close. With Dazar on the other 
 
 "Embers!" John called out, but the [high elf](../ancestry/high-elf.md) was surrounded. At that moment, a detonation. An explosion of sound that knocked the demons back. And a giant stood before the lumbering egress.
 
-Dust settled on the ground behind the giant, and John realized the thunderclap was the sound of the giant running to them. Air that couldn't get out of the way fast enough, tortured by the pressure of his [speed](../rule/character/speed.md).
+Dust settled on the ground behind the giant, and John realized the thunderclap was the sound of the giant running to them. Air that couldn't get out of the way fast enough, tortured by the pressure of his speed.
 
-The rectangular, toothed egress demon was twelve feet tall at least, the giant almost matching its immense [size](../rule/character/size.md).
+The rectangular, toothed egress demon was twelve feet tall at least, the giant almost matching its immense size.
 
 In the instant before the maw of teeth and eyeballs shut, the giant grabbed each side of the mouth, and pulled. Muscles the size of hounds bulged. Tendons like ship cables stood taught, quivering with strain. "Not today!" the giant shouted. "Not TODAY!!"
 
@@ -1039,11 +1039,11 @@ The giant nodded solemnly. "You are lorewise. My trust in you was well-placed. I
 
 "Many do!" Ardashir said. "I do not. I left the hills of my people long ago to pursue a different path. A path of order and discipline. It is my birthright perhaps."
 
-"He's a [null](../class/null.md)," Embers explained. "They eschew all weapons and [implements](../rule/treasure/implement.md) of war. It is part of their creed, as I understand it."
+"He's a [null](../class/null.md)," Embers explained. "They eschew all weapons and implements of war. It is part of their creed, as I understand it."
 
 "Strength alone might serve," Dazar nodded, "when the strength is such as yours."
 
-Ardashir grinned. "Strength alone is not enough." He assumed a fighting pose, hands clenched, arms in a guarding position before him. "Discipline, training, focus. These are my [implements](../rule/treasure/implement.md)."
+Ardashir grinned. "Strength alone is not enough." He assumed a fighting pose, hands clenched, arms in a guarding position before him. "Discipline, training, focus. These are my implements."
 
 "Well you can't ever be disarmed," John said. "That could be useful." Ardashir's smile was brilliant. "I suffice," he said.
 
@@ -1057,7 +1057,7 @@ Your stature reflects your giant forebears. Your [size](../rule/character/size.m
 
 #### Purchased Hakaan Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Doomsight, Forceful.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Doomsight](../feature/trait/hakaan/doomsight.md), [Forceful](../feature/trait/hakaan/forceful.md).)
 
 ##### All Is a Feather {data-scc="mcdm.heroes.v1/feature.trait.hakaan/all-is-a-feather" data-cost="1 Point"}
 
@@ -1103,7 +1103,7 @@ I was here, teaching this class during the fire of Chaos 373. The fire *leveled 
 
 *Six months* after the Great Fire, your ancestors had rebuilt... everything. I have seen many miracles in my life. Witnessing that feat might be chief among them.
 
-Liches are almost always [humans](../ancestry/human.md). Did you know that? I think I know why. Your lives are so short—almost as soon as you're born, you're thinking about [dying](../rule/health/dying.md), and you refuse to yield.
+Liches are almost always [humans](../ancestry/human.md). Did you know that? I think I know why. Your lives are so short—almost as soon as you're born, you're thinking about dying, and you refuse to yield.
 
 That refusal to yield to death... to *death*... is what drives you, I think. Drives you to leave the world better than you found it. Causes ruined people to rebuild great city.
 
@@ -1135,7 +1135,7 @@ As a maneuver, you can open your awareness to detect [supernatural](../rule/gene
 
 #### Purchased Human Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Perseverance, Staying Power.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Perseverance](../feature/trait/human/perseverance.md), [Staying Power](../feature/trait/human/staying-power.md).)
 
 ##### Can't Take Hold {data-scc="mcdm.heroes.v1/feature.trait.human/cant-take-hold" data-cost="1 Point"}
 
@@ -1193,7 +1193,7 @@ Count Revile shook his head. "Not like this. We are creatures of reason, we of A
 
 "At yourself ? Why? What did you...?"
 
-"John," the [memonek](../ancestry/memonek.md) said, and now it was his turn to whisper. "I was afraid. Afraid of... of being wounded, of failing you, failing my friends. Of [dying](../rule/health/dying.md). And out of that fear came... enormous anger. At myself. Anger that I was so weak so... useless. Anger so... strong, so powerful... I forgot who I was."
+"John," the [memonek](../ancestry/memonek.md) said, and now it was his turn to whisper. "I was afraid. Afraid of... of being wounded, of failing you, failing my friends. Of dying. And out of that fear came... enormous anger. At myself. Anger that I was so weak so... useless. Anger so... strong, so powerful... I forgot who I was."
 
 John chuckled. "That's just..." He smiled broadly. "That's just normal. We all feel that way."
 
@@ -1241,7 +1241,7 @@ Count Revile hefted the starcore. "I have responsibilities to keep. I will retur
 
 John offered his hand. Revile shook it and then held it.
 
-"If there are many like you in this world of gods and sorcery," the noble [memonek](../ancestry/memonek.md) star captain said, "then your [victory](../rule/resource/victories.md) over evil is assured."
+"If there are many like you in this world of gods and sorcery," the noble [memonek](../ancestry/memonek.md) star captain said, "then your victory over evil is assured."
 
 "I don't know about many," John said, extricating his hand. He looked at the [dwarf](../ancestry/dwarf.md), elf, and [hakaan](../ancestry/hakaan.md).
 
@@ -1261,7 +1261,7 @@ Your body is light for a creature of your height. Whenever another creature atte
 
 #### Purchased Memonek Traits
 
-You have 4 ancestry points to spend on the following traits. (*Quick Build:* Lightning Nimbleness, Nonstop.)
+You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](../feature/trait/memonek/lightning-nimbleness.md), [Nonstop](../feature/trait/memonek/nonstop.md).)
 
 ##### I Am Law {data-scc="mcdm.heroes.v1/feature.trait.memonek/i-am-law" data-cost="1 Point"}
 
@@ -1269,11 +1269,11 @@ Your lawful nature and quick reflexes mean you give no quarter to creatures tryi
 
 ##### Keeper of Order {data-scc="mcdm.heroes.v1/feature.trait.memonek/keeper-of-order" data-cost="2 Points"}
 
-Your connection to Axiom, the plane of Uttermost Law, allows you to manage chaos around you. Once per round when you or an [adjacent](../rule/combat/adjacent.md) creature makes a [power roll](../rule/dice/power-roll.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to remove an [edge](../rule/dice/edge.md) or a [bane](../rule/dice/bane.md) on the roll, to [turn](../rule/combat/turn.md) a double [edge](../rule/dice/edge.md) into an [edge](../rule/dice/edge.md), or to [turn](../rule/combat/turn.md) a double [bane](../rule/dice/bane.md) into a [bane](../rule/dice/bane.md).
+Your connection to Axiom, the plane of Uttermost Law, allows you to manage chaos around you. Once per round when you or an [adjacent](../rule/combat/adjacent.md) creature makes a [power roll](../rule/dice/power-roll.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to remove an [edge](../rule/dice/edge.md) or a [bane](../rule/dice/bane.md) on the roll, to turn a double [edge](../rule/dice/edge.md) into an [edge](../rule/dice/edge.md), or to turn a double [bane](../rule/dice/bane.md) into a [bane](../rule/dice/bane.md).
 
 ##### Lightning Nimbleness {data-scc="mcdm.heroes.v1/feature.trait.memonek/lightning-nimbleness" data-cost="2 Points"}
 
-You can push your body to move at incredible [speeds](../rule/character/speed.md). Your [speed](../rule/character/speed.md) is 7.
+You can push your body to move at incredible speeds. Your [speed](../rule/character/speed.md) is 7.
 
 ##### Nonstop {data-scc="mcdm.heroes.v1/feature.trait.memonek/nonstop" data-cost="2 Points"}
 
@@ -1289,11 +1289,11 @@ Your ordered mind can't be caught off guard. You can't be made [surprised](../ru
 
 ##### Useful Emotion {data-scc="mcdm.heroes.v1/feature.trait.memonek/useful-emotion" data-cost="1 Point"}
 
-Velloparatha—the worldsickness—might hinder you, but you know how to [turn](../rule/combat/turn.md) your pain into something your enemies feel. At the start of any combat, you gain 1 [surge](../rule/resource/surge.md).
+Velloparatha—the worldsickness—might hinder you, but you know how to turn your pain into something your enemies feel. At the start of any combat, you gain 1 [surge](../rule/resource/surge.md).
 
 ## Orc {data-scc="mcdm.heroes.v1/ancestry/orc"}
 
-An anger that cannot be hidden. A [fury](../class/fury.md) that drives them in battle. [Orcs](../ancestry/orc.md) are famed throughout the world as consummate warriors—a reputation that the peace—loving [orcs](../ancestry/orc.md) find distasteful.
+An anger that cannot be hidden. A fury that drives them in battle. [Orcs](../ancestry/orc.md) are famed throughout the world as consummate warriors—a reputation that the peace—loving [orcs](../ancestry/orc.md) find distasteful.
 
 The fifth of the speaking peoples, [orcs](../ancestry/orc.md) arrived on [Orden](../rule/world/orden.md) after [humans](../ancestry/human.md) and elves. They made their homes in the borderlands between those two cultures, preferring the natural forests and avoiding the elf-haunted wodes. For generations, this put them directly in the path of [humans](../ancestry/human.md) who cut down the trees and built roads and farms.
 
@@ -1407,9 +1407,9 @@ Khorva shook her head. "[Orcs](../ancestry/orc.md) have no great love for battle
 
 "It's about living with yourself. Sleeping at night."
 
-"Battles do not bring restful sleep," Khorva said. "The opposite, I find." "Battles bring glory! Battles make heroes!" Dazar insisted, and John felt like he learned something about the [dwarf](../ancestry/dwarf.md) in that moment. He could hear that Dazar believed this to be true, and knew it was a lie. It was a [test](../rule/test/test.md).
+"Battles do not bring restful sleep," Khorva said. "The opposite, I find." "Battles bring glory! Battles make heroes!" Dazar insisted, and John felt like he learned something about the [dwarf](../ancestry/dwarf.md) in that moment. He could hear that Dazar believed this to be true, and knew it was a lie. It was a test.
 
-"War makes only one thing. Corpses." Khorva looked down at the high theochron, who nodded. [Test](../rule/test/test.md) passed.
+"War makes only one thing. Corpses." Khorva looked down at the high theochron, who nodded. Test passed.
 
 "And veterans," Sir John said. "Who covet peace." Khorva nodded. Respect. "Aye," she said. She looked at each hero then at John again.
 
@@ -1425,7 +1425,7 @@ Whenever a creature deals damage to you that leaves you [dying](../rule/health/d
 
 #### Purchased Orc Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Glowing [Recovery](../rule/health/recoveries.md), Grounded.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Glowing Recovery](../feature/trait/orc/glowing-recovery.md), [Grounded](../feature/trait/orc/grounded.md).)
 
 ##### Bloodfire Rush {data-scc="mcdm.heroes.v1/feature.trait.orc/bloodfire-rush" data-cost="1 Point"}
 
@@ -1509,7 +1509,7 @@ He looked at his drink, at the expensive clear glass the innkeep had given him b
 
 John took a deep breath and came back to reality. "Well. If we could be picky, we wouldn't need a hero," he said.
 
-The [polder](../ancestry/polder.md) looked at the [high elf](../ancestry/high-elf.md) and nodded, impressed. [Test](../rule/test/test.md) passed. "Okay. Well, if you've already got a candidate, I could get things started. The other half is: We need a good story—short, punchy. Something that'll catch on, needs to be easy to relate to, but bigger than life. A tax. A toll! Bridge toll, classic. An ogre... no, three ogres. Yeah, three is better. Three ogres in Ajax's livery. A lone figure standing against them. See? Easy."
+The [polder](../ancestry/polder.md) looked at the [high elf](../ancestry/high-elf.md) and nodded, impressed. Test passed. "Okay. Well, if you've already got a candidate, I could get things started. The other half is: We need a good story—short, punchy. Something that'll catch on, needs to be easy to relate to, but bigger than life. A tax. A toll! Bridge toll, classic. An ogre... no, three ogres. Yeah, three is better. Three ogres in Ajax's livery. A lone figure standing against them. See? Easy."
 
 "Where are we going to find three ogres?" John asked.
 
@@ -1571,7 +1571,7 @@ The [dragon knight](../ancestry/dragon-knight.md) stared at them for a moment, t
 
 You have the following ability.
 
-###### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld"}
+###### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld" data-subtype="signature"}
 
 *You become an actual shadow.*
 
@@ -1589,11 +1589,11 @@ Your diminutive stature lets you easily get out of—or into—trouble. Your [si
 
 #### Purchased Polder Traits
 
-You have 4 ancestry points to spend on the following traits. (*Quick Build:* Corruption Immunity, Fearless, Graceful Retreat.)
+You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Corruption Immunity](../feature/trait/polder/corruption-immunity.md), [Fearless](../feature/trait/polder/fearless.md), [Graceful Retreat](../feature/trait/polder/graceful-retreat.md).)
 
 ##### Corruption Immunity {data-scc="mcdm.heroes.v1/feature.trait.polder/corruption-immunity" data-cost="1 Point"}
 
-Your innate [shadow](../class/shadow.md) magic grants you resilience against the unnatural. You have corruption immunity equal to your level + 2.
+Your innate shadow magic grants you resilience against the unnatural. You have corruption immunity equal to your level + 2.
 
 ##### Fearless {data-scc="mcdm.heroes.v1/feature.trait.polder/fearless" data-cost="2 Points"}
 
@@ -1605,7 +1605,7 @@ Your small [size](../rule/character/size.md) makes it easier for you to slip awa
 
 ##### Nimblestep {data-scc="mcdm.heroes.v1/feature.trait.polder/nimblestep" data-cost="2 Points"}
 
-A light step serves you well when [speed](../rule/character/speed.md) is of the essence. You ignore the effects of [difficult terrain](../movement/difficult-terrain.md) and can move at full [speed](../rule/character/speed.md) while sneaking.
+A light step serves you well when speed is of the essence. You ignore the effects of [difficult terrain](../movement/difficult-terrain.md) and can move at full [speed](../rule/character/speed.md) while sneaking.
 
 ##### Polder Geist {data-scc="mcdm.heroes.v1/feature.trait.polder/polder-geist" data-cost="1 Point"}
 
@@ -1695,7 +1695,7 @@ Additionally, when your [Stamina](../rule/health/stamina.md) reaches the negativ
 
 #### Purchased Revenant Traits
 
-You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your [size](../rule/character/size.md) is 1S. (*Quick Build:* Bloodless, plus Undead Influence if [size](../rule/character/size.md) 1S.)
+You have 2 ancestry points to spend on the following traits, or 3 ancestry points if your [size](../rule/character/size.md) is 1S. (*Quick Build:* [Bloodless](../feature/trait/revenant/bloodless.md), plus [Undead Influence](../feature/trait/revenant/undead-influence.md) if [size](../rule/character/size.md) 1S.)
 
 ##### Bloodless {data-scc="mcdm.heroes.v1/feature.trait.revenant/bloodless" data-cost="2 Points"}
 
@@ -1721,7 +1721,7 @@ You always know the direction to the exact location of a creature who bears one 
 
 Additionally, you have the following [signature ability](../rule/combat/signature-ability.md). [Signature abilities](../rule/combat/signature-ability.md) can be used at will.
 
-###### Detonate Sigil {data-scc="mcdm.heroes.v1/feature.ability.revenant/detonate-sigil"}
+###### Detonate Sigil {data-scc="mcdm.heroes.v1/feature.ability.revenant/detonate-sigil" data-subtype="signature"}
 
 *A magic sigil you placed on a creature explodes with energy.*
 
@@ -1759,7 +1759,7 @@ Up close, she could see the fine stitching along Lycaon's cheeks and forehead, t
 
 The taxiarch smiled to himself, nodded with respect at the woman's epithets. He placed his foot on a low piece of rubble, once part of the wall of the stone church, and leaned his arm on his knee. He was not dressed as the other war dogs. No black leather for him. He wore a gold breastplate with the embossed head of a ram molded into it, a white cape over his back. Gold greaves and red leather boots and gloves. The other war dogs only had patches of hair but his was long and blond.
 
-He struck a casual, jaunty pose. "Where is your worldship?" he said in a more reasonable voice. "Or came you here in a single-seater *starskimmer*?" At this, the alien's crystal eyes went wide, betraying surprise. "You see?" the taxiarch said, impressed with himself. "I am not a primitive like these peasants, who hounded you because you are alien." He nodded at the folk of the small town watching from the stables some distance away. "I am Ajax's elite. Better than his chosen. I was *made* for [victory](../rule/resource/victories.md)." Indeed, Taxiarch Lycaon looked almost fully [human](../ancestry/human.md). Handsome and fit like a statue from Phaedros, which his model had almost certainly been inspired by. Unless you looked closely, there was no sign he was a product of the body banks. "If you agree to *lead me*  to your vessel, I will let you go free."
+He struck a casual, jaunty pose. "Where is your worldship?" he said in a more reasonable voice. "Or came you here in a single-seater *starskimmer*?" At this, the alien's crystal eyes went wide, betraying surprise. "You see?" the taxiarch said, impressed with himself. "I am not a primitive like these peasants, who hounded you because you are alien." He nodded at the folk of the small town watching from the stables some distance away. "I am Ajax's elite. Better than his chosen. I was *made* for victory." Indeed, Taxiarch Lycaon looked almost fully [human](../ancestry/human.md). Handsome and fit like a statue from Phaedros, which his model had almost certainly been inspired by. Unless you looked closely, there was no sign he was a product of the body banks. "If you agree to *lead me*  to your vessel, I will let you go free."
 
 The alien sighed. "'Blaap blaap blaap,'" she said. "You should hear yourself. Like barking *thrazz*, you sound to me. Who holds your leash I wonder? For surely a microbrain such as you could not command any more than these rabble." She nodded her head at the other twenty or so war dogs.
 
@@ -1825,7 +1825,7 @@ The [time raider's](../ancestry/time-raider.md) right upper hand shot out, as th
 
 John felt his skin tighten as Dazar warded him, and from the sun's shadow cast by Taxiarch Lycaon the [polder](../ancestry/polder.md) Jackson Bootblack emerged, a rapier in each hand, and no one saw him move from where he'd been a moment before.
 
-The [hakaan](../ancestry/hakaan.md) [burst](../rule/combat/burst.md) into action and sped past him like a blur.
+The [hakaan](../ancestry/hakaan.md) burst into action and sped past him like a blur.
 
 At the same instant, a call—a horn. From directly behind John a blast of sound like a chord played by a dozen trumpets, and hope sang in his heart—the clarion call of the last Storm Knight!
 
@@ -1843,7 +1843,7 @@ Your mind is a formidable layer of defense. You have psychic immunity equal to y
 
 #### Purchased Time Raider Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Beyondsight, Psionic Gift with [Psionic Bolt](../feature/ability/time-raider/psionic-bolt.md).)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Beyondsight](../feature/trait/time-raider/beyondsight.md), [Psionic Gift](../feature/trait/time-raider/psionic-gift.md) with [Psionic Bolt](../feature/ability/time-raider/psionic-bolt.md).)
 
 ##### Beyondsight {data-scc="mcdm.heroes.v1/feature.trait.time-raider/beyondsight" data-cost="1 Point"}
 
@@ -1865,7 +1865,7 @@ Your multiple arms let you take on multiple tasks at the same time. Whenever you
 
 Choose one [signature ability](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will.
 
-###### Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam"}
+###### Concussive Slam {data-scc="mcdm.heroes.v1/feature.ability.time-raider/concussive-slam" data-subtype="signature"}
 
 *You slam an invisible force down upon the target.*
 
@@ -1879,7 +1879,7 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + R, I, or P damage; [push](../movement/forced-movement.md) 1
 - **17+:** 7 + R, I, or P damage; [push](../movement/forced-movement.md) 2; M < STRONG, [prone](../condition/prone.md)
 
-###### Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt"}
+###### Psionic Bolt {data-scc="mcdm.heroes.v1/feature.ability.time-raider/psionic-bolt" data-subtype="signature"}
 
 *You shoot forth a purple beam of psychic force that moves your target.*
 
@@ -1893,9 +1893,9 @@ Choose one [signature ability](../rule/combat/signature-ability.md) from the fol
 - **12-16:** 5 + R, I, or P psychic damage; [slide](../movement/forced-movement.md) 2
 - **17+:** 7 + R, I, or P psychic damage; [slide](../movement/forced-movement.md) 3
 
-###### Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration"}
+###### Minor Acceleration {data-scc="mcdm.heroes.v1/feature.ability.time-raider/minor-acceleration" data-subtype="signature"}
 
-*You fill yourself or an ally with a burst of [speed](../rule/character/speed.md).*
+*You fill yourself or an ally with a burst of speed.*
 
 | **Psionic, [Melee](../rule/combat/melee.md)** | Maneuver               |
 |-------------------|------------------------|

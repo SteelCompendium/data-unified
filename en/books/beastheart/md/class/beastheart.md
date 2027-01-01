@@ -1,5 +1,5 @@
 ---
-average_potency: Might - 1
+average_potency: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might) - 1'
 flavor: A beastheart never fights alone! You travel with a ferocious beast by your side—no trained pet, but an untamed creature such as a wolf, a basilisk, or even a young dragon. Bound to you by a primordial connection, your companion honors your wishes just as you are guided by their instincts. But beware! As battle rages on, your companion may succumb to a blood-soaked rampage, lashing out at enemies and friends alike.
 name: Beastheart
 primary_characteristics:
@@ -8,39 +8,39 @@ primary_characteristics:
 recoveries: 12
 scc: mcdm.beastheart.v1/class/beastheart
 skills:
-    - You gain the [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals) skill. Then choose any two skills from the exploration or intrigue skill groups. (*Quick Build:* [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals), [Navigate](scc.v1:mcdm.heroes.v1/skill.exploration/navigate), [Track](scc.v1:mcdm.heroes.v1/skill.intrigue/track).)
+    - You gain the [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals) skill. Then choose any two skills from the [exploration](scc.v1:mcdm.heroes.v1/skill.group/exploration) or [intrigue](scc.v1:mcdm.heroes.v1/skill.group/intrigue) skill groups. (*Quick Build:* [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals), [Navigate](scc.v1:mcdm.heroes.v1/skill.exploration/navigate), [Track](scc.v1:mcdm.heroes.v1/skill.intrigue/track).)
 stamina_per_level: 12
 starting_stamina: 21
-strong_potency: Might
+strong_potency: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might)'
 type: class
-weak_potency: Might - 2
+weak_potency: '[Might](scc.v1:mcdm.heroes.v1/rule.character/might) - 2'
 ---
 
-A beastheart never fights alone! You travel with a ferocious beast by your side—no trained pet, but an untamed creature such as a [wolf](scc.v1:mcdm.beastheart.v1/monster.companion.beastheart.statblock/wolf), a [basilisk](scc.v1:mcdm.beastheart.v1/monster.companion.beastheart.statblock/basilisk), or even a young dragon. Bound to you by a primordial connection, your companion honors your wishes just as you are guided by their instincts. But beware! As battle rages on, your companion may succumb to a blood-soaked rampage, lashing out at enemies and friends alike.
+A [beastheart](scc.v1:mcdm.beastheart.v1/class/beastheart) never fights alone! You travel with a ferocious beast by your side—no trained pet, but an untamed creature such as a [wolf](scc.v1:mcdm.beastheart.v1/monster.companion.beastheart.statblock/wolf), a [basilisk](scc.v1:mcdm.beastheart.v1/monster.companion.beastheart.statblock/basilisk), or even a young dragon. Bound to you by a primordial connection, your [companion](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/companion) honors your wishes just as you are guided by their instincts. But beware! As battle rages on, your companion may succumb to a blood-soaked [rampage](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), lashing out at enemies and friends alike.
 
-As a beastheart, you face the world's dangers alongside your wild companion. With your combined might, you rush into the thick of combat to challenge enemy champions or prowl around the outskirts to pick off vulnerable foes.
+As a [beastheart](scc.v1:mcdm.beastheart.v1/class/beastheart), you face the world's dangers alongside your wild companion. With your combined might, you rush into the thick of combat to challenge enemy champions or prowl around the outskirts to pick off vulnerable foes.
 
 ### Basics
 
-**Starting Characteristics:** You start with a Might of 2 and an Intuition of 2, and can choose one of the following arrays for your other characteristic scores:
+**Starting [Characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** You start with a [Might](scc.v1:mcdm.heroes.v1/rule.character/might) of 2 and an [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) of 2, and can choose one of the following arrays for your other [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores:
 
 - 2, -1, -1
 - 1, 1, -1
 - 1, 0, 0
 
-**Weak Potency:** Might - 2
+**Weak [Potency](scc.v1:mcdm.heroes.v1/rule.character/potency):** [Might](scc.v1:mcdm.heroes.v1/rule.character/might) - 2
 
-**Average Potency:** Might - 1
+**Average [Potency](scc.v1:mcdm.heroes.v1/rule.character/potency):** [Might](scc.v1:mcdm.heroes.v1/rule.character/might) - 1
 
-**Strong Potency:** Might
+**Strong [Potency](scc.v1:mcdm.heroes.v1/rule.character/potency):** [Might](scc.v1:mcdm.heroes.v1/rule.character/might)
 
-**Starting Stamina at 1st Level:** 21
+**Starting [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) at 1st Level:** 21
 
-**Stamina Gained at 2nd and Higher Levels:** 12
+**[Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) Gained at 2nd and Higher Levels:** 12
 
-**Recoveries:** 12
+**[Recoveries](scc.v1:mcdm.heroes.v1/rule.health/recoveries):** 12
 
-**Skills:** You gain the [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals) skill. Then choose any two skills from the exploration or intrigue skill groups. (*Quick Build:* [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals), [Navigate](scc.v1:mcdm.heroes.v1/skill.exploration/navigate), [Track](scc.v1:mcdm.heroes.v1/skill.intrigue/track).)
+**Skills:** You gain the [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals) skill. Then choose any two skills from the [exploration](scc.v1:mcdm.heroes.v1/skill.group/exploration) or [intrigue](scc.v1:mcdm.heroes.v1/skill.group/intrigue) skill groups. (*Quick Build:* [Animal Handling](scc.v1:mcdm.heroes.v1/skill.interpersonal/handle-animals), [Navigate](scc.v1:mcdm.heroes.v1/skill.exploration/navigate), [Track](scc.v1:mcdm.heroes.v1/skill.intrigue/track).)
 
 ###### Beastheart Advancement Table
 
@@ -59,7 +59,7 @@ As a beastheart, you face the world's dangers alongside your wild companion. Wit
 
 ### Draw Steel Master Classes
 
-The Beastheart is an example of a master class in *Draw Steel*. Master classes are intended for players who are familiar with the game and have played a few sessions. They aren't recommended for first time players—you need to know the rules before we start breaking them on you!
+The [Beastheart](scc.v1:mcdm.beastheart.v1/class/beastheart) is an example of a master class in *Draw Steel*. Master classes are intended for players who are familiar with the game and have played a few sessions. They aren't recommended for first time players—you need to know the rules before we start breaking them on you!
 
 If you're new to *Draw Steel*, we recommend checking out *[The Delian Tomb](https://shop.mcdmproductions.com/products/the-delian-tomb-pdf)* starter adventure, which includes a step-by-step tutorial on how to play the game and breaks down all the working parts of a hero. Save Broadhurst first, then hurry back here!
 

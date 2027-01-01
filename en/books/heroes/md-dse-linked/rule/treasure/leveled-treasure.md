@@ -9,7 +9,7 @@ source: mcdm.heroes.v1
 type: rule
 ---
 
-Like [trinkets](trinket.md), leveled treasures can be used at will without a reduction in [potency](../character/potency.md). However, leveled treasures tap into their wielder's will in a way that [trinkets](trinket.md) don't, becoming more powerful and increasing their capabilities as you gain new levels.
+Like [trinkets](trinket.md), leveled treasures can be used at will without a reduction in potency. However, leveled treasures tap into their wielder's will in a way that [trinkets](trinket.md) don't, becoming more powerful and increasing their capabilities as you gain new levels.
 
 #### Leveled Benefits
 

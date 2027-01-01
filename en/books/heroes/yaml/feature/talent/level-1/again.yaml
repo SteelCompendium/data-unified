@@ -35,6 +35,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: talent
+    content: You have the following ability.
     feature_type: feature
     item_id: again
     item_name: Again

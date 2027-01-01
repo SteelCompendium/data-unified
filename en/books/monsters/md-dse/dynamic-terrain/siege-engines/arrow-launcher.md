@@ -23,7 +23,7 @@ features:
           name: Effect
       icon: "\U0001F533"
       keywords:
-        - '- Area'
+        - Area
         - Ranged
         - Weapon
       name: Arrow Storm
@@ -151,7 +151,7 @@ features:
           name: Effect
       icon: "\U0001F533"
       keywords:
-        - '- Area'
+        - Area
         - Ranged
         - Weapon
       name: Arrow Storm

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: You gain a +1 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [rolled damage](../../../rule/damage/rolled-damage.md) with magic abilities.
 feature_type: feature
 file_basename: enchantment-of-destruction
 file_dpath: feature/elementalist/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: You gain a +1 [bonus](../../../rule/dice/bonuses-and-penalties.md) to [rolled damage](../../../rule/damage/rolled-damage.md) with magic abilities.
     level: "1"
     name: Enchantment of Destruction
     scc: mcdm.heroes.v1/feature.elementalist.level-1/enchantment-of-destruction

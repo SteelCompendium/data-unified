@@ -1,5 +1,6 @@
 {
   "ability": {
+    "cost": "1+ Essence",
     "distance": "Summoner's Range",
     "effects": [
       {
@@ -28,7 +29,7 @@
       "feature_type": "ability",
       "flavor": "My power is yours, and yours, mine. I summon thee.",
       "item_id": "call-forth",
-      "item_name": "Call Forth (1+ Essence)",
+      "item_name": "Call Forth",
       "keywords": [
         "Magic",
         "Ranged"
@@ -36,7 +37,7 @@
       "target": "Self",
       "type": "feature/ability/common"
     },
-    "name": "Call Forth (1+ Essence)",
+    "name": "Call Forth",
     "target": "Self",
     "type": "feature",
     "usage": "Main action"
@@ -50,6 +51,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "summoner",
+    "content": "You have the following ability.",
     "feature_source": "summoner",
     "feature_type": "feature",
     "item_id": "call-forth",

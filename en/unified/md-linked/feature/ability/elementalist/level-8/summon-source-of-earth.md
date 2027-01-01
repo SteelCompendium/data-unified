@@ -8,7 +8,7 @@ effects:
     - effect: The source starts an encounter at full [Stamina](../../../../rule/health/stamina.md), but maintains their current [Stamina](../../../../rule/health/stamina.md) throughout the encounter, even if they are dismissed and you use this ability again. They can't regain [Stamina](../../../../rule/health/stamina.md) during the encounter. When the source's [Stamina](../../../../rule/health/stamina.md) is reduced to 0, you can't use this ability again until you earn 1 or more [Victories](../../../../rule/resource/victories.md).
     - effect: The source takes another [turn](../../../../rule/combat/turn.md). They are dismissed at the start of your next [turn](../../../../rule/combat/turn.md).
       name: Persistent 2
-flavor: The ground rumbles as an elemental [bursts](../../../../rule/combat/burst.md) forth, ready to serve.
+flavor: The ground rumbles as an elemental bursts forth, ready to serve.
 keywords:
     - Earth
     - Magic
@@ -22,7 +22,7 @@ type: ability
 ---
 
 
-*The ground rumbles as an elemental [bursts](../../../../rule/combat/burst.md) forth, ready to serve.*
+*The ground rumbles as an elemental bursts forth, ready to serve.*
 
 | **Earth, Magic, [Ranged](../../../../rule/combat/ranged.md)** | **[Main action](../../../../rule/combat/turn.md)** |
 |--------------------------|----------------:|

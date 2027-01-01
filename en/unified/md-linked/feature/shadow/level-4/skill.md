@@ -1,5 +1,7 @@
 ---
 class: shadow
+effects:
+    - effect: 'You gain one skill of your choice. See Skills in Chapter 9: [Tests](../../../chapter/tests.md).'
 level: "4"
 name: Skill
 scc: mcdm.heroes.v1/feature.shadow.level-4/skill

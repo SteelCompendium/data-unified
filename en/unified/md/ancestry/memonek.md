@@ -40,7 +40,7 @@ Count Revile shook his head. "Not like this. We are creatures of reason, we of A
 
 "At yourself ? Why? What did you...?"
 
-"John," the [memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) said, and now it was his turn to whisper. "I was afraid. Afraid of... of being wounded, of failing you, failing my friends. Of [dying](scc.v1:mcdm.heroes.v1/rule.health/dying). And out of that fear came... enormous anger. At myself. Anger that I was so weak so... useless. Anger so... strong, so powerful... I forgot who I was."
+"John," the [memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) said, and now it was his turn to whisper. "I was afraid. Afraid of... of being wounded, of failing you, failing my friends. Of dying. And out of that fear came... enormous anger. At myself. Anger that I was so weak so... useless. Anger so... strong, so powerful... I forgot who I was."
 
 John chuckled. "That's just..." He smiled broadly. "That's just normal. We all feel that way."
 
@@ -88,7 +88,7 @@ Count Revile hefted the starcore. "I have responsibilities to keep. I will retur
 
 John offered his hand. Revile shook it and then held it.
 
-"If there are many like you in this world of gods and sorcery," the noble [memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) star captain said, "then your [victory](scc.v1:mcdm.heroes.v1/rule.resource/victories) over evil is assured."
+"If there are many like you in this world of gods and sorcery," the noble [memonek](scc.v1:mcdm.heroes.v1/ancestry/memonek) star captain said, "then your victory over evil is assured."
 
 "I don't know about many," John said, extricating his hand. He looked at the [dwarf](scc.v1:mcdm.heroes.v1/ancestry/dwarf), elf, and [hakaan](scc.v1:mcdm.heroes.v1/ancestry/hakaan).
 

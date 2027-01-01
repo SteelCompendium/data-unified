@@ -1,12 +1,16 @@
 ---
+equipment_text: You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md)—which become devastating natural weapons as your ferocity grows.
 flavor: With this stormwight kit, you channel your primordial ferocity into the form of a bear, becoming large, durable, and imposing. Boren are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
 kit_type: Martial
+melee_damage_bonus: +0/+0/+4
 name: Boren
 scc: mcdm.heroes.v1/kit/boren
+stability_bonus: "+2"
+stamina_bonus: +9 per [echelon](../rule/general/echelon.md)
 type: kit
 ---
 
-With this stormwight kit, you channel your [primordial ferocity](../feature/fury/level-10/primordial-ferocity.md) into the form of a bear, becoming large, durable, and imposing. [Boren](boren.md) are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
+With this stormwight kit, you channel your primordial ferocity into the form of a bear, becoming large, durable, and imposing. [Boren](boren.md) are tied to the craggy, rocky north, and this aspect is associated with the blizzard's bitter cold.
 
 ## Aspect Benefits {data-scc="mcdm.heroes.v1/feature.fury.boren/aspect-benefits"}
 
@@ -32,7 +36,7 @@ Your primordial [damage type](../rule/damage/damage-type.md) is cold.
 
 ## Signature Ability
 
-### Bear Claws {data-scc="mcdm.heroes.v1/feature.ability.boren/bear-claws"}
+### Bear Claws {data-scc="mcdm.heroes.v1/feature.ability.boren/bear-claws" data-subtype="signature"}
 
 *Attacks with your sharp and deadly claws grab the weak.*
 

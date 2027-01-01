@@ -10,7 +10,6 @@ keywords:
     - Rival
 level: 10
 might: 0
-movement: —
 name: Rival Summoner
 organization: Elite
 presence: 3

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: Your [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) and [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) scores each increase to 3.
 feature_type: feature
 file_basename: characteristic-increase
 file_dpath: feature/null/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: Your [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility) and [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) scores each increase to 3.
     level: "4"
     name: Characteristic Increase
     scc: mcdm.heroes.v1/feature.null.level-4/characteristic-increase

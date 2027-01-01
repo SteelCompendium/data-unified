@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "You and your companion have damage immunity 10 to cold, fire, lightning, and sonic damage."
+      "effect": "You and your companion have [damage immunity](scc.v1:mcdm.heroes.v1/rule.damage/damage-immunity) 10 to cold, fire, lightning, and sonic damage."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "You and your companion have [damage immunity](scc.v1:mcdm.heroes.v1/rule.damage/damage-immunity) 10 to cold, fire, lightning, and sonic damage.",
     "feature_type": "feature",
     "item_id": "nature-will-not-harm-us",
     "item_name": "Nature Will Not Harm Us",

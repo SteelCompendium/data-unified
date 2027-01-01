@@ -1,5 +1,15 @@
 ---
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](troubadour-class-act.md) grants you a [triggered action](../../../rule/combat/triggered-action.md), as shown on the Class Act [Triggered Actions](../../../rule/combat/triggered-action.md) table.
+    - effect: |-
+        ###### Class Act Triggered Action Table
+
+        | Class Act | [Triggered Action](../../../rule/combat/triggered-action.md)       |
+        |-----------|------------------------|
+        | Auteur    | [Turnabout Is Fair Play](../../ability/troubadour/level-1/turnabout-is-fair-play.md) |
+        | Duelist   | [Riposte](../../ability/troubadour/level-1/riposte.md)                |
+        | Virtuoso  | [Harmonize](../../ability/troubadour/level-1/harmonize.md)              |
 level: "1"
 name: Class Act Triggered Action
 scc: mcdm.heroes.v1/feature.troubadour.level-1/class-act-triggered-action
@@ -16,7 +26,7 @@ Your [troubadour class act](troubadour-class-act.md) grants you a [triggered act
 | Duelist   | [Riposte](../../ability/troubadour/level-1/riposte.md)                |
 | Virtuoso  | [Harmonize](../../ability/troubadour/level-1/harmonize.md)              |
 
-### Harmonize {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/harmonize" data-cost="3 Drama" data-subclass="virtuoso"}
+### Harmonize {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/harmonize" data-cost="3 Drama" data-subclass="virtuoso" data-subtype="triggered"}
 
 
 *Give the chorus a little punch.*
@@ -31,7 +41,7 @@ Your [troubadour class act](troubadour-class-act.md) grants you a [triggered act
 
 **Spend 1+ Drama:** You can trigger this ability when a target uses an ability that has a [Heroic Resource](../../../rule/resource/heroic-resource.md) cost of 3 + each additional drama spent.
 
-### Riposte {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/riposte" data-subclass="duelist"}
+### Riposte {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/riposte" data-subclass="duelist" data-subtype="triggered"}
 
 
 *"I'd have brought treats had I known I'd be fighting a dog."*
@@ -44,7 +54,7 @@ Your [troubadour class act](troubadour-class-act.md) grants you a [triggered act
 
 **Effect:** The target makes a [free strike](../../common/main-actions/free-strike.md) against the creature who made the triggering strike.
 
-### Turnabout Is Fair Play {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/turnabout-is-fair-play" data-subclass="auteur"}
+### Turnabout Is Fair Play {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-1/turnabout-is-fair-play" data-subclass="auteur" data-subtype="triggered"}
 
 
 *All's fair in love and whatever.*

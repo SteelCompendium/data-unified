@@ -1,7 +1,6 @@
 effects:
+    - effect: Your circle grants you a feature as shown on the 8th-Level Summoner Circle Features table.
     - effect: |-
-        Your circle grants you a feature as shown on the 8th-Level Summoner Circle Features table.
-
         ###### 8th-Level Summoner Circle Features
 
         | Circle | Feature |
@@ -14,6 +13,17 @@ feature_type: feature
 metadata:
     action_type: feature
     class: summoner
+    content: |-
+        Your circle grants you a feature as shown on the 8th-Level Summoner Circle Features table.
+
+        ###### 8th-Level Summoner Circle Features
+
+        | Circle | Feature |
+        |--------|---------|
+        | Blight | Abyssal Evolution |
+        | Graves | Kill the Pain |
+        | Spring | Celestial Grace |
+        | Storms | Control the Elements |
     feature_source: circle
     feature_type: feature
     item_id: 8th-level-circle-feature

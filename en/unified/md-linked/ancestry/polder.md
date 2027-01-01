@@ -66,7 +66,7 @@ He looked at his drink, at the expensive clear glass the innkeep had given him b
 
 John took a deep breath and came back to reality. "Well. If we could be picky, we wouldn't need a hero," he said.
 
-The [polder](polder.md) looked at the [high elf](high-elf.md) and nodded, impressed. [Test](../rule/test/test.md) passed. "Okay. Well, if you've already got a candidate, I could get things started. The other half is: We need a good story—short, punchy. Something that'll catch on, needs to be easy to relate to, but bigger than life. A tax. A toll! Bridge toll, classic. An ogre... no, three ogres. Yeah, three is better. Three ogres in Ajax's livery. A lone figure standing against them. See? Easy."
+The [polder](polder.md) looked at the [high elf](high-elf.md) and nodded, impressed. Test passed. "Okay. Well, if you've already got a candidate, I could get things started. The other half is: We need a good story—short, punchy. Something that'll catch on, needs to be easy to relate to, but bigger than life. A tax. A toll! Bridge toll, classic. An ogre... no, three ogres. Yeah, three is better. Three ogres in Ajax's livery. A lone figure standing against them. See? Easy."
 
 "Where are we going to find three ogres?" John asked.
 
@@ -128,7 +128,7 @@ The [dragon knight](dragon-knight.md) stared at them for a moment, then turned b
 
 You have the following ability.
 
-##### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld"}
+##### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld" data-subtype="signature"}
 
 *You become an actual shadow.*
 
@@ -146,11 +146,11 @@ Your diminutive stature lets you easily get out of—or into—trouble. Your [si
 
 ### Purchased Polder Traits
 
-You have 4 ancestry points to spend on the following traits. (*Quick Build:* Corruption Immunity, Fearless, Graceful Retreat.)
+You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Corruption Immunity](../feature/trait/polder/corruption-immunity.md), [Fearless](../feature/trait/polder/fearless.md), [Graceful Retreat](../feature/trait/polder/graceful-retreat.md).)
 
 #### Corruption Immunity {data-scc="mcdm.heroes.v1/feature.trait.polder/corruption-immunity" data-cost="1 Point"}
 
-Your innate [shadow](../class/shadow.md) magic grants you resilience against the unnatural. You have corruption immunity equal to your level + 2.
+Your innate shadow magic grants you resilience against the unnatural. You have corruption immunity equal to your level + 2.
 
 #### Fearless {data-scc="mcdm.heroes.v1/feature.trait.polder/fearless" data-cost="2 Points"}
 
@@ -162,7 +162,7 @@ Your small [size](../rule/character/size.md) makes it easier for you to slip awa
 
 #### Nimblestep {data-scc="mcdm.heroes.v1/feature.trait.polder/nimblestep" data-cost="2 Points"}
 
-A light step serves you well when [speed](../rule/character/speed.md) is of the essence. You ignore the effects of [difficult terrain](../movement/difficult-terrain.md) and can move at full [speed](../rule/character/speed.md) while sneaking.
+A light step serves you well when speed is of the essence. You ignore the effects of [difficult terrain](../movement/difficult-terrain.md) and can move at full [speed](../rule/character/speed.md) while sneaking.
 
 #### Polder Geist {data-scc="mcdm.heroes.v1/feature.trait.polder/polder-geist" data-cost="1 Point"}
 

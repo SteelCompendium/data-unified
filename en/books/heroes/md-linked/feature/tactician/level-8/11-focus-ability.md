@@ -1,5 +1,7 @@
 ---
 class: tactician
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 11 focus to use.
 level: "8"
 name: 11-Focus Ability
 scc: mcdm.heroes.v1/feature.tactician.level-8/11-focus-ability
@@ -19,7 +21,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 
 **Effect:** The target gains 2 [surges](../../../rule/resource/surge.md) and can use a signature or [heroic ability](../../../rule/general/heroic-ability.md) as a free [triggered action](../../../rule/combat/triggered-action.md). The ability has a double [edge](../../../rule/dice/edge.md) on the [power roll](../../../rule/dice/power-roll.md), ignores [damage immunity](../../../rule/damage/damage-immunity.md), and increases the [potency](../../../rule/character/potency.md) of any [potency](../../../rule/character/potency.md) effects by 1.
 
-## Finish Them! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-8/finish-them" data-cost="11 Focus"}
+## Finish Them! {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-8/finish-them" data-cost="11 Focus" data-subtype="triggered"}
 
 
 *You point out an opening to your ally so they can land a killing blow.*

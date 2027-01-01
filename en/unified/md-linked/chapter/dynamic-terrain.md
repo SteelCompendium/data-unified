@@ -1030,7 +1030,7 @@ A small wooden cart uses alchemical rockets to launch up to a hundred arrows at 
 
 > 🔳 **Arrow Storm**
 >
-> | **- Area, Ranged, Weapon** |         **[Main action](../rule/combat/turn.md) (Adjacent creature)** |
+> | **Area, Ranged, Weapon**   |         **[Main action](../rule/combat/turn.md) (Adjacent creature)** |
 > |----------------------------|--------------------------------------------:|
 > | **📏 5 cube within 20**    | **🎯 Each creature and object in the area** |
 >
@@ -1142,7 +1142,7 @@ This massive counterweighted engine hurls a heavy projectile for a devastating a
 
 > 🔳 **Arcing Shot**
 >
-> | **- Area, Ranged, Weapon** |         **[Main action](../rule/combat/turn.md) (Adjacent creature)** |
+> | **Area, Ranged, Weapon**   |         **[Main action](../rule/combat/turn.md) (Adjacent creature)** |
 > |----------------------------|--------------------------------------------:|
 > | **📏 3 cube within 20**    | **🎯 Each creature and object in the area** |
 >

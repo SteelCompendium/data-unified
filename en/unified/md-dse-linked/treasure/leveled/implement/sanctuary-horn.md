@@ -26,11 +26,11 @@ type: treasure
 
 **Keywords:** Implement, Magic
 
-**Item Prerequisite:** The spiral shell of a fallen armory snail and whirlwinds captured from Quintessence
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** The spiral shell of a fallen armory snail and whirlwinds captured from Quintessence
 
-**Project Source:** Texts or lore in Kalliak
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Kalliak
 
-**Project Roll Characteristic:** [Might](../../../rule/character/might.md), [Reason](../../../rule/character/reason.md), or [Intuition](../../../rule/character/intuition.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Might](../../../rule/character/might.md), [Reason](../../../rule/character/reason.md), or [Intuition](../../../rule/character/intuition.md)
 
 **Project Goal:** 450
 

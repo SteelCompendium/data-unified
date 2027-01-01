@@ -87,6 +87,70 @@ Spectral undead who are formed naturally from the souls of malicious, hate-fille
 
 Most undead speak (or at least understand) the languages they knew in life.
 
+### Undead-1st Echelon
+
+It's rare you fight a single zombie. Low-level undead most often appear in huge droves, and skeletons, ghouls, specters, and shades can overwhelm the mightiest of heroes through sheer numbers alone if those heroes aren't careful.
+
+### Undead-2nd Echelon
+
+More powerful and more self-aware forms of undead rise above the undead horde and lay claim to dark, isolated domains all their own. The longer an undead is allowed to thrive, the stronger they become.
+
+#### Mummies
+
+Mummies are humanoids raised from the dead through a complex series of magical rituals. The process tethers a creature's soul to their earthly body, preventing them from crossing into true death. As part of the mummification process, a corpse is embalmed and wrapped in cloth imbued with necromantic power. Mummification is reserved for situations of grave import. A great hero might voluntarily be mummified upon death to eternally guard future generations or a holy relic. On the other hand, a great villain could be mummified to prevent them from escaping their crimes through death.
+
+#### Vampire Spawn
+
+Vampirism is a curse of blood that harrows its victims, turning them into mirror-mockeries of life that nonetheless hunger for life's essence: blood. With that hunger comes power everlasting over life and death. By feeding, a vampire passes this curse onto their victims.
+
+Though vampires are fundamentally changed from their living forms, they retain the intellect and memories of their mortal selves. A vampire's power grows as they spend time in undeath. Vampire spawn, the youngest of their ilk, are barely separated from their mortal selves. They are driven by their thirst for blood and their master's orders. Few spawn survive long enough to become true vampires.
+
+#### Mournlings
+
+Powered by sorrow and rage, these hulking amalgamations of dirt or flesh defend the homes of their creators, brutally attacking intruders while sobbing uncontrollably. [Mournlings](scc.v1:mcdm.monsters.v1/monster.group/undead) express far more emotion than many other undead guardians, for their makers imbued them with sadness and loss. Though their druidic creators are long-dead, some original mournlings still defend forests, mead ows, and other natural places they were built to protect.
+
+Outside of battle, mournlings patrol for interlopers in a trance-like state. When an unknown creature creates a disturbance or approaches them, the mournling unleashes a primal cry that conveys the very essence of suffering, then bursts into violence. They continue to sob and moan even as they viciously beat their enemies to a pulp.
+
+### Undead-3rd Echelon
+
+Older, taboo methods of creating devastating undead wildly vary from one another. These wretched creatures can come about by way of accursed blood rituals, terrible operations, a spirited collective resistance to death, or other unspoken methods once thought lost to time.
+
+#### Koptourok
+
+Koptourok is a Variac name that roughly translates to "dead tourist." It's given to those who meet their end suffocating in the depths, whether they drowned in a subterranean lake, wandered into a cave of trapped gas, or were crushed by a rockslide. These rasping, slouching undead rise from their grave desperate for the one thing they've lost: breath.
+
+#### Haunt
+
+Born of mass death events that leave multiple souls stranded in agony together, a haunt is a violent collective chaos driven by a hatred for the living. A haunt lays claim to the scene of their death, which their grief forbids them from leaving so as to strand them in the mundane world. None of the souls within a haunt are necessarily malicious, and all would individually prefer to move on and find peace. But their accumulated grief drives them to tremendous anger that inspires sadistic acts of violence against the living.
+
+#### Waxen
+
+When a corpse is preserved improperly, its body fat can become a substance known as corpse wax. Necromancers sometimes harvest and use this foul substance to enhance their undead minions, transforming them into waxens. These awkward, loping creatures cake their foes in foul-smelling wax to slow and sicken them. Waxen minions are often set ablaze by unscrupulous masters, sacrificing them to the flames but making them significantly more dangerous in the process
+
+#### Vampires and Vampire Lords
+
+By drinking the blood of a true vampire, a vampire spawn can transcend their feral beginnings and rise to become a true vampire themself. The path of transformation is daunting, and vampires who end up starved for blood often band together for mutual protection. But with patience and cunning, a vampire can grow old and powerful enough to control vast amounts of territory and countless vassals.
+
+The term "vampire lord" thus refers not to a specific age or threshold of physical prowess, but rather to status and influence. A vampire who refers to themself as a lord invites challenges to their title and is prepared to crush all those who seek to end their reign.
+
+###### Vampires and Sunlight
+
+> **Vampires and Sunlight**
+>
+> In some stories, vampires act only in the dark of night, since direct sunlight sears their skin. Learning about a vampire's weaknesses before delving into their domain can also make for a great adventure or downtime project. To explore sunlight rules with vampires, you can give them the following traits.
+>
+> **Creature of the Night**
+>
+> If the vampire starts their turn in [concealment](scc.v1:mcdm.heroes.v1/rule.combat/concealment) created by darkness, they regain [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) equal to one-quarter of their [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) maximum.
+>
+> **Curse of Day**
+>
+> If the vampire is exposed to direct sunlight, they have [damage weakness](scc.v1:mcdm.heroes.v1/rule.damage/damage-weakness) 5 until they start their turn in [concealment](scc.v1:mcdm.heroes.v1/rule.combat/concealment) created by darkness.
+
+### Undead-4th Echelon
+
+The deadliest of undead creatures can be placed into one of two categories: terrible machines that know only destruction, and powerful tyrants who aren't content with conquering just death.
+
 ### Bonecage
 
 The weakness of many undead minions means that necromancers at war often find themselves shy of corpses when their forces lose more numbers than they slay. The bonecage offers a horrific solution to this problem. This hulking creature made from giants' bones is structured like a massive cage that they can cram dead and near-dead corpses into. Trawling the scenes of great battles, the bonecage fills themself with the fallen, stealing them away for ill purposes. Of course, when no mass casualty site presents itself, the bonecage is more than capable of making corpses of their own.

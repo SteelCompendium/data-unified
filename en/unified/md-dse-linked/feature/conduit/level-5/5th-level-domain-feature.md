@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: You gain the 4th-level domain feature for the domain whose feature you didn't select at that level (see 4th-Level Domain Feature).
 feature_type: feature
 file_basename: 5th-level-domain-feature
 file_dpath: feature/conduit/level-5
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: You gain the 4th-level domain feature for the domain whose feature you didn't select at that level (see 4th-Level Domain Feature).
     level: "5"
     name: 5th-Level Domain Feature
     scc: mcdm.heroes.v1/feature.conduit.level-5/5th-level-domain-feature

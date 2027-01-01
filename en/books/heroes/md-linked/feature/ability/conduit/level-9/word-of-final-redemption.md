@@ -6,7 +6,7 @@ distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
     - effect: Before the target dies, you can look at their stat block and force them to use one ability that is a main action or a maneuver. If the ability costs a [Heroic Resource](../../../../rule/resource/heroic-resource.md) or Malice, the creature can use it without any cost. For the purpose of using this ability, your allies and enemies are the target's allies and enemies, and you decide who the ability targets.
       name: Effect
-flavor: Your death will fuel our [victory](../../../../rule/resource/victories.md).
+flavor: Your death will fuel our victory.
 keywords:
     - Magic
     - '[Ranged](../../../../rule/combat/ranged.md)'
@@ -21,7 +21,7 @@ type: ability
 ---
 
 
-*Your death will fuel our [victory](../../../../rule/resource/victories.md).*
+*Your death will fuel our victory.*
 
 | **Magic, [Ranged](../../../../rule/combat/ranged.md)**  |  **Free [triggered](../../../../rule/combat/triggered-action.md)** |
 |--------------------|--------------------:|

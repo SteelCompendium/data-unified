@@ -17,17 +17,17 @@ It is believed these magical origins are what give shambling mounds their abilit
 
 > **Alchemical Ingredients**
 >
-> After a shambling mound dies, a creature can make a Reason test to extract toxins from the remains.
+> After a shambling mound dies, a creature can make a [Reason](../../rule/character/reason.md) [test](../../rule/test/test.md) to extract toxins from the remains.
 >
 > - **≤11:** The creature extracts no toxins.
 > - **12-16:** The creature extracts enough toxins to craft one vial of poison.
 > - **17+:** The creature extracts enough toxins to craft three vials of poison.
 >
-> Creating poison from the extracted toxins requires the completion of a special crafting project (see Chapter 12: Downtime Projects of *Draw Steel: Heroes*).
+> Creating poison from the extracted toxins requires the completion of a special crafting project (see Chapter 12: [Downtime Projects](../../chapter/downtime-projects.md) of *Draw Steel: Heroes*).
 >
-> - **Item Prerequisite:** Shambling mound toxins
-> - **Project Source:** Texts or lore in Caelian
-> - **Project Roll Characteristic:** Reason or Intuition
+> - **[Item Prerequisite](../../rule/downtime/item-prerequisite.md):** Shambling mound toxins
+> - **[Project Source](../../rule/downtime/project-source.md):** Texts or lore in Caelian
+> - **[Project Roll](../../rule/downtime/project-roll.md) [Characteristic](../../rule/character/characteristic.md):** [Reason](../../rule/character/reason.md) or [Intuition](../../rule/character/intuition.md)
 > - **Project Goal:** 45
 >
 > As a maneuver, one vial of poison can be applied to a weapon. For 1 minute after the poison is applied, damage dealing abilities using that weapon deal an extra 4 + 1d6 poison damage.

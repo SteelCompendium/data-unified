@@ -16,7 +16,7 @@ Your class provides you with many of your features, most of your abilities—you
 
 **[Censor](../class/censor.md):** A [censor](../class/censor.md) is a trained warrior devoted to a [saint](../rule/world/saint.md) or god. They hunt down the forces of evil using [melee](../rule/combat/melee.md) weapons and magic granted to them by their divine patron, specializing in confronting the wicked and locking down single enemies during combat.
 
-**[Conduit](../class/conduit.md):** A [conduit](../class/conduit.md) is the devoted priest of a [saint](../rule/world/saint.md) or god. They wield divine magic that smites enemies with holy energy and supports their allies, and are [renown](../rule/resource/renown.md)ed for their healing abilities.
+**[Conduit](../class/conduit.md):** A [conduit](../class/conduit.md) is the devoted priest of a [saint](../rule/world/saint.md) or god. They wield divine magic that smites enemies with holy energy and supports their allies, and are renowned for their healing abilities.
 
 **[Elementalist](../class/elementalist.md):** An [elementalist](../class/elementalist.md) studies the elemental forces of the timescape and controls earth, fire, the void, and more with magic. Many of their abilities cover wide areas of the battlefield, and they have a versatile array of tricks that allow them to both control combat and manipulate the environment around them when the fight is done.
 

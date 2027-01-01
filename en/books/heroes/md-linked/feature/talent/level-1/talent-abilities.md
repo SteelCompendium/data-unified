@@ -1,18 +1,36 @@
 ---
 class: talent
+effects:
+    - effect: You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent traditions](talent-tradition.md) or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
+    - effect: |-
+        ##### Signature Abilities
+
+        Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Incinerate](../../ability/talent/level-1/incinerate.md), [Kinetic Grip](../../ability/talent/level-1/kinetic-grip.md).)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You know a range of [heroic abilities](../../../rule/general/heroic-ability.md), all of which cost clarity to fuel them.
+    - effect: |-
+        ###### 3-Clarity Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 clarity to use. (*Quick Build:* [Choke](../../ability/talent/level-1/choke.md).)
+    - effect: |-
+        ###### 5-Clarity Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 clarity to use. (*Quick Build:* [Inertia Soak](../../ability/talent/level-1/inertia-soak.md).)
 level: "1"
 name: Talent Abilities
 scc: mcdm.heroes.v1/feature.talent.level-1/talent-abilities
 type: feature
 ---
 
-You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent tradition](talent-tradition.md)s or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
+You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent traditions](talent-tradition.md) or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
 
 ## Signature Abilities
 
 Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Incinerate](../../ability/talent/level-1/incinerate.md), [Kinetic Grip](../../ability/talent/level-1/kinetic-grip.md).)
 
-### Entropic Bolt {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/entropic-bolt"}
+### Entropic Bolt {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/entropic-bolt" data-subtype="signature"}
 
 
 *You advance an enemy's age for a moment.*
@@ -31,7 +49,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Strained:** You gain 1 clarity when you obtain a tier 2 or tier 3 outcome on the [power roll](../../../rule/dice/power-roll.md).
 
-### Hoarfrost {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/hoarfrost"}
+### Hoarfrost {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/hoarfrost" data-subtype="signature"}
 
 
 *You blast a foe with a pulse of cold energy.*
@@ -48,7 +66,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Strained:** You are [slowed](../../../condition/slowed.md) until the end of your next [turn](../../../rule/combat/turn.md). Additionally, a target [slowed](../../../condition/slowed.md) by this ability is [restrained](../../../condition/restrained.md) instead.
 
-### Incinerate {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/incinerate"}
+### Incinerate {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/incinerate" data-subtype="signature"}
 
 
 *The air erupts into a column of smokeless flame.*
@@ -67,7 +85,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Strained:** The size of the [cube](../../../rule/combat/cube.md) increases by 2, but the fire disappears at the end of your [turn](../../../rule/combat/turn.md).
 
-### Kinetic Grip {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-grip"}
+### Kinetic Grip {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-grip" data-subtype="signature"}
 
 
 *You lift and hurl your foe away from you.*
@@ -84,7 +102,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Strained:** You must vertical [push](../../../movement/forced-movement.md) the target instead of [sliding](../../../movement/forced-movement.md) them.
 
-### Kinetic Pulse {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-pulse"}
+### Kinetic Pulse {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-pulse" data-subtype="signature"}
 
 
 *The force of your mind hurls enemies backward.*
@@ -101,7 +119,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Strained:** The size of the [burst](../../../rule/combat/burst.md) increases by 2, and you are [bleeding](../../../condition/bleeding.md) until the start of your next [turn](../../../rule/combat/turn.md).
 
-### Materialize {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/materialize"}
+### Materialize {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/materialize" data-subtype="signature"}
 
 
 *You picture an object in your mind and give it form—directly above your opponent's head.*
@@ -120,7 +138,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Strained:** The object explodes after the damage is dealt, and each creature [adjacent](../../../rule/combat/adjacent.md) to the target takes damage equal to your [Reason](../../../rule/character/reason.md) score. You also take damage equal to your [Reason](../../../rule/character/reason.md) score that can't be reduced in any way.
 
-### Optic Blast {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/optic-blast"}
+### Optic Blast {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/optic-blast" data-subtype="signature"}
 
 
 *Your eyes emit rays of powerful enervating force.*
@@ -131,15 +149,15 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Reason](../../../rule/character/reason.md):**
 
-- **≤11:** 2 + R damage; M < WEAK[, prone](../../../condition/prone.md)
-- **12-16:** 4 + R damage; M < AVERAGE[, prone](../../../condition/prone.md)
-- **17+:** 6 + R damage; M < STRONG[, prone](../../../condition/prone.md)
+- **≤11:** 2 + R damage; M < WEAK, [prone](../../../condition/prone.md)
+- **12-16:** 4 + R damage; M < AVERAGE, [prone](../../../condition/prone.md)
+- **17+:** 6 + R damage; M < STRONG, [prone](../../../condition/prone.md)
 
 **Effect:** When targeting an object with a solid reflective surface or a creature carrying or wearing such an object (such as a mirror, an unpainted metal shield, or shiny metal plate armor), you can target one additional creature or object within 3 squares of the first target.
 
 **Strained:** You gain 1 [surge](../../../rule/resource/surge.md) that you can use immediately, and you take damage equal to your [Reason](../../../rule/character/reason.md) score that can't be reduced in any way.
 
-### Spirit Sword {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/spirit-sword"}
+### Spirit Sword {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/spirit-sword" data-subtype="signature"}
 
 
 *You form a blade of mind energy and stab your target, invigorating yourself.*

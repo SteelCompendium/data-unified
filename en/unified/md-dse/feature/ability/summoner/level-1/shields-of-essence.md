@@ -1,6 +1,9 @@
 ---
 action_type: Maneuver
 class: summoner
+cost: 5 Essence
+cost_amount: "5"
+cost_resource: Essence
 distance: Summoner's Range
 effects:
     - roll: Power Roll + Reason
@@ -32,6 +35,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 5 Essence
 distance: Summoner's Range
 effects:
     - roll: Power Roll + Reason
@@ -48,6 +52,7 @@ keywords:
 metadata:
     action_type: Maneuver
     class: summoner
+    cost: 5 Essence
     distance: Summoner's Range
     effects:
         - roll: Power Roll + Reason

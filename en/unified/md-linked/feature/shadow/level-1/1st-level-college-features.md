@@ -1,5 +1,15 @@
 ---
 class: shadow
+effects:
+    - effect: Your [shadow college](shadow-college.md) grants you one or two features, as shown on the 1st-Level College Features table.
+    - effect: |-
+        ###### 1st-Level College Features Table
+
+        | College         | Feature                    |
+        |-----------------|----------------------------|
+        | Black Ash       | [Black Ash Teleport](../../ability/shadow/level-1/black-ash-teleport.md)         |
+        | Caustic Alchemy | [Coat the Blade](../../ability/shadow/level-1/coat-the-blade.md), [Smoke Bomb](smoke-bomb.md) |
+        | Harlequin Mask  | [I'm No Threat](../../ability/shadow/level-1/im-no-threat.md)              |
 level: "1"
 name: 1st-Level College Features
 scc: mcdm.heroes.v1/feature.shadow.level-1/1st-level-college-features
@@ -57,7 +67,7 @@ You have the following ability.
 ### I'm No Threat {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-1/im-no-threat" data-subclass="harlequin-mask"}
 
 
-*Taking on an illusory countenance gives you an advantage on [subterfuge](../level-10/subterfuge.md).*
+*Taking on an illusory countenance gives you an advantage on subterfuge.*
 
 | **Magic**   | **[Maneuver](../../../rule/combat/turn.md)** |
 |-------------|-------------:|

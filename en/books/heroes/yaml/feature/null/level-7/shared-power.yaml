@@ -5,6 +5,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: "null"
+    content: If the ability targets individual creatures or objects, you target one additional creature or object within [distance](scc.v1:mcdm.heroes.v1/rule.combat/distance).
     feature_type: feature
     item_id: shared-power
     item_name: Shared Power

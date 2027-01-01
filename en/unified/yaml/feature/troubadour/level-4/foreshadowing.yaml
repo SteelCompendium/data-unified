@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: You can ask the Director for two clues regarding an upcoming encounter or negotiation. One of the clues can be false.
     feature_type: feature
     item_id: foreshadowing
     item_name: Foreshadowing

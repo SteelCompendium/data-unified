@@ -9,7 +9,6 @@ intuition: 1
 keywords:
     - Undead
 might: 3
-movement: —
 name: Grave Knight
 organization: Minion
 presence: 2

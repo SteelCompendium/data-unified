@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "elementalist",
+    "content": "The area provides [concealment](scc.v1:mcdm.heroes.v1/rule.combat/concealment) for you and your allies.",
     "feature_type": "feature",
     "item_id": "veiling-bed",
     "item_name": "Veiling Bed",

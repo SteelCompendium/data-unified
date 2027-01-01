@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "troubadour",
+    "content": "At the start of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn) during combat, you gain 1d3 + 1 drama instead of 1d3.",
     "feature_type": "feature",
     "item_id": "a-muses-muse",
     "item_name": "A Muse's Muse",

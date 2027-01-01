@@ -10,7 +10,7 @@ effects:
       tier3: 5 + M holy damage
     - effect: When a target who is not a leader or solo creature is made [winded](../../../../rule/health/winded.md) by this ability, they are reduced to 0 [Stamina](../../../../rule/health/stamina.md).
       name: Effect
-flavor: Judged and [sentenced](../level-2/sentenced.md).
+flavor: Judged and sentenced.
 keywords:
     - '[Melee](../../../../rule/combat/melee.md)'
     - '[Strike](../../../../rule/combat/strike.md)'
@@ -27,7 +27,7 @@ type: ability
 ---
 
 
-*Judged and [sentenced](../level-2/sentenced.md).*
+*Judged and sentenced.*
 
 | **[Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon**  |               **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------------|------------------------------:|

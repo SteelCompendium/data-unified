@@ -195,7 +195,7 @@ You somehow obtained the notebook of a brilliant but eccentric member of your cl
 
 - **≤11:** You summon a hostile demon of your level or lower who attacks you at the end of the [respite](../rule/resource/respite.md). The demon acts first in the combat, regardless of the traits or abilities of you or any other creature involved.
 - **12-16:** You learn nothing and your time is wasted.
-- **17+:** You learn one [bonus](../rule/dice/bonuses-and-penalties.md) [heroic ability](../rule/general/heroic-ability.md) from your class that you qualify for. You can use that ability until you finish your next [respite](../rule/resource/respite.md).
+- **17+:** You learn one bonus [heroic ability](../rule/general/heroic-ability.md) from your class that you qualify for. You can use that ability until you finish your next [respite](../rule/resource/respite.md).
 
 #### Amnesia {data-scc="mcdm.heroes.v1/complication/amnesia"}
 
@@ -275,7 +275,7 @@ Ever since you were a kid, you've been obsessed with a certain topic. During you
 
 **[Item Prerequisite](../rule/downtime/item-prerequisite.md):** None
 
-**[Project Source](../rule/downtime/project-source.md):** A significant source of information on the topic of your obsession, such as a major library or a world-[renown](../rule/resource/renown.md)ed sage 
+**[Project Source](../rule/downtime/project-source.md):** A significant source of information on the topic of your obsession, such as a major library or a world-renowned sage 
 
 **[Project Roll](../rule/downtime/project-roll.md) [Characteristic](../rule/character/characteristic.md):** [Reason](../rule/character/reason.md)
 
@@ -303,7 +303,7 @@ Your mentor taught you everything and you trusted them completely until they wen
 
 #### Coward {data-scc="mcdm.heroes.v1/complication/coward"}
 
-Some call you a [coward](../complication/coward.md), just because you shriek and run when you encounter danger. Sure, you might not have the natural bravado of less-imaginative people. And sure, you're always imagining the many horrible ways you could die, but you're used to fear. When you run in terror, you run *toward* the enemy.
+Some call you a coward, just because you shriek and run when you encounter danger. Sure, you might not have the natural bravado of less-imaginative people. And sure, you're always imagining the many horrible ways you could die, but you're used to fear. When you run in terror, you run *toward* the enemy.
 
 **Benefit:** While you are [frightened](../condition/frightened.md), you can move toward the source of your fear.
 
@@ -311,15 +311,15 @@ Some call you a [coward](../complication/coward.md), just because you shriek and
 
 #### Crash Landed {data-scc="mcdm.heroes.v1/complication/crash-landed"}
 
-You used to flit around the stars in your own ship. But an ugly run-in with a [pirate](../complication/pirate.md) (or a [pirate](../complication/pirate.md) [hunter](../complication/hunter.md)) has left you marooned on this backwater world. You're prepared to carve out a life here—at least until you can hitch a ride somewhere else.
+You used to flit around the stars in your own ship. But an ugly run-in with a pirate (or a pirate hunter) has left you marooned on this backwater world. You're prepared to carve out a life here—at least until you can hitch a ride somewhere else.
 
 **Benefit:** You have the Timescape skill (from the [lore skill group](../skill/group/lore.md)). Additionally, you have a power pack that you can activate or deactivate as a maneuver. When you activate the power pack, choose an energy type from cold, fire, lightning, or sonic. Until you deactivate the power pack, your damage-dealing abilities deal that [damage type](../rule/damage/damage-type.md).
 
-**Drawback:** You take a [bane](../rule/dice/bane.md) on any [test](../rule/test/test.md) made to know about anything related to the world where you [crash landed](../complication/crash-landed.md).
+**Drawback:** You take a [bane](../rule/dice/bane.md) on any [test](../rule/test/test.md) made to know about anything related to the world where you crash landed.
 
 #### Cult Victim {data-scc="mcdm.heroes.v1/complication/cult-victim"}
 
-Cultists captured you while raiding your home, then began an unholy ritual to [turn](../rule/combat/turn.md) your body into an undead spirit. Though the ritual failed, your body became infused with corrupted magic, turning you partially incorporeal.
+Cultists captured you while raiding your home, then began an unholy ritual to turn your body into an undead spirit. Though the ritual failed, your body became infused with corrupted magic, turning you partially incorporeal.
 
 **Benefit:** Once per [turn](../rule/combat/turn.md), you can move through solid matter 1 square thick or less. If you end your [turn](../rule/combat/turn.md) inside solid matter, you are forced out into the space from which you entered it and you take 5 damage that can't be reduced in any way.
 
@@ -337,7 +337,7 @@ When you were young, you did something reckless and unthinking that endangered a
 
 For as long as you can remember, you've never gotten older. You've simply adventured through one age after another. Still, your memory of past events—even those you were involved with—is a little hazy. Apparently, your memory isn't as long-lived as you are.
 
-**Benefit:** You don't age. Additionally, whenever you would die, you instead enter a state of suspended animation indistinguishable from death. If your body isn't destroyed by [dying](../rule/health/dying.md) or while you remain in this state, you come back to life after 12 hours and regain [Stamina](../rule/health/stamina.md) equal to your [recovery value](../rule/health/recoveries.md).
+**Benefit:** You don't age. Additionally, whenever you would die, you instead enter a state of suspended animation indistinguishable from death. If your body isn't destroyed by dying or while you remain in this state, you come back to life after 12 hours and regain [Stamina](../rule/health/stamina.md) equal to your [recovery value](../rule/health/recoveries.md).
 
 **Drawback:** You take a [bane](../rule/dice/bane.md) on any [test](../rule/test/test.md) made to recall lore.
 
@@ -363,9 +363,9 @@ Through ignorance, fear, spite, or selfishness, you refused to help someone in n
 
 #### Curse of Stone {data-scc="mcdm.heroes.v1/complication/curse-of-stone"}
 
-As a child, you met a creature who [turns](../rule/combat/turn.md) people to stone, such as a medusa. You escaped half petrified, avoiding the fate of others who stand as statues now.
+As a child, you met a creature who turns people to stone, such as a medusa. You escaped half petrified, avoiding the fate of others who stand as statues now.
 
-**Benefit:** You have a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [stability](../rule/character/stability.md). Additionally, you can use a [free maneuver](../rule/combat/free-maneuver.md) to cause your body, gear, and any items you hold to take on the appearance of stone, making you appear to be a [mundane](../complication/mundane.md) statue while you remain unmoving.
+**Benefit:** You have a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [stability](../rule/character/stability.md). Additionally, you can use a [free maneuver](../rule/combat/free-maneuver.md) to cause your body, gear, and any items you hold to take on the appearance of stone, making you appear to be a mundane statue while you remain unmoving.
 
 **Drawback:** You have sonic weakness 5. Additionally, while you are [winded](../rule/health/winded.md), you are [dazed](../condition/dazed.md).
 
@@ -379,7 +379,7 @@ When you were young, you found or were given a magic weapon. Since then, you've 
 
 #### Disgraced {data-scc="mcdm.heroes.v1/complication/disgraced"}
 
-You're a [disgraced](../complication/disgraced.md) member of a powerful family or guild, having been turned out by your relatives or peers. Those you were once close to won't give you the time of day anymore, much less lend a helping hand, until you clear your name or clean up your act.
+You're a disgraced member of a powerful family or guild, having been turned out by your relatives or peers. Those you were once close to won't give you the time of day anymore, much less lend a helping hand, until you clear your name or clean up your act.
 
 **Benefit:** You earn 1 [Renown](../rule/resource/renown.md), and you have one skill of your choice from the interpersonal or [intrigue skill group](../skill/group/intrigue.md).
 
@@ -465,15 +465,15 @@ Your personal idol was a mighty hero, and you have modeled yourself after them. 
 
 #### Forbidden Romance {data-scc="mcdm.heroes.v1/complication/forbidden-romance"}
 
-You are in love with someone powerful, but tragic circumstances mean you cannot be with them. Whether your lover is from a feuding family, [betrothed](../complication/betrothed.md) to another, or has been driven from your side, you are fated to always be apart.
+You are in love with someone powerful, but tragic circumstances mean you cannot be with them. Whether your lover is from a feuding family, betrothed to another, or has been driven from your side, you are fated to always be apart.
 
-**Benefit:** You can secretly call on your [betrothed](../complication/betrothed.md) for favors. Though they support you from afar, they might be constrained in how much aid they provide—and they can't openly reveal their connection with you.
+**Benefit:** You can secretly call on your betrothed for favors. Though they support you from afar, they might be constrained in how much aid they provide—and they can't openly reveal their connection with you.
 
 **Drawback:** When your lover is in trouble, they might call on you for help. But if your relationship is discovered, the circumstances that keep you apart will be made worse.
 
 #### Frostheart {data-scc="mcdm.heroes.v1/complication/frostheart"}
 
-At the edge of the world, you were lost in a winter storm and [presumed dead](../title/presumed-dead.md). But an unknown fate or power kept you alive, bringing you back with frosty skin and pale eyes.
+At the edge of the world, you were lost in a winter storm and presumed dead. But an unknown fate or power kept you alive, bringing you back with frosty skin and pale eyes.
 
 **Benefit:** You have cold immunity 5. Additionally, whenever you make a [strike](../rule/combat/strike.md) that deals untyped damage, that [strike](../rule/combat/strike.md) can deal cold damage instead.
 
@@ -481,7 +481,7 @@ At the edge of the world, you were lost in a winter storm and [presumed dead](..
 
 #### Getting Too Old for This {data-scc="mcdm.heroes.v1/complication/getting-too-old-for-this"}
 
-You were once a [renown](../rule/resource/renown.md)ed hero, but you've been living the last few years in blissful peace. Now you're coming out of retirement for one last hurrah. Your fighting skills might have atrophied to the point where you're no stronger than a wet-behind-the-ears novice adventurer, but you still remember some of your old tricks.
+You were once a renowned hero, but you've been living the last few years in blissful peace. Now you're coming out of retirement for one last hurrah. Your fighting skills might have atrophied to the point where you're no stronger than a wet-behind-the-ears novice adventurer, but you still remember some of your old tricks.
 
 **Benefit:** On your [turn](../rule/combat/turn.md), you can choose a [heroic ability](../rule/general/heroic-ability.md) that you would be able to learn if you were one level higher. Provided you meet the ability's other prerequisites and can spend any required [Heroic Resource](../rule/resource/heroic-resource.md), you can use the ability. Once you use this benefit, you can't do so again until you earn 2 or more [Victories](../rule/resource/victories.md).
 
@@ -547,7 +547,7 @@ You travel with a giant hawk who you stole from the Hawklords (see [Vasloria](..
 
 #### Hunted {data-scc="mcdm.heroes.v1/complication/hunted"}
 
-You have long stayed one step ahead of a pursuer—perhaps a bounty [hunter](../complication/hunter.md) determined to bring you to justice, a [revenant](../ancestry/revenant.md), or an assassin intent on your death. Someday, you'll be strong enough to face your pursuer. But for now, you live your life on the run.
+You have long stayed one step ahead of a pursuer—perhaps a bounty hunter determined to bring you to justice, a [revenant](../ancestry/revenant.md), or an assassin intent on your death. Someday, you'll be strong enough to face your pursuer. But for now, you live your life on the run.
 
 **Benefit:** You have one skill of your choice from the [intrigue skill group](../skill/group/intrigue.md). Additionally, whenever one or more creatures are pursuing you, you can lay low as a [respite](../rule/resource/respite.md) activity. When you do so, anyone pursuing you loses track of your and your party's location and must start their search again.
 
@@ -655,7 +655,7 @@ A bredbeddle stole your head! Usually, being beheaded by one of those magical gi
 
 #### Lucky {data-scc="mcdm.heroes.v1/complication/lucky"}
 
-You've always had a [lucky](../complication/lucky.md) streak. When you leave things in the hands of fate, you succeed more than you fail. But luck is fickle—and when you don't trust it, it deserts you.
+You've always had a lucky streak. When you leave things in the hands of fate, you succeed more than you fail. But luck is fickle—and when you don't trust it, it deserts you.
 
 **Benefit:** When you spend a [hero token](../rule/resource/hero-token.md) to succeed on a [saving throw](../rule/general/saving-throw.md) or to reroll a [test](../rule/test/test.md), roll a d10. On a 6 or higher, you gain the benefit but don't spend the [hero token](../rule/resource/hero-token.md).
 
@@ -749,9 +749,9 @@ You might be a common bandit or an idealistic freedom fighter, but in any event,
 
 You have a piratical past (and maybe a piratical present and future as well). Though you're not well-known ashore, other pirates have a way of recognizing their own.
 
-**Benefit:** When interacting with pirates or [pirate](../complication/pirate.md) hunters, you treat your [Renown](../rule/resource/renown.md) as 2 higher than usual. Additionally, you hold a piece of a [pirate](../complication/pirate.md) map, with a handful of other pirates in different locations holding the other pieces. With all the pieces, you'd know the location of a fabulous [pirate](../complication/pirate.md) treasure.
+**Benefit:** When interacting with pirates or pirate hunters, you treat your [Renown](../rule/resource/renown.md) as 2 higher than usual. Additionally, you hold a piece of a pirate map, with a handful of other pirates in different locations holding the other pieces. With all the pieces, you'd know the location of a fabulous pirate treasure.
 
-**Drawback:** The pirates holding the other pieces of the map would very much like to get their hands on your piece, and have no qualms about killing you to get it. Furthermore, the [pirate](../complication/pirate.md) treasure is said to be cursed or haunted.
+**Drawback:** The pirates holding the other pieces of the map would very much like to get their hands on your piece, and have no qualms about killing you to get it. Furthermore, the pirate treasure is said to be cursed or haunted.
 
 #### Preacher {data-scc="mcdm.heroes.v1/complication/preacher"}
 
@@ -793,7 +793,7 @@ In times of stress, you get headaches. Psionic energy builds up in your mind unt
 
 > ###### Psychic Blast (Special Heroic Resource Cost)
 >
-> *Psionic energy [bursts](../rule/combat/burst.md) from your body in an iridescent shimmer.*
+> *Psionic energy bursts from your body in an iridescent shimmer.*
 >
 > | **Area, Psionic** |                  **[Main action](../rule/combat/turn.md)** |
 > |-------------------|---------------------------------:|
@@ -813,13 +813,13 @@ In times of stress, you get headaches. Psionic energy builds up in your mind unt
 
 You were orphaned or lost in the wild, and a friendly animal pack (perhaps apes, bears, or wolves) took you in. Returning to so-called civilization was a shock, but you're now determined to learn all you can about your own kind.
 
-**Benefit:** You have the Handle Animals skill (from the [interpersonal skill group](../skill/group/interpersonal.md)). Additionally, choose a type of animal related to the animals who helped you, such as wolf. You gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Handle Animals skill when interacting with animals of this type. You can also communicate with animals of this type as if you shared a language, and animals of this type aren't initially hostile to you unless they're [supernatural](../rule/general/supernatural.md)ly compelled to be.
+**Benefit:** You have the Handle Animals skill (from the [interpersonal skill group](../skill/group/interpersonal.md)). Additionally, choose a type of animal related to the animals who helped you, such as wolf. You gain an [edge](../rule/dice/edge.md) on [tests](../rule/test/test.md) that use the Handle Animals skill when interacting with animals of this type. You can also communicate with animals of this type as if you shared a language, and animals of this type aren't initially hostile to you unless they're [supernaturally](../rule/general/supernatural.md) compelled to be.
 
 **Drawback:** You don't have a culture (see Culture in Chapter 4: [Background](background.md)), though you can speak Caelian.
 
 #### Refugee {data-scc="mcdm.heroes.v1/complication/refugee"}
 
-A hostile army—perhaps the forces of Ajax, the Iron [Saint](../rule/world/saint.md)—conquered your homeland. Your family escaped, but you can't return home until your oppressors are defeated once and for all.
+A hostile army—perhaps the forces of Ajax, the Iron Saint—conquered your homeland. Your family escaped, but you can't return home until your oppressors are defeated once and for all.
 
 **Benefit:** When your family fled your homeland, they left their most valuable asset behind. Work with the Director to determine whether this asset is a [trinket](../rule/treasure/trinket.md) or [leveled treasure](../rule/treasure/leveled-treasure.md), several points of [Wealth](../rule/resource/wealth.md), the [project source](../rule/downtime/project-source.md) to create a treasure, or the like. This asset is in the hands of the invaders but can be won back as the Director determines.
 
@@ -835,7 +835,7 @@ Whatever your accomplishments, you'll forever measure yourself against a former 
 
 #### Rogue Talent {data-scc="mcdm.heroes.v1/complication/rogue-talent"}
 
-You are the only survivor of a cataclysmic psionic event—an experiment gone wrong, a voiceless talker attack, or some naturally occurring phenomenon of a far-off part of the timescape. It left you with a psionic [talent](../class/talent.md), but also made you vulnerable to telepathic attacks.
+You are the only survivor of a cataclysmic psionic event—an experiment gone wrong, a voiceless talker attack, or some naturally occurring phenomenon of a far-off part of the timescape. It left you with a psionic talent, but also made you vulnerable to telepathic attacks.
 
 **Benefit:** You have the following ability, which you can use as a [ranged](../rule/combat/ranged.md) [free strike](../feature/common/main-actions/free-strike.md).
 
@@ -873,11 +873,11 @@ Your homeland has been corrupted by some terrible curse or plague, and you're th
 
 #### Secret Identity {data-scc="mcdm.heroes.v1/complication/secret-identity"}
 
-You're secretly important—but it's not safe for your true identity to be known. Perhaps you're the witness to a crime or a member of a royal family on the run from a usurper. Until you are no longer at risk of being [hunted](../complication/hunted.md), you'll maintain the guise of an ordinary adventurer.
+You're secretly important—but it's not safe for your true identity to be known. Perhaps you're the witness to a crime or a member of a royal family on the run from a usurper. Until you are no longer at risk of being hunted, you'll maintain the guise of an ordinary adventurer.
 
 **Benefit:** You have a skill of your choice from the [intrigue skill group](../skill/group/intrigue.md). Additionally, you can resume your true identity temporarily. While in your true identity, your [Renown](../rule/resource/renown.md) and [Wealth](../rule/resource/wealth.md) are treated as 2 higher than usual, and you might gain other benefits in consultation with the Director.
 
-**Drawback:** Each time you resume your true identity while you are still [hunted](../complication/hunted.md), you have a 20 percent cumulative chance each day that your enemies will find you. This chance resets if you resume your [secret identity](../complication/secret-identity.md) for 1 day.
+**Drawback:** Each time you resume your true identity while you are still hunted, you have a 20 percent cumulative chance each day that your enemies will find you. This chance resets if you resume your [secret identity](../complication/secret-identity.md) for 1 day.
 
 #### Secret Twin {data-scc="mcdm.heroes.v1/complication/secret-twin"}
 
@@ -903,7 +903,7 @@ Impoverished or on the run, you spent your formative years living in the sewers 
 
 #### Shadow Born {data-scc="mcdm.heroes.v1/complication/shadow-born"}
 
-You were born in the dusk land ruled by the Queen of [Shadows](../class/shadow.md), and its darkness has seeped into your bones. (See The Myriad Worlds of the Timescape in Chapter 1: [The Basics](the-basics.md).)
+You were born in the dusk land ruled by the Queen of Shadows, and its darkness has seeped into your bones. (See The Myriad Worlds of the Timescape in Chapter 1: [The Basics](the-basics.md).)
 
 **Benefit:** Whenever you start your [turn](../rule/combat/turn.md) with [concealment](../rule/combat/concealment.md), you gain 1 [surge](../rule/resource/surge.md).
 
@@ -911,7 +911,7 @@ You were born in the dusk land ruled by the Queen of [Shadows](../class/shadow.m
 
 #### Shared Spirit {data-scc="mcdm.heroes.v1/complication/shared-spirit"}
 
-A [supernatural](../rule/general/supernatural.md) spirit occupies your body, with each of you controlling your body by [turns](../rule/combat/turn.md). You and the spirit share the same short-term goals and work equally well with your companions, though you might have different personalities, mannerisms, and long-term goals.
+A [supernatural](../rule/general/supernatural.md) spirit occupies your body, with each of you controlling your body by turns. You and the spirit share the same short-term goals and work equally well with your companions, though you might have different personalities, mannerisms, and long-term goals.
 
 **Benefit and Drawback:** At the start of each day, roll a d6. On a 1-4, you control your body. On a 5-6, the spirit does. Alternatively, if you and the spirit are on good terms, you can choose each day who is in control. Choose three of your skills. You can use those skills only while you are in control of your body. Then choose three new skills, which you have and can use only while your spirit is in control.
 
@@ -995,7 +995,7 @@ You were trained as an officer, but you no longer serve. Whether you fled from a
 
 #### Thrill Seeker {data-scc="mcdm.heroes.v1/complication/thrill-seeker"}
 
-You live for danger. Whether in battle or [mundane](../complication/mundane.md) peril, you can transcend your usual limits—and once you've tasted that excitement, you want more.
+You live for danger. Whether in battle or mundane peril, you can transcend your usual limits—and once you've tasted that excitement, you want more.
 
 **Benefit:** Each time your party reaches 2, 4, and 6 [Victories](../rule/resource/victories.md), you earn the party a [hero token](../rule/resource/hero-token.md).
 

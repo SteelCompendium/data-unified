@@ -4,7 +4,7 @@ scc: mcdm.heroes.v1/rule.treasure/leveled-treasure
 type: rule
 ---
 
-Like [trinkets](trinket.md), leveled treasures can be used at will without a reduction in [potency](../character/potency.md). However, leveled treasures tap into their wielder's will in a way that [trinkets](trinket.md) don't, becoming more powerful and increasing their capabilities as you gain new levels.
+Like [trinkets](trinket.md), leveled treasures can be used at will without a reduction in potency. However, leveled treasures tap into their wielder's will in a way that [trinkets](trinket.md) don't, becoming more powerful and increasing their capabilities as you gain new levels.
 
 ## Leveled Benefits
 
@@ -54,7 +54,7 @@ Magic and psionic armor and shields are the primary tools of heroes always ready
 
 **Keywords:** Heavy Armor, Magic
 
-**[Item Prerequisite](../downtime/item-prerequisite.md):** A set of wings from a [flying](../../movement/fly.md) carp, a set of chain mail rusted by seawater
+**[Item Prerequisite](../downtime/item-prerequisite.md):** A set of wings from a flying carp, a set of chain mail rusted by seawater
 
 **[Project Source](../downtime/project-source.md):** Texts or lore in Zaliac
 
@@ -164,7 +164,7 @@ Magic and psionic armor and shields are the primary tools of heroes always ready
 
 **1st Level:** You gain a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md) while you wear this armor. Additionally, you gain an [edge](../dice/edge.md) on [tests](../test/test.md) made to lie about or conceal your identity.
 
-**5th Level:** The armor's [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md) increases to +12. Additionally, whenever you take damage, you can use a [triggered action](../combat/triggered-action.md) to [teleport](../../movement/teleport.md) up to 5 squares. If you do, you create an illusion of you [dying](../health/dying.md) in your previous space, which fades at the end of your next [turn](../combat/turn.md).
+**5th Level:** The armor's [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md) increases to +12. Additionally, whenever you take damage, you can use a [triggered action](../combat/triggered-action.md) to [teleport](../../movement/teleport.md) up to 5 squares. If you do, you create an illusion of you dying in your previous space, which fades at the end of your next [turn](../combat/turn.md).
 
 **9th Level:** The armor's [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md) increases to +21. Whenever you use the armor's [triggered action](../combat/triggered-action.md) to [teleport](../../movement/teleport.md), you can [teleport](../../movement/teleport.md) up to a number of squares equal to the damage taken (minimum 5 squares). Additionally, if a creature dealt you the triggering damage, you become invisible to that creature until the end of your next [turn](../combat/turn.md).
 
@@ -202,7 +202,7 @@ Magic and psionic armor and shields are the primary tools of heroes always ready
 
 **Project Goal:** 450
 
-**1st Level:** While you wear this armor, you gain a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md), but any magic ability gains an [edge](../dice/edge.md) when targeting you. Additionally, you instinctively know the location of any creature with [concealment](../combat/concealment.md) within 2 squares. You can also [turn](../combat/turn.md) invisible as a maneuver. Your invisibility ends if you take damage or use an ability, or at the end of your next [turn](../combat/turn.md).
+**1st Level:** While you wear this armor, you gain a +6 [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md), but any magic ability gains an [edge](../dice/edge.md) when targeting you. Additionally, you instinctively know the location of any creature with [concealment](../combat/concealment.md) within 2 squares. You can also turn invisible as a maneuver. Your invisibility ends if you take damage or use an ability, or at the end of your next [turn](../combat/turn.md).
 
 **5th Level:** The armor's [bonus](../dice/bonuses-and-penalties.md) to [Stamina](../health/stamina.md) increases to +12, you instinctively know the location of any creature with [concealment](../combat/concealment.md) within 5 squares, and your invisibility no longer ends at the end of your next [turn](../combat/turn.md). Additionally, you have psychic immunity 5.
 
@@ -412,7 +412,7 @@ For combat-focused heroes, weapons channeling magic and psionic power can easily
 
 **1st Level:** Any weapon ability that deals [rolled damage](../damage/rolled-damage.md) using this weapon gains a +1 damage [bonus](../dice/bonuses-and-penalties.md). Additionally, whenever you deal [rolled damage](../damage/rolled-damage.md) with this weapon, you can immediately [shift](../../movement/shifting.md) 1 square. As well, while you wield or carry the weapon and are present in a negotiation, if an [NPC](../general/npc.md) in the negotiation has the greed, legacy, power, or revelry motivation, their starting interest increases by 1 (to a maximum of 5).
 
-**5th Level:** The weapon's damage [bonus](../dice/bonuses-and-penalties.md) increases to +2. Additionally, when you make an [opportunity attack](../combat/opportunity-attack.md) against an enemy of your [size](../character/size.md) or smaller, you can use [fancy footwork](../../feature/ability/swashbuckler/fancy-footwork.md) to knock them [prone](../../condition/prone.md). You also earn 1 [Renown](../resource/renown.md).
+**5th Level:** The weapon's damage [bonus](../dice/bonuses-and-penalties.md) increases to +2. Additionally, when you make an [opportunity attack](../combat/opportunity-attack.md) against an enemy of your [size](../character/size.md) or smaller, you can use fancy footwork to knock them [prone](../../condition/prone.md). You also earn 1 [Renown](../resource/renown.md).
 
 **9th Level:** The weapon's damage [bonus](../dice/bonuses-and-penalties.md) increases to +3. Additionally, you have a double [edge](../dice/edge.md) on any [test](../test/test.md) you make using a skill you have from the [interpersonal skill group](../../skill/group/interpersonal.md).
 
@@ -578,7 +578,7 @@ For combat-focused heroes, weapons channeling magic and psionic power can easily
 
 ### Third Eye Seeker {data-scc="mcdm.heroes.v1/treasure.leveled.weapon/third-eye-seeker"}
 
-*The [shifting](../../movement/shifting.md) patterns on this bow's crystalline grip resemble dozens of blinking eyes.*
+*The shifting patterns on this bow's crystalline grip resemble dozens of blinking eyes.*
 
 **Keywords:** Bow, Psionic
 
@@ -590,7 +590,9 @@ For combat-focused heroes, weapons channeling magic and psionic power can easily
 
 **Project Goal:** 450
 
-**1st Level:** Any weapon ability that deals [rolled damage](../damage/rolled-damage.md) using this weapon deals an extra 1 psychic damage. Additionally, any damage-dealing weapon ability using the weapon that achieves a tier 3 outcome also leaves the target [dazed](../../condition/dazed.md) until the end of their next [turn](../combat/turn.md). **5th Level:** The weapon's extra psychic damage increases to 2. Additionally, whenever a creature within [distance](../combat/distance.md) of your [ranged](../combat/ranged.md) weapon free strike uses a [triggered action](../combat/triggered-action.md), you can use a [triggered action](../combat/triggered-action.md) after their [triggered action](../combat/triggered-action.md) resolves to make a [ranged](../combat/ranged.md) weapon free strike using this weapon against the creature.
+**1st Level:** Any weapon ability that deals [rolled damage](../damage/rolled-damage.md) using this weapon deals an extra 1 psychic damage. Additionally, any damage-dealing weapon ability using the weapon that achieves a tier 3 outcome also leaves the target [dazed](../../condition/dazed.md) until the end of their next [turn](../combat/turn.md).
+
+**5th Level:** The weapon's extra psychic damage increases to 2. Additionally, whenever a creature within [distance](../combat/distance.md) of your [ranged](../combat/ranged.md) weapon free strike uses a [triggered action](../combat/triggered-action.md), you can use a [triggered action](../combat/triggered-action.md) after their [triggered action](../combat/triggered-action.md) resolves to make a [ranged](../combat/ranged.md) weapon free strike using this weapon against the creature.
 
 **9th Level:** The weapon's extra psychic damage increases to 3. Additionally, you have a double [edge](../dice/edge.md) on weapon abilities that use the weapon against creatures who have used a psionic ability since the end of your last [turn](../combat/turn.md).
 
@@ -680,7 +682,7 @@ In addition to armor, shields, [implements](implement.md), and weapons, heroes c
 
 ### Lightning Treads {data-scc="mcdm.heroes.v1/treasure.leveled.other/lightning-treads"}
 
-*Sparks strike from these boots whenever they touch the ground, increasing in number as the wearer gathers [speed](../character/speed.md).*
+*Sparks strike from these boots whenever they touch the ground, increasing in number as the wearer gathers speed.*
 
 **Keywords:** Feet, Magic
 
@@ -696,7 +698,7 @@ In addition to armor, shields, [implements](implement.md), and weapons, heroes c
 
 **5th Level:** The extra lightning damage granted by the treads increases to 2. Additionally, for each square you move on your [turn](../combat/turn.md) before you use a weapon ability that deals [rolled damage](../damage/rolled-damage.md) using your unarmed [strikes](../combat/strike.md), this extra damage increases by 1 (to a maximum of 4).
 
-**9th Level:** The extra lightning damage granted by the treads increases to 3, and your movement can increase that extra damage to a maximum of 6. Additionally, you can use a maneuver to perform a [flying](../../movement/fly.md) lightning kick on one [adjacent](../combat/adjacent.md) creature. That target is [pushed](../../movement/forced-movement.md) up to 5 squares, and you can move to any square [adjacent](../combat/adjacent.md) to the target after the [push](../../movement/forced-movement.md).
+**9th Level:** The extra lightning damage granted by the treads increases to 3, and your movement can increase that extra damage to a maximum of 6. Additionally, you can use a maneuver to perform a flying lightning kick on one [adjacent](../combat/adjacent.md) creature. That target is [pushed](../../movement/forced-movement.md) up to 5 squares, and you can move to any square [adjacent](../combat/adjacent.md) to the target after the [push](../../movement/forced-movement.md).
 
 ### Revenger's Wrap {data-scc="mcdm.heroes.v1/treasure.leveled.other/revengers-wrap"}
 

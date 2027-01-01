@@ -1,16 +1,16 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 5 Ferocity
 cost_amount: "5"
 cost_resource: Ferocity
-distance: 2 burst
+distance: 2 [burst](../../../../rule/combat/burst.md)
 effects:
-    - effect: This ability targets only enemies with line of effect to your companion.
+    - effect: This ability targets only enemies with [line of effect](../../../../rule/combat/line-of-effect.md) to your companion.
       name: Special
-    - effect: Your companion [shifts](../../../../movement/shifting.md) up to a number of squares equal to their Intuition score. During this movement, they are invisible. They then make a power roll.
+    - effect: Your companion [shifts](../../../../movement/shifting.md) up to a number of squares equal to their [Intuition](../../../../rule/character/intuition.md) score. During this movement, they are invisible. They then make a [power roll](../../../../rule/dice/power-roll.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 4 damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 6 damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 10 damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -26,7 +26,7 @@ keywords:
     - Magic
 level: "2"
 name: Jump Scare
-power_roll_characteristic: Intuition
+power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-2/jump-scare
 source: mcdm.beastheart.v1
 subclass: prowler
@@ -39,13 +39,13 @@ type: ability
 
 ```ds-feature
 cost: 5 Ferocity
-distance: 2 burst
+distance: 2 [burst](../../../../rule/combat/burst.md)
 effects:
-    - effect: This ability targets only enemies with line of effect to your companion.
+    - effect: This ability targets only enemies with [line of effect](../../../../rule/combat/line-of-effect.md) to your companion.
       name: Special
-    - effect: Your companion [shifts](../../../../movement/shifting.md) up to a number of squares equal to their Intuition score. During this movement, they are invisible. They then make a power roll.
+    - effect: Your companion [shifts](../../../../movement/shifting.md) up to a number of squares equal to their [Intuition](../../../../rule/character/intuition.md) score. During this movement, they are invisible. They then make a [power roll](../../../../rule/dice/power-roll.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 4 damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 6 damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 10 damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -56,16 +56,16 @@ keywords:
     - Companion
     - Magic
 metadata:
-    action_type: Main action
+    action_type: '[Main action](../../../../rule/combat/turn.md)'
     class: beastheart
     cost: 5 Ferocity
-    distance: 2 burst
+    distance: 2 [burst](../../../../rule/combat/burst.md)
     effects:
-        - effect: This ability targets only enemies with line of effect to your companion.
+        - effect: This ability targets only enemies with [line of effect](../../../../rule/combat/line-of-effect.md) to your companion.
           name: Special
-        - effect: Your companion [shifts](../../../../movement/shifting.md) up to a number of squares equal to their Intuition score. During this movement, they are invisible. They then make a power roll.
+        - effect: Your companion [shifts](../../../../movement/shifting.md) up to a number of squares equal to their [Intuition](../../../../rule/character/intuition.md) score. During this movement, they are invisible. They then make a [power roll](../../../../rule/dice/power-roll.md).
           name: Effect
-          roll: Power Roll + Intuition
+          roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
           tier1: 4 damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
           tier2: 6 damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
           tier3: 10 damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -76,7 +76,7 @@ metadata:
         - Magic
     level: "2"
     name: Jump Scare
-    power_roll_characteristic: Intuition
+    power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
     scc: mcdm.beastheart.v1/feature.ability.beastheart.level-2/jump-scare
     subclass: prowler
     target: Each enemy in the area
@@ -87,5 +87,5 @@ metadata:
 name: Jump Scare
 target: Each enemy in the area
 type: feature
-usage: Main action
+usage: '[Main action](../../../../rule/combat/turn.md)'
 ```

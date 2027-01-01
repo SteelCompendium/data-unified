@@ -16,7 +16,7 @@
         "effect": "Additionally, you can spend 1 wrath to take one of the following free [triggered actions](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action):"
       },
       {
-        "effect": "- When an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) creature judged by you starts to [shift](scc.v1:mcdm.heroes.v1/movement/shifting), you make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against them and their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) becomes 0 until the end of the current [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), preventing them from [shifting](scc.v1:mcdm.heroes.v1/movement/shifting). - When a creature judged by you within 10 squares makes a [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), you cause them to take a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on the roll. - When a creature judged by you within 10 squares uses an ability with a [potency](scc.v1:mcdm.heroes.v1/rule.character/potency) that targets only one creature, the [potency](scc.v1:mcdm.heroes.v1/rule.character/potency) is reduced by 1 for that creature. - If you damage a creature judged by you with a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) ability, the creature is [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) by you until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)."
+        "effect": "- When an [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) creature judged by you starts to [shift](scc.v1:mcdm.heroes.v1/movement/shifting), you make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against them and their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) becomes 0 until the end of the current [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn), preventing them from [shifting](scc.v1:mcdm.heroes.v1/movement/shifting).\n- When a creature judged by you within 10 squares makes a [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll), you cause them to take a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on the roll.\n- When a creature judged by you within 10 squares uses an ability with a [potency](scc.v1:mcdm.heroes.v1/rule.character/potency) that targets only one creature, the [potency](scc.v1:mcdm.heroes.v1/rule.character/potency) is reduced by 1 for that creature.\n- If you damage a creature judged by you with a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) ability, the creature is [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) by you until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn)."
       },
       {
         "effect": "You can choose only one free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) option at a time, even if multiple options are triggered by the same effect."
@@ -50,13 +50,14 @@
   },
   "effects": [
     {
-      "effect": "You pick out the enemies most worthy of your wrath and place a divine [judgment](scc.v1:mcdm.heroes.v1/feature.ability.censor.level-1/judgment) upon them, censoring them with the power of your god. You have the following ability."
+      "effect": "You pick out the enemies most worthy of your wrath and place a divine judgment upon them, censoring them with the power of your god. You have the following ability."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "censor",
+    "content": "You pick out the enemies most worthy of your wrath and place a divine judgment upon them, censoring them with the power of your god. You have the following ability.",
     "feature_type": "feature",
     "item_id": "judgment",
     "item_name": "Judgment",

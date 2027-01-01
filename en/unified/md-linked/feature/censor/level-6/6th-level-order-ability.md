@@ -1,5 +1,19 @@
 ---
 class: censor
+effects:
+    - effect: Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Exorcist Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Oracle Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Paragon Abilities
+
+        Choose one of the following abilities.
 level: "6"
 name: 6th-Level Order Ability
 scc: mcdm.heroes.v1/feature.censor.level-6/6th-level-order-ability
@@ -27,7 +41,7 @@ Choose one of the following abilities.
 - **12-16:** 6 psychic damage; [slide](../../../movement/forced-movement.md) 5
 - **17+:** 8 psychic damage; [slide](../../../movement/forced-movement.md) 7
 
-### Pain of Your Own Making {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/pain-of-your-own-making" data-cost="9 Wrath" data-subclass="exorcist"}
+### Pain of Your Own Making {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/pain-of-your-own-making" data-cost="9 Wrath" data-subclass="exorcist" data-subtype="triggered"}
 
 
 *You reverse the effects from an evildoer.*
@@ -91,7 +105,7 @@ Choose one of the following abilities.
 
 **Effect:** Each ally can [shift](../../../movement/shifting.md) up to 2 squares and gains 2 [surges](../../../rule/resource/surge.md) before making the [strike](../../../rule/combat/strike.md).
 
-### Intercede {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/intercede" data-cost="9 Wrath" data-subclass="paragon"}
+### Intercede {data-scc="mcdm.heroes.v1/feature.ability.censor.level-6/intercede" data-cost="9 Wrath" data-subclass="paragon" data-subtype="triggered"}
 
 
 *You take your ally's place.*

@@ -34,6 +34,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: elementalist
+    content: You have the following ability.
     feature_type: feature
     item_id: remember-growth-and-sun-and-rain
     item_name: Remember Growth and Sun and Rain

@@ -1,6 +1,7 @@
 ---
 action_type: Main action
 class: summoner
+cost: 5 Essence
 distance: Melee 3
 effects:
     - roll: Power Roll + Reason

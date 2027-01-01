@@ -1,6 +1,16 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: Your [shadow college](../level-1/shadow-college.md) grants you a feature, as shown on the 2nd-Level College Features table.
+    - effect: |-
+        ###### 2nd-Level College Features Table
+
+        | College                    | Feature          |
+        |----------------------------|------------------|
+        | Black Ash                  | [Burning Ash](burning-ash.md)      |
+        | Caustic Alchemy            | [Trained Assassin](trained-assassin.md) |
+        | Harlequin Mask             | Friend!          |
 feature_type: feature
 file_basename: 2nd-level-college-feature
 file_dpath: feature/shadow/level-2
@@ -15,9 +25,8 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [shadow college](../level-1/shadow-college.md) grants you a feature, as shown on the 2nd-Level College Features table.
     - effect: |-
-        Your [shadow college](../level-1/shadow-college.md) grants you a feature, as shown on the 2nd-Level College Features table.
-
         ###### 2nd-Level College Features Table
 
         | College                    | Feature          |
@@ -28,6 +37,16 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: Your [shadow college](../level-1/shadow-college.md) grants you a feature, as shown on the 2nd-Level College Features table.
+        - effect: |-
+            ###### 2nd-Level College Features Table
+
+            | College                    | Feature          |
+            |----------------------------|------------------|
+            | Black Ash                  | [Burning Ash](burning-ash.md)      |
+            | Caustic Alchemy            | [Trained Assassin](trained-assassin.md) |
+            | Harlequin Mask             | Friend!          |
     level: "2"
     name: 2nd-Level College Feature
     scc: mcdm.heroes.v1/feature.shadow.level-2/2nd-level-college-feature

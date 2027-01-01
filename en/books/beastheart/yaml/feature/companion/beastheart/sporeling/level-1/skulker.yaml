@@ -1,9 +1,10 @@
 effects:
-    - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has cover.
+    - effect: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](scc.v1:mcdm.heroes.v1/rule.combat/cover).
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: The sporeling can end their movement in an ally's space. While occupying an ally's space, the sporeling has [cover](scc.v1:mcdm.heroes.v1/rule.combat/cover).
     feature_type: feature
     item_id: skulker
     item_name: Skulker

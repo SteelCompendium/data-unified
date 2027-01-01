@@ -1,13 +1,13 @@
 content: |-
     Implements are jewelry, spectacles, orbs, staffs, tomes, wands, weapons, and other objects used by those who channel magic and psionic power to focus that power. You decide what object to imbue when you create an implement treasure, but it must be an object you can carry or wear. You must have a mundane version of the item you plan to imbue when you start this project.
 
-    An implement imbued with an [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement), it grants your magic or psionic abilities that deal [rolled damage](scc.v1:mcdm.heroes.v1/rule.damage/rolled-damage) a +1 damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties). A 5th-level [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) increases the [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to +2, and a 9th-level [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) increases it to +3. [Censors](scc.v1:mcdm.heroes.v1/class/censor), [conduits](scc.v1:mcdm.heroes.v1/class/conduit), [elementalists](scc.v1:mcdm.heroes.v1/class/elementalist), [nulls](scc.v1:mcdm.heroes.v1/class/null), [talents](scc.v1:mcdm.heroes.v1/class/talent), and [troubadours](scc.v1:mcdm.heroes.v1/class/troubadour) benefit from using implements more than the other classes in this book.
+    An implement imbued with an [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) grants you special benefits while it is wielded. Additionally, when an implement receives its 1st-level [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), it grants your magic or psionic abilities that deal [rolled damage](scc.v1:mcdm.heroes.v1/rule.damage/rolled-damage) a +1 damage [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties). A 5th-level [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) increases the [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) to +2, and a 9th-level [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) increases it to +3. [Censors](scc.v1:mcdm.heroes.v1/class/censor), [conduits](scc.v1:mcdm.heroes.v1/class/conduit), [elementalists](scc.v1:mcdm.heroes.v1/class/elementalist), [nulls](scc.v1:mcdm.heroes.v1/class/null), [talents](scc.v1:mcdm.heroes.v1/class/talent), and [troubadours](scc.v1:mcdm.heroes.v1/class/troubadour) benefit from using implements more than the other classes in this book.
 
     ###### 1st-Level Implement Enhancement
 
     **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** Varies
 
-    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in a language determined by the [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement)
+    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in a language determined by the [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure)
 
     **[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason), or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
@@ -33,7 +33,7 @@ content: |-
 
     ###### 1st-Level Implement Enhancements Table
 
-    | [Enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement)     | [Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite)                               | [Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) Language |
+    | [Enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure)     | [Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite)                               | [Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) Language |
     |-----------------|-------------------------------------------------|-------------------------|
     | Berserking      | The tusk of a feral boar                        | Kalliak                 |
     | Displacing I    | Slime from an ooze                              | Khelt                   |
@@ -47,9 +47,9 @@ content: |-
 
     ###### 5th-Level Implement Enhancement
 
-    **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** An [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement) with a 1st-level [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement); varies
+    **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** An [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement) with a 1st-level [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure); varies
 
-    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in a language determined by the [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement)
+    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in a language determined by the [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure)
 
     **[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason), or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
@@ -59,23 +59,23 @@ content: |-
 
     **Celestine:** As a main action, you conjure up to three stars, which [hover](scc.v1:mcdm.heroes.v1/movement/hover) in unoccupied squares of your choice within 5 squares of you. The stars remain in place, and disappear if you create more stars. When an enemy enters any star's space, the star detonates and is destroyed, and the enemy takes 10 fire damage. If you have [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the enemy, you can also [slide](scc.v1:mcdm.heroes.v1/movement/forced-movement) them 1 square. Otherwise, the enemy [slides](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1 square in a random direction.
 
-    **Displacing II:** When you use the [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement)'s Displacing I [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement), you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the creature up to 4 squares. Additionally, the creature takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
+    **Displacing II:** When you use the [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement)'s Displacing I [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the creature up to 4 squares. Additionally, the creature takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 
     **Erupting I:** Whenever you damage a creature using a magic or psionic ability that targets only a single creature and obtain a tier 3 outcome, each enemy within 2 squares of the creature takes 3 fire damage after the ability's effects resolve.
 
     **Forceful II:** Whenever you use a magic or psionic ability to [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) or [pull](scc.v1:mcdm.heroes.v1/movement/forced-movement) a creature, you can move that creature an additional 3 squares. This replaces the benefit of Forceful I.
 
-    **Hallucinatory:** As a maneuver, you create an area of sensory in[stability](scc.v1:mcdm.heroes.v1/rule.character/stability) in a 2 [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) centered on yourself. The area is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain) for your enemies until the end of the encounter.
+    **Hallucinatory:** As a maneuver, you create an area of sensory instability in a 2 [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) centered on yourself. The area is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain) for your enemies until the end of the encounter.
 
     **Lingering I:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature takes 8 damage at the start of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 
     **Rejuvenating II:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](scc.v1:mcdm.heroes.v1/rule.resource/heroic-resource), roll a d10. On an 8 or higher, you gain 1 [Heroic Resource](scc.v1:mcdm.heroes.v1/rule.resource/heroic-resource) and you can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries). This replaces the benefit of Rejuvenating I.
 
-    **Warding II:** The [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) for the Warding I [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) becomes +12. Additionally, your [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores are treated as 1 higher for the purpose of resisting [potencies](scc.v1:mcdm.heroes.v1/rule.character/potency).
+    **Warding II:** The [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) for the Warding I [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) becomes +12. Additionally, your [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores are treated as 1 higher for the purpose of resisting [potencies](scc.v1:mcdm.heroes.v1/rule.character/potency).
 
     ###### 5th-Level Implement Enhancements Table
 
-    | [Enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement)     | [Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite)                                 | [Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) Language |
+    | [Enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure)     | [Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite)                                 | [Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) Language |
     |-----------------|---------------------------------------------------|-------------------------|
     | Celerity        | A dire falcon's beak                              | Khelt                   |
     | Celestine       | A still-warm piece of a meteorite                 | Ullorvic                |
@@ -89,9 +89,9 @@ content: |-
 
     ###### 9th-Level Implement Enhancement
 
-    **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** An [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement) with a 5th-level [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement); varies
+    **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** An [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement) with a 5th-level [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure); varies
 
-    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in a language determined by the [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement)
+    **[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Texts or lore in a language determined by the [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure)
 
     **[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Agility](scc.v1:mcdm.heroes.v1/rule.character/agility), [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason), or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
@@ -99,9 +99,9 @@ content: |-
 
     **Anathema:** Whenever you damage a creature using a magic or psionic ability and obtain a tier 3 outcome, that creature is also [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) (save ends). If the creature is within 10 squares when this [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) effect ends, you can use a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action) to make a [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike) against them.
 
-    **Displacing III:** When you use the [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement)'s Displacing I [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement), you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the creature up to 5 squares. Additionally, the creature takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
+    **Displacing III:** When you use the [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement)'s Displacing I [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure), you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the creature up to 5 squares. Additionally, the creature takes a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on their next [power roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) made before the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 
-    **Erupting II:** The fire damage dealt by the [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement)'s Erupting I [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) increases to 6.
+    **Erupting II:** The fire damage dealt by the [implement](scc.v1:mcdm.heroes.v1/rule.treasure/implement)'s Erupting I [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) increases to 6.
 
     **Forceful III:** Whenever you use a magic or psionic ability to [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) or [pull](scc.v1:mcdm.heroes.v1/movement/forced-movement) a creature, you can move that creature an additional 3 squares and that movement can be vertical. This replaces the benefit of Forceful II.
 
@@ -113,11 +113,11 @@ content: |-
 
     **Rejuvenating III:** Whenever you use an ability that costs 1 or more of your [Heroic Resource](scc.v1:mcdm.heroes.v1/rule.resource/heroic-resource), roll a d10. On a 7 or higher, you gain 1 [Heroic Resource](scc.v1:mcdm.heroes.v1/rule.resource/heroic-resource), and you or a creature of your choice within 3 squares can spend a [Recovery](scc.v1:mcdm.heroes.v1/rule.health/recoveries). This replaces the benefit of Rejuvenating II.
 
-    **Warding III:** The [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) for the Warding I [enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores treated as 1 higher for the purpose of resisting [potencies](scc.v1:mcdm.heroes.v1/rule.character/potency). This replaces the benefit of Warding II.
+    **Warding III:** The [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) [bonus](scc.v1:mcdm.heroes.v1/rule.dice/bonuses-and-penalties) for the Warding I [enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure) becomes +18. Additionally, you and each ally within 3 squares of you has their [characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic) scores treated as 1 higher for the purpose of resisting [potencies](scc.v1:mcdm.heroes.v1/rule.character/potency). This replaces the benefit of Warding II.
 
     ###### 9th-Level Implement Enhancements Table
 
-    | [Enhancement](scc.v1:mcdm.heroes.v1/rule.treasure/enhancement)      | [Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite)                                         | [Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) Language |
+    | [Enhancement](scc.v1:mcdm.heroes.v1/project/imbue-treasure)      | [Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite)                                         | [Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source) Language |
     |------------------|-----------------------------------------------------------|-------------------------|
     | Anathema         | An olothec tentacle                                       | Variac                  |
     | Displacing III   | The keystone from a gate used for crossing between worlds | Voll                    |

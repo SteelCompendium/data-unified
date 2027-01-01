@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 drama to use.
 feature_type: feature
 file_basename: 9-drama-ability
 file_dpath: feature/troubadour/level-5
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 drama to use.
     level: "5"
     name: 9-Drama Ability
     scc: mcdm.heroes.v1/feature.troubadour.level-5/9-drama-ability

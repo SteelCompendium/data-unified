@@ -40,7 +40,7 @@ The Creature Sizes table shows example sizes for creatures up to size 5, but lar
 
 #### Sides {data-scc="mcdm.heroes.v1/rule.combat/side"}
 
-Every combat encounter is a conflict between two sides. The heroes and any of their allies are one side, controlled by the players. Any creatures who oppose the heroes are the other side, controlled by the Director. All creatures who oppose the heroes are on the same side, even if those creatures also oppose each other. For example, if the heroes are battling a group of bandits when a kingfissure worm suddenly [bursts](../rule/combat/burst.md) into the fray to devour player characters and brigands alike, the worm is still on the side of the bandits for the purpose of the game's combat rules.
+Every combat encounter is a conflict between two sides. The heroes and any of their allies are one side, controlled by the players. Any creatures who oppose the heroes are the other side, controlled by the Director. All creatures who oppose the heroes are on the same side, even if those creatures also oppose each other. For example, if the heroes are battling a group of bandits when a kingfissure worm suddenly bursts into the fray to devour player characters and brigands alike, the worm is still on the side of the bandits for the purpose of the game's combat rules.
 
 > **[NPC](../rule/general/npc.md) Allies**
 >
@@ -225,10 +225,10 @@ While you climb or ride a creature, you gain an [edge](../rule/dice/edge.md) on 
 **[Power Roll](../rule/dice/power-roll.md) + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md):**
 
 - **≤11:** You fall off the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice, taking falling damage and landing [prone](../condition/prone.md) as usual (see Falling below).
-- **12-16:** You slide down the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice and don't l[and prone](../condition/prone.md).
+- **12-16:** You slide down the creature into an unoccupied [adjacent](../rule/combat/adjacent.md) space of your choice and don't land [prone](../condition/prone.md).
 - **17+:** You continue to hold on to the creature.
 
-If you are [knocked prone](../condition/prone.md) while climbing or riding a creature, you fall and l[and prone](../condition/prone.md) in an [adjacent](../rule/combat/adjacent.md) space of your choice, taking damage as usual from the fall.
+If you are [knocked prone](../condition/prone.md) while climbing or riding a creature, you fall and land [prone](../condition/prone.md) in an [adjacent](../rule/combat/adjacent.md) space of your choice, taking damage as usual from the fall.
 
 ##### Jump {data-scc="mcdm.heroes.v1/movement/jump"}
 
@@ -246,7 +246,7 @@ You can't jump farther or higher than the [distance](../rule/combat/distance.md)
 
 ##### Crawl {data-scc="mcdm.heroes.v1/movement/crawl"}
 
-If you [are prone](../condition/prone.md) (see [Conditions](../rule/combat/condition.md) in Chapter 5: [Classes](classes.md)), you can remain prone and [crawl](../movement/crawl.md) on the ground. Doing so costs you 1 additional square of movement for every square you [crawl](../movement/crawl.md). If you intentionally want to [crawl](../movement/crawl.md), you can [fall prone](../condition/prone.md) as a [free maneuver](../rule/combat/free-maneuver.md). While voluntarily prone, you can choose to stand as a [free maneuver](../rule/combat/free-maneuver.md).
+If you are [prone](../condition/prone.md) (see [Conditions](../rule/combat/condition.md) in Chapter 5: [Classes](classes.md)), you can remain prone and [crawl](../movement/crawl.md) on the ground. Doing so costs you 1 additional square of movement for every square you [crawl](../movement/crawl.md). If you intentionally want to [crawl](../movement/crawl.md), you can [fall prone](../condition/prone.md) as a [free maneuver](../rule/combat/free-maneuver.md). While voluntarily prone, you can choose to stand as a [free maneuver](../rule/combat/free-maneuver.md).
 
 ##### Fly {data-scc="mcdm.heroes.v1/movement/fly"}
 
@@ -262,17 +262,17 @@ When a creature [teleports](../movement/teleport.md), they move from one space t
 
 - [Teleporting](../movement/teleport.md) doesn't provoke [opportunity attacks](../rule/combat/opportunity-attack.md) or other effects that are triggered by a creature moving.
 - When a creature [teleports](../movement/teleport.md), they bypass any obstacles between the space they leave and their destination space.
-- A creature [teleporting](../movement/teleport.md) themself must have [line of effect](../rule/combat/line-of-effect.md) to their destination space. A creature [teleporting](../movement/teleport.md) another creature must have [line of effect](../rule/combat/line-of-effect.md) from the space the [teleport](../movement/teleport.md)ed creature leaves and to their destination space.
+- A creature [teleporting](../movement/teleport.md) themself must have [line of effect](../rule/combat/line-of-effect.md) to their destination space. A creature [teleporting](../movement/teleport.md) another creature must have [line of effect](../rule/combat/line-of-effect.md) from the space the [teleported](../movement/teleport.md) creature leaves and to their destination space.
 - A [teleporting](../movement/teleport.md) creature's destination space can't be occupied by another creature or object.
 - The effect that lets a creature [teleport](../movement/teleport.md) indicates how far they can [teleport](../movement/teleport.md). That [distance](../rule/combat/distance.md) can be greater than the creature's [speed](../rule/character/speed.md).
 - If a creature can [teleport](../movement/teleport.md) as part of their usual movement, they can use the [Advance](../feature/common/move-actions/advance.md) move action to [teleport](../movement/teleport.md) a number of squares up to their usual [speed](../rule/character/speed.md), unmodified by [conditions](../rule/combat/condition.md) or effects.
-- If a creature [teleports](../movement/teleport.md) [while prone](../condition/prone.md), they can be standing when they reach their destination space provided they are able to stand. If a prone creature is [teleport](../movement/teleport.md)ed by another creature, it is up to that creature whether the [teleport](../movement/teleport.md)ed creature remains prone or stands if they are able.
+- If a creature [teleports](../movement/teleport.md) while [prone](../condition/prone.md), they can be standing when they reach their destination space provided they are able to stand. If a prone creature is [teleported](../movement/teleport.md) by another creature, it is up to that creature whether the [teleported](../movement/teleport.md) creature remains prone or stands if they are able.
 - If you [teleport](../movement/teleport.md) while affected by the [grabbed](../condition/grabbed.md) or [restrained](../condition/restrained.md) [conditions](../rule/combat/condition.md), those [conditions](../rule/combat/condition.md) end for you.
 - When a creature [teleports](../movement/teleport.md), they must leave the space where they start and enter a new space. A creature can't [teleport](../movement/teleport.md) to and from the same space.
 
 #### Falling {data-scc="mcdm.heroes.v1/rule.health/falling"}
 
-When a creature falls 2 or more squares and lands on the ground, they take 2 damage for each square they fall (to a maximum of 50 damage) and l[and prone](../condition/prone.md). A creature who falls can reduce the effective height of the fall by a number of squares equal to their [Agility](../rule/character/agility.md) score (to a minimum of 0). Falling into liquid that is 1 square or more deep reduces the effective height of a fall by 4 squares (to a minimum of 0).
+When a creature falls 2 or more squares and lands on the ground, they take 2 damage for each square they fall (to a maximum of 50 damage) and land [prone](../condition/prone.md). A creature who falls can reduce the effective height of the fall by a number of squares equal to their [Agility](../rule/character/agility.md) score (to a minimum of 0). Falling into liquid that is 1 square or more deep reduces the effective height of a fall by 4 squares (to a minimum of 0).
 
 Falling is not [forced movement](../movement/forced-movement.md), but being force moved downward is considered falling. Movement from falling doesn't provoke [opportunity attacks](../rule/combat/opportunity-attack.md) (see [Opportunity Attacks](../rule/combat/opportunity-attack.md) below).
 
@@ -332,7 +332,7 @@ When you force move a creature into another creature, the movement ends and both
 
 It's possible to move a creature or object of a larger [size](../rule/character/size.md) into several creatures of a smaller [size](../rule/character/size.md) at the same time. When this happens, the larger creature in the collision takes damage only once, not once for each smaller creature they slam into.
 
-If a creature is killed by damage from an ability or effect that also [force move](../movement/forced-movement.md)s them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
+If a creature is killed by damage from an ability or effect that also [force moves](../movement/forced-movement.md) them, a second creature they are slammed into still takes damage unless the Director deems otherwise.
 
 You can [force move](../movement/forced-movement.md) another creature into yourself with a pull or a slide.
 
@@ -492,7 +492,7 @@ The [Search for Hidden Creatures](../feature/common/maneuvers/search-for-hidden-
 
 #### Stand Up {data-scc="mcdm.heroes.v1/feature.common.maneuvers/stand-up"}
 
-A creature can use the [Stand Up](../feature/common/maneuvers/stand-up.md) maneuver to stand up if they [are prone](../condition/prone.md), ending that [condition](../rule/combat/condition.md). Alternatively, they can use this maneuver to make a willing [adjacent](../rule/combat/adjacent.md) prone creature stand up.
+A creature can use the [Stand Up](../feature/common/maneuvers/stand-up.md) maneuver to stand up if they are [prone](../condition/prone.md), ending that [condition](../rule/combat/condition.md). Alternatively, they can use this maneuver to make a willing [adjacent](../rule/combat/adjacent.md) prone creature stand up.
 
 #### Use Consumable {data-scc="mcdm.heroes.v1/feature.common.maneuvers/use-consumable"}
 
@@ -504,7 +504,7 @@ When you take a main action, you most often do so to use a unique ability grante
 
 You can also use your main action to help another creature regain [Stamina](../rule/health/stamina.md), [charge](../feature/common/main-actions/charge.md) into battle, [defend](../feature/common/main-actions/defend.md) yourself, or make a [free strike](../feature/common/main-actions/free-strike.md).
 
-You can convert your main action into a maneuver or a move action, allowing you to [take two](../feature/ability/troubadour/level-5/take-two.md) maneuvers or move actions on your [turn](../rule/combat/turn.md).
+You can convert your main action into a maneuver or a move action, allowing you to take two maneuvers or move actions on your [turn](../rule/combat/turn.md).
 
 #### Charge {data-scc="mcdm.heroes.v1/feature.common.main-actions/charge"}
 
@@ -622,7 +622,7 @@ If multiple damage weaknesses apply to a source of damage, only the weakness wit
 
 ### Stamina {data-scc="mcdm.heroes.v1/rule.health/stamina"}
 
-Your hero's survivability is represented by your Stamina. Think of Stamina as a combination of a creature's physical vitality and their overall energy for dodging and resisting incoming blows, spells, and other violence. It's not that every instance of [damage](../rule/damage/damage.md) deals a [bleeding](../condition/bleeding.md) wound to you, but that each one chips away at your ability to fight effectively. One attack might make you sweat as you leap back to avoid an arrow, while another might graze your elbow with a dagger nick, leaving a dull, distracting pain. Eventually, this draining of energy leaves you open for bigger blows that can truly harm your body—or possibly kill you.
+Your hero's survivability is represented by your Stamina. Think of Stamina as a combination of a creature's physical vitality and their overall energy for dodging and resisting incoming blows, spells, and other violence. It's not that every instance of [damage](../rule/damage/damage.md) deals a bleeding wound to you, but that each one chips away at your ability to fight effectively. One attack might make you sweat as you leap back to avoid an arrow, while another might graze your elbow with a dagger nick, leaving a dull, distracting pain. Eventually, this draining of energy leaves you open for bigger blows that can truly harm your body—or possibly kill you.
 
 After any [damage](../rule/damage/damage.md) you take is reduced by [damage immunity](../rule/damage/damage-immunity.md) or other effects, your Stamina is reduced by an amount equal to the remaining [damage](../rule/damage/damage.md). Some effects can also reduce your Stamina maximum, limiting the amount of Stamina you can regain.
 
@@ -660,7 +660,7 @@ Heroes remain unconscious for 1 hour if no one does anything to wake them. After
 
 ##### Unconscious
 
-While you are unconscious, you can't take main actions, maneuvers, [triggered actions](../rule/combat/triggered-action.md), free [triggered actions](../rule/combat/triggered-action.md), or [free maneuvers](../rule/combat/free-maneuver.md); your [speed](../rule/character/speed.md) is 0; you are unaware of your surroundings; and you [are prone](../condition/prone.md). [Ability rolls](../rule/dice/ability-roll.md) against you have a double [edge](../rule/dice/edge.md). If you wake up from being unconscious, you can stand up from prone as a [free maneuver](../rule/combat/free-maneuver.md).
+While you are unconscious, you can't take main actions, maneuvers, [triggered actions](../rule/combat/triggered-action.md), free [triggered actions](../rule/combat/triggered-action.md), or [free maneuvers](../rule/combat/free-maneuver.md); your [speed](../rule/character/speed.md) is 0; you are unaware of your surroundings; and you are [prone](../condition/prone.md). [Ability rolls](../rule/dice/ability-roll.md) against you have a double [edge](../rule/dice/edge.md). If you wake up from being unconscious, you can stand up from prone as a [free maneuver](../rule/combat/free-maneuver.md).
 
 #### Temporary Stamina {data-scc="mcdm.heroes.v1/rule.health/temporary-stamina"}
 
@@ -691,7 +691,7 @@ If a creature is fully submerged in water, they have fire immunity 5 and lightni
 
 During combat or under similarly stressful circumstances, you can hold your breath for a number of [combat rounds](../rule/combat/combat-round.md) equal to your [Might](../rule/character/might.md) score (minimum 1 round). At the end of each [combat round](../rule/combat/combat-round.md) after that, you take 1d6 damage while holding your breath.
 
-Out of combat, you can hold your breath for a number of minutes equal to your [Might](../rule/character/might.md) score. Being unable to breathe after that time counts as a stressful [condition](../rule/combat/condition.md), causing you to run out of air as above.
+Out of combat, you can hold your breath for a number of minutes equal to your [Might](../rule/character/might.md) score. Being unable to breathe after that time counts as a stressful condition, causing you to run out of air as above.
 
 ### Mounted Combat {data-scc="mcdm.heroes.v1/rule.combat/mounted-combat"}
 
@@ -699,7 +699,7 @@ A willing creature with the Mount role (see Creature Roles in *Draw Steel: Monst
 
 If a creature riding a mount is [force moved](../movement/forced-movement.md), they are knocked off the mount and must make a [test](../rule/test/test.md) to determine how they land (see Climbing Other Creatures\). If a mount is [force moved](../movement/forced-movement.md), they carry any riders with them. Riders and mounts [teleport](../movement/teleport.md) separately.
 
-If your mount dies, they [fall prone](../condition/prone.md), and you fall off them and l[and prone](../condition/prone.md) in the nearest unoccupied space of your choice.
+If your mount dies, they [fall prone](../condition/prone.md), and you fall off them and land [prone](../condition/prone.md) in the nearest unoccupied space of your choice.
 
 ### End of Combat {data-scc="mcdm.heroes.v1/rule.combat/end-of-combat"}
 
@@ -717,7 +717,7 @@ When the Director ends combat this way, the players typically choose how the bat
 
 While planning a combat encounter, the Director can set one or more objectives the heroes can achieve to end the encounter without dropping every last foe. Some broad categories of objectives are described in this section, but the Director should feel free to create their own. As well, Directors can always end combat anytime it becomes clear that the heroes are going to win an encounter with minimal effort, even if they haven't achieved all the objectives.
 
-Each of the objective endings in this section is explored in detail including looking at monster roles, map advice, success [conditions](../rule/combat/condition.md), and more—in the Introduction section of *Draw Steel: Monsters*.
+Each of the objective endings in this section is explored in detail including looking at monster roles, map advice, success conditions, and more—in the Introduction section of *Draw Steel: Monsters*.
 
 ##### Diminish Numbers
 
@@ -757,7 +757,7 @@ The enemy holds a strategically important position and the heroes want it. The e
 
 ##### Stop the Action
 
-Sometimes combat is complicated by the fact that the heroes need to stop the villainous actions of their foes. It's not enough to simply defeat the warriors in a cult. The heroes must also stop the zealots' archdevil-summoning ritual! Or it might be that the heroes need to interrupt a wedding and make sure an evil mage doesn't marry the heir to the throne. Despite combat, the mage forces the ceremony to continue! [Objectives](../rule/combat/objective.md) in this category have a timer associated with them. If the heroes don't achieve the [objective](../rule/combat/objective.md) in a certain number of rounds, the [conditions](../rule/combat/condition.md) of the battle could well change. For instance, if the cultists summon the archdevil, defeating the [devil](../ancestry/devil.md) suddenly becomes the heroes' new [objective](../rule/combat/objective.md)!
+Sometimes combat is complicated by the fact that the heroes need to stop the villainous actions of their foes. It's not enough to simply defeat the warriors in a cult. The heroes must also stop the zealots' archdevil-summoning ritual! Or it might be that the heroes need to interrupt a wedding and make sure an evil mage doesn't marry the heir to the throne. Despite combat, the mage forces the ceremony to continue! [Objectives](../rule/combat/objective.md) in this category have a timer associated with them. If the heroes don't achieve the [objective](../rule/combat/objective.md) in a certain number of rounds, the conditions of the battle could well change. For instance, if the cultists summon the archdevil, defeating the [devil](../ancestry/devil.md) suddenly becomes the heroes' new [objective](../rule/combat/objective.md)!
 
 ##### Complete the Action
 
@@ -775,6 +775,6 @@ Event endings can cover big scenarios such as the characters destroying a dam to
 
 > **Fleeing Foes**
 >
-> If you've played a fantasy RPG before, odds are you've had an encounter where you didn't chase down every last fleeing foe—and then one such foe [grabbed](../condition/grabbed.md) another bunch of evil buddies and came back to ambush you. It takes only one experience like this to create players who promise, "No survivors. No mercy!" whenever foes break ranks. Chasing down every last foe can be fun once in a while, but it can easily [turn](../rule/combat/turn.md) a tactical encounter into a slog.
+> If you've played a fantasy RPG before, odds are you've had an encounter where you didn't chase down every last fleeing foe—and then one such foe grabbed another bunch of evil buddies and came back to ambush you. It takes only one experience like this to create players who promise, "No survivors. No mercy!" whenever foes break ranks. Chasing down every last foe can be fun once in a while, but it can easily turn a tactical encounter into a slog.
 >
 > Luckily, this is a heroic game. Although the Director can surprise the players with dramatic reveals and twisty-turny stories, "Gotcha!" moments that make players suspicious of every fleeing bandit shouldn't be part of those stories. If a bandit is fleeing an encounter, they're running away to rethink their life. If they're going for help, the players should get some sense of that—for example, the bandit screaming at the top of their lungs for help as they run toward their leader's tent. That way, the players can process what's happening, and will understand that stopping that fleeing bandit is part of the challenge of the encounter.

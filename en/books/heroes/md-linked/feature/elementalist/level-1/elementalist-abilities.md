@@ -1,5 +1,23 @@
 ---
 class: elementalist
+effects:
+    - effect: Your understanding of elemental magic grants you unique abilities, letting you damage, move, and debuff your enemies, empower your allies, and alter the terrain around you. You can select abilities from any [elemental specialization](elemental-specialization.md) to broaden your potential, or you can focus on abilities tied to your chosen specialization to establish your mastery of elemental power.
+    - effect: |-
+        ##### Signature Abilities
+
+        Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Bifurcated Incineration](../../ability/elementalist/level-1/bifurcated-incineration.md), [Viscous Fire](../../ability/elementalist/level-1/viscous-fire.md).)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You channel a variety of [heroic abilities](../../../rule/general/heroic-ability.md), all of them fueled by your essence.
+    - effect: |-
+        ###### 3-Essence Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 essence to use. (*Quick Build:* The Flesh, a Crucible.)
+    - effect: |-
+        ###### 5-Essence Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 essence to use. (*Quick Build:* [Conflagration](../../ability/elementalist/level-1/conflagration.md).)
 level: "1"
 name: Elementalist Abilities
 scc: mcdm.heroes.v1/feature.elementalist.level-1/elementalist-abilities
@@ -12,7 +30,7 @@ Your understanding of elemental magic grants you unique abilities, letting you d
 
 Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Bifurcated Incineration](../../ability/elementalist/level-1/bifurcated-incineration.md), [Viscous Fire](../../ability/elementalist/level-1/viscous-fire.md).)
 
-### Afflict a Bountiful Decay {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/afflict-a-bountiful-decay"}
+### Afflict a Bountiful Decay {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/afflict-a-bountiful-decay" data-subtype="signature"}
 
 
 *Your curse causes your foe's flesh to rot off as spores that aid your allies.*
@@ -29,7 +47,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** Choose yourself or one ally within [distance](../../../rule/combat/distance.md). That character can end one effect on them that is ended by a [saving throw](../../../rule/general/saving-throw.md) or that ends at the end of their [turn](../../../rule/combat/turn.md).
 
-### Bifurcated Incineration {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/bifurcated-incineration"}
+### Bifurcated Incineration {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/bifurcated-incineration" data-subtype="signature"}
 
 
 *Two jets of flame lance out at your command.*
@@ -44,7 +62,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 4 fire damage
 - **17+:** 6 fire damage
 
-### Grasp of Beyond {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/grasp-of-beyond"}
+### Grasp of Beyond {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/grasp-of-beyond" data-subtype="signature"}
 
 
 *You absorb the life energy of another creature and use it to [teleport](../../../movement/teleport.md).*
@@ -61,7 +79,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You can [teleport](../../../movement/teleport.md) up to a number of squares equal to your [Reason](../../../rule/character/reason.md) score.
 
-### The Green Within, the Green Without {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/the-green-within-the-green-without"}
+### The Green Within, the Green Without {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/the-green-within-the-green-without" data-subtype="signature"}
 
 
 *Whipping vines erupt from a foe's body to grasp at another close by.*
@@ -78,7 +96,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You [slide](../../../movement/forced-movement.md) one creature within 10 squares of the target up to 2 squares.
 
-### Meteoric Introduction {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/meteoric-introduction"}
+### Meteoric Introduction {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/meteoric-introduction" data-subtype="signature"}
 
 
 *You give your enemy a gentle tap-like an asteroid impact.*
@@ -93,7 +111,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 5 + R damage; [push](../../../movement/forced-movement.md) 3
 - **17+:** 8 + R damage; [push](../../../movement/forced-movement.md) 4
 
-### Ray of Agonizing Self-Reflection {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/ray-of-agonizing-self-reflection"}
+### Ray of Agonizing Self-Reflection {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/ray-of-agonizing-self-reflection" data-subtype="signature"}
 
 
 *You inflict pain and doubt in equal measure.*
@@ -108,7 +126,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 4 + R corruption damage; R < AVERAGE, [slowed](../../../condition/slowed.md) (save ends)
 - **17+:** 6 + R corruption damage; R < STRONG, [slowed](../../../condition/slowed.md) (save ends)
 
-### Unquiet Ground {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/unquiet-ground"}
+### Unquiet Ground {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/unquiet-ground" data-subtype="signature"}
 
 
 *A sudden storm of detritus assaults your foes and leaves them struggling to move.*
@@ -125,7 +143,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** The ground beneath the area is [difficult terrain](../../../movement/difficult-terrain.md) for enemies.
 
-### Viscous Fire {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/viscous-fire"}
+### Viscous Fire {data-scc="mcdm.heroes.v1/feature.ability.elementalist.level-1/viscous-fire" data-subtype="signature"}
 
 
 *A jet of heavy fire erupts where you strike.*
@@ -212,7 +230,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 
 - **≤11:** 3 damage
 - **12-16:** 5 damage
-- **17+:** 8 damage; M < STRONG[, prone](../../../condition/prone.md)
+- **17+:** 8 damage; M < STRONG, [prone](../../../condition/prone.md)
 
 **Effect:** You must be touching the ground to use this ability. Additionally, you can choose a square of ground in the area that is unoccupied or is occupied by you or any ally. A pillar of earth rises out of the ground in that square, with a height in squares up to your [Reason](../../../rule/character/reason.md) score. The pillar can't collide with any creatures or objects, nor can it force creatures raised by it to collide with other creatures or objects.
 

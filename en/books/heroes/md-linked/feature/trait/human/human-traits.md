@@ -1,5 +1,11 @@
 ---
 ancestry: human
+effects:
+    - effect: '[Human](../../../ancestry/human.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Human Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Perseverance](perseverance.md), [Staying Power](staying-power.md).)
 name: Human Traits
 scc: mcdm.heroes.v1/feature.trait.human/human-traits
 type: trait
@@ -13,7 +19,7 @@ As a maneuver, you can open your awareness to detect [supernatural](../../../rul
 
 ## Purchased Human Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Perseverance, Staying Power.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Perseverance](perseverance.md), [Staying Power](staying-power.md).)
 
 ### Can't Take Hold {data-scc="mcdm.heroes.v1/feature.trait.human/cant-take-hold" data-cost="1 Point"}
 

@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: You can spend 10 uninterrupted minutes to create a [protective circle](protective-circle.md) on the ground large enough to hold one [size](../../../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](protective-circle.md), a creature can't be targeted by strikes.
 level: "1"
 name: Protective Circle
 scc: mcdm.heroes.v1/feature.conduit.level-1/protective-circle
@@ -7,4 +9,4 @@ subclass: protection
 type: feature
 ---
 
-You can spend 10 uninterrupted minutes to create a [protective circle](../../censor/level-1/protective-circle.md) on the ground large enough to hold one [size](../../../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](../../censor/level-1/protective-circle.md), a creature can't be targeted by strikes.
+You can spend 10 uninterrupted minutes to create a [protective circle](protective-circle.md) on the ground large enough to hold one [size](../../../rule/character/size.md) 1 creature. The circle lasts for 24 hours, until you create another, or until you dismiss it (no action required). Only creatures you designate at the time of drawing the circle can enter and exit the area. While in the [protective circle](protective-circle.md), a creature can't be targeted by strikes.

@@ -5,9 +5,9 @@ cost: 9 Piety
 distance: 10 x 2 line within 5
 effects:
     - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
-      tier1: 5 damage; M < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier2: 8 damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-      tier3: 11 damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+      tier1: 5 damage; M < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier2: 8 damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+      tier3: 11 damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 flavor: Animal spirits run through the battlefield, trampling your foes.
 keywords:
     - Area
@@ -19,9 +19,9 @@ power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)
 scc: mcdm.heroes.v1/feature.ability.conduit.level-6/spirit-stampede
 subclass: nature
 target: Each enemy in the area
-tier1: 5 damage; M < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-tier2: 8 damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-tier3: 11 damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+tier1: 5 damage; M < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+tier2: 8 damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+tier3: 11 damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)
 type: ability
 ---
 
@@ -34,6 +34,6 @@ type: ability
 
 **[Power Roll](../../../../rule/dice/power-roll.md) + [Intuition](../../../../rule/character/intuition.md):**
 
-- **≤11:** 5 damage; M < WEAK, [prone and](../../../../condition/prone.md) can't stand (save ends)
-- **12-16:** 8 damage; M < AVERAGE, [prone and](../../../../condition/prone.md) can't stand (save ends)
-- **17+:** 11 damage; M < STRONG, [prone and](../../../../condition/prone.md) can't stand (save ends)
+- **≤11:** 5 damage; M < WEAK, [prone](../../../../condition/prone.md) and can't stand (save ends)
+- **12-16:** 8 damage; M < AVERAGE, [prone](../../../../condition/prone.md) and can't stand (save ends)
+- **17+:** 11 damage; M < STRONG, [prone](../../../../condition/prone.md) and can't stand (save ends)

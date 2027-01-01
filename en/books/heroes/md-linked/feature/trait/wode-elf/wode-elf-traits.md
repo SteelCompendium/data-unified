@@ -1,5 +1,11 @@
 ---
 ancestry: wode-elf
+effects:
+    - effect: '[Wode elf](../../../ancestry/wode-elf.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Wode Elf Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Swift](swift.md), [Otherworldly Grace](otherworldly-grace.md).)
 name: Wode Elf Traits
 scc: mcdm.heroes.v1/feature.trait.wode-elf/wode-elf-traits
 type: trait
@@ -13,7 +19,7 @@ You can magically alter your appearance to better blend in with your surrounding
 
 ## Purchased Wode Elf Traits
 
-You have 3 ancestry points to spend on the following traits. (*Quick Build:* Swift, Otherworldly Grace.)
+You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Swift](swift.md), [Otherworldly Grace](otherworldly-grace.md).)
 
 ### Forest Walk {data-scc="mcdm.heroes.v1/feature.trait.wode-elf/forest-walk" data-cost="1 Point"}
 
@@ -39,7 +45,7 @@ You have [speed](../../../rule/character/speed.md) 6.
 
 You have the following [signature ability](../../../rule/combat/signature-ability.md). [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 
-#### The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends"}
+#### The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends" data-subtype="signature"}
 
 *Thorny vines erupt from every surface and attempt to bind your foe.*
 

@@ -18,7 +18,6 @@ keywords:
     - Mummy
     - Undead
 might: 2
-movement: —
 name: Accursed Mummy
 organization: Minion
 presence: -1
@@ -79,7 +78,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.undead.statblock/accursed-mummy
     source: mcdm.summoner.v1
 might: 2
-movement: —
 name: Accursed Mummy
 organization: Minion
 presence: -1

@@ -38,13 +38,17 @@
   },
   "effects": [
     {
-      "effect": "Your sense for stealth shows those around you how to evade notice. While you are hidden, enemies take a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on [tests](scc.v1:mcdm.heroes.v1/rule.test/test) made to search for you or other hidden creatures within 10 squares of you.\n\nAdditionally, you have the following ability."
+      "effect": "Your sense for stealth shows those around you how to evade notice. While you are hidden, enemies take a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on [tests](scc.v1:mcdm.heroes.v1/rule.test/test) made to search for you or other hidden creatures within 10 squares of you."
+    },
+    {
+      "effect": "Additionally, you have the following ability."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "shadow",
+    "content": "Your sense for stealth shows those around you how to evade notice. While you are hidden, enemies take a [bane](scc.v1:mcdm.heroes.v1/rule.dice/bane) on [tests](scc.v1:mcdm.heroes.v1/rule.test/test) made to search for you or other hidden creatures within 10 squares of you.\n\nAdditionally, you have the following ability.",
     "feature_type": "feature",
     "item_id": "night-watch",
     "item_name": "Night Watch",

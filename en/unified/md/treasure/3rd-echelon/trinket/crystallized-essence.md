@@ -18,13 +18,13 @@ type: treasure
 
 **Keywords:** Magic
 
-**Item Prerequisite:** The remains of an elemental
+**[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** The remains of an elemental
 
-**Project Source:** Records in Rhorvic
+**[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** Records in Rhorvic
 
 **Special:** The treasure must be crafted within a cave in Quintessence
 
-**Project Roll Characteristic:** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
+**[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason) or [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition)
 
 **Project Goal:** 450
 

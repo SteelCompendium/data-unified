@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: shadow
+effects:
+    - effect: Your [Agility](../../../rule/character/agility.md) score increases to 5. Additionally, you can increase one of your [characteristic](../../../rule/character/characteristic.md) scores by 1, to a maximum of 5.
 feature_type: feature
 file_basename: characteristic-increase
 file_dpath: feature/shadow/level-10
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: shadow
+    effects:
+        - effect: Your [Agility](../../../rule/character/agility.md) score increases to 5. Additionally, you can increase one of your [characteristic](../../../rule/character/characteristic.md) scores by 1, to a maximum of 5.
     level: "10"
     name: Characteristic Increase
     scc: mcdm.heroes.v1/feature.shadow.level-10/characteristic-increase

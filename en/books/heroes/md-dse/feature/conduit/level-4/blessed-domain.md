@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: Whenever you gain piety from a domain effect, you gain 1 additional piety.
 feature_type: feature
 file_basename: blessed-domain
 file_dpath: feature/conduit/level-4
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: Whenever you gain piety from a domain effect, you gain 1 additional piety.
     level: "4"
     name: Blessed Domain
     scc: mcdm.heroes.v1/feature.conduit.level-4/blessed-domain

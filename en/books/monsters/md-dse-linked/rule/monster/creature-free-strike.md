@@ -9,7 +9,7 @@ source: mcdm.monsters.v1
 type: rule
 ---
 
-When a Director-controlled creature makes a [free strike](../../feature/common/main-actions/free-strike.md) (see Chapter 10: Combat in *Draw Steel: Heroes*), they don't roll. Instead, their stat block notes a Free Strike value representing the amount of damage they deal with either of the following:
+When a Director-controlled creature makes a [free strike](../../feature/common/main-actions/free-strike.md) (see Chapter 10: [Combat](../../chapter/combat.md) in *Draw Steel: Heroes*), they don't roll. Instead, their stat block notes a Free Strike value representing the amount of damage they deal with either of the following:
 
 - A melee free strike with a distance of melee 1 or the melee distance of the creature's [signature ability](../combat/signature-ability.md) (see below), whichever is higher.
 - A ranged free strike with a distance of 5 or the ranged distance of the creature's [signature ability](../combat/signature-ability.md), whichever is higher.
@@ -24,4 +24,4 @@ Even though a Director-controlled creature doesn't have to roll when they make a
 
 > **Stat Block Self-Reference**
 > 
-> Whenever a creature's stat block talks about enemies or allies, it refers to enemies or allies of that creature by default. (Chapter 5: Classes of *Draw Steel: Heroes* talks about enemies and allies.) Likewise, if a stat block refers to a [target](../combat/target.md) "within x squares," that always means "within x squares of this creature" unless additional text says otherwise.
+> Whenever a creature's stat block talks about enemies or allies, it refers to enemies or allies of that creature by default. (Chapter 5: [Classes](../../chapter/classes.md) of *Draw Steel: Heroes* talks about enemies and allies.) Likewise, if a stat block refers to a [target](../combat/target.md) "within x squares," that always means "within x squares of this creature" unless additional text says otherwise.

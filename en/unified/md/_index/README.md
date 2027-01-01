@@ -9,7 +9,7 @@
 - [Condition](condition.md) (9 items)
 - [Culture](culture.md) (13 items)
 - [Dynamic-terrain](dynamic-terrain.md) (35 items)
-- [Feature](feature.md) (876 items)
+- [Feature](feature.md) (888 items)
 - [Featureblock](featureblock.md) (121 items)
 - [God](god.md) (11 items)
 - [Kit](kit.md) (25 items)
@@ -18,7 +18,7 @@
 - [Negotiation](negotiation.md) (12 items)
 - [Perk](perk.md) (55 items)
 - [Project](project.md) (16 items)
-- [Rule](rule.md) (163 items)
+- [Rule](rule.md) (164 items)
 - [Saint](saint.md) (28 items)
 - [Skill](skill.md) (57 items)
 - [Skill-group](skill-group.md) (5 items)
@@ -27,4 +27,4 @@
 - [Trait](trait.md) (96 items)
 - [Treasure](treasure.md) (127 items)
 
-Total items: 3097
+Total items: 3110

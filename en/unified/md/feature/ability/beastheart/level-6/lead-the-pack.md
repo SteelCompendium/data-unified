@@ -1,10 +1,10 @@
 ---
-action_type: Maneuver
+action_type: '[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 class: beastheart
 cost: 9 Ferocity
 distance: Self
 effects:
-    - effect: Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to their speed and can make a melee free strike. As a free triggered action, you and up to 10 allies within 10 squares of your companion's starting position can shift up to their speed and make free strikes.
+    - effect: Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) and can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike). As a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action), you and up to 10 allies within 10 squares of your companion's starting position can [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) and make [free strikes](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike).
       name: Effect
 flavor: Roaring like wild beasts, your companion and your allies rush toward the foe.
 keywords:
@@ -19,8 +19,8 @@ type: ability
 
 *Roaring like wild beasts, your companion and your allies rush toward the foe.*
 
-| **Companion** |   **Maneuver** |
+| **Companion** |   **[Maneuver](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |
 |---------------|---------------:|
 | **📏 Self**   | **🎯 Self**    |
 
-**Effect:** Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to their speed and can make a melee free strike. As a free triggered action, you and up to 10 allies within 10 squares of your companion's starting position can shift up to their speed and make free strikes.
+**Effect:** Your companion [shifts](scc.v1:mcdm.heroes.v1/movement/shifting) up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) and can make a [melee](scc.v1:mcdm.heroes.v1/rule.combat/melee) [free strike](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike). As a free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action), you and up to 10 allies within 10 squares of your companion's starting position can [shift](scc.v1:mcdm.heroes.v1/movement/shifting) up to their [speed](scc.v1:mcdm.heroes.v1/rule.character/speed) and make [free strikes](scc.v1:mcdm.heroes.v1/feature.common.main-actions/free-strike).

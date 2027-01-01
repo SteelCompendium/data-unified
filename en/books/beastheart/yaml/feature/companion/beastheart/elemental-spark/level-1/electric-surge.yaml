@@ -1,9 +1,10 @@
 effects:
-    - effect: The first time on a turn that you or the spark deal lightning damage, you gain 1 surge.
+    - effect: The first time on a [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) that you or the spark deal lightning damage, you gain 1 [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: The first time on a [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) that you or the spark deal lightning damage, you gain 1 [surge](scc.v1:mcdm.heroes.v1/rule.resource/surge).
     feature_type: feature
     item_id: electric-surge
     item_name: Electric Surge

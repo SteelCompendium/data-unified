@@ -5,7 +5,6 @@ cost_amount: "9"
 cost_resource: essence for one champion
 file_basename: celestial-attendant
 file_dpath: monster/champion/summoner/fey/statblock
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 free_strike_damage_type: Poison
 immunities:
@@ -26,7 +25,7 @@ size: "2"
 source: mcdm.summoner.v1
 speed: 7
 stability: 0
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ---
 
@@ -83,7 +82,6 @@ features:
       icon: ⭐️
       name: Pixie Bouquet
       type: feature
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 immunities:
     - Damage 2
@@ -104,6 +102,6 @@ role: ""
 size: "2"
 speed: 7
 stability: 0
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ```

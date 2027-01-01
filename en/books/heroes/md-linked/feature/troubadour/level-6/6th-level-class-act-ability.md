@@ -1,5 +1,19 @@
 ---
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 6th-Level Auteur Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Duelist Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 6th-Level Virtuoso Abilities
+
+        Choose one of the following abilities.
 level: "6"
 name: 6th-Level Class Act Ability
 scc: mcdm.heroes.v1/feature.troubadour.level-6/6th-level-class-act-ability
@@ -36,7 +50,7 @@ Choose one of the following abilities.
 |-----------------|-----------------------------:|
 | **📏 5 [burst](../../../rule/combat/burst.md)**  | **🎯 Each ally in the area** |
 
-**Effect:** Until the end of the encounter, each target gains the [speed](../../../rule/character/speed.md) [bonus](../../../rule/dice/bonuses-and-penalties.md), weapon [distance](../../../rule/combat/distance.md) [bonus](../../../rule/dice/bonuses-and-penalties.md), disengage [bonus](../../../rule/dice/bonuses-and-penalties.md), and [stability](../../../rule/character/stability.md) [bonus](../../../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonus](../../../rule/dice/bonuses-and-penalties.md)es.
+**Effect:** Until the end of the encounter, each target gains the [speed](../../../rule/character/speed.md) [bonus](../../../rule/dice/bonuses-and-penalties.md), weapon [distance](../../../rule/combat/distance.md) [bonus](../../../rule/dice/bonuses-and-penalties.md), disengage [bonus](../../../rule/dice/bonuses-and-penalties.md), and [stability](../../../rule/character/stability.md) [bonus](../../../rule/dice/bonuses-and-penalties.md) of your currently equipped kit in addition to their own kit's [bonuses](../../../rule/dice/bonuses-and-penalties.md).
 
 ## 6th-Level Duelist Abilities
 
@@ -85,9 +99,9 @@ Choose one of the following abilities.
 
 **[Power Roll](../../../rule/dice/power-roll.md) + [Presence](../../../rule/character/presence.md):**
 
-- **≤11:** 7 sonic damage; P < WEAK[, prone](../../../condition/prone.md)
-- **12-16:** 10 sonic damage; P < AVERAGE[, prone](../../../condition/prone.md)
-- **17+:** 13 sonic damage; P < STRONG[, prone](../../../condition/prone.md)
+- **≤11:** 7 sonic damage; P < WEAK, [prone](../../../condition/prone.md)
+- **12-16:** 10 sonic damage; P < AVERAGE, [prone](../../../condition/prone.md)
+- **17+:** 13 sonic damage; P < STRONG, [prone](../../../condition/prone.md)
 
 ### Legendary Drum Fill {data-scc="mcdm.heroes.v1/feature.ability.troubadour.level-6/legendary-drum-fill" data-cost="9 Drama" data-subclass="virtuoso"}
 

@@ -1,5 +1,19 @@
 ---
 class: shadow
+effects:
+    - effect: Your [shadow college](../level-1/shadow-college.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 2nd-Level Black Ash Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Caustic Alchemy Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Harlequin Mask Ability
+
+        Choose one of the following abilities.
 level: "2"
 name: 2nd-Level College Ability
 scc: mcdm.heroes.v1/feature.shadow.level-2/2nd-level-college-ability
@@ -15,7 +29,7 @@ Choose one of the following abilities.
 ### In a Puff of Ash {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/in-a-puff-of-ash" data-cost="5 Insight" data-subclass="black-ash"}
 
 
-*You enchant a [strike](../../../rule/combat/strike.md) with your [teleport](../../../movement/teleport.md)ation magic.*
+*You enchant a [strike](../../../rule/combat/strike.md) with your [teleportation](../../../movement/teleport.md) magic.*
 
 | **Magic, [Melee](../../../rule/combat/melee.md), [Ranged](../../../rule/combat/ranged.md), [Strike](../../../rule/combat/strike.md), Weapon** |     **[Main action](../../../rule/combat/turn.md)** |
 |------------------------------------------|--------------------:|
@@ -27,7 +41,7 @@ Choose one of the following abilities.
 - **12-16:** 10 + A damage; you can [teleport](../../../movement/teleport.md) the target up to 3 squares
 - **17+:** 14 + A damage; you can [teleport](../../../movement/teleport.md) the target up to 5 squares
 
-### Too Slow {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow" data-cost="5 Insight" data-subclass="black-ash"}
+### Too Slow {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/too-slow" data-cost="5 Insight" data-subclass="black-ash" data-subtype="triggered"}
 
 
 *Your foe made a big mistake.*
@@ -99,7 +113,7 @@ Choose one of the following abilities.
 
 **Effect:** This [forced movement](../../../movement/forced-movement.md) ignores [stability](../../../rule/character/stability.md). Instead, the [forced movement](../../../movement/forced-movement.md) is reduced by a number equal to the target's [Intuition](../../../rule/character/intuition.md) score.
 
-### So Gullible {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/so-gullible" data-cost="5 Insight" data-subclass="harlequin-mask"}
+### So Gullible {data-scc="mcdm.heroes.v1/feature.ability.shadow.level-2/so-gullible" data-cost="5 Insight" data-subclass="harlequin-mask" data-subtype="triggered"}
 
 
 *When your enemy strikes, you reveal you were in a different place all along.*

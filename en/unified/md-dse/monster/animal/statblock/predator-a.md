@@ -35,7 +35,7 @@ features:
         - roll: Power Roll + 2
           tier1: 7 damage
           tier2: 10 damage; M < 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
-          tier3: 13 damage; M < 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+          tier3: 13 damage; M < 2 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
       feature_type: ability
       icon: "\U0001F5E1"
       keywords:

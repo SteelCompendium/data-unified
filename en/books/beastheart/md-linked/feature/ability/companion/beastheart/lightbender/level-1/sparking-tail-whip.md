@@ -4,10 +4,10 @@ class: beastheart
 companion: lightbender
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the lightbender's Might score, and if they have M < AVERAGE, they are dazzled until the end of their next turn. A dazzled creature has line of effect only within 1 square.
+    - effect: The target takes damage equal to 3 + the lightbender's [Might](../../../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are dazzled until the end of their next [turn](../../../../../../rule/combat/turn.md). A dazzled creature has [line of effect](../../../../../../rule/combat/line-of-effect.md) only within 1 square.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: A dazzled creature also takes a bane on strikes.
+      effect: A dazzled creature also takes a [bane](../../../../../../rule/dice/bane.md) on [strikes](../../../../../../rule/combat/strike.md).
 flavor: The lightbender swings their tail, sending gouts of sparks in their foe's face.
 keywords:
     - Companion
@@ -27,6 +27,6 @@ type: ability
 |------------------------------|-----------------:|
 | **📏 Melee 1**               | **🎯 One enemy** |
 
-**Effect:** The target takes damage equal to 3 + the lightbender's Might score, and if they have M < AVERAGE, they are dazzled until the end of their next turn. A dazzled creature has line of effect only within 1 square.
+**Effect:** The target takes damage equal to 3 + the lightbender's [Might](../../../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are dazzled until the end of their next [turn](../../../../../../rule/combat/turn.md). A dazzled creature has [line of effect](../../../../../../rule/combat/line-of-effect.md) only within 1 square.
 
-**Spend 1 Ferocity:** A dazzled creature also takes a bane on strikes.
+**Spend 1 Ferocity:** A dazzled creature also takes a [bane](../../../../../../rule/dice/bane.md) on [strikes](../../../../../../rule/combat/strike.md).

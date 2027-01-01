@@ -28,7 +28,7 @@ effects:
     - roll: Power Roll + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md)
       tier1: 4 + M or A damage; [push](../movement/forced-movement.md) 1
       tier2: 7 + M or A damage; [push](../movement/forced-movement.md) 2
-      tier3: 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG[, prone](../condition/prone.md)
+      tier3: 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG, [prone](../condition/prone.md)
 feature_type: ability
 flavor: In your hands, a shield isn't just for protection.
 keywords:
@@ -42,7 +42,7 @@ metadata:
         - roll: Power Roll + [Might](../rule/character/might.md) or [Agility](../rule/character/agility.md)
           tier1: 4 + M or A damage; [push](../movement/forced-movement.md) 1
           tier2: 7 + M or A damage; [push](../movement/forced-movement.md) 2
-          tier3: 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG[, prone](../condition/prone.md)
+          tier3: 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG, [prone](../condition/prone.md)
     flavor: In your hands, a shield isn't just for protection.
     keywords:
         - '[Melee](../rule/combat/melee.md)'
@@ -54,7 +54,7 @@ metadata:
     target: One creature
     tier1: 4 + M or A damage; [push](../movement/forced-movement.md) 1
     tier2: 7 + M or A damage; [push](../movement/forced-movement.md) 2
-    tier3: 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG[, prone](../condition/prone.md)
+    tier3: 9 + M or A damage; [push](../movement/forced-movement.md) 3; M < STRONG, [prone](../condition/prone.md)
     type: ability
 name: Shield Bash
 target: One creature

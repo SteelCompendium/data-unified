@@ -41,4 +41,4 @@ You wear medium armor and wield a shield and a medium weapon.
 
 - **≤11:** 4 + M or A damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1
 - **12-16:** 7 + M or A damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2
-- **17+:** 9 + M or A damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3; M < STRONG[, prone](scc.v1:mcdm.heroes.v1/condition/prone)
+- **17+:** 9 + M or A damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 3; M < STRONG, [prone](scc.v1:mcdm.heroes.v1/condition/prone)

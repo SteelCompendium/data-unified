@@ -36,7 +36,7 @@ type: statblock
 >
 > - **≤11:** 7 damage
 > - **12-16:** 11 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 1; M < 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
-> - **17+:** 14 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2; M < 1 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
+> - **17+:** 14 damage; [push](scc.v1:mcdm.heroes.v1/movement/forced-movement) 2; M < 2 [prone](scc.v1:mcdm.heroes.v1/condition/prone)
 
 > ❇️ **Wild Swing**
 >

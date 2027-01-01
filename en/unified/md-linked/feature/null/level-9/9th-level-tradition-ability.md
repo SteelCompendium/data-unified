@@ -1,5 +1,19 @@
 ---
 class: "null"
+effects:
+    - effect: Your [null tradition](../level-1/null-tradition.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Chronokinetic Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Cryokinetic Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Metakinetic Abilities
+
+        Choose one of the following abilities.
 level: "9"
 name: 9th-Level Tradition Ability
 scc: mcdm.heroes.v1/feature.null.level-9/9th-level-tradition-ability
@@ -12,7 +26,7 @@ Your [null tradition](../level-1/null-tradition.md) grants your choice of one of
 
 Choose one of the following abilities.
 
-### Arrestor Cycle {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/arrestor-cycle" data-cost="11 Discipline" data-subclass="chronokinetic"}
+### Arrestor Cycle {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/arrestor-cycle" data-cost="11 Discipline" data-subclass="chronokinetic" data-subtype="triggered"}
 
 
 *You trap your foe in a looping cycle of time, where they relive the last few seconds over and over again.*
@@ -31,10 +45,10 @@ Choose one of the following abilities.
 
 **Effect:** If the target loses their [turn](../../../rule/combat/turn.md), the round continues as if they had acted. A target who doesn't lose their [turn](../../../rule/combat/turn.md) takes psychic damage equal to twice your [Intuition](../../../rule/character/intuition.md) score for each main action they take until the end of their next [turn](../../../rule/combat/turn.md).
 
-### Time Loop {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/time-loop" data-cost="11 Discipline" data-subclass="chronokinetic"}
+### Time Loop {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/time-loop" data-cost="11 Discipline" data-subclass="chronokinetic" data-subtype="triggered"}
 
 
-*You show shadows what true [speed](../../../rule/character/speed.md) is.*
+*You show shadows what true speed is.*
 
 | **Psionic** | **Free [triggered](../../../rule/combat/triggered-action.md)** |
 |-------------|-------------------:|
@@ -42,7 +56,7 @@ Choose one of the following abilities.
 
 **Trigger:** Another creature on the encounter map ends their [turn](../../../rule/combat/turn.md).
 
-**Effect:** You take a [bonus](../../../rule/dice/bonuses-and-penalties.md) [turn](../../../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../../../rule/combat/combat-round.md).
+**Effect:** You take a bonus [turn](../../../rule/combat/turn.md) immediately after the triggering creature. This ability can be used only once per [combat round](../../../rule/combat/combat-round.md).
 
 ## 9th-Level Cryokinetic Abilities
 
@@ -86,7 +100,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-### Inertial Absorption {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/inertial-absorption" data-cost="11 Discipline" data-subclass="metakinetic"}
+### Inertial Absorption {data-scc="mcdm.heroes.v1/feature.ability.null.level-9/inertial-absorption" data-cost="11 Discipline" data-subclass="metakinetic" data-subtype="triggered"}
 
 
 *You absorb an attack to empower your body.*

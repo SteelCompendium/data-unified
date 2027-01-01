@@ -1,6 +1,7 @@
 ---
 action_type: Main action
 class: summoner
+cost: 9 Essence
 distance: 4 cube within 1
 effects:
     - roll: Power Roll + [Reason](../../../../rule/character/reason.md)

@@ -1,5 +1,11 @@
 ---
 ancestry: polder
+effects:
+    - effect: '[Polder](../../../ancestry/polder.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Polder Traits
+
+        You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Corruption Immunity](corruption-immunity.md), [Fearless](fearless.md), [Graceful Retreat](graceful-retreat.md).)
 name: Polder Traits
 scc: mcdm.heroes.v1/feature.trait.polder/polder-traits
 type: trait
@@ -11,7 +17,7 @@ type: trait
 
 You have the following ability.
 
-#### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld"}
+#### Shadowmeld {data-scc="mcdm.heroes.v1/feature.ability.polder/shadowmeld" data-subtype="signature"}
 
 *You become an actual shadow.*
 
@@ -29,11 +35,11 @@ Your diminutive stature lets you easily get out of—or into—trouble. Your [si
 
 ## Purchased Polder Traits
 
-You have 4 ancestry points to spend on the following traits. (*Quick Build:* Corruption Immunity, Fearless, Graceful Retreat.)
+You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Corruption Immunity](corruption-immunity.md), [Fearless](fearless.md), [Graceful Retreat](graceful-retreat.md).)
 
 ### Corruption Immunity {data-scc="mcdm.heroes.v1/feature.trait.polder/corruption-immunity" data-cost="1 Point"}
 
-Your innate [shadow](../../../class/shadow.md) magic grants you resilience against the unnatural. You have corruption immunity equal to your level + 2.
+Your innate shadow magic grants you resilience against the unnatural. You have corruption immunity equal to your level + 2.
 
 ### Fearless {data-scc="mcdm.heroes.v1/feature.trait.polder/fearless" data-cost="2 Points"}
 
@@ -45,7 +51,7 @@ Your small [size](../../../rule/character/size.md) makes it easier for you to sl
 
 ### Nimblestep {data-scc="mcdm.heroes.v1/feature.trait.polder/nimblestep" data-cost="2 Points"}
 
-A light step serves you well when [speed](../../../rule/character/speed.md) is of the essence. You ignore the effects of [difficult terrain](../../../movement/difficult-terrain.md) and can move at full [speed](../../../rule/character/speed.md) while sneaking.
+A light step serves you well when speed is of the essence. You ignore the effects of [difficult terrain](../../../movement/difficult-terrain.md) and can move at full [speed](../../../rule/character/speed.md) while sneaking.
 
 ### Polder Geist {data-scc="mcdm.heroes.v1/feature.trait.polder/polder-geist" data-cost="1 Point"}
 

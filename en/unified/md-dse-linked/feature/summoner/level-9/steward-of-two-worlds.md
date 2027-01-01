@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: You and your allies are now welcome in your circle's source manifold. Negotiations with native denizens of your circle's source manifold have their [patience](../../../rule/negotiation/patience.md) increased by 2.
 feature_source: summoner
 feature_type: feature
 file_basename: steward-of-two-worlds
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: You and your allies are now welcome in your circle's source manifold. Negotiations with native denizens of your circle's source manifold have their [patience](../../../rule/negotiation/patience.md) increased by 2.
     feature_source: summoner
     level: "9"
     name: Steward of Two Worlds

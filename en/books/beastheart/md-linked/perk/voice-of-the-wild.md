@@ -6,4 +6,4 @@ scc: mcdm.beastheart.v1/perk/voice-of-the-wild
 type: perk
 ---
 
-Your companion can speak any language you can speak.
+Your [companion](../feature/beastheart/level-1/companion.md) can speak any language you can speak.

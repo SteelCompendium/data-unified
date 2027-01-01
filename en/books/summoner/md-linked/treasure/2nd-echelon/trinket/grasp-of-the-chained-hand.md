@@ -19,11 +19,11 @@ type: treasure
 
 **Keywords:** Arms, Magic
 
-**Item Prerequisite:** Blood-soaked chains that restrained a demon for at least 30 days
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** Blood-soaked chains that restrained a demon for at least 30 days
 
-**Project Source:** Texts or lore in the Tholl
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in the Tholl
 
-**Project Roll Characteristic:** [Reason](../../../rule/character/reason.md) or [Presence](../../../rule/character/presence.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Reason](../../../rule/character/reason.md) or [Presence](../../../rule/character/presence.md)
 
 **Project Goal:** 300
 

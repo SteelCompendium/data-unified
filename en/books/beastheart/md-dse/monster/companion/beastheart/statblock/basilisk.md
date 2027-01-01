@@ -36,10 +36,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1 or ranged 5
       effects:
-        - effect: The target takes corruption damage equal to 3 + the basilisk's Might score and is stoned (save ends) (see [Stoned](scc.v1:mcdm.beastheart.v1/feature.companion.beastheart.basilisk.level-1/stoned)).
+        - effect: The target takes corruption damage equal to 3 + the basilisk's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score and is [stoned](scc.v1:mcdm.beastheart.v1/feature.companion.beastheart.basilisk.level-1/stoned) (save ends) (see [Stoned](scc.v1:mcdm.beastheart.v1/feature.companion.beastheart.basilisk.level-1/stoned)).
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: While stoned this way, the target is also [slowed](scc.v1:mcdm.heroes.v1/condition/slowed).
+          effect: While [stoned](scc.v1:mcdm.beastheart.v1/feature.companion.beastheart.basilisk.level-1/stoned) this way, the target is also [slowed](scc.v1:mcdm.heroes.v1/condition/slowed).
       feature_type: ability
       flavor: Transfixed by the basilisk's magical gaze or struck by their poisoned claws, the foe's body begins to calcify.
       keywords:
@@ -56,7 +56,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: A stoned creature is magically turning to stone. Each time a creature fails the saving throw to end this effect, they take corruption damage equal to the basilisk's Might score. A stoned creature or a creature adjacent to them can use a maneuver to cut the encroaching stone from the stoned target's body, ending the effect and dealing damage to the target equal to twice the basilisk's Might score that can't be reduced in any way. A creature reduced to 0 Stamina while they are stoned, or by an ability that causes a creature to become stoned, is turned to stone until they are restored to life by magical means.
+        - effect: A stoned creature is magically turning to stone. Each time a creature fails the [saving throw](scc.v1:mcdm.heroes.v1/rule.general/saving-throw) to end this effect, they take corruption damage equal to the basilisk's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score. A stoned creature or a creature [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to them can use a maneuver to cut the encroaching stone from the stoned target's body, ending the effect and dealing damage to the target equal to twice the basilisk's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score that can't be reduced in any way. A creature reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina) while they are stoned, or by an ability that causes a creature to become stoned, is turned to stone until they are restored to life by magical means.
       feature_type: feature
       metadata:
         scc:

@@ -6,7 +6,7 @@ cost_amount: "5"
 cost_resource: Drama
 distance: Self
 effects:
-    - effect: You [turn](../../../../rule/combat/turn.md) invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) and you ignore [difficult terrain](../../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
+    - effect: You turn invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) and you ignore [difficult terrain](../../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
       name: Effect
 feature_type: ability
 file_basename: fake-your-death
@@ -28,7 +28,7 @@ type: ability
 cost: 5 Drama
 distance: Self
 effects:
-    - effect: You [turn](../../../../rule/combat/turn.md) invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) and you ignore [difficult terrain](../../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
+    - effect: You turn invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) and you ignore [difficult terrain](../../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
       name: Effect
 feature_type: ability
 flavor: O happy dagger, this is thy sheath!
@@ -40,7 +40,7 @@ metadata:
     cost: 5 Drama
     distance: Self
     effects:
-        - effect: You [turn](../../../../rule/combat/turn.md) invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) and you ignore [difficult terrain](../../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
+        - effect: You turn invisible and create a magical illusion of your corpse falling in your space. While you are invisible, you gain a +3 [bonus](../../../../rule/dice/bonuses-and-penalties.md) to [speed](../../../../rule/character/speed.md) and you ignore [difficult terrain](../../../../movement/difficult-terrain.md). The illusion and your invisibility last until the end of your next [turn](../../../../rule/combat/turn.md), or until the illusion is interacted with, you take damage, or you use a main action or a maneuver.
           name: Effect
     flavor: O happy dagger, this is thy sheath!
     keywords:

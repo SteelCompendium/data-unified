@@ -18,11 +18,11 @@ type: treasure
 
 **Keywords:** Magic
 
-**Item Prerequisite:** A vial of pitling spit, and a jar of human blood
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A vial of pitling spit, and a jar of human blood
 
-**Project Source:** Texts or lore in Tholl
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Tholl
 
-**Project Roll Characteristic:** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Reason](../../../rule/character/reason.md) or [Intuition](../../../rule/character/intuition.md)
 
 **Project Goal:** 300
 

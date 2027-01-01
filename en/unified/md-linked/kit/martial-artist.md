@@ -29,7 +29,7 @@ You wear no armor and wield only your unarmed [strikes](../rule/combat/strike.md
 
 ## Signature Ability
 
-### Battle Grace {data-scc="mcdm.heroes.v1/feature.ability.martial-artist/battle-grace"}
+### Battle Grace {data-scc="mcdm.heroes.v1/feature.ability.martial-artist/battle-grace" data-subtype="signature"}
 
 *You feint to move your enemies into perfect position.*
 

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: elementalist
+effects:
+    - effect: The area provides [concealment](../../../rule/combat/concealment.md) for you and your allies.
 feature_type: feature
 file_basename: veiling-bed
 file_dpath: feature/elementalist/level-4
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: elementalist
+    effects:
+        - effect: The area provides [concealment](../../../rule/combat/concealment.md) for you and your allies.
     level: "4"
     name: Veiling Bed
     scc: mcdm.heroes.v1/feature.elementalist.level-4/veiling-bed

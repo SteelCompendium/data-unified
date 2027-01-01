@@ -1,17 +1,17 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 11 Ferocity
-distance: 3 burst
+distance: 3 [burst](../../../../rule/combat/burst.md)
 effects:
-    - roll: Power Roll + Intuition
+    - roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 5 sonic damage; I < WEAK [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 10 sonic damage; I < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 15 sonic damage; I < STRONG [frightened](../../../../condition/frightened.md) (save ends)
-    - effect: While [frightened](../../../../condition/frightened.md) this way, a creature takes 10 psychic damage at the start of each of your turns.
+    - effect: While [frightened](../../../../condition/frightened.md) this way, a creature takes 10 psychic damage at the start of each of your [turns](../../../../rule/combat/turn.md).
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: This ability also affects a 3 burst originating from you. An enemy in both areas is only affected once.
+      effect: This ability also affects a 3 [burst](../../../../rule/combat/burst.md) originating from you. An enemy in both areas is only affected once.
 flavor: Your companion's howl, screech, roar, or psychic emanation presages death to those who hear it.
 keywords:
     - Area
@@ -19,7 +19,7 @@ keywords:
     - Magic
 level: "9"
 name: Banshee Howl
-power_roll_characteristic: Intuition
+power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/banshee-howl
 subclass: guardian
 target: Each enemy in the area
@@ -31,16 +31,16 @@ type: ability
 
 *Your companion's howl, screech, roar, or psychic emanation presages death to those who hear it.*
 
-| **Area, Companion, Magic** |              **Main action** |
+| **Area, Companion, Magic** |              **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------------|-----------------------------:|
-| **📏 3 burst**             | **🎯 Each enemy in the area** |
+| **📏 3 [burst](../../../../rule/combat/burst.md)**             | **🎯 Each enemy in the area** |
 
-**Power Roll + Intuition:**
+**[Power Roll](../../../../rule/dice/power-roll.md) + [Intuition](../../../../rule/character/intuition.md):**
 
 - **≤11:** 5 sonic damage; I < WEAK [frightened](../../../../condition/frightened.md) (save ends)
 - **12-16:** 10 sonic damage; I < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
 - **17+:** 15 sonic damage; I < STRONG [frightened](../../../../condition/frightened.md) (save ends)
 
-**Effect:** While [frightened](../../../../condition/frightened.md) this way, a creature takes 10 psychic damage at the start of each of your turns.
+**Effect:** While [frightened](../../../../condition/frightened.md) this way, a creature takes 10 psychic damage at the start of each of your [turns](../../../../rule/combat/turn.md).
 
-**Spend 1 Ferocity:** This ability also affects a 3 burst originating from you. An enemy in both areas is only affected once.
+**Spend 1 Ferocity:** This ability also affects a 3 [burst](../../../../rule/combat/burst.md) originating from you. An enemy in both areas is only affected once.

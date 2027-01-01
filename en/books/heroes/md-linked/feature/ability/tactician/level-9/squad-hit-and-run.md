@@ -6,7 +6,7 @@ distance: '[Ranged](../../../../rule/combat/ranged.md) 10'
 effects:
     - effect: Each target gains 2 [surges](../../../../rule/resource/surge.md), and can use a free [triggered action](../../../../rule/combat/triggered-action.md) to use a [signature ability](../../../../rule/combat/signature-ability.md) that gains an [edge](../../../../rule/dice/edge.md). After resolving their ability, each target can [shift](../../../../movement/shifting.md) up to 2 squares and become hidden even if they have no [cover](../../../../rule/combat/cover.md) or [concealment](../../../../rule/combat/concealment.md), or if they are observed.
       name: Effect
-flavor: I had to pry this secret from the [shadow college](../../../shadow/level-1/shadow-college.md)s.
+flavor: I had to pry this secret from the [shadow colleges](../../../shadow/level-1/shadow-college.md).
 keywords:
     - '[Ranged](../../../../rule/combat/ranged.md)'
 level: "9"
@@ -18,7 +18,7 @@ type: ability
 ---
 
 
-*I had to pry this secret from the [shadow college](../../../shadow/level-1/shadow-college.md)s.*
+*I had to pry this secret from the [shadow colleges](../../../shadow/level-1/shadow-college.md).*
 
 | **[Ranged](../../../../rule/combat/ranged.md)**       |            **[Main action](../../../../rule/combat/turn.md)** |
 |------------------|---------------------------:|

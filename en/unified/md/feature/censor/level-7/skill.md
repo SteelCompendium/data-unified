@@ -1,5 +1,7 @@
 ---
 class: censor
+effects:
+    - effect: You gain one skill of your choice.
 level: "7"
 name: Skill
 scc: mcdm.heroes.v1/feature.censor.level-7/skill

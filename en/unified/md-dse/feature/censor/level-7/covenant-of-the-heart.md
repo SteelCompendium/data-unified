@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: You can maintain bonds with up to three willing creatures using your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. Additionally, you have the following ability.
 feature_type: feature
 file_basename: covenant-of-the-heart
 file_dpath: feature/censor/level-7
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: You can maintain bonds with up to three willing creatures using your [Invocation of the Heart](scc.v1:mcdm.heroes.v1/feature.censor.level-4/invocation-of-the-heart) feature. Additionally, you have the following ability.
     level: "7"
     name: Covenant of the Heart
     scc: mcdm.heroes.v1/feature.censor.level-7/covenant-of-the-heart

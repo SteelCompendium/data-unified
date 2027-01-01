@@ -59,6 +59,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "summoner",
+    "content": "You have the following free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action).",
     "feature_source": "summoner",
     "feature_type": "feature",
     "item_id": "strike-for-me",

@@ -1,6 +1,7 @@
 ---
 action_type: Maneuver
 class: summoner
+cost: 5 Essence
 distance: 3 burst
 effects:
     - effect: Each target chooses between gaining 2 [surges](../../../../rule/resource/surge.md) or dealing additional [damage](../../../../rule/damage/damage.md) equal to your [Reason](../../../../rule/character/reason.md) on their next [strike](../../../../rule/combat/strike.md).

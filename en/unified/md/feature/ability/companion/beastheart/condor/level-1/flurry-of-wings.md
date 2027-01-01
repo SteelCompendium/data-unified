@@ -4,7 +4,7 @@ class: beastheart
 companion: condor
 distance: Melee 1
 effects:
-    - effect: The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) while adjacent to the condor until the end of your next turn.
+    - effect: The target takes damage equal to 3 + the condor's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score. Additionally, enemies are [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) while [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the condor until the end of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
       name: Effect
     - cost: Spend 1 Ferocity
       effect: An enemy who would be [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) by this ability is [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) instead.
@@ -27,6 +27,6 @@ type: ability
 |------------------------------|------------------------------:|
 | **📏 Melee 1**               | **🎯 One creature or object** |
 
-**Effect:** The target takes damage equal to 3 + the condor's Might score. Additionally, enemies are [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) while adjacent to the condor until the end of your next turn.
+**Effect:** The target takes damage equal to 3 + the condor's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score. Additionally, enemies are [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) while [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to the condor until the end of your next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 
 **Spend 1 Ferocity:** An enemy who would be [weakened](scc.v1:mcdm.heroes.v1/condition/weakened) by this ability is [taunted](scc.v1:mcdm.heroes.v1/condition/taunted) instead.

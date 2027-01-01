@@ -8,7 +8,7 @@ keywords:
     - Ring
 name: Ruby Ring of Recall
 project_goal: "150"
-project_roll_characteristic: Reason, Intuition, or Presence
+project_roll_characteristic: '[Reason](../../../rule/character/reason.md), [Intuition](../../../rule/character/intuition.md), or [Presence](../../../rule/character/presence.md)'
 project_source: Texts or lore in Hyrallic
 scc: mcdm.beastheart.v1/treasure.1st-echelon.trinket/ruby-ring-of-recall
 treasure_type: trinket
@@ -19,11 +19,11 @@ type: treasure
 
 **Keywords:** Magic, Ring
 
-**Item Prerequisite:** A ruby retrieved from an ancient sky elf ruin
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A ruby retrieved from an ancient sky elf ruin
 
-**Project Source:** Texts or lore in Hyrallic
+**[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Hyrallic
 
-**Project Roll Characteristic:** Reason, Intuition, or Presence
+**[Project Roll](../../../rule/downtime/project-roll.md) [Characteristic](../../../rule/character/characteristic.md):** [Reason](../../../rule/character/reason.md), [Intuition](../../../rule/character/intuition.md), or [Presence](../../../rule/character/presence.md)
 
 **Project Goal:** 150
 

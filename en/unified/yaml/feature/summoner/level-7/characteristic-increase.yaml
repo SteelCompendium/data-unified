@@ -4,6 +4,7 @@ feature_type: feature
 metadata:
     action_type: feature
     class: summoner
+    content: All of your [characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic) increase by 1, to a maximum score of 4.
     feature_source: summoner
     feature_type: feature
     item_id: characteristic-increase

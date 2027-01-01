@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: talent
+effects:
+    - effect: You have the following ability.
 feature_type: feature
 file_basename: minor-telekinesis
 file_dpath: feature/talent/level-1
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: talent
+    effects:
+        - effect: You have the following ability.
     level: "1"
     name: Minor Telekinesis
     scc: mcdm.heroes.v1/feature.talent.level-1/minor-telekinesis

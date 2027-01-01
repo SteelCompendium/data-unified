@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: Choose one of the following [triggered actions](../../../rule/combat/triggered-action.md). (*Quick Build:* [Word of Guidance](../../ability/conduit/level-1/word-of-guidance.md).)
 feature_type: feature
 file_basename: triggered-action
 file_dpath: feature/conduit/level-1
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: Choose one of the following [triggered actions](../../../rule/combat/triggered-action.md). (*Quick Build:* [Word of Guidance](../../ability/conduit/level-1/word-of-guidance.md).)
     level: "1"
     name: Triggered Action
     scc: mcdm.heroes.v1/feature.conduit.level-1/triggered-action

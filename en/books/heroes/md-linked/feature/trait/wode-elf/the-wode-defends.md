@@ -1,6 +1,8 @@
 ---
 ancestry: wode-elf
 cost: 2 Points
+effects:
+    - effect: You have the following [signature ability](../../../rule/combat/signature-ability.md). [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 name: The Wode Defends
 scc: mcdm.heroes.v1/feature.trait.wode-elf/the-wode-defends
 type: trait
@@ -8,7 +10,7 @@ type: trait
 
 You have the following [signature ability](../../../rule/combat/signature-ability.md). [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will.
 
-## The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends"}
+## The Wode Defends {data-scc="mcdm.heroes.v1/feature.ability.wode-elf/the-wode-defends" data-subtype="signature"}
 
 *Thorny vines erupt from every surface and attempt to bind your foe.*
 

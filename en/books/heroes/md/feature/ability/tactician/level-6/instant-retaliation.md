@@ -10,7 +10,7 @@ effects:
       tier1: A < WEAK, [dazed](scc.v1:mcdm.heroes.v1/condition/dazed) (save ends)
       tier2: A < AVERAGE, [dazed](scc.v1:mcdm.heroes.v1/condition/dazed) (save ends)
       tier3: A < STRONG, [dazed](scc.v1:mcdm.heroes.v1/condition/dazed) (save ends)
-flavor: You [parry](scc.v1:mcdm.heroes.v1/feature.ability.tactician.level-1/parry) with almost [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).
+flavor: You parry with almost [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) speed.
 keywords:
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
     - Weapon
@@ -29,7 +29,7 @@ type: ability
 ---
 
 
-*You [parry](scc.v1:mcdm.heroes.v1/feature.ability.tactician.level-1/parry) with almost [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) [speed](scc.v1:mcdm.heroes.v1/rule.character/speed).*
+*You parry with almost [supernatural](scc.v1:mcdm.heroes.v1/rule.general/supernatural) speed.*
 
 | **[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee), Weapon** | **Free [triggered](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action)** |
 | ------------------------------------|-------------------:|

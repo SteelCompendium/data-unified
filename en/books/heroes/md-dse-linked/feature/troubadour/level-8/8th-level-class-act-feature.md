@@ -1,6 +1,16 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants you a feature, as shown on the 8th-Level Class Act Features table.
+    - effect: |-
+        ###### 8th-Level Class Act Features Table
+
+        | Class Act | Feature         |
+        |-----------|-----------------|
+        | Auteur    | [Deleted Scene](deleted-scene.md)   |
+        | Duelist   | Masterwork      |
+        | Virtuoso  | [Crowd Favorites](crowd-favorites.md) |
 feature_type: feature
 file_basename: 8th-level-class-act-feature
 file_dpath: feature/troubadour/level-8
@@ -15,9 +25,8 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants you a feature, as shown on the 8th-Level Class Act Features table.
     - effect: |-
-        Your [troubadour class act](../level-1/troubadour-class-act.md) grants you a feature, as shown on the 8th-Level Class Act Features table.
-
         ###### 8th-Level Class Act Features Table
 
         | Class Act | Feature         |
@@ -28,6 +37,16 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: Your [troubadour class act](../level-1/troubadour-class-act.md) grants you a feature, as shown on the 8th-Level Class Act Features table.
+        - effect: |-
+            ###### 8th-Level Class Act Features Table
+
+            | Class Act | Feature         |
+            |-----------|-----------------|
+            | Auteur    | [Deleted Scene](deleted-scene.md)   |
+            | Duelist   | Masterwork      |
+            | Virtuoso  | [Crowd Favorites](crowd-favorites.md) |
     level: "8"
     name: 8th-Level Class Act Feature
     scc: mcdm.heroes.v1/feature.troubadour.level-8/8th-level-class-act-feature

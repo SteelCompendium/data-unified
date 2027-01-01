@@ -29,7 +29,7 @@ You wear heavy armor and wield a light weapon.
 
 ## Signature Ability
 
-### Weakening Brand {data-scc="mcdm.heroes.v1/feature.ability.warrior-priest/weakening-brand"}
+### Weakening Brand {data-scc="mcdm.heroes.v1/feature.ability.warrior-priest/weakening-brand" data-subtype="signature"}
 
 *The impact of your weapon brands your target for destruction.*
 

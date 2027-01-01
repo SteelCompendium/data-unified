@@ -6,7 +6,7 @@ type: negotiation
 
 An [NPC](../rule/general/npc.md) with the [justice](justice.md) [motivation](../rule/negotiation/motivation.md) wants to see the righteous rewarded and the wicked punished, however subjective their sense of who or what is good and evil. A priest who venerates a god of nature might believe that all who protect plants and animals are righteous, and that those who harvest natural resources as miners and lumberjacks do must die. Having a justice [motivation](../rule/negotiation/motivation.md) doesn't necessarily make an [NPC](../rule/general/npc.md) kind or charitable.
 
-An [NPC](../rule/general/npc.md) with the [justice](justice.md) [pitfall](../rule/negotiation/pitfall.md) doesn't believe that the timescape is an inherently just place, and has no [interest](../rule/negotiation/interest.md) in making it one. The world is eternal conflict, there is no such thing as justice, and anyone who thinks otherwise is a naive fool.
+An [NPC](../rule/general/npc.md) with the [justice](justice.md) [pitfall](../rule/negotiation/pitfall.md) doesn't believe that the timescape is an inherently just place, and has no interest in making it one. The world is eternal conflict, there is no such thing as justice, and anyone who thinks otherwise is a naive fool.
 
 Arguments that appeal to a justice [motivation](../rule/negotiation/motivation.md) position the heroes on the good side of an [NPC](../rule/general/npc.md)'s sense of right and wrong. Example arguments include the following:
 

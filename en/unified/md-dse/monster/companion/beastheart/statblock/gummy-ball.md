@@ -36,10 +36,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.
+        - effect: The target takes acid damage equal to 3 + the ball's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) by the ball.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: A target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns.
+          effect: A target [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) this way takes acid damage equal to the ball's [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score at the end of each of the ball's [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn).
       feature_type: ability
       flavor: With a sickening squelch, the ball oozes around their hapless prey.
       keywords:
@@ -54,7 +54,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: The ball can occupy another creature's space. While occupying a creature's space, the ball has line of effect to that creature. If the creature completely fits within the ball's space, the creature has line of effect only to the ball and creatures outside the ball don't have line of effect to the creature. The ball's space is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain).
+        - effect: The ball can occupy another creature's space. While occupying a creature's space, the ball has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to that creature. If the creature completely fits within the ball's space, the creature has [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) only to the ball and creatures outside the ball don't have [line of effect](scc.v1:mcdm.heroes.v1/rule.combat/line-of-effect) to the creature. The ball's space is [difficult terrain](scc.v1:mcdm.heroes.v1/movement/difficult-terrain).
       feature_type: feature
       metadata:
         scc:

@@ -1,6 +1,9 @@
 ---
 action_type: Main action
 class: summoner
+cost: 7 Essence
+cost_amount: "7"
+cost_resource: Essence
 distance: Melee 1 or Summoner's Range
 effects:
     - roll: Power Roll + Reason
@@ -32,6 +35,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 7 Essence
 distance: Melee 1 or Summoner's Range
 effects:
     - roll: Power Roll + Reason
@@ -48,6 +52,7 @@ keywords:
 metadata:
     action_type: Main action
     class: summoner
+    cost: 7 Essence
     distance: Melee 1 or Summoner's Range
     effects:
         - roll: Power Roll + Reason

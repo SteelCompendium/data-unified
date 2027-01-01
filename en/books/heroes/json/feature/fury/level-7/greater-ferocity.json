@@ -8,6 +8,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "When you gain ferocity at the start of each of your [turns](scc.v1:mcdm.heroes.v1/rule.combat/turn) during combat, you gain 1d3 + 1 ferocity instead of 1d3.",
     "feature_type": "feature",
     "item_id": "greater-ferocity",
     "item_name": "Greater Ferocity",

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: "null"
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 discipline to use.
 feature_type: feature
 file_basename: 9-discipline-ability
 file_dpath: feature/null/level-5
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: "null"
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 discipline to use.
     level: "5"
     name: 9-Discipline Ability
     scc: mcdm.heroes.v1/feature.null.level-5/9-discipline-ability

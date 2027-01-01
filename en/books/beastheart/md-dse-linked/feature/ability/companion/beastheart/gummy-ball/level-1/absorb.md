@@ -4,10 +4,10 @@ class: beastheart
 companion: gummy-ball
 distance: Melee 1
 effects:
-    - effect: The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../../../condition/grabbed.md) by the ball.
+    - effect: The target takes acid damage equal to 3 + the ball's [Might](../../../../../../rule/character/might.md) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../../../condition/grabbed.md) by the ball.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: A target [grabbed](../../../../../../condition/grabbed.md) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns.
+      effect: A target [grabbed](../../../../../../condition/grabbed.md) this way takes acid damage equal to the ball's [Might](../../../../../../rule/character/might.md) score at the end of each of the ball's [turns](../../../../../../rule/combat/turn.md).
 feature_type: ability
 file_basename: absorb
 file_dpath: feature/ability/companion/beastheart/gummy-ball/level-1
@@ -30,10 +30,10 @@ type: ability
 ```ds-feature
 distance: Melee 1
 effects:
-    - effect: The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../../../condition/grabbed.md) by the ball.
+    - effect: The target takes acid damage equal to 3 + the ball's [Might](../../../../../../rule/character/might.md) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../../../condition/grabbed.md) by the ball.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: A target [grabbed](../../../../../../condition/grabbed.md) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns.
+      effect: A target [grabbed](../../../../../../condition/grabbed.md) this way takes acid damage equal to the ball's [Might](../../../../../../rule/character/might.md) score at the end of each of the ball's [turns](../../../../../../rule/combat/turn.md).
 feature_type: ability
 flavor: With a sickening squelch, the ball oozes around their hapless prey.
 keywords:
@@ -46,10 +46,10 @@ metadata:
     companion: gummy-ball
     distance: Melee 1
     effects:
-        - effect: The target takes acid damage equal to 3 + the ball's Might score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../../../condition/grabbed.md) by the ball.
+        - effect: The target takes acid damage equal to 3 + the ball's [Might](../../../../../../rule/character/might.md) score, and if they have A < AVERAGE, the ball moves into the target's space. If the target completely fits within the ball's space, the target is [grabbed](../../../../../../condition/grabbed.md) by the ball.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: A target [grabbed](../../../../../../condition/grabbed.md) this way takes acid damage equal to the ball's Might score at the end of each of the ball's turns.
+          effect: A target [grabbed](../../../../../../condition/grabbed.md) this way takes acid damage equal to the ball's [Might](../../../../../../rule/character/might.md) score at the end of each of the ball's [turns](../../../../../../rule/combat/turn.md).
     flavor: With a sickening squelch, the ball oozes around their hapless prey.
     keywords:
         - Companion

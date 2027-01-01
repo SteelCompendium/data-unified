@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: All of your [characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic) increase by 1, to a maximum score of 4.
 feature_source: summoner
 feature_type: feature
 file_basename: characteristic-increase
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: All of your [characteristics](scc.v1:mcdm.heroes.v1/rule.character/characteristic) increase by 1, to a maximum score of 4.
     feature_source: summoner
     level: "7"
     name: Characteristic Increase

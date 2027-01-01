@@ -1,10 +1,10 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 11 Ferocity
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - roll: Power Roll + Might
+    - roll: Power Roll + [Might](../../../../rule/character/might.md)
       tier1: 11 + M damage; P < WEAK [taunted](../../../../condition/taunted.md) (save ends)
       tier2: 17 + M damage; P < AVERAGE [taunted](../../../../condition/taunted.md) (save ends)
       tier3: 22 + M damage; P < STRONG [taunted](../../../../condition/taunted.md) (save ends)
@@ -14,12 +14,12 @@ flavor: Your companion launches at your foe, shielding allies with their body.
 keywords:
     - Charge
     - Companion
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 level: "9"
 name: Relentless
-power_roll_characteristic: Might
+power_roll_characteristic: '[Might](../../../../rule/character/might.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/relentless
 subclass: guardian
 target: One enemy
@@ -31,11 +31,11 @@ type: ability
 
 *Your companion launches at your foe, shielding allies with their body.*
 
-| **Charge, Companion, Melee, Strike, Weapon** | **Main action** |
+| **Charge, Companion, [Melee](../../../../rule/combat/melee.md), [Strike](../../../../rule/combat/strike.md), Weapon** | **[Main action](../../../../rule/combat/turn.md)** |
 |----------------------------------------------|----------------:|
-| **📏 Melee 1**                               | **🎯 One enemy** |
+| **📏 [Melee](../../../../rule/combat/melee.md) 1**                               | **🎯 One enemy** |
 
-**Power Roll + Might:**
+**[Power Roll](../../../../rule/dice/power-roll.md) + [Might](../../../../rule/character/might.md):**
 
 - **≤11:** 11 + M damage; P < WEAK [taunted](../../../../condition/taunted.md) (save ends)
 - **12-16:** 17 + M damage; P < AVERAGE [taunted](../../../../condition/taunted.md) (save ends)

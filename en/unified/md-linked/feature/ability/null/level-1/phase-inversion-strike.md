@@ -7,7 +7,7 @@ effects:
       tier1: 4 + A damage; [push](../../../../movement/forced-movement.md) 2
       tier2: 6 + A damage; [push](../../../../movement/forced-movement.md) 4
       tier3: 8 + A damage; [push](../../../../movement/forced-movement.md) 6
-    - effect: Before the [push](../../../../movement/forced-movement.md) is resolved, you [teleport](../../../../movement/teleport.md) the target to a square [adjacent](../../../../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleport](../../../../movement/teleport.md)ed this way, you can't [push](../../../../movement/forced-movement.md) them.
+    - effect: Before the [push](../../../../movement/forced-movement.md) is resolved, you [teleport](../../../../movement/teleport.md) the target to a square [adjacent](../../../../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleported](../../../../movement/teleport.md) this way, you can't [push](../../../../movement/forced-movement.md) them.
       name: Effect
 flavor: You step momentarily out of phase as you pull an enemy through you.
 keywords:
@@ -40,4 +40,4 @@ type: ability
 - **12-16:** 6 + A damage; [push](../../../../movement/forced-movement.md) 4
 - **17+:** 8 + A damage; [push](../../../../movement/forced-movement.md) 6
 
-**Effect:** Before the [push](../../../../movement/forced-movement.md) is resolved, you [teleport](../../../../movement/teleport.md) the target to a square [adjacent](../../../../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleport](../../../../movement/teleport.md)ed this way, you can't [push](../../../../movement/forced-movement.md) them.
+**Effect:** Before the [push](../../../../movement/forced-movement.md) is resolved, you [teleport](../../../../movement/teleport.md) the target to a square [adjacent](../../../../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleported](../../../../movement/teleport.md) this way, you can't [push](../../../../movement/forced-movement.md) them.

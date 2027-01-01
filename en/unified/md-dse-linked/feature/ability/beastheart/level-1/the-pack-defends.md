@@ -1,12 +1,12 @@
 ---
-action_type: Triggered Action
+action_type: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
 class: beastheart
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
     - effect: The target takes half the damage.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value.
+      effect: You spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md), and the target regains [Stamina](../../../../rule/health/stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md).
 feature_type: ability
 file_basename: the-pack-defends
 file_dpath: feature/ability/beastheart/level-1
@@ -26,25 +26,25 @@ type: ability
 ---
 
 ```ds-feature
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
     - effect: The target takes half the damage.
       name: Effect
     - cost: Spend 1 Ferocity
-      effect: You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value.
+      effect: You spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md), and the target regains [Stamina](../../../../rule/health/stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md).
 feature_type: ability
 flavor: You siphon away the pain and endure it yourself.
 keywords:
     - Magic
 metadata:
-    action_type: Triggered Action
+    action_type: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
     class: beastheart
-    distance: Melee 1
+    distance: '[Melee](../../../../rule/combat/melee.md) 1'
     effects:
         - effect: The target takes half the damage.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: You spend a Recovery without regaining Stamina, and the target regains Stamina equal to your recovery value.
+          effect: You spend a [Recovery](../../../../rule/health/recoveries.md) without regaining [Stamina](../../../../rule/health/stamina.md), and the target regains [Stamina](../../../../rule/health/stamina.md) equal to your [recovery value](../../../../rule/health/recoveries.md).
     flavor: You siphon away the pain and endure it yourself.
     keywords:
         - Magic
@@ -59,5 +59,5 @@ name: The Pack Defends
 target: One ally
 trigger: The target takes damage.
 type: feature
-usage: Triggered Action
+usage: '[Triggered Action](../../../../rule/combat/triggered-action.md)'
 ```

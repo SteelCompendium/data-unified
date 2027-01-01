@@ -4,7 +4,7 @@ class: beastheart
 companion: spider
 distance: Ranged 5
 effects:
-    - effect: If the target has M < AVERAGE, they are [restrained](../../../../../../condition/restrained.md) until the end of their next turn.
+    - effect: If the target has M < AVERAGE, they are [restrained](../../../../../../condition/restrained.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).
       name: Effect
     - cost: Spend 1 Ferocity
       effect: If the target has M < STRONG, they are [restrained](../../../../../../condition/restrained.md) (save ends).
@@ -27,6 +27,6 @@ type: ability
 |-------------------------------|-----------------:|
 | **📏 Ranged 5**               | **🎯 One enemy** |
 
-**Effect:** If the target has M < AVERAGE, they are [restrained](../../../../../../condition/restrained.md) until the end of their next turn.
+**Effect:** If the target has M < AVERAGE, they are [restrained](../../../../../../condition/restrained.md) until the end of their next [turn](../../../../../../rule/combat/turn.md).
 
 **Spend 1 Ferocity:** If the target has M < STRONG, they are [restrained](../../../../../../condition/restrained.md) (save ends).

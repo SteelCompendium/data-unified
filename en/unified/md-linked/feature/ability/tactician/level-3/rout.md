@@ -6,7 +6,7 @@ distance: Self
 effects:
     - effect: Until the end of the encounter or until you are [dying](../../../../rule/health/dying.md), whenever you or any ally deals damage to a target marked by you who has R < AVERAGE, the target is [frightened](../../../../condition/frightened.md) of the creature who dealt the damage (save ends).
       name: Effect
-flavor: The tide begins to [turn](../../../../rule/combat/turn.md).
+flavor: The tide begins to turn.
 level: "3"
 name: Rout
 scc: mcdm.heroes.v1/feature.ability.tactician.level-3/rout
@@ -15,7 +15,7 @@ type: ability
 ---
 
 
-*The tide begins to [turn](../../../../rule/combat/turn.md).*
+*The tide begins to turn.*
 
 | **-**       | **[Maneuver](../../../../rule/combat/turn.md)** |
 |-------------|-------------:|

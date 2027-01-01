@@ -40,7 +40,7 @@ Count Revile shook his head. "Not like this. We are creatures of reason, we of A
 
 "At yourself ? Why? What did you...?"
 
-"John," the [memonek](memonek.md) said, and now it was his turn to whisper. "I was afraid. Afraid of... of being wounded, of failing you, failing my friends. Of [dying](../rule/health/dying.md). And out of that fear came... enormous anger. At myself. Anger that I was so weak so... useless. Anger so... strong, so powerful... I forgot who I was."
+"John," the [memonek](memonek.md) said, and now it was his turn to whisper. "I was afraid. Afraid of... of being wounded, of failing you, failing my friends. Of dying. And out of that fear came... enormous anger. At myself. Anger that I was so weak so... useless. Anger so... strong, so powerful... I forgot who I was."
 
 John chuckled. "That's just..." He smiled broadly. "That's just normal. We all feel that way."
 
@@ -88,7 +88,7 @@ Count Revile hefted the starcore. "I have responsibilities to keep. I will retur
 
 John offered his hand. Revile shook it and then held it.
 
-"If there are many like you in this world of gods and sorcery," the noble [memonek](memonek.md) star captain said, "then your [victory](../rule/resource/victories.md) over evil is assured."
+"If there are many like you in this world of gods and sorcery," the noble [memonek](memonek.md) star captain said, "then your victory over evil is assured."
 
 "I don't know about many," John said, extricating his hand. He looked at the [dwarf](dwarf.md), elf, and [hakaan](hakaan.md).
 
@@ -108,7 +108,7 @@ Your body is light for a creature of your height. Whenever another creature atte
 
 ### Purchased Memonek Traits
 
-You have 4 ancestry points to spend on the following traits. (*Quick Build:* Lightning Nimbleness, Nonstop.)
+You have 4 ancestry points to spend on the following traits. (*Quick Build:* [Lightning Nimbleness](../feature/trait/memonek/lightning-nimbleness.md), [Nonstop](../feature/trait/memonek/nonstop.md).)
 
 #### I Am Law {data-scc="mcdm.heroes.v1/feature.trait.memonek/i-am-law" data-cost="1 Point"}
 
@@ -116,11 +116,11 @@ Your lawful nature and quick reflexes mean you give no quarter to creatures tryi
 
 #### Keeper of Order {data-scc="mcdm.heroes.v1/feature.trait.memonek/keeper-of-order" data-cost="2 Points"}
 
-Your connection to Axiom, the plane of Uttermost Law, allows you to manage chaos around you. Once per round when you or an [adjacent](../rule/combat/adjacent.md) creature makes a [power roll](../rule/dice/power-roll.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to remove an [edge](../rule/dice/edge.md) or a [bane](../rule/dice/bane.md) on the roll, to [turn](../rule/combat/turn.md) a double [edge](../rule/dice/edge.md) into an [edge](../rule/dice/edge.md), or to [turn](../rule/combat/turn.md) a double [bane](../rule/dice/bane.md) into a [bane](../rule/dice/bane.md).
+Your connection to Axiom, the plane of Uttermost Law, allows you to manage chaos around you. Once per round when you or an [adjacent](../rule/combat/adjacent.md) creature makes a [power roll](../rule/dice/power-roll.md), you can use a free [triggered action](../rule/combat/triggered-action.md) to remove an [edge](../rule/dice/edge.md) or a [bane](../rule/dice/bane.md) on the roll, to turn a double [edge](../rule/dice/edge.md) into an [edge](../rule/dice/edge.md), or to turn a double [bane](../rule/dice/bane.md) into a [bane](../rule/dice/bane.md).
 
 #### Lightning Nimbleness {data-scc="mcdm.heroes.v1/feature.trait.memonek/lightning-nimbleness" data-cost="2 Points"}
 
-You can push your body to move at incredible [speeds](../rule/character/speed.md). Your [speed](../rule/character/speed.md) is 7.
+You can push your body to move at incredible speeds. Your [speed](../rule/character/speed.md) is 7.
 
 #### Nonstop {data-scc="mcdm.heroes.v1/feature.trait.memonek/nonstop" data-cost="2 Points"}
 
@@ -136,4 +136,4 @@ Your ordered mind can't be caught off guard. You can't be made [surprised](../ru
 
 #### Useful Emotion {data-scc="mcdm.heroes.v1/feature.trait.memonek/useful-emotion" data-cost="1 Point"}
 
-Velloparatha—the worldsickness—might hinder you, but you know how to [turn](../rule/combat/turn.md) your pain into something your enemies feel. At the start of any combat, you gain 1 [surge](../rule/resource/surge.md).
+Velloparatha—the worldsickness—might hinder you, but you know how to turn your pain into something your enemies feel. At the start of any combat, you gain 1 [surge](../rule/resource/surge.md).

@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "While the spark is rampaging, lightning sings through your blood, and whenever you make a strike against a creature, you deal extra lightning damage equal to your Might score."
+      "effect": "While the spark is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), lightning sings through your blood, and whenever you make a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature, you deal extra lightning damage equal to your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "While the spark is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), lightning sings through your blood, and whenever you make a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature, you deal extra lightning damage equal to your [Might](scc.v1:mcdm.heroes.v1/rule.character/might) score.",
     "feature_type": "feature",
     "item_id": "conductive",
     "item_name": "Conductive",

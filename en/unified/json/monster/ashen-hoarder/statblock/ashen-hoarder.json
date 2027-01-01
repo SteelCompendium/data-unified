@@ -1,5 +1,5 @@
 {
-  "agility": -1,
+  "agility": -2,
   "ev": "72",
   "features": [
     {
@@ -29,7 +29,7 @@
           "tier3": "18 damage; M \u003c 4 [bleeding](scc.v1:mcdm.heroes.v1/condition/bleeding) (save ends); A \u003c 2 [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed)"
         },
         {
-          "effect": "The ashen hoarder can have up to two size 1 creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at a time.                                                                              |  |",
+          "effect": "The ashen hoarder can have up to two size 1 creatures [grabbed](scc.v1:mcdm.heroes.v1/condition/grabbed) at a time.",
           "name": "Effect"
         }
       ],

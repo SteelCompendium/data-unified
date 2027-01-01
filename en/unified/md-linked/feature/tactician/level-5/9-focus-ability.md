@@ -1,5 +1,7 @@
 ---
 class: tactician
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 9 focus to use.
 level: "5"
 name: 9-Focus Ability
 scc: mcdm.heroes.v1/feature.tactician.level-5/9-focus-ability
@@ -45,7 +47,7 @@ Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the fo
 |----------------|--------------------------------------:|
 | **📏 3 [burst](../../../rule/combat/burst.md)** | **🎯 Self and each ally in the area** |
 
-**Effect:** Each target gains 2 [surges](../../../rule/resource/surge.md). Additionally, they can spend a [Recovery](../../../rule/health/recoveries.md), remove any [conditions](../../../rule/combat/condition.md) or effects on them, and stand up if they [are prone](../../../condition/prone.md).
+**Effect:** Each target gains 2 [surges](../../../rule/resource/surge.md). Additionally, they can spend a [Recovery](../../../rule/health/recoveries.md), remove any [conditions](../../../rule/combat/condition.md) or effects on them, and stand up if they are [prone](../../../condition/prone.md).
 
 ## You've Still Got Something Left {data-scc="mcdm.heroes.v1/feature.ability.tactician.level-5/youve-still-got-something-left" data-cost="9 Focus"}
 

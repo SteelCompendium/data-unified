@@ -29,9 +29,8 @@ ability:
     type: feature
     usage: '[No action](scc.v1:mcdm.heroes.v1/rule.combat/turn)'
 effects:
+    - effect: Choose one of the following features.
     - effect: |-
-        Choose one of the following features.
-
         ###### Take Two!
 
         You have the following performance ability, which is usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature.
@@ -39,6 +38,12 @@ feature_type: feature
 metadata:
     action_type: feature
     class: troubadour
+    content: |-
+        Choose one of the following features.
+
+        ###### Take Two!
+
+        You have the following performance ability, which is usable with your [Routines](scc.v1:mcdm.heroes.v1/feature.troubadour.level-1/routines) feature.
     feature_type: feature
     item_id: auteur-features
     item_name: Auteur Features

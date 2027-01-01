@@ -13,9 +13,9 @@
     "Beastheart"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*Your enemies might be stronger than you, but that's why you're not alone.*\n\n| **Beastheart** | **Main action** |\n|----------------|----------------:|\n| **📏 Self**    | **🎯 Self**     |\n\n**Effect:** You and your companion each use a different ability that costs 9 or fewer ferocity and is either a main action or a maneuver. These abilities cost no ferocity. If an ability lets you spend additional ferocity for an enhanced effect, you can't do so.",
+    "content": "*Your enemies might be stronger than you, but that's why you're not alone.*\n\n| **Beastheart** | **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|----------------|----------------:|\n| **📏 Self**    | **🎯 Self**     |\n\n**Effect:** You and your companion each use a different ability that costs 9 or fewer ferocity and is either a main action or a maneuver. These abilities cost no ferocity. If an ability lets you spend additional ferocity for an enhanced effect, you can't do so.",
     "distance": "Self",
     "feature_type": "ability",
     "flavor": "Your enemies might be stronger than you, but that's why you're not alone.",
@@ -34,5 +34,5 @@
   "name": "Ride or Die",
   "target": "Self",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

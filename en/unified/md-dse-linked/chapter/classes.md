@@ -16,7 +16,7 @@ Your class provides you with many of your features, most of your abilities—you
 
 **[Censor](../class/censor.md):** A [censor](../class/censor.md) is a trained warrior devoted to a [saint](../rule/world/saint.md) or god. They hunt down the forces of evil using [melee](../rule/combat/melee.md) weapons and magic granted to them by their divine patron, specializing in confronting the wicked and locking down single enemies during combat.
 
-**[Conduit](../class/conduit.md):** A [conduit](../class/conduit.md) is the devoted priest of a [saint](../rule/world/saint.md) or god. They wield divine magic that smites enemies with holy energy and supports their allies, and are [renown](../rule/resource/renown.md)ed for their healing abilities.
+**[Conduit](../class/conduit.md):** A [conduit](../class/conduit.md) is the devoted priest of a [saint](../rule/world/saint.md) or god. They wield divine magic that smites enemies with holy energy and supports their allies, and are renowned for their healing abilities.
 
 **[Elementalist](../class/elementalist.md):** An [elementalist](../class/elementalist.md) studies the elemental forces of the timescape and controls earth, fire, the void, and more with magic. Many of their abilities cover wide areas of the battlefield, and they have a versatile array of tricks that allow them to both control combat and manipulate the environment around them when the fight is done.
 
@@ -34,7 +34,7 @@ Your class provides you with many of your features, most of your abilities—you
 
 ### Abilities
 
-[Abilities](../rule/general/ability.md) are special actions, maneuvers, and more that allow you to affect creatures, objects, and the environment. They represent the main activities your character can undertake when the game is in combat or some other time-sensitive scenario. All characters have access to a few basic abilities, including [free strikes](../feature/common/main-actions/free-strike.md) and maneuvers such as [Grab](../feature/common/maneuvers/grab.md) and [Knockback](../feature/common/maneuvers/knockback.md) (see Maneuvers in Chapter 10: [Combat](combat.md)). But your class, ancestry (see Chapter 3: [Ancestries](ancestries.md)), kit (Chapter 6: [Kits](kits.md)), titles and treasures (Chapter 13: [Rewards](rewards.md)), and other heroic options give you access to more powerful abilities that make your hero stand out.
+[Abilities](../rule/general/ability.md) are special actions, maneuvers, and more that allow you to affect creatures, objects, and the environment. They represent the main activities your character can undertake when the game is in combat or some other time-sensitive scenario. All characters have access to a few basic abilities, including [free strikes](../feature/common/main-actions/free-strike.md) and maneuvers such as [Grab](../feature/common/maneuvers/grab.md) and [Knockback](../feature/common/maneuvers/knockback.md) (see Maneuvers in Chapter 10: [Combat](combat.md)). But your class, ancestry (see Chapter 3: [Ancestries](ancestries.md)), kit (Chapter 6: [Kits](kits.md)), titles and treasures (Chapter 13: [Rewards](heroes/rewards.md)), and other heroic options give you access to more powerful abilities that make your hero stand out.
 
 Abilities are presented in a special format that first describes the ability, then summarizes its mechanical details, and finally breaks out the ability's [power roll](../rule/dice/power-roll.md) (if it has one) and effects.
 

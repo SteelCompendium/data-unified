@@ -14,7 +14,6 @@ keywords:
     - Abyssal
     - Demon
 might: 0
-movement: —
 name: Razor
 organization: Minion
 presence: -1
@@ -59,7 +58,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/razor
     source: mcdm.summoner.v1
 might: 0
-movement: —
 name: Razor
 organization: Minion
 presence: -1

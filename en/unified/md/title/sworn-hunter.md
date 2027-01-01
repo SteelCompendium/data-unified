@@ -8,7 +8,7 @@ scc: mcdm.heroes.v1/title/sworn-hunter
 type: title
 ---
 
-*I will follow you to the ends of the earth—just so I can kick you off the [edge](scc.v1:mcdm.heroes.v1/rule.dice/edge).*
+*I will follow you to the ends of the earth—just so I can kick you off the edge.*
 
 **Prerequisite:** You have the [Marshal](scc.v1:mcdm.heroes.v1/title/marshal) title, and you take down an entire criminal organization.
 

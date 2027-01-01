@@ -1,6 +1,9 @@
 ---
 action_type: Main action
 class: summoner
+cost: 1+ Essence
+cost_amount: 1+
+cost_resource: Essence
 distance: Summoner's Range
 effects:
     - effect: 'You summon one or more minions from your [portfolio](scc.v1:mcdm.summoner.v1/feature.summoner.level-1/portfolio) into unoccupied spaces within distance. Choose one of the following options:'
@@ -15,12 +18,12 @@ file_basename: call-forth
 file_dpath: feature/ability/summoner/level-1
 flavor: My power is yours, and yours, mine. I summon thee.
 item_id: call-forth
-item_name: Call Forth (1+ Essence)
+item_name: Call Forth
 keywords:
     - Magic
     - Ranged
 level: "1"
-name: Call Forth (1+ Essence)
+name: Call Forth
 scc: mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth
 source: mcdm.summoner.v1
 target: Self
@@ -28,6 +31,7 @@ type: ability
 ---
 
 ```ds-feature
+cost: 1+ Essence
 distance: Summoner's Range
 effects:
     - effect: 'You summon one or more minions from your [portfolio](scc.v1:mcdm.summoner.v1/feature.summoner.level-1/portfolio) into unoccupied spaces within distance. Choose one of the following options:'
@@ -44,6 +48,7 @@ keywords:
 metadata:
     action_type: Main action
     class: summoner
+    cost: 1+ Essence
     distance: Summoner's Range
     effects:
         - effect: 'You summon one or more minions from your [portfolio](scc.v1:mcdm.summoner.v1/feature.summoner.level-1/portfolio) into unoccupied spaces within distance. Choose one of the following options:'
@@ -58,11 +63,11 @@ metadata:
         - Magic
         - Ranged
     level: "1"
-    name: Call Forth (1+ Essence)
+    name: Call Forth
     scc: mcdm.summoner.v1/feature.ability.summoner.level-1/call-forth
     target: Self
     type: ability
-name: Call Forth (1+ Essence)
+name: Call Forth
 target: Self
 type: feature
 usage: Main action

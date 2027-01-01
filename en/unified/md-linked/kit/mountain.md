@@ -26,7 +26,7 @@ You wear heavy armor and wield a heavy weapon.
 
 ## Signature Ability
 
-### Pain for Pain {data-scc="mcdm.heroes.v1/feature.ability.mountain/pain-for-pain"}
+### Pain for Pain {data-scc="mcdm.heroes.v1/feature.ability.mountain/pain-for-pain" data-subtype="signature"}
 
 *An enemy who tagged you will pay for that.*
 

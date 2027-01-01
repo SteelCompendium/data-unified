@@ -50,12 +50,12 @@ A rare few people are born with the potential to harness psionic power, but only
 
 | Level | Features                                                                                                                                     | Abilities                     | Tradition Abilities |
 |-------|----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|---------------------|
-| 1st   | [Talent Tradition](../feature/talent/level-1/talent-tradition.md), [Clarity and Strain](../feature/talent/level-1/clarity-and-strain.md), [Mind Spike](../feature/ability/talent/level-1/mind-spike.md), [Psionic Augmentation](../feature/null/level-1/psionic-augmentation.md), [Talent Ward](../feature/talent/level-1/talent-ward.md), [Telepathic Speech](../feature/talent/level-1/telepathic-speech.md), [Tradition Features](../feature/talent/level-1/1st-level-tradition-features.md), [Talent Abilities](../feature/talent/level-1/talent-abilities.md) | Two signature, 3, 5           | -                   |
+| 1st   | [Talent Tradition](../feature/talent/level-1/talent-tradition.md), [Clarity and Strain](../feature/talent/level-1/clarity-and-strain.md), [Mind Spike](../feature/ability/talent/level-1/mind-spike.md), [Psionic Augmentation](../feature/talent/level-1/psionic-augmentation.md), [Talent Ward](../feature/talent/level-1/talent-ward.md), [Telepathic Speech](../feature/talent/level-1/telepathic-speech.md), [Tradition Features](../feature/talent/level-1/1st-level-tradition-features.md), [Talent Abilities](../feature/talent/level-1/talent-abilities.md) | Two signature, 3, 5           | -                   |
 | 2nd   | [Perk](../feature/talent/level-2/perk.md), [Tradition Feature](../feature/talent/level-2/2nd-level-tradition-feature.md), [Tradition Ability](../feature/talent/level-2/2nd-level-tradition-ability.md)                                                                                                   | Two signature, 3, 5           | 5                   |
 | 3rd   | [Scan](../feature/talent/level-3/scan.md), [7-Clarity Ability](../feature/talent/level-3/7-clarity-ability.md)                                                                                                                      | Two signature, 3, 5, 7        | 5                   |
 | 4th   | [Characteristic Increase](../feature/talent/level-4/characteristic-increase.md), [Mind Projection](../feature/talent/level-4/mind-projection.md), [Mind Recovery](../feature/talent/level-4/mind-recovery.md), [Perk](../feature/talent/level-4/perk.md), [Skill](../feature/talent/level-4/skill.md), [Suspensor Field](../feature/talent/level-4/suspensor-field.md)                                                         | Two signature, 3, 5, 7        | 5                   |
 | 5th   | [Tradition Feature](../feature/talent/level-5/5th-level-tradition-features.md), [9-Clarity Ability](../feature/talent/level-5/9-clarity-ability.md)                                                                                                         | Two signature, 3, 5, 7, 9     | 5                   |
-| 6th   | [Perk](../feature/talent/level-6/perk.md), [Psi Boost](../feature/null/level-7/psi-boost.md), [Tradition Ability](../feature/talent/level-6/6th-level-tradition-ability.md)                                                                                                           | Two signature, 3, 5, 7, 9     | 5, 9                |
+| 6th   | [Perk](../feature/talent/level-6/perk.md), [Psi Boost](../feature/talent/level-6/psi-boost.md), [Tradition Ability](../feature/talent/level-6/6th-level-tradition-ability.md)                                                                                                           | Two signature, 3, 5, 7, 9     | 5, 9                |
 | 7th   | [Ancestral Memory](../feature/talent/level-7/ancestral-memory.md), [Cascading Strain](../feature/talent/level-7/cascading-strain.md), [Characteristic Increase](../feature/talent/level-7/characteristic-increase.md), [Lucid Mind](../feature/talent/level-7/lucid-mind.md), [Skill](../feature/talent/level-7/skill.md)                                                               | Two signature, 3, 5, 7, 9     | 5, 9                |
 | 8th   | [Perk](../feature/talent/level-8/perk.md), [Tradition Feature](../feature/talent/level-8/8th-level-tradition-features.md), [11-Clarity Ability](../feature/talent/level-8/11-clarity-ability.md)                                                                                                  | Two signature, 3, 5, 7, 9, 11 | 5, 9                |
 | 9th   | [Fortress of Perfect Thought](../feature/talent/level-9/fortress-of-perfect-thought.md), [Tradition Ability](../feature/talent/level-9/9th-level-tradition-ability.md)                                                                                               | Two signature, 3, 5, 7, 9, 11 | 5, 9, 11            |
@@ -67,7 +67,7 @@ As a 1st-level [talent](talent.md), you gain the following features.
 
 ### Talent Tradition {data-scc="mcdm.heroes.v1/feature.talent.level-1/talent-tradition"}
 
-Psionic abilities are grouped into categories according to their effects, with each category comprising one of many [talent tradition](../feature/talent/level-1/talent-tradition.md)s:
+Psionic abilities are grouped into categories according to their effects, with each category comprising one of many [talent traditions](../feature/talent/level-1/talent-tradition.md):
 
 - **Animapathy** abilities allow you to manipulate, meld, and exchange the souls of living things.
 - **Chronopathy** abilities allow you to view future and past events, and to manipulate time to aid allies and hinder foes.
@@ -78,7 +78,7 @@ Psionic abilities are grouped into categories according to their effects, with e
 - **Telekinesis** abilities allow you to physically manipulate creatures and objects.
 - **Telepathy** abilities allow you to communicate with, read, and influence the minds of other creatures.
 
-You choose a [talent tradition](../feature/talent/level-1/talent-tradition.md) from the following options: chronopathy, telekinesis, or telepathy. Your [talent tradition](../feature/talent/level-1/talent-tradition.md) is your [subclass](../rule/general/subclass.md), and your choice of tradition determines many of the features you'll gain as you gain new levels. (Other [talent tradition](../feature/talent/level-1/talent-tradition.md)s will be featured in future products.) (*Quick Build:* Telekinesis.)
+You choose a [talent tradition](../feature/talent/level-1/talent-tradition.md) from the following options: chronopathy, telekinesis, or telepathy. Your [talent tradition](../feature/talent/level-1/talent-tradition.md) is your [subclass](../rule/general/subclass.md), and your choice of tradition determines many of the features you'll gain as you gain new levels. (Other [talent traditions](../feature/talent/level-1/talent-tradition.md) will be featured in future products.) (*Quick Build:* Telekinesis.)
 
 ### Clarity and Strain {data-scc="mcdm.heroes.v1/feature.talent.level-1/clarity-and-strain"}
 
@@ -127,7 +127,7 @@ You have the following ability, which can be used as a [ranged](../rule/combat/r
 
 ### Psionic Augmentation {data-scc="mcdm.heroes.v1/feature.talent.level-1/psionic-augmentation"}
 
-Through meditation, you create pathways in your mind that enhance your statistics. Choose one of the following augmentations. You can change your augmentation and ward (see [Talent Ward](../feature/talent/level-1/talent-ward.md) below) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:*  [Force Augmentation](../feature/null/level-1/force-augmentation.md).)
+Through meditation, you create pathways in your mind that enhance your statistics. Choose one of the following augmentations. You can change your augmentation and ward (see [Talent Ward](../feature/talent/level-1/talent-ward.md) below) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:*  [Force Augmentation](../feature/talent/level-1/force-augmentation.md).)
 
 #### Battle Augmentation {data-scc="mcdm.heroes.v1/feature.talent.level-1/battle-augmentation"}
 
@@ -153,7 +153,7 @@ You gain a +1 [bonus](../rule/dice/bonuses-and-penalties.md) to [speed](../rule/
 
 ### Talent Ward {data-scc="mcdm.heroes.v1/feature.talent.level-1/talent-ward"}
 
-Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](../feature/null/level-1/psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](../feature/talent/level-1/repulsive-ward.md).)
+Through meditation, you create a ward that protects you. Choose one of the following wards. You can change your ward and [psionic augmentation](../feature/talent/level-1/psionic-augmentation.md) (see above) by undergoing a psionic meditation as a [respite](../rule/resource/respite.md) activity. (*Quick Build:* [Repulsive Ward](../feature/talent/level-1/repulsive-ward.md).)
 
 #### Entropy Ward {data-scc="mcdm.heroes.v1/feature.talent.level-1/entropy-ward"}
 
@@ -208,7 +208,7 @@ You have the following ability.
 
 You have the following ability.
 
-##### Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy"}
+##### Again {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/again" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You step back a split second to see if things play out a little differently.*
@@ -225,7 +225,7 @@ You have the following ability.
 
 You have the following ability.
 
-##### Feedback Loop {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/feedback-loop" data-subclass="telepathy"}
+##### Feedback Loop {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/feedback-loop" data-subclass="telepathy" data-subtype="triggered"}
 
 
 *Creating a brief psychic link between an enemy and their target gives that foe a taste of their own medicine.*
@@ -279,7 +279,7 @@ You have the following ability.
 
 You have the following ability.
 
-##### Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis"}
+##### Repel {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/repel" data-subclass="telekinesis" data-subtype="triggered"}
 
 
 *They aren't going anywhere, but you might!*
@@ -294,13 +294,13 @@ You have the following ability.
 
 ### Talent Abilities {data-scc="mcdm.heroes.v1/feature.talent.level-1/talent-abilities"}
 
-You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent tradition](../feature/talent/level-1/talent-tradition.md)s or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
+You manifest a variety of psionic powers that let you impact the environment, bolster your allies, and empower yourself. You can choose abilities across different [talent traditions](../feature/talent/level-1/talent-tradition.md) or focus on abilities tied to your chosen tradition to dedicate yourself to its power.
 
 #### Signature Abilities
 
 Choose two [signature abilities](../rule/combat/signature-ability.md) from the following options. [Signature abilities](../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Incinerate](../feature/ability/talent/level-1/incinerate.md), [Kinetic Grip](../feature/ability/talent/level-1/kinetic-grip.md).)
 
-##### Entropic Bolt {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/entropic-bolt"}
+##### Entropic Bolt {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/entropic-bolt" data-subtype="signature"}
 
 
 *You advance an enemy's age for a moment.*
@@ -319,7 +319,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** You gain 1 clarity when you obtain a tier 2 or tier 3 outcome on the [power roll](../rule/dice/power-roll.md).
 
-##### Hoarfrost {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/hoarfrost"}
+##### Hoarfrost {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/hoarfrost" data-subtype="signature"}
 
 
 *You blast a foe with a pulse of cold energy.*
@@ -336,7 +336,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** You are [slowed](../condition/slowed.md) until the end of your next [turn](../rule/combat/turn.md). Additionally, a target [slowed](../condition/slowed.md) by this ability is [restrained](../condition/restrained.md) instead.
 
-##### Incinerate {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/incinerate"}
+##### Incinerate {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/incinerate" data-subtype="signature"}
 
 
 *The air erupts into a column of smokeless flame.*
@@ -355,7 +355,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** The size of the [cube](../rule/combat/cube.md) increases by 2, but the fire disappears at the end of your [turn](../rule/combat/turn.md).
 
-##### Kinetic Grip {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-grip"}
+##### Kinetic Grip {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-grip" data-subtype="signature"}
 
 
 *You lift and hurl your foe away from you.*
@@ -372,7 +372,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** You must vertical [push](../movement/forced-movement.md) the target instead of [sliding](../movement/forced-movement.md) them.
 
-##### Kinetic Pulse {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-pulse"}
+##### Kinetic Pulse {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/kinetic-pulse" data-subtype="signature"}
 
 
 *The force of your mind hurls enemies backward.*
@@ -389,7 +389,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** The size of the [burst](../rule/combat/burst.md) increases by 2, and you are [bleeding](../condition/bleeding.md) until the start of your next [turn](../rule/combat/turn.md).
 
-##### Materialize {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/materialize"}
+##### Materialize {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/materialize" data-subtype="signature"}
 
 
 *You picture an object in your mind and give it form—directly above your opponent's head.*
@@ -408,7 +408,7 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **Strained:** The object explodes after the damage is dealt, and each creature [adjacent](../rule/combat/adjacent.md) to the target takes damage equal to your [Reason](../rule/character/reason.md) score. You also take damage equal to your [Reason](../rule/character/reason.md) score that can't be reduced in any way.
 
-##### Optic Blast {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/optic-blast"}
+##### Optic Blast {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/optic-blast" data-subtype="signature"}
 
 
 *Your eyes emit rays of powerful enervating force.*
@@ -419,15 +419,15 @@ Choose two [signature abilities](../rule/combat/signature-ability.md) from the f
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
-- **≤11:** 2 + R damage; M < WEAK[, prone](../condition/prone.md)
-- **12-16:** 4 + R damage; M < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 6 + R damage; M < STRONG[, prone](../condition/prone.md)
+- **≤11:** 2 + R damage; M < WEAK, [prone](../condition/prone.md)
+- **12-16:** 4 + R damage; M < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 6 + R damage; M < STRONG, [prone](../condition/prone.md)
 
 **Effect:** When targeting an object with a solid reflective surface or a creature carrying or wearing such an object (such as a mirror, an unpainted metal shield, or shiny metal plate armor), you can target one additional creature or object within 3 squares of the first target.
 
 **Strained:** You gain 1 [surge](../rule/resource/surge.md) that you can use immediately, and you take damage equal to your [Reason](../rule/character/reason.md) score that can't be reduced in any way.
 
-##### Spirit Sword {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/spirit-sword"}
+##### Spirit Sword {data-scc="mcdm.heroes.v1/feature.ability.talent.level-1/spirit-sword" data-subtype="signature"}
 
 
 *You form a blade of mind energy and stab your target, invigorating yourself.*
@@ -578,7 +578,7 @@ As a 2nd-level [talent](talent.md), you gain the following features.
 
 ### Perk {data-scc="mcdm.heroes.v1/feature.talent.level-2/perk"}
 
-You gain one interpersonal, lore, or [supernatural](../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../chapter/perks.md).
+You gain one interpersonal, lore, or [supernatural](../rule/general/supernatural.md) perk of your choice. See Chapter 7: [Perks](../chapter/heroes/perks.md).
 
 ### 2nd-Level Tradition Feature {data-scc="mcdm.heroes.v1/feature.talent.level-2/2nd-level-tradition-feature"}
 
@@ -682,9 +682,9 @@ Choose one of the following abilities.
 
 **[Power Roll](../rule/dice/power-roll.md) + [Reason](../rule/character/reason.md):**
 
-- **≤11:** 6 + R damage; M < WEAK[, prone](../condition/prone.md)
-- **12-16:** 10 + R damage; M < AVERAGE[, prone](../condition/prone.md)
-- **17+:** 14 + R damage; M < STRONG, [prone and](../condition/prone.md) can't stand (save ends)
+- **≤11:** 6 + R damage; M < WEAK, [prone](../condition/prone.md)
+- **12-16:** 10 + R damage; M < AVERAGE, [prone](../condition/prone.md)
+- **17+:** 14 + R damage; M < STRONG, [prone](../condition/prone.md) and can't stand (save ends)
 
 **Strained:** You take half the damage the target takes.
 
@@ -822,7 +822,7 @@ Your [Reason](../rule/character/reason.md) and [Presence](../rule/character/pres
 
 ### Mind Projection {data-scc="mcdm.heroes.v1/feature.talent.level-4/mind-projection"}
 
-As a maneuver, you project your mind outside your body. While you are in this state, your body remains unconscious [and prone](../condition/prone.md), and your mind is a separate entity with [size](../rule/character/size.md) 1T. Your mind automatically has [concealment](../rule/combat/concealment.md), and can freely move through solid matter. If you end your [turn](../rule/combat/turn.md) inside solid matter, you are forced out into the space where you entered it.
+As a maneuver, you project your mind outside your body. While you are in this state, your body remains unconscious and [prone](../condition/prone.md), and your mind is a separate entity with [size](../rule/character/size.md) 1T. Your mind automatically has [concealment](../rule/combat/concealment.md), and can freely move through solid matter. If you end your [turn](../rule/combat/turn.md) inside solid matter, you are forced out into the space where you entered it.
 
 Any abilities or features you use originate from your mind. Both your mind and your body can take damage while separated, with any such damage applied to your [Stamina](../rule/health/stamina.md). Your mind is instantly forced back into your body if you take any damage, and you can immediately return to your body as a [free maneuver](../rule/combat/free-maneuver.md).
 
@@ -880,7 +880,7 @@ The [distance](../rule/combat/distance.md) of your [ranged](../rule/combat/range
 
 #### Speed of Thought {data-scc="mcdm.heroes.v1/feature.talent.level-5/speed-of-thought" data-subclass="chronopathy"}
 
-Once per [combat round](../rule/combat/combat-round.md) while you are not [dying](../rule/health/dying.md), you can spend 2 clarity when you use a [triggered action](../rule/combat/triggered-action.md) to [turn](../rule/combat/turn.md) it into a free [triggered action](../rule/combat/triggered-action.md).
+Once per [combat round](../rule/combat/combat-round.md) while you are not [dying](../rule/health/dying.md), you can spend 2 clarity when you use a [triggered action](../rule/combat/triggered-action.md) to turn it into a free [triggered action](../rule/combat/triggered-action.md).
 
 #### Triangulate {data-scc="mcdm.heroes.v1/feature.talent.level-5/triangulate" data-subclass="telekinesis"}
 
@@ -906,7 +906,7 @@ Choose one [heroic ability](../rule/general/heroic-ability.md) from the followin
 #### Hypersonic {data-scc="mcdm.heroes.v1/feature.ability.talent.level-5/hypersonic" data-cost="9 Clarity"}
 
 
-*You move fast enough to [turn](../rule/combat/turn.md) around and watch your foes feel the aftermath.*
+*You move fast enough to turn around and watch your foes feel the aftermath.*
 
 | **Area, Charge, Psionic, Telekinesis** |               **[Main action](../rule/combat/turn.md)** |
 |----------------------------------------|------------------------------:|
@@ -1195,7 +1195,7 @@ You have the following ability.
 
 #### Low Gravity {data-scc="mcdm.heroes.v1/feature.talent.level-8/low-gravity" data-subclass="telekinesis"}
 
-Your mind can carry your body through tough times. You ignore [difficult terrain](../movement/difficult-terrain.md) and don't need to spend additional movement [while prone](../condition/prone.md).
+Your mind can carry your body through tough times. You ignore [difficult terrain](../movement/difficult-terrain.md) and don't need to spend additional movement while [prone](../condition/prone.md).
 
 #### Mindlink {data-scc="mcdm.heroes.v1/feature.talent.level-8/mindlink" data-subclass="telepathy"}
 
@@ -1205,7 +1205,7 @@ During a [respite](../rule/resource/respite.md), you can choose a number of crea
 
 You have the following ability.
 
-##### Stasis Shield {data-scc="mcdm.heroes.v1/feature.ability.talent.level-8/stasis-shield" data-cost="3 Clarity" data-subclass="chronopathy"}
+##### Stasis Shield {data-scc="mcdm.heroes.v1/feature.ability.talent.level-8/stasis-shield" data-cost="3 Clarity" data-subclass="chronopathy" data-subtype="triggered"}
 
 
 *You freeze time just long enough to bring the victim to safety!*
@@ -1216,7 +1216,7 @@ You have the following ability.
 
 **Trigger:** The target takes damage.
 
-**Effect:** The target is [teleport](../movement/teleport.md)ed to an unoccupied space [adjacent](../rule/combat/adjacent.md) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
+**Effect:** The target is [teleported](../movement/teleport.md) to an unoccupied space [adjacent](../rule/combat/adjacent.md) to you, taking no damage and suffering no additional effects if this movement would get them out of harm's way.
 
 **Strained:** You can't target yourself, and you take the damage and any additional effects instead of the target.
 

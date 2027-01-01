@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: Your [Reason](../../../rule/character/reason.md) score becomes 3. Additionally, you can increase one of your [characteristic](../../../rule/character/characteristic.md) scores by 1, to a maximum score of 3.
 feature_source: summoner
 level: "4"
 name: Characteristic Increase

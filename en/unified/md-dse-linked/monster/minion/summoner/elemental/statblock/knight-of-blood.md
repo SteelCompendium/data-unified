@@ -19,7 +19,6 @@ keywords:
     - Elemental (Rot)
     - Elemental (Water)
 might: 4
-movement: —
 name: Knight of Blood
 organization: Minion
 presence: 3
@@ -66,7 +65,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.elemental.statblock/knight-of-blood
     source: mcdm.summoner.v1
 might: 4
-movement: —
 name: Knight of Blood
 organization: Minion
 presence: 3

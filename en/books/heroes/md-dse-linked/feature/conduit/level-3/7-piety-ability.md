@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: conduit
+effects:
+    - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 piety to use.
 feature_type: feature
 file_basename: 7-piety-ability
 file_dpath: feature/conduit/level-3
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: conduit
+    effects:
+        - effect: Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 7 piety to use.
     level: "3"
     name: 7-Piety Ability
     scc: mcdm.heroes.v1/feature.conduit.level-3/7-piety-ability

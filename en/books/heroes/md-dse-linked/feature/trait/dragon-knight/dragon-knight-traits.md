@@ -1,6 +1,12 @@
 ---
 action_type: feature
 ancestry: dragon-knight
+effects:
+    - effect: '[Dragon knight](../../../ancestry/dragon-knight.md) heroes have access to the following traits.'
+    - effect: |-
+        #### Purchased Dragon Knight Traits
+
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](dragon-breath.md), [Prismatic Scales](prismatic-scales.md).)
 feature_type: trait
 file_basename: dragon-knight-traits
 file_dpath: feature/trait/dragon-knight
@@ -14,15 +20,20 @@ type: trait
 
 ```ds-feature
 effects:
+    - effect: '[Dragon knight](../../../ancestry/dragon-knight.md) heroes have access to the following traits.'
     - effect: |-
-        [Dragon knight](../../../ancestry/dragon-knight.md) heroes have access to the following traits.
-
         #### Purchased Dragon Knight Traits
 
-        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](../../ability/dragon-knight/dragon-breath.md), Prismatic Scales.)
+        You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](dragon-breath.md), [Prismatic Scales](prismatic-scales.md).)
 feature_type: trait
 metadata:
     ancestry: dragon-knight
+    effects:
+        - effect: '[Dragon knight](../../../ancestry/dragon-knight.md) heroes have access to the following traits.'
+        - effect: |-
+            #### Purchased Dragon Knight Traits
+
+            You have 3 ancestry points to spend on the following traits. (*Quick Build:* [Dragon Breath](dragon-breath.md), [Prismatic Scales](prismatic-scales.md).)
     name: Dragon Knight Traits
     scc: mcdm.heroes.v1/feature.trait.dragon-knight/dragon-knight-traits
     type: trait

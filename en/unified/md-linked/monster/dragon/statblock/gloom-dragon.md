@@ -118,7 +118,7 @@ type: statblock
 > ☠️ **Absence of All Light ([Villain Action](../../../rule/monster/villain-action.md) 3)**
 >
 > | **-**          |          **-** |
-> |----------------|---------------:
+> |----------------|---------------:|
 > | **📏 Special** | **🎯 Special** | 
 >
 > **Effect:** The dragon disappears from the encounter map. The dragon and three hallucinatory illusions of themself then immediately reappear in unoccupied spaces on the encounter map, and the dragon and each illusion uses Breath of Brume. Each illusion is indistinguishable from the dragon except by supernatural means, has 1 [Stamina](../../../rule/health/stamina.md), and has the dragon's speed. An illusion acts on the dragon's turns but can take only move actions. Once per round before or after using an ability, the dragon can trade places with any duplicate.

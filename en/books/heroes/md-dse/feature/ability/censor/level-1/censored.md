@@ -15,7 +15,7 @@ effects:
 feature_type: ability
 file_basename: censored
 file_dpath: feature/ability/censor/level-1
-flavor: Judged and [sentenced](scc.v1:mcdm.heroes.v1/feature.ability.censor.level-2/sentenced).
+flavor: Judged and sentenced.
 item_id: censored
 item_name: Censored
 keywords:
@@ -45,7 +45,7 @@ effects:
     - effect: When a target who is not a leader or solo creature is made [winded](scc.v1:mcdm.heroes.v1/rule.health/winded) by this ability, they are reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).
       name: Effect
 feature_type: ability
-flavor: Judged and [sentenced](scc.v1:mcdm.heroes.v1/feature.ability.censor.level-2/sentenced).
+flavor: Judged and sentenced.
 keywords:
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
     - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'
@@ -62,7 +62,7 @@ metadata:
           tier3: 5 + M holy damage
         - effect: When a target who is not a leader or solo creature is made [winded](scc.v1:mcdm.heroes.v1/rule.health/winded) by this ability, they are reduced to 0 [Stamina](scc.v1:mcdm.heroes.v1/rule.health/stamina).
           name: Effect
-    flavor: Judged and [sentenced](scc.v1:mcdm.heroes.v1/feature.ability.censor.level-2/sentenced).
+    flavor: Judged and sentenced.
     keywords:
         - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
         - '[Strike](scc.v1:mcdm.heroes.v1/rule.combat/strike)'

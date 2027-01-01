@@ -34,7 +34,7 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1
       effects:
-        - effect: The target takes damage equal to 3 + the deinonychus's Might score, and if they have M < AVERAGE, they are [bleeding](../../../../condition/bleeding.md) until the end of their next turn.
+        - effect: The target takes damage equal to 3 + the deinonychus's [Might](../../../../rule/character/might.md) score, and if they have M < AVERAGE, they are [bleeding](../../../../condition/bleeding.md) until the end of their next [turn](../../../../rule/combat/turn.md).
           name: Effect
         - cost: Spend 1 Ferocity
           effect: A target who has M < STRONG is [bleeding](../../../../condition/bleeding.md) (save ends).
@@ -52,7 +52,7 @@ features:
       type: feature
       usage: Maneuver
     - effects:
-        - effect: Whenever the deinonychus deals damage to a [bleeding](../../../../condition/bleeding.md) creature, they gain 1 surge.
+        - effect: Whenever the deinonychus deals damage to a [bleeding](../../../../condition/bleeding.md) creature, they gain 1 [surge](../../../../rule/resource/surge.md).
       feature_type: feature
       metadata:
         scc:

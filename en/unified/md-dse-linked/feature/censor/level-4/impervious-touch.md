@@ -1,6 +1,9 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: As a maneuver, you can touch an object with a [size](../../../rule/character/size.md) equal to your [Presence](../../../rule/character/presence.md) score or smaller and place a protective spell on it. The object has immunity all to untyped damage. You can maintain this spell on a number of objects equal to your [Presence](../../../rule/character/presence.md) score, and you can end the spell on any object at any time (no action required).
+    - effect: Additionally, you can place this spell on a building or vehicle (or a similar structure with the Director's approval) that is of a [size](../../../rule/character/size.md) larger than your [Presence](../../../rule/character/presence.md) score. You can place the spell on only one such target at a time, and you can maintain the spell on a larger target and a number of objects equal to your [Presence](../../../rule/character/presence.md) score simultaneously.
 feature_type: feature
 file_basename: impervious-touch
 file_dpath: feature/censor/level-4
@@ -16,13 +19,14 @@ type: feature
 
 ```ds-feature
 effects:
-    - effect: |-
-        As a maneuver, you can touch an object with a [size](../../../rule/character/size.md) equal to your [Presence](../../../rule/character/presence.md) score or smaller and place a protective spell on it. The object has immunity all to untyped damage. You can maintain this spell on a number of objects equal to your [Presence](../../../rule/character/presence.md) score, and you can end the spell on any object at any time (no action required).
-
-        Additionally, you can place this spell on a building or vehicle (or a similar structure with the Director's approval) that is of a [size](../../../rule/character/size.md) larger than your [Presence](../../../rule/character/presence.md) score. You can place the spell on only one such target at a time, and you can maintain the spell on a larger target and a number of objects equal to your [Presence](../../../rule/character/presence.md) score simultaneously.
+    - effect: As a maneuver, you can touch an object with a [size](../../../rule/character/size.md) equal to your [Presence](../../../rule/character/presence.md) score or smaller and place a protective spell on it. The object has immunity all to untyped damage. You can maintain this spell on a number of objects equal to your [Presence](../../../rule/character/presence.md) score, and you can end the spell on any object at any time (no action required).
+    - effect: Additionally, you can place this spell on a building or vehicle (or a similar structure with the Director's approval) that is of a [size](../../../rule/character/size.md) larger than your [Presence](../../../rule/character/presence.md) score. You can place the spell on only one such target at a time, and you can maintain the spell on a larger target and a number of objects equal to your [Presence](../../../rule/character/presence.md) score simultaneously.
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: As a maneuver, you can touch an object with a [size](../../../rule/character/size.md) equal to your [Presence](../../../rule/character/presence.md) score or smaller and place a protective spell on it. The object has immunity all to untyped damage. You can maintain this spell on a number of objects equal to your [Presence](../../../rule/character/presence.md) score, and you can end the spell on any object at any time (no action required).
+        - effect: Additionally, you can place this spell on a building or vehicle (or a similar structure with the Director's approval) that is of a [size](../../../rule/character/size.md) larger than your [Presence](../../../rule/character/presence.md) score. You can place the spell on only one such target at a time, and you can maintain the spell on a larger target and a number of objects equal to your [Presence](../../../rule/character/presence.md) score simultaneously.
     level: "4"
     name: Impervious Touch
     scc: mcdm.heroes.v1/feature.censor.level-4/impervious-touch

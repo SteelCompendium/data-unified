@@ -1,6 +1,6 @@
 ---
 benefit: You have the following ability.
-drawback: 'Rather than attracting [followers](../rule/general/follower.md) at 3, 6, 9, and 12 [Renown](../rule/resource/renown.md), you can attract [followers](../rule/general/follower.md) only when your [Renown](../rule/resource/renown.md) reaches 4, 8, 12, and 16. See [Renown](../rule/resource/renown.md) in Chapter 13: [Rewards](../chapter/rewards.md).'
+drawback: 'Rather than attracting [followers](../rule/general/follower.md) at 3, 6, 9, and 12 [Renown](../rule/resource/renown.md), you can attract [followers](../rule/general/follower.md) only when your [Renown](../rule/resource/renown.md) reaches 4, 8, 12, and 16. See [Renown](../rule/resource/renown.md) in Chapter 13: [Rewards](../chapter/heroes/rewards.md).'
 file_basename: stripped-of-rank
 file_dpath: complication
 flavor: You were trained as an officer, but you no longer serve. Whether you fled from a battle, were dishonorably discharged, or defected from an evil army, you make your own way in the world now—though your military training will never truly leave you.
@@ -28,4 +28,4 @@ You were trained as an officer, but you no longer serve. Whether you fled from a
 >
 > **Special:** If you have the [Strike Now](../feature/ability/tactician/level-1/strike-now.md) [tactician](../class/tactician.md) ability, the target can use a free [triggered action](../rule/combat/triggered-action.md) instead of a [triggered action](../rule/combat/triggered-action.md) to gain the benefit of this ability.
 
-**Drawback:** Rather than attracting [followers](../rule/general/follower.md) at 3, 6, 9, and 12 [Renown](../rule/resource/renown.md), you can attract [followers](../rule/general/follower.md) only when your [Renown](../rule/resource/renown.md) reaches 4, 8, 12, and 16. See [Renown](../rule/resource/renown.md) in Chapter 13: [Rewards](../chapter/rewards.md).
+**Drawback:** Rather than attracting [followers](../rule/general/follower.md) at 3, 6, 9, and 12 [Renown](../rule/resource/renown.md), you can attract [followers](../rule/general/follower.md) only when your [Renown](../rule/resource/renown.md) reaches 4, 8, 12, and 16. See [Renown](../rule/resource/renown.md) in Chapter 13: [Rewards](../chapter/heroes/rewards.md).

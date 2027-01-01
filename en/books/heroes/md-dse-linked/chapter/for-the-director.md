@@ -161,7 +161,7 @@ If your players participate in other games of *Draw Steel*, it's a good idea to 
 
 You can always change the rules of the game to fit your campaign and taste! Maybe it better suits the pace of the campaign to have a [respite](../rule/resource/respite.md) last 8 hours, or perhaps a [respite](../rule/resource/respite.md) should take a week. You might prefer if [critical hits](../rule/combat/critical-hit.md) are super rare and happen only on a [natural 20](../rule/dice/natural-19-20.md). You could allow heroes to spend [hero tokens](../rule/resource/hero-token.md) to reduce the amount of Malice you have (see *Draw Steel: Monsters*). You might decide that all heroes have a free +1 [bonus](../rule/dice/bonuses-and-penalties.md) to any [characteristic](../rule/character/characteristic.md) of their choice at 1st level.
 
-The rules you create or modify to suit your group are called house rules. You can have as many house rules as you like, but you should discuss these rule changes with the players before [implement](../rule/treasure/implement.md)ing them. If you decide that [critical hits](../rule/combat/critical-hit.md) only occur on a [natural 20](../rule/dice/natural-19-20.md), the worst time for a player to find that out is right after they roll a [natural 19](../rule/dice/natural-19-20.md) in combat.
+The rules you create or modify to suit your group are called house rules. You can have as many house rules as you like, but you should discuss these rule changes with the players before implementing them. If you decide that [critical hits](../rule/combat/critical-hit.md) only occur on a [natural 20](../rule/dice/natural-19-20.md), the worst time for a player to find that out is right after they roll a [natural 19](../rule/dice/natural-19-20.md) in combat.
 
 Talk to the players about the house rules you want to use in your campaign, and discuss any ideas they bring to you for house rules during your first session.
 
@@ -187,7 +187,7 @@ If you're planning on making your own campaign setting, start small. Instead of 
 
 **Locations:** Make a list of any important locations in the campaign starting point, such as an inn or house where the heroes are staying, merchants they might want to visit, and the headquarters of organizations that might be important to them.
 
-- **[NPC](../rule/general/npc.md)S:** Write the name, ancestry, age, gender, and a brief note on personality for each [NPC](../rule/general/npc.md) the characters might interact with in the locations you've created.
+- **[NPCS](../rule/general/npc.md):** Write the name, ancestry, age, gender, and a brief note on personality for each [NPC](../rule/general/npc.md) the characters might interact with in the locations you've created.
 - **Adventure Sites:** Repeat the above two steps for any adventure sites the heroes might visit during their first adventure. Detail the sites, as well as any important [NPCs](../rule/general/npc.md) and villains the heroes might interact with.
 - **Organizations:** You can also detail the laws and function of organizations the heroes might interact with during their first adventure. What governments, churches, and guilds could they come across? How might these organizations interact with the characters? You don't need to write up every bylaw in a pirate code, but it would be good to know how the pirates react to adventurers asking to sail the seas on their ship.
 - **Map:** Make a map of the starting area. It doesn't need to be good! Just a few clearly labeled dots and squiggles showing the setup of city neighborhoods or the locations of forests, deserts, mountains, bodies of water, and other landforms should be plenty.
@@ -238,8 +238,8 @@ Your outline should include the plans of the villains in your campaign. Review [
 
 - **1st [Echelon](../rule/general/echelon.md):** The heroes protect the village of Gravesford in the Barony of Bedegar from the forces of Lord Saxton, an usurper and tyrant loyal to Ajax. Eventually, they must bring the fight to Lord Saxton's keep in Bedegar City.
 - **2nd [Echelon](../rule/general/echelon.md):** After toppling Saxton's keep, the heroes find a letter from Ajax detailing plans to amass powerful treasures from throughout [Vasloria](../rule/world/vasloria.md). The heroes can race to these locations to claim the treasures before Ajax's forces do.
-- **3rd [Echelon](../rule/general/echelon.md):** With some or all of the treasures secure, it's only a matter of time before Ajax's army seeks out the heroes. The characters can build a coalition of allies to face Ajax, but those allies first require help getting out from under the rule of the Iron [Saint](../rule/world/saint.md).
-- **4th [Echelon](../rule/general/echelon.md):** Ajax brings the fight to the heroes. If the Iron [Saint](../rule/world/saint.md) loses, he retreats to his sanctum, where the heroes can follow if they dare.
+- **3rd [Echelon](../rule/general/echelon.md):** With some or all of the treasures secure, it's only a matter of time before Ajax's army seeks out the heroes. The characters can build a coalition of allies to face Ajax, but those allies first require help getting out from under the rule of the Iron Saint.
+- **4th [Echelon](../rule/general/echelon.md):** Ajax brings the fight to the heroes. If the Iron Saint loses, he retreats to his sanctum, where the heroes can follow if they dare.
 
 #### Complications and Campaigns
 
@@ -441,9 +441,9 @@ When running exploration, your job is to set the scene, listen to the players de
 When preparing an exploration scene, you'll want to come up with answers to the following questions:
 
 - What information or objects do the heroes need to recover in this scene that will help them advance the story?
-- What [bonus](../rule/dice/bonuses-and-penalties.md) pieces of information and other rewards can they earn during this scene if they explore fully and successfully?
+- What bonus pieces of information and other rewards can they earn during this scene if they explore fully and successfully?
 
-Information or objects the heroes need to obtain from an exploration scene to advance the story should have some way of being found without a [test](../rule/test/test.md). Simply by entering a monarch's private chambers, the heroes learn that the king is dead and has been slain by a knife, because his body and the murder weapon are plainly visible. They should also automatically notice that the knife bears the crest of a noble house, providing an obvious path to continue the adventure. Other details in the room might help [speed](../rule/character/speed.md) along their investigation of who killed the king, but they can find the bare minimum of what they need to continue for free.
+Information or objects the heroes need to obtain from an exploration scene to advance the story should have some way of being found without a [test](../rule/test/test.md). Simply by entering a monarch's private chambers, the heroes learn that the king is dead and has been slain by a knife, because his body and the murder weapon are plainly visible. They should also automatically notice that the knife bears the crest of a noble house, providing an obvious path to continue the adventure. Other details in the room might help speed along their investigation of who killed the king, but they can find the bare minimum of what they need to continue for free.
 
 It's okay for a [test](../rule/test/test.md) to be the *best* way to get necessary information or objects. But if the heroes fail or don't make the [test](../rule/test/test.md), make sure there's another way—likely a more difficult way—for the story to continue. When searching a necromancer's tower for a book that will help stop a ritual, characters might miss all the clues pointing to the book. But they can later run into the necromancer's apprentices, who know where the book is—and who aren't willing to give up that information without a difficult fight.
 
@@ -459,7 +459,7 @@ When an exploration scene starts, tell the heroes what they notice around them. 
 
 You don't need to list every single detail of an environment. That can lead to players spending a lot of time having their characters interact with details you included just for flavor, and can have you saying things like, "Yes, I know I described the tapestries for 5 minutes, but there's really not much more to them. Now, the pile of bones at the center of the floor, on the other hand..." Many players will also zone out if you provide too much environmental detail, even if you're giving an Oscar-worthy narration. Instead, stick to the pieces of the environment that are worthy of the characters' notice.
 
-As an example, if the heroes are exploring an abandoned bandit hideout in a cave for information about where the criminals relocated, you might describe a refuse pile in a corner of the cave, a mud-covered floor, and the smoking remains of a doused fire. Why point these things out? Because the refuse pile holds a torn-up map to the bandits' new hideout that the heroes can assemble, the muddy floor means the bandits left tracks that can be followed, and the smoking fire means that at least a few of the bandits left not long ago and might still be en route to the hideout. You've given the characters and players three important elements to interact with, each of which gives them information they can use to advance the story or get an idea of events to come. You don't need to describe the stalactites hanging from the ceiling, or the sound of the wind blowing through the entrance to the cave, or the wood pile next to the campfire, or the slugs [crawling](../movement/crawl.md) on that wood. Though one or two such details can be atmospheric, too many will distract folks and pull them out of the game. Instead, fill in those secondary details as the players ask questions while their characters explore.
+As an example, if the heroes are exploring an abandoned bandit hideout in a cave for information about where the criminals relocated, you might describe a refuse pile in a corner of the cave, a mud-covered floor, and the smoking remains of a doused fire. Why point these things out? Because the refuse pile holds a torn-up map to the bandits' new hideout that the heroes can assemble, the muddy floor means the bandits left tracks that can be followed, and the smoking fire means that at least a few of the bandits left not long ago and might still be en route to the hideout. You've given the characters and players three important elements to interact with, each of which gives them information they can use to advance the story or get an idea of events to come. You don't need to describe the stalactites hanging from the ceiling, or the sound of the wind blowing through the entrance to the cave, or the wood pile next to the campfire, or the slugs crawling on that wood. Though one or two such details can be atmospheric, too many will distract folks and pull them out of the game. Instead, fill in those secondary details as the players ask questions while their characters explore.
 
 ##### Heroes Investigate
 
@@ -586,7 +586,7 @@ Some hazards deal effects in addition to or instead of damage. A hazard that is 
 - A character loses a [Recovery](../rule/health/recoveries.md).
 - A curse leaves a character with a demonic-sounding voice that imposes a [bane](../rule/dice/bane.md) on [Presence](../rule/character/presence.md) [tests](../rule/test/test.md).
 - A character receives a gaping wound that causes them to take 1d10 damage whenever they roll a natural 2 before they next finish a [respite](../rule/resource/respite.md).
-- A character is [teleport](../movement/teleport.md)ed into the middle of a nearby body of water.
+- A character is [teleported](../movement/teleport.md) into the middle of a nearby body of water.
 
 But although lasting and interesting consequences are fun, make sure they don't derail your story to the point where the whole game becomes about solving the problems created by a hazard—unless your group thinks that's fun!
 
@@ -607,7 +607,7 @@ When assigning negotiation stats, keep the following guidelines in mind:
 - The higher an [NPC](../rule/general/npc.md)'s starting interest, the more likely the heroes are to end the negotiation with everything they want—and then some—from the [NPC](../rule/general/npc.md).
 - The higher an [NPC](../rule/general/npc.md)'s starting patience, the longer the negotiation and the more chances the heroes have to make arguments. If you want a long, rich negotiation, give your [NPC](../rule/general/npc.md) a higher patience score.
 - The more motivations an [NPC](../rule/general/npc.md) has, the more likely the heroes are to make easier [tests](../rule/test/test.md) while engaging the [NPC](../rule/general/npc.md).
-- The more pitfalls an [NPC](../rule/general/npc.md) has, the more likely the heroes are to stumble into a topic that [turns](../rule/combat/turn.md) negotiation sour. However, too many pitfalls can feel like a "Gotcha!" setup to players, especially if they don't have time to do a little research or reconnaissance on the [NPC](../rule/general/npc.md) before going into the negotiation.
+- The more pitfalls an [NPC](../rule/general/npc.md) has, the more likely the heroes are to stumble into a topic that turns negotiation sour. However, too many pitfalls can feel like a "Gotcha!" setup to players, especially if they don't have time to do a little research or reconnaissance on the [NPC](../rule/general/npc.md) before going into the negotiation.
 
 #### Plan the Outcomes
 
@@ -619,7 +619,7 @@ A negotiation has six possible outcomes, but two of those are predetermined. If 
 >
 > The negotiation rules are built around the idea of the heroes facing off against a single dominant [NPC](../rule/general/npc.md)—a powerful leader, a ranking diplomat, a warlord, a key villain, and so forth. But this isn't to say that you can't run a negotiation with the heroes interacting with a group of [NPCs](../rule/general/npc.md), each with their own slightly different take on wheeling and dealing.
 >
-> If you set up a negotiation using more than one [NPC](../rule/general/npc.md), you don't give each [NPC](../rule/general/npc.md) their own negotiation stats, motivations, and pitfalls. Rather, you assign stats to the group as a whole, then have different [NPCs](../rule/general/npc.md) step to the fore in the negotiation when a particular motivation or pitfall is in play. For example, if you assign the greed pitfall to a group of knights, the well-dressed captain of that group might appear as though they're open to being bribed by the heroes. But when the dour sergeant-at-arms who resents the captain's flamboyant lifestyle angrily rejects the characters' offer, the captain must go along with it to keep the peace among their [followers](../rule/general/follower.md).
+> If you set up a negotiation using more than one [NPC](../rule/general/npc.md), you don't give each [NPC](../rule/general/npc.md) their own negotiation stats, motivations, and pitfalls. Rather, you assign stats to the group as a whole, then have different [NPCs](../rule/general/npc.md) step to the fore in the negotiation when a particular motivation or pitfall is in play. For example, if you assign the greed pitfall to a group of knights, the well-dressed captain of that group might appear as though they're open to being bribed by the heroes. But when the dour sergeant-at-arms who resents the captain's flamboyant lifestyle angrily rejects the characters' offer, the captain must go along with it to keep the peace among their followers.
 
 If a negotiation ends with the [NPC](../rule/general/npc.md)'s interest at 2 or 5, you need to know what the [NPC](../rule/general/npc.md) might offer the heroes instead of or in addition to their main ask. It's also a good idea to have a list of two favors, items, pieces of information, or other help the [NPC](../rule/general/npc.md) can offer the heroes, so that you aren't scrambling to think of something if these results come up.
 
@@ -694,7 +694,7 @@ The bandit chief has the following possible pitfalls:
 
 - **Higher Authority:** By order of the baron? You can keep your fancy titles and lands. I give the orders around here!
 - **Justice:** Only the weak whine for justice. The strong make their own rules.
-- **Legacy:** Listen, I don't care what happens when I'm gone. I want my [followers](../rule/general/follower.md) shouting my name now, not in a hundred years.
+- **Legacy:** Listen, I don't care what happens when I'm gone. I want my followers shouting my name now, not in a hundred years.
 - **Peace:** In times of peace, if you pick up a silver coin that's not yours, the sheriff comes knocking on your door. In war, whole caravans disappear and nobody blinks. Give me war.
 
 ##### Knight
@@ -807,14 +807,14 @@ The burgomaster has the following possible pitfalls:
 
 *The virtuoso is the preeminent musician in the land—perhaps a celebrated opera singer or composer. If you need a cause popularized or an enemy's name tarnished, you come to them.*
 
-The virtuoso archetype can be used for any other local celebrity, such as a [master crafter](../title/master-crafter.md), inspired artist, famous gladiator, or world champion.
+The virtuoso archetype can be used for any other local celebrity, such as a master crafter, inspired artist, famous gladiator, or world champion.
 
 ###### Motivations
 
 The virtuoso has the following possible motivations:
 
 - **Freedom:** I follow my muse, my only master. Who would dare put handcuffs on art?
-- **Legacy:** Castles will crumble. Empires will fall. But if only I can produce a work worthy of my [talents](../class/talent.md), my name will live forever.
+- **Legacy:** Castles will crumble. Empires will fall. But if only I can produce a work worthy of my talents, my name will live forever.
 - **Peace:** In war, bronze statues are melted down for armor. Money is wasted on ballistae instead of ballads. War is a crime against the god of art.
 - **Revelry:** Yes, tonight let us celebrate! Inspiration looks down kindly on those who drink life to the dregs.
 
@@ -867,7 +867,7 @@ The duke has the following possible motivations:
 
 - **Discovery:** My agents have brought me many whispers, but this is news to me. Who else knows of this?
 - **Higher Authority:** I must do as my liege commands. So tell me how you seek to serve them as well.
-- **Peace:** We must have [stability](../rule/character/stability.md). I will sacrifice anything—and anyone—for this.
+- **Peace:** We must have stability. I will sacrifice anything—and anyone—for this.
 - **Vengeance:** There is one—I will not speak their name—who thinks I have forgotten what they did to me. Someday they will discover that I have a long memory.
 
 ###### Pitfalls
@@ -1032,11 +1032,11 @@ Fire blazes in several buildings whose occupants need to be rescued. Elsewhere, 
 The following challenges can be part of the [montage test](../rule/test/montage-test.md):
 
 - **Bucket Brigades:** Characters can organize the would-be firefighters into disciplined bucket brigades, or can fight the fire directly in some other way. *Suggested [Characteristics](../rule/character/characteristic.md):* [Presence](../rule/character/presence.md), [Reason](../rule/character/reason.md). *Suggested Skills:* Architecture, Intimidate, Lead.
-- **Clearing a Firebreak:** Preventing the fire from spreading might involve clearing the ground of flammable materials, either by moving it or burning it away under controlled [conditions](../rule/combat/condition.md). *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Reason](../rule/character/reason.md). *Suggested Skills and Abilities:* Endurance, Lift; abilities that deal fire damage. *Special:* A creature loses a [Recovery](../rule/health/recoveries.md) if they incur a consequence on the [test](../rule/test/test.md) for this challenge.
+- **Clearing a Firebreak:** Preventing the fire from spreading might involve clearing the ground of flammable materials, either by moving it or burning it away under controlled conditions. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Reason](../rule/character/reason.md). *Suggested Skills and Abilities:* Endurance, Lift; abilities that deal fire damage. *Special:* A creature loses a [Recovery](../rule/health/recoveries.md) if they incur a consequence on the [test](../rule/test/test.md) for this challenge.
 - **Evacuating Buildings:** Characters must save people trapped in burning buildings. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Climb, Endurance, Persuade. *Special:* A creature who doesn't have fire immunity loses a [Recovery](../rule/health/recoveries.md) if they incur a consequence on the [test](../rule/test/test.md) for this challenge. The heroes can attempt this challenge twice during the [montage test](../rule/test/montage-test.md).
 - **Find More Firefighters:** By finding groups that aren't fighting the fire, such as fleeing civilians, characters can convince them to help. *Suggested [Characteristic](../rule/character/characteristic.md):* [Presence](../rule/character/presence.md). *Suggested Skills:* Intimidate, Lead, Persuade.
 - **Free the Horses:** Characters can loose the stabled horses threatened by the fire and lead them to safety. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Handle Animals, Lift, Ride.
-- **Move Burning Rubble:** [Shifting](../movement/shifting.md) burning debris blocking doorways can allow people to escape the blaze. *Suggested [Characteristic](../rule/character/characteristic.md):* [Might](../rule/character/might.md). *Suggested Skills:* Endurance, Lift. *Special:* A creature who doesn't have fire immunity loses a [Recovery](../rule/health/recoveries.md) if they incur a consequence on the [test](../rule/test/test.md) for this challenge.
+- **Move Burning Rubble:** Shifting burning debris blocking doorways can allow people to escape the blaze. *Suggested [Characteristic](../rule/character/characteristic.md):* [Might](../rule/character/might.md). *Suggested Skills:* Endurance, Lift. *Special:* A creature who doesn't have fire immunity loses a [Recovery](../rule/health/recoveries.md) if they incur a consequence on the [test](../rule/test/test.md) for this challenge.
 - **Use the Freed Horses (if the Free the Horses challenge was successful):**  Characters can put the horses to work clearing rubble or bringing people to safety. *Suggested [Characteristics](../rule/character/characteristic.md):* [Reason](../rule/character/reason.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Drive, Handle Animals, Ride.
 
 ###### Optional Twists
@@ -1086,7 +1086,7 @@ The following challenges can be part of the heroes' infiltration:
 - **Lie Low:** Once while the alarm level is greater than 0, the heroes can find a place to hide for a bit, reducing the alarm level by 1. This activity doesn't require a [test](../rule/test/test.md) or generate a success or failure.
 - **Make a Diversion:** After causing a ruckus, the characters quickly go the other way. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Alchemy, Perform, Sabotage.
 - **Pose as Guards:** Using stolen or specially prepared uniforms can let the characters move freely through the palace. The [test](../rule/test/test.md) for this challenge gains an [edge](../rule/dice/edge.md) if the characters prepared disguises in advance (including succeeding on the Use False Identities challenge) or defeated guards during their infiltration. *Suggested [Characteristics](../rule/character/characteristic.md):* [Intuition](../rule/character/intuition.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Disguise, Lie, Search.
-- **Skulk in the [Shadows](../class/shadow.md):** Keeping out of sight is the simplest way for characters to move through the palace. *Suggested [Characteristic](../rule/character/characteristic.md):* [Agility](../rule/character/agility.md). *Suggested Skills:* Hide, Sneak. *Special:* The heroes can attempt this challenge twice during the [montage test](../rule/test/montage-test.md).
+- **Skulk in the Shadows:** Keeping out of sight is the simplest way for characters to move through the palace. *Suggested [Characteristic](../rule/character/characteristic.md):* [Agility](../rule/character/agility.md). *Suggested Skills:* Hide, Sneak. *Special:* The heroes can attempt this challenge twice during the [montage test](../rule/test/montage-test.md).
 
 ###### Optional Twist
 
@@ -1117,7 +1117,7 @@ The following challenges can be part of the [montage test](../rule/test/montage-
 - **Fortification:** Characters can help build or repair walls and other defensive structures. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Reason](../rule/character/reason.md). *Suggested Skills:* Architecture, Endurance, Lift.
 - **Inspiration:** Improving morale with rousing speeches or performances can help prepare the locals for the fight to come. *Suggested [Characteristics](../rule/character/characteristic.md):* [Intuition](../rule/character/intuition.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Brag, Lead, Perform.
 - **Propaganda:** Characters can attempt to sow confusion or rebellion in the ranks of the approaching army. *Suggested [Characteristics](../rule/character/characteristic.md):* [Agility](../rule/character/agility.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Disguise, Forgery, Lie.
-- **Stockpiling:** Characters can hunt, forage, or [supernatural](../rule/general/supernatural.md)ly conjure food or water to augment the settlement's supplies. *Suggested [Characteristics](../rule/character/characteristic.md):* [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md). *Suggested Skills:* Nature, Sneak, Track.
+- **Stockpiling:** Characters can hunt, forage, or [supernaturally](../rule/general/supernatural.md) conjure food or water to augment the settlement's supplies. *Suggested [Characteristics](../rule/character/characteristic.md):* [Agility](../rule/character/agility.md), [Reason](../rule/character/reason.md). *Suggested Skills:* Nature, Sneak, Track.
 - **Training:** Heroes can help to train the settlement's defenders. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Presence](../rule/character/presence.md). *Suggested Skills:* Endurance, Intimidate, Lead.
 - **Trapmaking:** Digging concealed pits, placing hindrances, and setting up ambushes will make it harder for the invaders to approach the settlement. *Suggested [Characteristics](../rule/character/characteristic.md):* [Might](../rule/character/might.md), [Reason](../rule/character/reason.md). *Suggested Skills:* Conceal Object, Endurance, Mechanics.
 
@@ -1231,11 +1231,11 @@ There's no right number of [respites](../rule/resource/respite.md) that works fo
 
 ##### Victories and Respites
 
-Ultimately, the players, not the Director, decide when the heroes take a [respite](../rule/resource/respite.md). So even though you adjudicate whether the [conditions](../rule/combat/condition.md) are safe enough for a [respite](../rule/resource/respite.md), this part of the pacing is effectively out of your hands. Typically, most heroes want to rest after every 4 to 6 [Victories](../rule/resource/victories.md) they earn, depending on how many [Victories](../rule/resource/victories.md) were earned in combat encounters.
+Ultimately, the players, not the Director, decide when the heroes take a [respite](../rule/resource/respite.md). So even though you adjudicate whether the conditions are safe enough for a [respite](../rule/resource/respite.md), this part of the pacing is effectively out of your hands. Typically, most heroes want to rest after every 4 to 6 [Victories](../rule/resource/victories.md) they earn, depending on how many [Victories](../rule/resource/victories.md) were earned in combat encounters.
 
 #### Optional Rule: Average Roll
 
-When the heroes take a long series of [respites](../rule/resource/respite.md), it might not be fun for the players to do a ton of die rolling covering many projects. Instead of rolling, you can calculate the progress for each [respite](../rule/resource/respite.md) as if a hero had rolled a natural 11 on their progress roll, then adding appropriate [bonus](../rule/dice/bonuses-and-penalties.md)es. Although rolling lots of dice and hoping for breakthroughs can be a lot of fun, taking the average of the 2d10 roll allows players to get through a lot of downtime with minimal math.
+When the heroes take a long series of [respites](../rule/resource/respite.md), it might not be fun for the players to do a ton of die rolling covering many projects. Instead of rolling, you can calculate the progress for each [respite](../rule/resource/respite.md) as if a hero had rolled a natural 11 on their progress roll, then adding appropriate [bonuses](../rule/dice/bonuses-and-penalties.md). Although rolling lots of dice and hoping for breakthroughs can be a lot of fun, taking the average of the 2d10 roll allows players to get through a lot of downtime with minimal math.
 
 #### Optional Rule: Easier Crafting
 
@@ -1274,7 +1274,7 @@ The players can choose their hero's treasures, and can replace any [leveled trea
 
 #### Making New Treasures
 
-You can easily create new types of [leveled treasures](../rule/treasure/leveled-treasure.md) for heroes to find using the [enhancements](../rule/treasure/enhancement.md) from the Imbue Treasure project in Chapter 12: [Downtime Projects](downtime-projects.md).
+You can easily create new types of [leveled treasures](../rule/treasure/leveled-treasure.md) for heroes to find using the [enhancements](../project/imbue-treasure.md) from the [Imbue Treasure](../project/imbue-treasure.md) project in Chapter 12: [Downtime Projects](downtime-projects.md).
 
 You can also take any of the treasures in this book and easily reskin them. Do you wish Gecko Gloves were actually boots? Just change the description and the Hands keywords and you're good to go. Do you want the Icemaker Maul to be a dagger that creates pools of acid instead of an ice field? Change the Heavy Weapon keyword and swap the [damage types](../rule/damage/damage-type.md), and you're ready to rock! Simply changing keywords, damage, and descriptions for treasures isn't going to break the game.
 

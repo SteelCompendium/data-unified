@@ -1,15 +1,15 @@
 {
   "cost": "5 Ferocity",
-  "distance": "3 cube within 5",
+  "distance": "3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 5",
   "effects": [
     {
-      "roll": "Power Roll + Might",
+      "roll": "Power Roll + [Might](scc.v1:mcdm.heroes.v1/rule.character/might)",
       "tier1": "3 fire damage",
       "tier2": "5 fire damage",
       "tier3": "8 fire damage"
     },
     {
-      "effect": "If your companion is in the area, they deal fire damage equal to their Intuition score to each target.",
+      "effect": "If your companion is in the area, they deal fire damage equal to their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score to each target.",
       "name": "Effect"
     }
   ],
@@ -21,10 +21,10 @@
     "Weapon"
   ],
   "metadata": {
-    "action_type": "Main action",
+    "action_type": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)",
     "class": "beastheart",
-    "content": "*As your arrows rain down on your foes, flames spiral around your companion, setting the arrows ablaze.*\n\n| **Area, Beastheart, Weapon** |              **Main action** |\n|------------------------------|-----------------------------:|\n| **📏 3 cube within 5**       | **🎯 Each enemy in the area** |\n\n**Power Roll + Might:**\n\n- **≤11:** 3 fire damage\n- **12-16:** 5 fire damage\n- **17+:** 8 fire damage\n\n**Effect:** If your companion is in the area, they deal fire damage equal to their Intuition score to each target.",
-    "distance": "3 cube within 5",
+    "content": "*As your arrows rain down on your foes, flames spiral around your companion, setting the arrows ablaze.*\n\n| **Area, Beastheart, Weapon** |              **[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)** |\n|------------------------------|-----------------------------:|\n| **📏 3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 5**       | **🎯 Each enemy in the area** |\n\n**[Power Roll](scc.v1:mcdm.heroes.v1/rule.dice/power-roll) + [Might](scc.v1:mcdm.heroes.v1/rule.character/might):**\n\n- **≤11:** 3 fire damage\n- **12-16:** 5 fire damage\n- **17+:** 8 fire damage\n\n**Effect:** If your companion is in the area, they deal fire damage equal to their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score to each target.",
+    "distance": "3 [cube](scc.v1:mcdm.heroes.v1/rule.combat/cube) within 5",
     "feature_type": "ability",
     "flavor": "As your arrows rain down on your foes, flames spiral around your companion, setting the arrows ablaze.",
     "item_id": "rain-of-fire",
@@ -44,5 +44,5 @@
   "name": "Rain of Fire",
   "target": "Each enemy in the area",
   "type": "feature",
-  "usage": "Main action"
+  "usage": "[Main action](scc.v1:mcdm.heroes.v1/rule.combat/turn)"
 }

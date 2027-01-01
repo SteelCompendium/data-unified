@@ -1,9 +1,10 @@
 effects:
-    - effect: While the wolf is rampaging, you and the wolf are surrounded by an aura of dread, and enemies who start their turn adjacent to you or the wolf who have P < STRONG are [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) until the end of their next turn.
+    - effect: While the wolf is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the wolf are surrounded by an [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) of dread, and enemies who start their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you or the wolf who have P < STRONG are [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
 feature_type: feature
 metadata:
     action_type: feature
     class: beastheart
+    content: While the wolf is [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), you and the wolf are surrounded by an [aura](scc.v1:mcdm.heroes.v1/rule.combat/aura) of dread, and enemies who start their [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn) [adjacent](scc.v1:mcdm.heroes.v1/rule.combat/adjacent) to you or the wolf who have P < STRONG are [frightened](scc.v1:mcdm.heroes.v1/condition/frightened) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).
     feature_type: feature
     item_id: dire-wolf
     item_name: Dire Wolf

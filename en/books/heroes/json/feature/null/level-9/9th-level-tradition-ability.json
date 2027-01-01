@@ -1,13 +1,23 @@
 {
   "effects": [
     {
-      "effect": "Your [null tradition](scc.v1:mcdm.heroes.v1/feature.null.level-1/null-tradition) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).\n\n##### 9th-Level Chronokinetic Abilities\n\nChoose one of the following abilities.\n\n##### 9th-Level Cryokinetic Abilities\n\nChoose one of the following abilities.\n\n##### 9th-Level Metakinetic Abilities\n\nChoose one of the following abilities."
+      "effect": "Your [null tradition](scc.v1:mcdm.heroes.v1/feature.null.level-1/null-tradition) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability)."
+    },
+    {
+      "effect": "##### 9th-Level Chronokinetic Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 9th-Level Cryokinetic Abilities\n\nChoose one of the following abilities."
+    },
+    {
+      "effect": "##### 9th-Level Metakinetic Abilities\n\nChoose one of the following abilities."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "null",
+    "content": "Your [null tradition](scc.v1:mcdm.heroes.v1/feature.null.level-1/null-tradition) grants your choice of one of two [heroic abilities](scc.v1:mcdm.heroes.v1/rule.general/heroic-ability).\n\n##### 9th-Level Chronokinetic Abilities\n\nChoose one of the following abilities.\n\n##### 9th-Level Cryokinetic Abilities\n\nChoose one of the following abilities.\n\n##### 9th-Level Metakinetic Abilities\n\nChoose one of the following abilities.",
     "feature_type": "feature",
     "item_id": "9th-level-tradition-ability",
     "item_name": "9th-Level Tradition Ability",

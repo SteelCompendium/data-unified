@@ -13,7 +13,7 @@ effects:
 feature_type: ability
 file_basename: in-a-puff-of-ash
 file_dpath: feature/ability/shadow/level-2
-flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ation magic.
+flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleportation](scc.v1:mcdm.heroes.v1/movement/teleport) magic.
 item_id: in-a-puff-of-ash
 item_name: In a Puff of Ash
 keywords:
@@ -44,7 +44,7 @@ effects:
       tier2: 10 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target up to 3 squares
       tier3: 14 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target up to 5 squares
 feature_type: ability
-flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ation magic.
+flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleportation](scc.v1:mcdm.heroes.v1/movement/teleport) magic.
 keywords:
     - Magic
     - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'
@@ -61,7 +61,7 @@ metadata:
           tier1: 6 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target 1 square
           tier2: 10 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target up to 3 squares
           tier3: 14 + A damage; you can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) the target up to 5 squares
-    flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleport](scc.v1:mcdm.heroes.v1/movement/teleport)ation magic.
+    flavor: You enchant a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) with your [teleportation](scc.v1:mcdm.heroes.v1/movement/teleport) magic.
     keywords:
         - Magic
         - '[Melee](scc.v1:mcdm.heroes.v1/rule.combat/melee)'

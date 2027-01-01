@@ -1,5 +1,19 @@
 ---
 class: censor
+effects:
+    - effect: Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 2nd-Level Exorcist Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Oracle Ability
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 2nd-Level Paragon Ability
+
+        Choose one of the following abilities.
 level: "2"
 name: 2nd-Level Order Ability
 scc: mcdm.heroes.v1/feature.censor.level-2/2nd-level-order-ability
@@ -44,7 +58,7 @@ Choose one of the following abilities.
 
 Choose one of the following abilities.
 
-### Prescient Grace {data-scc="mcdm.heroes.v1/feature.ability.censor.level-2/prescient-grace" data-cost="5 Wrath" data-subclass="oracle"}
+### Prescient Grace {data-scc="mcdm.heroes.v1/feature.ability.censor.level-2/prescient-grace" data-cost="5 Wrath" data-subclass="oracle" data-subtype="triggered"}
 
 
 *Gifted by a prescient vision, you warn an ally of an impending attack.*

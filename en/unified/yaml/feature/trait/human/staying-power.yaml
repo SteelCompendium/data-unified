@@ -4,6 +4,7 @@ effects:
 feature_type: trait
 metadata:
     action_type: feature
+    content: Your [human](scc.v1:mcdm.heroes.v1/ancestry/human) physiology allows you to fight, run, and stay awake longer than others. You increase your number of [Recoveries](scc.v1:mcdm.heroes.v1/rule.health/recoveries) by 2.
     feature_type: trait
     item_id: staying-power
     item_name: Staying Power

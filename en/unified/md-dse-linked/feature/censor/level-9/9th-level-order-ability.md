@@ -1,6 +1,20 @@
 ---
 action_type: feature
 class: censor
+effects:
+    - effect: Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+    - effect: |-
+        ##### 9th-Level Exorcist Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Oracle Abilities
+
+        Choose one of the following abilities.
+    - effect: |-
+        ##### 9th-Level Paragon Abilities
+
+        Choose one of the following abilities.
 feature_type: feature
 file_basename: 9th-level-order-ability
 file_dpath: feature/censor/level-9
@@ -15,23 +29,36 @@ type: feature
 
 ```ds-feature
 effects:
+    - effect: Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
     - effect: |-
-        Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
-
         ##### 9th-Level Exorcist Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Oracle Abilities
 
         Choose one of the following abilities.
-
+    - effect: |-
         ##### 9th-Level Paragon Abilities
 
         Choose one of the following abilities.
 feature_type: feature
 metadata:
     class: censor
+    effects:
+        - effect: Your [censor order](../level-1/censor-order.md) grants your choice of one of two [heroic abilities](../../../rule/general/heroic-ability.md).
+        - effect: |-
+            ##### 9th-Level Exorcist Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Oracle Abilities
+
+            Choose one of the following abilities.
+        - effect: |-
+            ##### 9th-Level Paragon Abilities
+
+            Choose one of the following abilities.
     level: "9"
     name: 9th-Level Order Ability
     scc: mcdm.heroes.v1/feature.censor.level-9/9th-level-order-ability

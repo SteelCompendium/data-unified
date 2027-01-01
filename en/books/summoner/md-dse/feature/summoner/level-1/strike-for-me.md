@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: summoner
+effects:
+    - effect: You have the following free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action).
 feature_source: summoner
 feature_type: feature
 file_basename: strike-for-me
@@ -20,6 +22,8 @@ effects:
 feature_type: feature
 metadata:
     class: summoner
+    effects:
+        - effect: You have the following free [triggered action](scc.v1:mcdm.heroes.v1/rule.combat/triggered-action).
     feature_source: summoner
     level: "1"
     name: Strike For Me

@@ -8,7 +8,7 @@ An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) with the [greed](scc.v1:mcdm.he
 
 Greed-driven [NPCs](scc.v1:mcdm.heroes.v1/rule.general/npc) might share their wealth with a select group of people they love, such as a noble lord who indulges his children's every desire. Some [NPCs](scc.v1:mcdm.heroes.v1/rule.general/npc) might be greedy for resources other than money, such as a demon who wants to collect and devour souls, or a troll lord who hungers endlessly for the flesh of others.
 
-An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) with the [greed](scc.v1:mcdm.heroes.v1/negotiation/greed) [pitfall](scc.v1:mcdm.heroes.v1/rule.negotiation/pitfall) has no [interest](scc.v1:mcdm.heroes.v1/rule.negotiation/interest) in accumulating wealth or other resources, and becomes offended if anyone tries to buy their partnership. They hold their ideals above material desires.
+An [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc) with the [greed](scc.v1:mcdm.heroes.v1/negotiation/greed) [pitfall](scc.v1:mcdm.heroes.v1/rule.negotiation/pitfall) has no interest in accumulating wealth or other resources, and becomes offended if anyone tries to buy their partnership. They hold their ideals above material desires.
 
 Arguments that appeal to a greed [motivation](scc.v1:mcdm.heroes.v1/rule.negotiation/motivation) contend that helping the heroes will increase the [NPC](scc.v1:mcdm.heroes.v1/rule.general/npc)'s wealth or assets. Example arguments include the following:
 

@@ -1,6 +1,8 @@
 ---
 action_type: feature
 class: troubadour
+effects:
+    - effect: You have the following performance ability, which is usable with your [Routines](../level-1/routines.md) feature.
 feature_type: feature
 file_basename: spotlight
 file_dpath: feature/troubadour/level-6
@@ -19,6 +21,8 @@ effects:
 feature_type: feature
 metadata:
     class: troubadour
+    effects:
+        - effect: You have the following performance ability, which is usable with your [Routines](../level-1/routines.md) feature.
     level: "6"
     name: Spotlight
     scc: mcdm.heroes.v1/feature.troubadour.level-6/spotlight

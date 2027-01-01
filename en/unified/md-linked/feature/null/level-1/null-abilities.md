@@ -1,5 +1,23 @@
 ---
 class: "null"
+effects:
+    - effect: You rely on a unique blend of martial techniques and psionic prowess to take down your foes and defend your allies.
+    - effect: |-
+        ##### Signature Abilities
+
+        Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Faster Than the Eye](../../ability/null/level-1/faster-than-the-eye.md), [Inertial Step](../../ability/null/level-1/inertial-step.md).)
+    - effect: |-
+        ##### Heroic Abilities
+
+        You have mastered a range of [heroic abilities](../../../rule/general/heroic-ability.md), all of them channeled through your discipline.
+    - effect: |-
+        ###### 3-Discipline Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 3 discipline to use. (*Quick Build:* [Chronal Spike](../../ability/null/level-1/chronal-spike.md).)
+    - effect: |-
+        ###### 5-Discipline Ability
+
+        Choose one [heroic ability](../../../rule/general/heroic-ability.md) from the following options, each of which costs 5 discipline to use. (*Quick Build:* [A Squad Unto Myself](../../ability/null/level-1/a-squad-unto-myself.md).)
 level: "1"
 name: Null Abilities
 scc: mcdm.heroes.v1/feature.null.level-1/null-abilities
@@ -12,7 +30,7 @@ You rely on a unique blend of martial techniques and psionic prowess to take dow
 
 Choose two [signature abilities](../../../rule/combat/signature-ability.md) from the following options. [Signature abilities](../../../rule/combat/signature-ability.md) can be used at will. (*Quick Build:* [Faster Than the Eye](../../ability/null/level-1/faster-than-the-eye.md), [Inertial Step](../../ability/null/level-1/inertial-step.md).)
 
-### Dance of Blows {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/dance-of-blows"}
+### Dance of Blows {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/dance-of-blows" data-subtype="signature"}
 
 
 *You strike everywhere at once, tricking an enemy into moving out of position.*
@@ -29,7 +47,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You can [slide](../../../movement/forced-movement.md) one [adjacent](../../../rule/combat/adjacent.md) enemy up to a number of squares equal to your [Intuition](../../../rule/character/intuition.md) score.
 
-### Faster Than the Eye {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/faster-than-the-eye"}
+### Faster Than the Eye {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/faster-than-the-eye" data-subtype="signature"}
 
 
 *You strike so quickly that your hands become a blur.*
@@ -46,7 +64,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You can deal damage equal to your [Agility](../../../rule/character/agility.md) score to one creature or object [adjacent](../../../rule/combat/adjacent.md) to you.
 
-### Inertial Step {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-step"}
+### Inertial Step {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/inertial-step" data-subtype="signature"}
 
 
 *You flit about the battlefield and take an opportunistic strike.*
@@ -63,7 +81,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 
 **Effect:** You can [shift](../../../movement/shifting.md) up to half your [speed](../../../rule/character/speed.md) before or after you make this [strike](../../../rule/combat/strike.md).
 
-### Joint Lock {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/joint-lock"}
+### Joint Lock {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/joint-lock" data-subtype="signature"}
 
 
 *You contort your enemy's body into a stance they struggle to escape from.*
@@ -78,7 +96,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 7 + A damage; A < AVERAGE, [grabbed](../../../condition/grabbed.md)
 - **17+:** 9 + A damage; A < STRONG, [grabbed](../../../condition/grabbed.md)
 
-### Kinetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/kinetic-strike"}
+### Kinetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/kinetic-strike" data-subtype="signature"}
 
 
 *Your opponent staggers. They cannot ignore you.*
@@ -93,7 +111,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 5 + A damage; [taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)), [slide](../../../movement/forced-movement.md) 1
 - **17+:** 6 + A damage; [taunted](../../../condition/taunted.md) ([EoT](../../../rule/combat/end-of-turn.md)), [slide](../../../movement/forced-movement.md) 2
 
-### Magnetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/magnetic-strike"}
+### Magnetic Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/magnetic-strike" data-subtype="signature"}
 
 
 *The force of your blow extends past the limits of your body, pulling your enemy closer.*
@@ -108,7 +126,7 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 8 + A psychic damage; vertical [pull](../../../movement/forced-movement.md) 2
 - **17+:** 11 + A psychic damage; vertical [pull](../../../movement/forced-movement.md) 3
 
-### Phase Inversion Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/phase-inversion-strike"}
+### Phase Inversion Strike {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/phase-inversion-strike" data-subtype="signature"}
 
 
 *You step momentarily out of phase as you pull an enemy through you.*
@@ -123,9 +141,9 @@ Choose two [signature abilities](../../../rule/combat/signature-ability.md) from
 - **12-16:** 6 + A damage; [push](../../../movement/forced-movement.md) 4
 - **17+:** 8 + A damage; [push](../../../movement/forced-movement.md) 6
 
-**Effect:** Before the [push](../../../movement/forced-movement.md) is resolved, you [teleport](../../../movement/teleport.md) the target to a square [adjacent](../../../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleport](../../../movement/teleport.md)ed this way, you can't [push](../../../movement/forced-movement.md) them.
+**Effect:** Before the [push](../../../movement/forced-movement.md) is resolved, you [teleport](../../../movement/teleport.md) the target to a square [adjacent](../../../rule/combat/adjacent.md) to you and opposite the one they started in. If the target can't be [teleported](../../../movement/teleport.md) this way, you can't [push](../../../movement/forced-movement.md) them.
 
-### Pressure Points {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/pressure-points"}
+### Pressure Points {data-scc="mcdm.heroes.v1/feature.ability.null.level-1/pressure-points" data-subtype="signature"}
 
 
 *You strike at key nerve clusters to leave your foe staggered.*

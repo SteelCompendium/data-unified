@@ -1,13 +1,14 @@
 {
   "effects": [
     {
-      "effect": "Whenever the lightbender makes a strike against a creature while rampaging, the lightbender can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) up to 5 squares and use the [Hide](scc.v1:mcdm.heroes.v1/skill.intrigue/hide) maneuver."
+      "effect": "Whenever the lightbender makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the lightbender can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) up to 5 squares and use the [Hide](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/hide) maneuver."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "beastheart",
+    "content": "Whenever the lightbender makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a creature while [rampaging](scc.v1:mcdm.beastheart.v1/feature.beastheart.level-1/rampage), the lightbender can [teleport](scc.v1:mcdm.heroes.v1/movement/teleport) up to 5 squares and use the [Hide](scc.v1:mcdm.heroes.v1/feature.common.maneuvers/hide) maneuver.",
     "feature_type": "feature",
     "item_id": "hit-and-run",
     "item_name": "Hit and Run",

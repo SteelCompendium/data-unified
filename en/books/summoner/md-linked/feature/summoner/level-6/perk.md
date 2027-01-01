@@ -1,5 +1,7 @@
 ---
 class: summoner
+effects:
+    - effect: 'You gain an [interpersonal](../../../skill/group/interpersonal.md), [lore](../../../skill/group/lore.md), or supernatural perk of your choice. See [Perks](../../../chapter/perks.md) in Draw Steel: Heroes for more information.'
 feature_source: summoner
 level: "6"
 name: Perk
@@ -7,4 +9,4 @@ scc: mcdm.summoner.v1/feature.summoner.level-6/perk
 type: feature
 ---
 
-You gain an [interpersonal](../../../skill/group/interpersonal.md), [lore](../../../skill/group/lore.md), or supernatural perk of your choice. See Perks in Draw Steel: Heroes for more information.
+You gain an [interpersonal](../../../skill/group/interpersonal.md), [lore](../../../skill/group/lore.md), or supernatural perk of your choice. See [Perks](../../../chapter/perks.md) in Draw Steel: Heroes for more information.

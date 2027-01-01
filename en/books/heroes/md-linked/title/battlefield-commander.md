@@ -26,5 +26,5 @@ type: title
 >
 > **Effect:** Each target can use the [Charge](../feature/common/main-actions/charge.md) main action.
 
-- *[Renown](../rule/resource/renown.md)ed Warrior:* You earn 1 [Renown](../rule/resource/renown.md).
+- *Renowned Warrior:* You earn 1 [Renown](../rule/resource/renown.md).
 - *Student of War:* Choose a 1st-level doctrine feature from the [tactician](../class/tactician.md) class. You gain that feature even if you don't have the [Tactical Doctrine](../feature/tactician/level-1/tactical-doctrine.md) feature.

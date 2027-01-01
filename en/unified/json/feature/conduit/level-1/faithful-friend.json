@@ -41,6 +41,7 @@
   "metadata": {
     "action_type": "feature",
     "class": "conduit",
+    "content": "You have the following ability.",
     "feature_type": "feature",
     "item_id": "faithful-friend",
     "item_name": "Faithful Friend",

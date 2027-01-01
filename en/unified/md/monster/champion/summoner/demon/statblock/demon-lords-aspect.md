@@ -1,7 +1,6 @@
 ---
 agility: 5
 cost: 9 essence for one champion
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 free_strike_damage_type: Corruption
 immunities:
@@ -20,7 +19,7 @@ scc: mcdm.summoner.v1/monster.champion.summoner.demon.statblock/demon-lords-aspe
 size: "2"
 speed: 5
 stability: 2
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ---
 

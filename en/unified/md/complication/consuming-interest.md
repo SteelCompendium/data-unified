@@ -17,7 +17,7 @@ Ever since you were a kid, you've been obsessed with a certain topic. During you
 
 **[Item Prerequisite](scc.v1:mcdm.heroes.v1/rule.downtime/item-prerequisite):** None
 
-**[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** A significant source of information on the topic of your obsession, such as a major library or a world-[renown](scc.v1:mcdm.heroes.v1/rule.resource/renown)ed sage 
+**[Project Source](scc.v1:mcdm.heroes.v1/rule.downtime/project-source):** A significant source of information on the topic of your obsession, such as a major library or a world-renowned sage 
 
 **[Project Roll](scc.v1:mcdm.heroes.v1/rule.downtime/project-roll) [Characteristic](scc.v1:mcdm.heroes.v1/rule.character/characteristic):** [Reason](scc.v1:mcdm.heroes.v1/rule.character/reason)
 

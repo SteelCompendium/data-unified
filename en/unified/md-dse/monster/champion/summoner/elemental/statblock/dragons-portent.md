@@ -5,7 +5,6 @@ cost_amount: "9"
 cost_resource: essence for one champion
 file_basename: dragons-portent
 file_dpath: monster/champion/summoner/elemental/statblock
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 free_strike_damage_type: Affinity
 immunities:
@@ -27,7 +26,7 @@ size: "2"
 source: mcdm.summoner.v1
 speed: 6
 stability: 4
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ---
 
@@ -84,7 +83,6 @@ features:
       icon: ⭐️
       name: Dragon Heart
       type: feature
-flavor: 'Stamina: Your maximum Stamina'
 free_strike: 9
 immunities:
     - Affinity 5
@@ -106,6 +104,6 @@ role: ""
 size: "2"
 speed: 6
 stability: 4
-stamina: SPECIAL
+stamina: Your maximum Stamina
 type: statblock
 ```

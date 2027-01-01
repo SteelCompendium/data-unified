@@ -1,14 +1,14 @@
 ---
-action_type: Main action
+action_type: '[Main action](../../../../rule/combat/turn.md)'
 class: beastheart
 cost: 11 Ferocity
 cost_amount: "11"
 cost_resource: Ferocity
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - effect: Your companion [teleports](../../../../movement/teleport.md) up to their speed.
+    - effect: Your companion [teleports](../../../../movement/teleport.md) up to their [speed](../../../../rule/character/speed.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 13 + I psychic damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 20 + I psychic damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 27 + I psychic damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -21,12 +21,12 @@ item_name: Behold the Face of Chaos
 keywords:
     - Companion
     - Magic
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 level: "9"
 name: Behold the Face of Chaos
-power_roll_characteristic: Intuition
+power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
 scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/behold-the-face-of-chaos
 source: mcdm.beastheart.v1
 subclass: prowler
@@ -39,11 +39,11 @@ type: ability
 
 ```ds-feature
 cost: 11 Ferocity
-distance: Melee 1
+distance: '[Melee](../../../../rule/combat/melee.md) 1'
 effects:
-    - effect: Your companion [teleports](../../../../movement/teleport.md) up to their speed.
+    - effect: Your companion [teleports](../../../../movement/teleport.md) up to their [speed](../../../../rule/character/speed.md).
       name: Effect
-      roll: Power Roll + Intuition
+      roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
       tier1: 13 + I psychic damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
       tier2: 20 + I psychic damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
       tier3: 27 + I psychic damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -52,18 +52,18 @@ flavor: Your companion appears next to their victim in the guise of a heart-stop
 keywords:
     - Companion
     - Magic
-    - Melee
-    - Strike
+    - '[Melee](../../../../rule/combat/melee.md)'
+    - '[Strike](../../../../rule/combat/strike.md)'
     - Weapon
 metadata:
-    action_type: Main action
+    action_type: '[Main action](../../../../rule/combat/turn.md)'
     class: beastheart
     cost: 11 Ferocity
-    distance: Melee 1
+    distance: '[Melee](../../../../rule/combat/melee.md) 1'
     effects:
-        - effect: Your companion [teleports](../../../../movement/teleport.md) up to their speed.
+        - effect: Your companion [teleports](../../../../movement/teleport.md) up to their [speed](../../../../rule/character/speed.md).
           name: Effect
-          roll: Power Roll + Intuition
+          roll: Power Roll + [Intuition](../../../../rule/character/intuition.md)
           tier1: 13 + I psychic damage; P < WEAK [frightened](../../../../condition/frightened.md) (save ends)
           tier2: 20 + I psychic damage; P < AVERAGE [frightened](../../../../condition/frightened.md) (save ends)
           tier3: 27 + I psychic damage; P < STRONG [frightened](../../../../condition/frightened.md) (save ends)
@@ -71,12 +71,12 @@ metadata:
     keywords:
         - Companion
         - Magic
-        - Melee
-        - Strike
+        - '[Melee](../../../../rule/combat/melee.md)'
+        - '[Strike](../../../../rule/combat/strike.md)'
         - Weapon
     level: "9"
     name: Behold the Face of Chaos
-    power_roll_characteristic: Intuition
+    power_roll_characteristic: '[Intuition](../../../../rule/character/intuition.md)'
     scc: mcdm.beastheart.v1/feature.ability.beastheart.level-9/behold-the-face-of-chaos
     subclass: prowler
     target: One creature
@@ -87,5 +87,5 @@ metadata:
 name: Behold the Face of Chaos
 target: One creature
 type: feature
-usage: Main action
+usage: '[Main action](../../../../rule/combat/turn.md)'
 ```

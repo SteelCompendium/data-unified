@@ -7,7 +7,7 @@
       "distance": "Ranged 5",
       "effects": [
         {
-          "effect": "If the target has M \u003c AVERAGE, they are [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) until the end of their next turn.",
+          "effect": "If the target has M \u003c AVERAGE, they are [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) until the end of their next [turn](scc.v1:mcdm.heroes.v1/rule.combat/turn).",
           "name": "Effect"
         },
         {
@@ -35,7 +35,7 @@
     {
       "effects": [
         {
-          "effect": "Whenever the spider makes a strike against a [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) creature, the spider deals extra poison damage equal to twice their Intuition score."
+          "effect": "Whenever the spider makes a [strike](scc.v1:mcdm.heroes.v1/rule.combat/strike) against a [restrained](scc.v1:mcdm.heroes.v1/condition/restrained) creature, the spider deals extra poison damage equal to twice their [Intuition](scc.v1:mcdm.heroes.v1/rule.character/intuition) score."
         }
       ],
       "feature_type": "feature",

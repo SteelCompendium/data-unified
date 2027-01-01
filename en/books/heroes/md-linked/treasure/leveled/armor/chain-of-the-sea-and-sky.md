@@ -1,6 +1,6 @@
 ---
 flavor: This set of heavy chain mail is created to allow free movement in extreme environments without sacrificing protection.
-item_prerequisite: A set of wings from a [flying](../../../movement/fly.md) carp, a set of chain mail rusted by seawater
+item_prerequisite: A set of wings from a flying carp, a set of chain mail rusted by seawater
 keywords:
     - Heavy Armor
     - Magic
@@ -21,7 +21,7 @@ type: treasure
 
 **Keywords:** Heavy Armor, Magic
 
-**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A set of wings from a [flying](../../../movement/fly.md) carp, a set of chain mail rusted by seawater
+**[Item Prerequisite](../../../rule/downtime/item-prerequisite.md):** A set of wings from a flying carp, a set of chain mail rusted by seawater
 
 **[Project Source](../../../rule/downtime/project-source.md):** Texts or lore in Zaliac
 

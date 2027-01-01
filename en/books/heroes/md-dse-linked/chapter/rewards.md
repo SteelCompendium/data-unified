@@ -48,7 +48,7 @@ When a hero finds a treasure, they learn its properties if they examine it for 5
 
 #### Wearing Treasures
 
-Many treasures, such as cloaks, jewelry, hats, and boots, must be worn. Unless the Director deems otherwise, these items [supernatural](../rule/general/supernatural.md)ly resize themselves to fit the creature using them.
+Many treasures, such as cloaks, jewelry, hats, and boots, must be worn. Unless the Director deems otherwise, these items [supernaturally](../rule/general/supernatural.md) resize themselves to fit the creature using them.
 
 Wearable treasures have keywords that indicate which part of the body they are meant to adorn—Arms, Feet, Hands, Head, Neck, or Waist. The Ring keyword marks treasures typically worn on the finger. You can wear any number of treasures that have the same body keyword as long as the Director deems it reasonable. For example, it might be fine for a four-armed [time raider](../ancestry/time-raider.md) to wear two pairs of bracers, but the Director might decide that the same hero can't benefit from wearing two magic cloaks at once. If the Director decides you're wearing too many treasures with the same body keyword, none of those treasures function.
 
@@ -76,7 +76,7 @@ The Magic and Psionic keywords for treasures refer to how those treasures are cr
 
 #### Stamina Bonuses and Damage Bonuses
 
-If two treasures give a creature a [bonus](../rule/dice/bonuses-and-penalties.md) to their [Stamina](../rule/health/stamina.md) or a [bonus](../rule/dice/bonuses-and-penalties.md) to the [rolled damage](../rule/damage/rolled-damage.md) of their abilities, only the higher [bonus](../rule/dice/bonuses-and-penalties.md) applies unless the treasure's description notes otherwise. [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md)es and damage [bonus](../rule/dice/bonuses-and-penalties.md)es from [consumables](../rule/treasure/consumable.md) ignore this rule, and can be stacked with other [Stamina](../rule/health/stamina.md) [bonus](../rule/dice/bonuses-and-penalties.md)es and damage [bonus](../rule/dice/bonuses-and-penalties.md)es granted by treasures.
+If two treasures give a creature a [bonus](../rule/dice/bonuses-and-penalties.md) to their [Stamina](../rule/health/stamina.md) or a [bonus](../rule/dice/bonuses-and-penalties.md) to the [rolled damage](../rule/damage/rolled-damage.md) of their abilities, only the higher [bonus](../rule/dice/bonuses-and-penalties.md) applies unless the treasure's description notes otherwise. [Stamina](../rule/health/stamina.md) [bonuses](../rule/dice/bonuses-and-penalties.md) and damage [bonuses](../rule/dice/bonuses-and-penalties.md) from [consumables](../rule/treasure/consumable.md) ignore this rule, and can be stacked with other [Stamina](../rule/health/stamina.md) [bonuses](../rule/dice/bonuses-and-penalties.md) and damage [bonuses](../rule/dice/bonuses-and-penalties.md) granted by treasures.
 
 ## Titles
 
@@ -108,7 +108,7 @@ The easiest way to create custom titles is to modify an existing title's require
 
 > **For the Director: Perks as Custom Titles**
 >
-> You can [turn](../rule/combat/turn.md) a perk into a 1st-[echelon](../rule/general/echelon.md) title simply by giving it a prerequisite (see Chapter 7: [Perks](perks.md)). For example, a hero might gain the Familiar perk as a title instead if they complete a quest for an archmage, who then teaches the hero the conjuring ritual as a reward.
+> You can turn a perk into a 1st-[echelon](../rule/general/echelon.md) title simply by giving it a prerequisite (see Chapter 7: [Perks](perks.md)). For example, a hero might gain the Familiar perk as a title instead if they complete a quest for an archmage, who then teaches the hero the conjuring ritual as a reward.
 
 ### How Many Titles?
 
@@ -138,7 +138,7 @@ Treasures such as magic swords, psionic crowns, and even healing potions are rar
 
 ### Earning Wealth
 
-Each hero starts with a [Wealth](../rule/resource/wealth.md) score of 1 that can be improved by their choice of career during character creation (see Chapter 4: [Background](background.md)). Your hero earns [Wealth](../rule/resource/wealth.md) whenever you find and keep a massive amount of monetary treasure, such as a hoard of coins and gems from a dragon's lair, or several unique and valuable paintings gifted by a [monarch](../title/monarch.md) as a reward for a job well done.
+Each hero starts with a [Wealth](../rule/resource/wealth.md) score of 1 that can be improved by their choice of career during character creation (see Chapter 4: [Background](background.md)). Your hero earns [Wealth](../rule/resource/wealth.md) whenever you find and keep a massive amount of monetary treasure, such as a hoard of coins and gems from a dragon's lair, or several unique and valuable paintings gifted by a monarch as a reward for a job well done.
 
 In general, a hero earns 1 wealth every second level of play. The Director can increase this rate if they wish.
 

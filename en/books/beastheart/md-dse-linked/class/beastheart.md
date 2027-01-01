@@ -1,5 +1,5 @@
 ---
-average_potency: Might - 1
+average_potency: '[Might](../rule/character/might.md) - 1'
 file_basename: beastheart
 file_dpath: class
 flavor: A beastheart never fights alone! You travel with a ferocious beast by your side—no trained pet, but an untamed creature such as a wolf, a basilisk, or even a young dragon. Bound to you by a primordial connection, your companion honors your wishes just as you are guided by their instincts. But beware! As battle rages on, your companion may succumb to a blood-soaked rampage, lashing out at enemies and friends alike.
@@ -12,40 +12,40 @@ primary_characteristics:
 recoveries: 12
 scc: mcdm.beastheart.v1/class/beastheart
 skills:
-    - You gain the [Animal Handling](../skill/interpersonal/handle-animals.md) skill. Then choose any two skills from the exploration or intrigue skill groups. (*Quick Build:* [Animal Handling](../skill/interpersonal/handle-animals.md), [Navigate](../skill/exploration/navigate.md), [Track](../skill/intrigue/track.md).)
+    - You gain the [Animal Handling](../skill/interpersonal/handle-animals.md) skill. Then choose any two skills from the [exploration](../skill/group/exploration.md) or [intrigue](../skill/group/intrigue.md) skill groups. (*Quick Build:* [Animal Handling](../skill/interpersonal/handle-animals.md), [Navigate](../skill/exploration/navigate.md), [Track](../skill/intrigue/track.md).)
 source: mcdm.beastheart.v1
 stamina_per_level: 12
 starting_stamina: 21
-strong_potency: Might
+strong_potency: '[Might](../rule/character/might.md)'
 type: class
-weak_potency: Might - 2
+weak_potency: '[Might](../rule/character/might.md) - 2'
 ---
 
-A beastheart never fights alone! You travel with a ferocious beast by your side—no trained pet, but an untamed creature such as a [wolf](../monster/companion/beastheart/statblock/wolf.md), a [basilisk](../monster/companion/beastheart/statblock/basilisk.md), or even a young dragon. Bound to you by a primordial connection, your companion honors your wishes just as you are guided by their instincts. But beware! As battle rages on, your companion may succumb to a blood-soaked rampage, lashing out at enemies and friends alike.
+A [beastheart](beastheart.md) never fights alone! You travel with a ferocious beast by your side—no trained pet, but an untamed creature such as a [wolf](../monster/companion/beastheart/statblock/wolf.md), a [basilisk](../monster/companion/beastheart/statblock/basilisk.md), or even a young dragon. Bound to you by a primordial connection, your [companion](../feature/beastheart/level-1/companion.md) honors your wishes just as you are guided by their instincts. But beware! As battle rages on, your companion may succumb to a blood-soaked [rampage](../feature/beastheart/level-1/rampage.md), lashing out at enemies and friends alike.
 
-As a beastheart, you face the world's dangers alongside your wild companion. With your combined might, you rush into the thick of combat to challenge enemy champions or prowl around the outskirts to pick off vulnerable foes.
+As a [beastheart](beastheart.md), you face the world's dangers alongside your wild companion. With your combined might, you rush into the thick of combat to challenge enemy champions or prowl around the outskirts to pick off vulnerable foes.
 
 ### Basics
 
-**Starting Characteristics:** You start with a Might of 2 and an Intuition of 2, and can choose one of the following arrays for your other characteristic scores:
+**Starting [Characteristics](../rule/character/characteristic.md):** You start with a [Might](../rule/character/might.md) of 2 and an [Intuition](../rule/character/intuition.md) of 2, and can choose one of the following arrays for your other [characteristic](../rule/character/characteristic.md) scores:
 
 - 2, -1, -1
 - 1, 1, -1
 - 1, 0, 0
 
-**Weak Potency:** Might - 2
+**Weak [Potency](../rule/character/potency.md):** [Might](../rule/character/might.md) - 2
 
-**Average Potency:** Might - 1
+**Average [Potency](../rule/character/potency.md):** [Might](../rule/character/might.md) - 1
 
-**Strong Potency:** Might
+**Strong [Potency](../rule/character/potency.md):** [Might](../rule/character/might.md)
 
-**Starting Stamina at 1st Level:** 21
+**Starting [Stamina](../rule/health/stamina.md) at 1st Level:** 21
 
-**Stamina Gained at 2nd and Higher Levels:** 12
+**[Stamina](../rule/health/stamina.md) Gained at 2nd and Higher Levels:** 12
 
-**Recoveries:** 12
+**[Recoveries](../rule/health/recoveries.md):** 12
 
-**Skills:** You gain the [Animal Handling](../skill/interpersonal/handle-animals.md) skill. Then choose any two skills from the exploration or intrigue skill groups. (*Quick Build:* [Animal Handling](../skill/interpersonal/handle-animals.md), [Navigate](../skill/exploration/navigate.md), [Track](../skill/intrigue/track.md).)
+**Skills:** You gain the [Animal Handling](../skill/interpersonal/handle-animals.md) skill. Then choose any two skills from the [exploration](../skill/group/exploration.md) or [intrigue](../skill/group/intrigue.md) skill groups. (*Quick Build:* [Animal Handling](../skill/interpersonal/handle-animals.md), [Navigate](../skill/exploration/navigate.md), [Track](../skill/intrigue/track.md).)
 
 ###### Beastheart Advancement Table
 
@@ -64,7 +64,7 @@ As a beastheart, you face the world's dangers alongside your wild companion. Wit
 
 ### Draw Steel Master Classes
 
-The Beastheart is an example of a master class in *Draw Steel*. Master classes are intended for players who are familiar with the game and have played a few sessions. They aren't recommended for first time players—you need to know the rules before we start breaking them on you!
+The [Beastheart](beastheart.md) is an example of a master class in *Draw Steel*. Master classes are intended for players who are familiar with the game and have played a few sessions. They aren't recommended for first time players—you need to know the rules before we start breaking them on you!
 
 If you're new to *Draw Steel*, we recommend checking out *[The Delian Tomb](https://shop.mcdmproductions.com/products/the-delian-tomb-pdf)* starter adventure, which includes a step-by-step tutorial on how to play the game and breaks down all the working parts of a hero. Save Broadhurst first, then hurry back here!
 

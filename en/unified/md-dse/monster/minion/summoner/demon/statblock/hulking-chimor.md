@@ -14,7 +14,6 @@ keywords:
     - Abyssal
     - Demon
 might: 3
-movement: —
 name: Hulking Chimor
 organization: Minion
 presence: 1
@@ -65,7 +64,6 @@ metadata:
     scc: mcdm.summoner.v1/monster.minion.summoner.demon.statblock/hulking-chimor
     source: mcdm.summoner.v1
 might: 3
-movement: —
 name: Hulking Chimor
 organization: Minion
 presence: 1

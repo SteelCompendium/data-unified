@@ -36,10 +36,10 @@ features:
     - ability_type: Signature Ability
       distance: Melee 1 or Ranged 2
       effects:
-        - effect: The target takes fire damage equal to 3 + the hellhound's Might score.
+        - effect: The target takes fire damage equal to 3 + the hellhound's [Might](../../../../rule/character/might.md) score.
           name: Effect
         - cost: Spend 1 Ferocity
-          effect: This ability gains a bonus to either its damage or distance equal to the hellhound's Intuition score.
+          effect: This ability gains a [bonus](../../../../rule/dice/bonuses-and-penalties.md) to either its damage or [distance](../../../../rule/combat/distance.md) equal to the hellhound's [Intuition](../../../../rule/character/intuition.md) score.
       feature_type: ability
       flavor: The hellhound exhales infernal flames.
       keywords:

@@ -1,5 +1,7 @@
 ---
 class: conduit
+effects:
+    - effect: Your god blesses you with the ability to stretch your divine magic farther. You have a +2 [bonus](../../../rule/dice/bonuses-and-penalties.md) to the [distance](../../../rule/combat/distance.md) of your [ranged](../../../rule/combat/ranged.md) magic abilities.
 level: "1"
 name: Prayer of Distance
 scc: mcdm.heroes.v1/feature.conduit.level-1/prayer-of-distance

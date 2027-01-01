@@ -1,13 +1,17 @@
 {
   "effects": [
     {
-      "effect": "All stormwight kits have the following features in common.\n\n##### Signature Ability\n\nYou gain a new [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from your kit."
+      "effect": "All stormwight kits have the following features in common."
+    },
+    {
+      "effect": "##### Signature Ability\n\nYou gain a new [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from your kit."
     }
   ],
   "feature_type": "feature",
   "metadata": {
     "action_type": "feature",
     "class": "fury",
+    "content": "All stormwight kits have the following features in common.\n\n##### Signature Ability\n\nYou gain a new [signature ability](scc.v1:mcdm.heroes.v1/rule.combat/signature-ability) from your kit.",
     "feature_type": "feature",
     "item_id": "kit-features",
     "item_name": "Kit Features",
